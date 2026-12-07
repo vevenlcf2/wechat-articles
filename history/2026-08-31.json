@@ -1,0 +1,85 @@
+{
+  "date": "2026-08-31",
+  "articles": [
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】JimuReport 远程代码执行漏洞",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1788174259,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493359&idx=1&sn=35f7bcc61291616d4cc0201707eba82a&chksm=97ddc37289ad832cf8bfd4cbf0d5bc1e04a9a2826c00c32ae68c9eab9a59f173e277f65a9bd9&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "能源行业标杆落地｜360企业安全浏览器中标某头部能源央企客户",
+      "digest": "构建双体系兼容底座，筑牢大型央企数字化安全防线",
+      "published": 1788170215,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586806&idx=1&sn=dd74fadd8e9c6cac6f0794e24bc6728e&chksm=9ea40ed3c6f7ed9ab53747bd4f8c4f26008070ab40cae4494a0656d8b9d935541cb5e5761f96&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服科技",
+      "title": "告别数据孤岛：厦门大学以统一存储重构校级数据底座",
+      "digest": "将基础设施的建设思维，从以“存储设备”为中心，升级为以“数据服务”为中心。",
+      "published": 1788166760,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650612144&idx=1&sn=fe1e132f760e214f9a3d74c23960f956&chksm=bf48544e0e5ae8fc5c2392246e22ff396d5e734b6f1d28f284ea102164a672c464b23bc625d7&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "华顺信安威胁情报中心",
+      "title": "【已支持检测】JeecgBoot 积木报表 /jmreport/auto/export 未授权远程代码执行漏洞",
+      "digest": "让风险可见，让攻击可控",
+      "published": 1788163168,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247484773&idx=1&sn=19ae32f51cf8d12e601886ee853f08e1&chksm=f18a1d276c624f9f03f55f1fb968dd9a493249bd9e101e119bc2d672b40e0b67c5c699df2c01&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "众智维科技全栈赋能方案 | 2026国家网络安全宣传周，智能时代网安护航",
+      "digest": "共筑网络安全防线，守护数字生活",
+      "published": 1788159600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247495814&idx=1&sn=374a473ae27d654600bf66fd25cb6b98&chksm=fffde715107ecb79066276aa1937ce54c4caa92e7255895a4d5b2cd17b4a5b79bde81af7864b&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【已复现】JeecgBoot 积木报表 autoexport 远程代码执行漏洞(QVD-2026-56805)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1788148035,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507288&idx=1&sn=f926aec873d115cc70e7b2c61cb8fd50&chksm=ff10ec0d68e005d5478505c02fc06f4e7922b25a6427d7d70a4ac1ea08c875b5b6b2e5c2c350&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "兰花豆说网络安全",
+      "title": "一块自研芯片，能让安全厂商走出亏损泥潭吗？——山石网科2026半年报拆解",
+      "digest": "山石网科用一颗自研ASIC芯片，撬动了\"国产替代\"的窗口期红利，顺手把经营逻辑从\"冲收入\"扭成了\"算毛利\"。",
+      "published": 1788105600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493826&idx=1&sn=2e5ca3cf89bd8c051230475856df3a3e&chksm=ea3bc444ae2fd339c67939fbd06aee47f3d42d1381b8e8162f06826dfaeae25c18f2200ed82a&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "兰花豆说网络安全",
+      "title": "营收4.69亿、仍亏1.71亿：电科网安2026半年报，密码第一梯队为何还在熬？",
+      "digest": "说起国产密码和网络安全\"国家队\"，电科网安（卫士通，002268）是绕不开的名字。",
+      "published": 1788105600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493826&idx=2&sn=ab2967a1878d3b6faafad0cfe69514b2&chksm=ea633f01c60119838cb66a5127d594c4633cb1ec21d60345cd61166d938b6655a979813cfd9b&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "兰花豆说网络安全",
+      "title": "越亏越投的\"小而美\"：盛邦安全2026半年报，押注卫星互联网的孤勇者",
+      "digest": "营收8853万、亏损4051万、研发占比45%——当传统网安市场遇冷，这家科创板公司把筹码压在了\"空天地一体化",
+      "published": 1788105600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493826&idx=3&sn=6d60cd215749771879c45e07e28749af&chksm=eab576df681f41b276f269145cfda8b2f2a95f58ff1664829ecf8a3caf8649828ebd3ce1a442&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "兰花豆说网络安全",
+      "title": "任子行2026中报深解：减亏三成、毛利率冲上63%，但有一道坎还没过",
+      "digest": "任子行不缺技术和资质，缺的是把AI安全的故事，稳稳地换成利润和现金的能力。这一步，2026下半年见分晓。",
+      "published": 1788105600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493826&idx=4&sn=0a46e46657a5e92995deaa6e0b2c625a&chksm=ead45522dafc693c71d92d7b984ea040b489aa90f3b73d0755fbadace1ea0c3b19c20a221847&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "date": "2026-04-23",
+  "articles": [
+    {
+      "account": "360漏洞云",
+      "title": "360漏洞云关于AI生成漏洞报告的处置公告",
+      "digest": "为合理分配审核资源，聚焦真实有效漏洞，维护社区生态，特此公告。",
+      "published": 1776944738,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5MTc5Mzk2OA==&mid=2247505106&idx=1&sn=d03bf915dd581b70aef84e47aa60f39a&chksm=ce9a1564913ff246671fb2cda1f9725a6fe9c977edfa2f455bc75a13375dfa801dd48eef0da8&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "绿盟科技研究通讯",
+      "title": "AI靶场安全实战系列：RAG知识源投毒——利用PDF隐藏文字劫持AI客服",
+      "digest": "AI靶场安全实战系列：RAG知识源投毒——利用PDF隐藏文字劫持AI客服",
+      "published": 1776938451,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247499850&idx=1&sn=98bb03ec10cb11c6aadd040ddea29589&chksm=e9af4e69636459544a3b02b98654cfd324b02da2a5c0d29652fb4f76b80e045deb7d8406c46c&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360安全应急响应中心",
+      "title": "360SRC关于AI生成漏洞报告的处置公告",
+      "digest": "请确保您已完成对报告真实性与危害性的评估和复现，并在报告中详细提供人工验证结果。",
+      "published": 1776934908,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkzOTIyMzYyMg==&mid=2247496099&idx=1&sn=b646afa3f39e71db7b59e65c6d834c8a&chksm=c303e90030ad143581877f7b2f7cc279762423860e501db2c0004a46dfd64c16abaa4a434d42&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

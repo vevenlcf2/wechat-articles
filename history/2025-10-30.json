@@ -1,0 +1,21 @@
+{
+  "date": "2025-10-30",
+  "articles": [
+    {
+      "account": "360漏洞云",
+      "title": "360漏洞云亮相看雪峰会｜共筑数字安全新生态",
+      "digest": "",
+      "published": 1761816958,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5MTc5Mzk2OA==&mid=2247503869&idx=1&sn=95c40ea9ec6d9714d962d2c03e8da4fc&chksm=ceeced07bb663cff99d463a0a7d3798b73a9b4c70803adfbaa8be66be49da13f806f280986ce&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】泛微e-cology 前台SQL注入漏洞",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1761809693,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247492975&idx=1&sn=722f62cc55573832023fab778eaa76e3&chksm=970cd84b23c02663654ac9089cbcee0c2aacf3f34d97b945556582eceeceacd80e08875be58f&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

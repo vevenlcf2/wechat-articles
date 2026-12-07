@@ -1,0 +1,69 @@
+{
+  "date": "2026-07-09",
+  "articles": [
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】XWiki Platform Old Core 目录遍历漏洞(CVE-2026-34151)",
+      "digest": "2026年7月8日，深瞳漏洞实验室监测到一则XWiki组件存在目录遍历漏洞的信息，漏洞编号：CVE-2026-34151，漏洞威胁等级：高危。",
+      "published": 1783591539,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526036&idx=1&sn=b6c55cfbcccaf3a13fe0dddbfabab1cb&chksm=cf5f94e2f1746b84a18eb174da21a99464075a6e893709ff36a971a1ab25e9b1675199d5367b&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Linux Kernel GhostLock 权限提升漏洞(CVE-2026-43499)",
+      "digest": "2026年7月9日，深瞳漏洞实验室监测到一则Linux Kernel组件存在权限提升漏洞的信息，漏洞编号：CVE-2026-43499，漏洞威胁等级：高危。",
+      "published": 1783591539,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526036&idx=2&sn=2a1b3160d6537cece6ed63bf95562c47&chksm=cf9784c8bb04ee07c1018796fa0ff14f6df2ec63ee59d13d77becfbf01afcfe48f628ebcc2a4&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "网络安全信息与动态周报2026年第27期（6月29日-7月5日）",
+      "digest": "分享一篇文章。",
+      "published": 1783591539,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526036&idx=3&sn=cbae3904b7baf5f0f76154973b673724&chksm=cfc732d178cfde3938d3711c928cab266f60efb4f9c5d40820905b646bcce54b625962eb78f7&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360安全应急响应中心",
+      "title": "从救火到基建：百度智能体安全加固实践",
+      "digest": "",
+      "published": 1783589474,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkzOTIyMzYyMg==&mid=2247496495&idx=1&sn=2c7e888a3032748571eba2a041b421cc&chksm=c3e383a42f8491a24cdd38eaa4da9fd7449ea5d6b0d65b545b87289b61229a54fefc372d71d9&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360安全应急响应中心",
+      "title": "从AI工具到安全运营智能体：SOC的AI Native转型实践",
+      "digest": "",
+      "published": 1783589474,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkzOTIyMzYyMg==&mid=2247496495&idx=2&sn=98996f02715f3c6f2997342c4cfbe76e&chksm=c3af3f3746dc35e2ce768f3e301004d7b0e7001f7dc98cab7d9b7056c12e3a3a4a60922ca9db&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭科技",
+      "title": "再次登顶！长亭雷池 WAF 软硬件市场总营收规模国内安全厂商第一",
+      "digest": "首创智能语义分析引擎，AI 时代 Web 防护标杆",
+      "published": 1783589437,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390556&idx=1&sn=20f561b00599c4b6004cc0e762e35eb0&chksm=8cecd3a88a5a5d9808cf7fd96aac545d7462408a4ae2f8de58a5667e850cd5f6555375d95a21&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "科来",
+      "title": "看见晶圆厂的隐形脉搏：智能厂务监控走向全景可观测",
+      "digest": "晶圆厂从稳定运行迈向智能运维和精益运营的关键一步",
+      "published": 1783587815,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkyNzIwMjA5NQ==&mid=2247500062&idx=1&sn=fce47c9667ea3a849c3443acff09f776&chksm=c34a0f033a5dc307dfb3c236747e3269539ed7a36386a788baf22aeb2f265ad4fbfbce491d28&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "2026Q2重点捷报｜众智维科技AI原生安全全域突破彰显领航实力",
+      "digest": "精准中标，全速推进",
+      "published": 1783586640,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247495676&idx=1&sn=36ac6740e318877b2beaeae10472aa1a&chksm=fffc47bc8b05c00219d24151f33af69192825b289b6b72ef00edebcf9623eb924692595dbd32&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

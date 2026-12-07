@@ -1,0 +1,37 @@
+{
+  "date": "2026-05-12",
+  "articles": [
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【恶意文件通告】关于Hugging Face平台仿冒OpenAI仓库的供应链投毒事件",
+      "digest": "近期，深信服千里目安全技术中心监测到一起围绕Hugging Face平台的开源AI供应链投毒事件。",
+      "published": 1778586686,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525577&idx=1&sn=5f71c741c56237738ad5c7cf6519a70f&chksm=cf992c96640fb58eab59d50257e1cce4a0ca2e2fbba636d22237f6e0b6f491b309060b5b942b&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【恶意文件通告】Linux多功能病毒分析",
+      "digest": "近期，深信服千里目安全技术中心监测到一起Linux后门事件、经过深度分析排查发现该事件与UTG-Q-008团伙存在关联，该家族是针对Linux平台的威胁行为者，主要针对中国政府机构和企业实体，利用庞大的僵尸网络进行间谍活动。",
+      "published": 1778586686,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525577&idx=2&sn=f77ac8f1303ea4b3e5b5dc78b8881b71&chksm=cfadfb2b46d6a211d6d7007fd14b12382c24c10ce9c8f60cf9bc1a7d8524d2a7fbc1096e1b0b&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "科来",
+      "title": "点亮工业生产盲区，破解能源分布式控制系统指令级监控难题",
+      "digest": "科来让看不见的协议流动，转化为看得见的业务洞察",
+      "published": 1778576492,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkyNzIwMjA5NQ==&mid=2247499936&idx=1&sn=8486447b7a7dfc1614743a5934211352&chksm=c3396f85194175809314d50642adc1cd98867246188ce3eb03eb33bafaa9be785d7aceaaa49f&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "重保对抗时期“0漏报”的秘密：众智维科技如何用AI Agent重构安全运营大脑",
+      "digest": "揭秘AI如何实现7x24小时实时值守、智能分析与自动化报告",
+      "published": 1778569200,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247495496&idx=1&sn=e29683842f7f2e0166ed7eabdfd49888&chksm=ffdaecef7d545d6648c751d174729ca3713c8d3fcbb23ab945e1785b268461c76c9eaaafc098&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

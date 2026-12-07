@@ -1,0 +1,21 @@
+{
+  "date": "2026-05-23",
+  "articles": [
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】FreeBSD setcred(2) 栈缓冲区溢出漏洞(CVE-2026-45250)",
+      "digest": "2026年5月22日，深瞳漏洞实验室监测到一则FreeBSD组件存在缓冲区溢出漏洞的信息，漏洞威胁等级：高危。",
+      "published": 1779489097,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525775&idx=1&sn=885d27bcf25748e796ffead227d1e747&chksm=cf803898feb6485dfb1cbdf7b069d3254323b7c893857da1730a8966acd710b99d525ab6eb72&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "关于黑产团伙批量搭建高仿真钓鱼网站大规模传播银狐木马的风险提示",
+      "digest": "分享一篇文章。",
+      "published": 1779489097,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525775&idx=2&sn=ed63615362cd737175936c64ee6cbb62&chksm=cf1a631e3e19d23b59729e9c69e15f2e425b139384e9059524921cd0c43219b7a9550ceabe06&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

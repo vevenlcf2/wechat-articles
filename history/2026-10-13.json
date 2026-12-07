@@ -2,12 +2,52 @@
   "date": "2026-10-13",
   "articles": [
     {
+      "account": "奇安信集团",
+      "title": "八连冠！赛迪报告：奇安信稳居中国云安全市场第一",
+      "digest": "近日，赛迪顾问正式发布《2025-2026年中国云安全市场研究年度报告》。",
+      "published": 1791885855,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633580&idx=1&sn=162ae95cc976035d97ba96a35d31d9f8&chksm=faf47d0301fa77adbccaef8f3333e90801b37b04825c59e4420ca37c309a139b428dbb1a1a11&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "2026年京津冀大学生信息安全网络攻防大赛决赛在津举办",
+      "digest": "10月11日，2026年京津冀大学生信息安全网络攻防大赛决赛在天津市大学软件学院举办。",
+      "published": 1791885855,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633580&idx=2&sn=b42e4f18b5582c1ba9d840bd1e0a795a&chksm=fab8da7382b03b270e6ea09e0fb2f530631ea91206742c9a237bc076a895f56c6dc886670a98&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【已复现】AnyDesk 预认证堆缓冲区溢出远程代码执行漏洞(CVE-2026-109390)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1791883549,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507764&idx=1&sn=73fa3efdd9e68dec70b57f8b6bfee1a2&chksm=ff964fbb77f6ef5b50c8a05433f01ad42d53c38726cdb29ed74b9d1b189a44cdad736c7e449b&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "启明星辰集团",
       "title": "综合评分第一！启明星辰领跑中国数据安全管理平台市场",
       "digest": "",
       "published": 1791883444,
       "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739941&idx=1&sn=8ac46e937fa950382aff0c4060646a04&chksm=85d96ac7f50f3595c582c1eeb7f46b9a6ad627f4db5b8dab10f967c5c0f17825a6af03522cbd&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "半价Ledger的代价：藏在屏幕后的间谍芯片，卷走近亿美元",
+      "digest": "东南亚经销商 CryptoBilis 渠道售出的部分 Ledger 设备被证实藏有“未经授权的硬件植入物”，疑似损失 8600 万–9300 万美元以上——近年来首个被厂商官方确认、并在野外被完整逆向分析的硬件钱包物理植入攻击。",
+      "published": 1791883286,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247520882&idx=1&sn=2b65d9a3793fe401523f120dc750f0f7&chksm=ebf1cf390fa32e1f69f342083eea1df3d9b21daeddae4fc215af2b42a916d0ad16b2f9eb3477&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】AnyDesk Linux 预认证堆溢出漏洞(CVE-2026-109390)",
+      "digest": "2026年10月13日，深瞳漏洞实验室监测到一则AnyDesk组件存在内存破坏漏洞的信息，漏洞编号：CVE-2026-109390，漏洞威胁等级：高危。",
+      "published": 1791882701,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526186&idx=1&sn=669cdd7ec204d62c0fd352cc41f6175b&chksm=cf44364d0c97fd8d1002e156bdaf2f2318149ad88bbe5a4b439e5b09140d8f9de0a226e07302&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "绿盟科技",
@@ -32,6 +72,38 @@
       "published": 1791882000,
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480385&idx=3&sn=e7bdc092bdc42cc6214f2f792ea36f58&chksm=bf31a8bd4741c4d246d39669dda406f9930166296b1a379bd0bbfb4d78147d727050368728de&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】未认证远程代码执行——AnyDesk Linux 堆缓冲区溢出漏洞（CVE-2026-109390）",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1791863309,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493403&idx=1&sn=21201f1d4b4649046101cdf8281282ef&chksm=97621b68cfaf928ba6fd31420eb35f0aa97d1d64fcdcaaf56038531455f3de8bb5b74814bb25&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360漏洞云漏洞众包响应平台",
+      "title": "【重要提醒】关于 AI 辅助安全测试的规范要求",
+      "digest": "",
+      "published": 1791862668,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkzNjIyNjM1OA==&mid=2247485277&idx=1&sn=996c38814d5eb800d3cf59023cef17b2&chksm=c3395e7f182d00d54c5620322f5b17abc93748b6798b248cb4c586752dd07f1063f00b83951c&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360Quake空间测绘",
+      "title": "Quake近期产品动态汇总",
+      "digest": "近期更新动态速览Quake V10.2 系列焕新检索更智能，数据更清晰，体验更顺滑最近，Quake 连续完成了",
+      "published": 1791862270,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzk0NzE4MDE2NA==&mid=2247488189&idx=1&sn=ea39f808efc449193f10d370344ff662&chksm=c2656573037d02635449e4b34f4d8811c82ff7060d4b9611278ce4fe9341e73cbea4077b3647&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360漏洞云",
+      "title": "【重要提醒】关于 AI 辅助安全测试的规范要求",
+      "digest": "",
+      "published": 1791861983,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5MTc5Mzk2OA==&mid=2247505439&idx=1&sn=4a06f397947a278e0e6ba8762470b263&chksm=cedc2bb297738fb8c3cd539809c1afcf4520d5b47747e8bf53d72e9924ce7fa628b1884cc0ed&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "绿盟科技研究通讯",

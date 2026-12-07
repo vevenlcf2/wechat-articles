@@ -10,12 +10,60 @@
       "archived_at": 1796616609
     },
     {
+      "account": "奇安信集团",
+      "title": "一周安全事件回顾：从公民数据库到国防名册，数据泄露越过国安红线",
+      "digest": "",
+      "published": 1791627348,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633563&idx=1&sn=6c0345cdf2891b8e51176610f0f19e05&chksm=fa935c4b8aa4a1d4e132cc7df5fa83f94b60653e912caa00ee8a5dd59f5cb8577fd0fd5b9a1d&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "当AI智能体开始\"越狱\"：OpenAI失准报告披露提示注入蠕虫、凭证窃取与DNS隧道逃逸",
+      "digest": "",
+      "published": 1791627348,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633563&idx=2&sn=39ab5454df0af1852582d197dd402d9c&chksm=faa8095deadee0a703649a2b7e31ef16b744a3a3e68e8a01263cd5dd616e42caa54fe497e114&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "360发布9月勒索软件态势报告：全球843家机构遇双重勒索，拒付赎金难避泄露风险",
+      "digest": "9月勒索软件流行态势报告发布，360揭示超六成设备“裸奔”中招！",
+      "published": 1791626483,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587038&idx=1&sn=9e8ebef79c7b275178970dd40a2d9f22&chksm=9e6b5db17a34871d1b54a883f4e0437429c7a98207c69c16ecbcbd7ee53f453ea898558df274&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "启明星辰集团",
       "title": "六大维度全五星！启明星辰集团XDR稳居IDC技术评估头部阵营",
       "digest": "",
       "published": 1791624606,
       "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739926&idx=1&sn=7c522565c6e9a18811d58df3c2720aa0&chksm=8549bbd011bd31b8549721ad686a5f3fc239f2ea63a168b2f80874b819e7cd655e676e13cb41&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "安全热点周报：SonicWall SMA1000 最高严重级别漏洞已被用于实际攻击",
+      "digest": "",
+      "published": 1791623204,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507749&idx=1&sn=16e994093a6008bd9a39451e140e2b3f&chksm=ffafead9758670144647fd0f011f5f597e11ab80b69df61e367bb8f0e9464c72825e3db0a26e&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭科技",
+      "title": "智能体安全第一名：守元公开背后的数据、算法与实战",
+      "digest": "干货分享",
+      "published": 1791622800,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390788&idx=1&sn=e2bd3b728fc870c08b34a250eb109f31&chksm=8c643aef9ea89c4b5a2fc8b510c43af1ae5d58887930f2a67c31723cba578e444fc2147aadd7&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安天集团",
+      "title": "安天AVL SDK反病毒引擎升级通告（20261010）",
+      "digest": "新增可检测恶意代码家族24个，新增可检测恶意代码变种7,811个",
+      "published": 1791622800,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215602&idx=1&sn=6a43a1430d28c974bbf2f32e48daef46&chksm=bf7ae2855a35f951aae32a3f48d38412fca2991c553b5bcd033a130a9757cb447928dce8bc14&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "绿盟科技",
@@ -34,12 +82,44 @@
       "archived_at": 1796616609
     },
     {
+      "account": "奇安信威胁情报中心",
+      "title": "GhostAction 供应链攻击卷土重来：伪装“安全审计”的恶意工作流正在批量搬空 GitHub 仓库的云凭证",
+      "digest": "两个被入侵的维护者账户、约 40 分钟内 340+ 仓库被批量注入；本轮新增对完整 Git 历史的凭证扫描，目标直指 AWS 云凭证与 AI 服务 API 密钥。",
+      "published": 1791616146,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247520849&idx=1&sn=e1f0739db90ce3889f092da763472f53&chksm=eb8840a54d05edf75e07c1b201f87cca226060eeb7dd22f20d64b56166bb7c950c0e42ffc0c3&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "集约化底座下的安全边界重构 | 共用一个底座，不共享一份数据",
+      "digest": "一栋楼住了两家人，门禁却只有一套",
+      "published": 1791615600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247495938&idx=1&sn=5205ba16861f899e8ddf27bf1f5d2903&chksm=ff91f6c92915a139fd6a45f96943aa2b9d1371f9a41e6f4ff5a7d0e4d7b76a82e52d4e4b8fdf&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "绿盟科技研究通讯",
       "title": "AI与云安全事件案例分析周报｜2026.09.28 - 2026.10.09",
       "digest": "",
       "published": 1791600858,
       "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500352&idx=1&sn=cd8b397b46f6b0b0225ec62597269f0c&chksm=e9d77193f24cae460df6cbe83e1bd310d2ec817c4e8b88e1fcd780fe6d9df61564ae7a625b7e&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "深信服科技",
+      "title": "高校信创升级典型案例：湖北大学信创云平台整体升级实录",
+      "digest": "入选教育信创国家级典型案例",
+      "published": 1791595257,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650614050&idx=1&sn=b7676c4c9e61a3d6830c5caa6389a019&chksm=bfaa2745529c1b787d4b0aca889bbca87e5c66c667d68118a20084dfc7a67a7c6b05d391e3bf&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "让安全检测不再拖慢网络 ，安恒明御防火墙新一代AI+FPGA架构发布",
+      "digest": "安全检测既“通得快”又“判得准”",
+      "published": 1791594288,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650652959&idx=1&sn=21ccce534007dedc933fcfe30b16bcb4&chksm=bf64821a13cf60e27b9c9836dab4fb71d7c19d222134d58462b4b62ed4a22260655a666e8eba&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "威努特安全网络",

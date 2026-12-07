@@ -1,0 +1,13 @@
+{
+  "date": "2025-11-14",
+  "articles": [
+    {
+      "account": "360威胁情报中心",
+      "title": "MuddyWater组织近期钓鱼攻击活动分析",
+      "digest": "近日360高级威胁研究院捕获到MuddyWater组织针对多个地区发起的多起网络攻击活动。该组织在攻击中采用宏代码和伪装为PDF文件的可执行程序投递恶意载荷，最终释放UDPGangster后门，并同步部署Phoenix后门进行窃密行动。",
+      "published": 1763113500,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247507486&idx=1&sn=0dff4745b6c633dc05643744fcc62435&chksm=f861e35510de0809b2d3e14529cf7b768494b180973fb908918e183b00c37beb089cf5c8df39&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

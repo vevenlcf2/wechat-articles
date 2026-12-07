@@ -1,0 +1,21 @@
+{
+  "date": "2025-12-12",
+  "articles": [
+    {
+      "account": "360威胁情报中心",
+      "title": "APT-C-26（Lazarus）组织利用WinRAR漏洞部署Blank Grabber木马的技术分析",
+      "digest": "近期360高级威胁研究院捕获Lazarus组织利用WinRAR漏洞进行投毒攻击的新型样本，攻击者将含有恶意脚本的RAR文件伪装为正常工具包诱导用户下载，受害者一旦解压文件便会触发恶意脚本释放并下载Blank Grabber信息窃取木马。",
+      "published": 1765531800,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247507693&idx=1&sn=e73e1cca5af2ee80c3037daa1dbd2ab1&chksm=f87f4175e34b07a197826885b525a636ffd73960bb7e0031018f5e967ce971d1cc19a47b7455&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "墨云安全",
+      "title": "第十五届VARA大会 | 墨云AI红客团队亮相",
+      "digest": "墨云科技本次参选产品AI红客团队（AI Hacker Crew），是墨云科技首次将大模型Agent技术引入网络安全领域，通过5大AI智能体的协同作战，模拟真实黑客攻击路径，提前预判漏洞，为企业筑起动态安全防线。",
+      "published": 1765528515,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODE2NDA3NA==&mid=2247497124&idx=1&sn=fc1f267c167df06e0bf94c3d22ff0097&chksm=fff8e25f47bb2d538a9b15988a127d576a66fa4dcfa1ffe64b7f924fdb072f7b33b78aecbf75&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

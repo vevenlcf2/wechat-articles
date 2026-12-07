@@ -18,12 +18,76 @@
       "archived_at": 1796616609
     },
     {
+      "account": "奇安信集团",
+      "title": "中国汽研与奇安信集团签署战略合作协议",
+      "digest": "10月25日，奇安信集团董事长齐向东一行到访中国汽研，中国汽研党委书记、董事长周玉林出席接待。",
+      "published": 1793009372,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633678&idx=1&sn=87ad529fbfbfc6bae731dfb38defc893&chksm=fa704182d86c1010354f98e1638c9a6e8629e258b0eed156122a80cf88ee2c741c0c72f06878&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "从攻防前线到AI安全先锋：奇安信龚玉山入选“2026 IDC中国网络安全十大人物”",
+      "digest": "近日，全球知名市场研究机构IDC发布“2026 IDC中国网络安全十大人物”榜单。奇安信人工智能科技有限公司CEO、信息安全高级工程师龚玉山上榜。",
+      "published": 1793009372,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633678&idx=2&sn=dca7b5ae85fa24dc51c7f564b9360162&chksm=faecc9184352ad893c541f800be157b03f89bccfb6d65e05a290c3f31d29b20c2ff34267db37&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "热点 | 韩国多家金融机构遇袭，元凶竟是攻防赛登顶的开源AI工具",
+      "digest": "AI工具武器化攻陷韩国多家银行，开源AI渗透暗藏严峻挑战",
+      "published": 1793008849,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587098&idx=1&sn=c90cbaa6ec7e7e0fa4b7a69dbfa61728&chksm=9ea34fc3e746635b022422a40fc17c016865d62b4a4e7e6eb2fa69c1f8723cd6d1d681e91d7f&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "4946 条请求背后：从攻击日志深度拆解 PHP2Shell 攻击",
+      "digest": "`PHP_SESSION_UPLOAD_PROGRESS` 只是入口特征，不是漏洞利用成功的证明。近期流量中，批量扫描、传统会话投毒、管理员会话伪造、命令执行验证和恶意脚本投放混在一起。",
+      "published": 1793008158,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521029&idx=1&sn=0b6b3b208022efa1acba99058de3ae12&chksm=eb474b9999ee3c66d21f690504e49e0c472cd4055e4d4065aa0f54655b643997d0fa239cd470&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【深信服解决方案】PHP远程代码执行漏洞(CVE-2026-109618/CVE-2026-109619)",
+      "digest": "2026年10月22日，深瞳漏洞实验室监测到一则PHP组件存在多个代码执行漏洞的信息，漏洞编号：CVE-2026-109618、CVE-2026-109619，漏洞威胁等级：严重。",
+      "published": 1793008029,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526287&idx=1&sn=91f90ba5fde2a55a925295df2c74121d&chksm=cf33b475e06373961f476fcfc99ddef40eacdec26516034f91744eea9f14f77099a9f8adece2&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "绿盟科技",
       "title": "“一底座两主线”助力水电工控系统安全联防联控——绿盟科技参与第七届水电、新能源工业控制系统安全技术交流会",
       "digest": "智护水电，筑牢工控防线",
       "published": 1793005200,
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480744&idx=1&sn=6e3f291298ced57ddbbace4f8a7cc853&chksm=bfe0344624b4a21f4f6659964fec5fb481c420890c1748dfb6177b8be1de1b7ab4f66b701fee&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "江民科技",
+      "title": "SDC 2026安全开发者峰会｜江民科技荣获看雪年度优秀合作伙伴",
+      "digest": "持续打磨智能化安全能力，直面AI时代日趋复杂多变的终端安全风险，为政企客户筑牢终端安全防线。",
+      "published": 1793000194,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3Mzg3Nzk3NQ==&mid=2649579560&idx=1&sn=80c7e3908a743b27e8bf77b037d9f72e&chksm=861d6b21bb5049892b99cb33cb21563c1abd782f3b6bf493eac09796250ea98daac13079b6ba&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭科技",
+      "title": "长亭开源企业级 AI 办公软件，10 人以内免费用，另送 1000 元算力补贴!",
+      "digest": "AI 办公用百智",
+      "published": 1792998000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390820&idx=1&sn=2f8ffeaf9426bdb9745e4a6fe26d4d64&chksm=8c37a8c63fa334486c95bdcfb4615f28b975fa2a9cf3395415408490c1460bc660584f2df0c2&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "苗春雨入选2026 IDC中国网络安全十大人物",
+      "digest": "",
+      "published": 1792977734,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650653343&idx=1&sn=c407dfa51ff46410e3798d6e39837421&chksm=bfdd1fa335ed16b64c48217caf4739568827f99faa9069d65b03594c61401f0184f79ec06eae&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "威努特安全网络",

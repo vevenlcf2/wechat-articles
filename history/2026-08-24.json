@@ -1,0 +1,21 @@
+{
+  "date": "2026-08-24",
+  "articles": [
+    {
+      "account": "启明星辰集团",
+      "title": "启明星辰出席“智赋安全行动”启动仪式，深化AI与网络安全融合布局",
+      "digest": "",
+      "published": 1787563806,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739519&idx=1&sn=439042f76ad90868cdd288df24a5605a&chksm=85c5659239c5b333b56f70d84e57f9b7398d74c91b98603f4d877f6e64f28f330ec429909f3e&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "华顺信安威胁情报中心",
+      "title": "【漏洞预警】GitLab CE/EE NPM 包注册表路径遍历漏洞可导致远程代码执行 (CVE-2026-10053)",
+      "digest": "让风险可见，让攻击可控",
+      "published": 1787551709,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247484676&idx=1&sn=3d07819bfe56b65f64e59c1c681af0cf&chksm=f1c6e243f21f80fce88587a7deaf45d4be2245f04b7ccbc0476570fa4b2056b3c219bb01b2c1&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

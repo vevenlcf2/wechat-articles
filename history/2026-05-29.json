@@ -1,0 +1,61 @@
+{
+  "date": "2026-05-29",
+  "articles": [
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Apache PyFory 反序列化策略绕过漏洞(CVE-2026-48207)",
+      "digest": "2026年5月29日，深瞳漏洞实验室监测到一则Apache PyFory组件存在反序列化漏洞的信息，漏洞编号：CVE-2026-48207，漏洞威胁等级：高危。",
+      "published": 1780049172,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525862&idx=1&sn=920a12a67e69e462696d3314cb9a660e&chksm=cfc5f0b936ca94ff238173bc5357278bcc2d5b6a673e65bcbb835f45cd2ae1a63a8f17965383&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Linux Kernel CIFSwitch 权限提升漏洞",
+      "digest": "2026年5月29日，深瞳漏洞实验室监测到一则Linux Kernel组件存在权限提升漏洞的信息，漏洞威胁等级：高危。",
+      "published": 1780049172,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525862&idx=2&sn=e75184eb190a0a8ca4c8038630721fae&chksm=cf22a8db46a58fde913567ce324a2f0cc1ef0f638a86c401ed163b7e3d21f05d1f0d1515b4fe&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭科技",
+      "title": "终结AI能力碎片化，长亭百智云一站式AI服务平台来了",
+      "digest": "百智云一站式AI服务平台，开箱即用",
+      "published": 1780045639,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390463&idx=1&sn=8b9a07c0b34a2b25898debed087d1e1b&chksm=8c410f278ed67e6ae8bbedf061754a532a47569b82bd33c1c1ca8d2c4cf706381e2bc45dfd94&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "墨云安全",
+      "title": "AI红队源代码审计智能体｜用大模型真正读懂你的代码漏洞",
+      "digest": "AI红队源代码审计智能体，将自研微调大模型与智能审计架构深度融合，从“规则匹配”升级到“逻辑理解”，真正实现深度、全自动的代码安全审计。",
+      "published": 1780043970,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODE2NDA3NA==&mid=2247497248&idx=1&sn=9bad2c50e7ceb6f24e37d91d572e0b01&chksm=ff925a7bf562b031cac431187f58e21bdca9e3ff936571dc7d2beab77c274fda55ddb3210163&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "绿盟科技研究通讯",
+      "title": "AI靶场安全实战系列：从成员推断到隐私泄露——数据与知识安全深度剖析",
+      "digest": "AI靶场安全实战系列：从成员推断到隐私泄露——数据与知识安全深度剖析",
+      "published": 1780039386,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247499951&idx=1&sn=acd892c925c869452c002c453ec8cdbb&chksm=e9104ea959d79aeb86f8a4c50635774276a1647d3362ee0e2c7a13adc65fc2657d492d60bea3&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360漏洞云漏洞众包响应平台",
+      "title": "【AI工程师】上岗计划来啦！全国百城训虾师招募启动！",
+      "digest": "与其焦虑被AI替代，不如成为驯服AI的人。",
+      "published": 1780029070,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkzNjIyNjM1OA==&mid=2247485230&idx=1&sn=e82c26bbfbb972bfb817ee5f3dfcd566&chksm=c393dfcaf147c6f8f7dd0237fc8ed79b9eb9b2d4ae0f56341ed3ea947f4cab3a5efccf416684&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360漏洞云",
+      "title": "【AI工程师】上岗计划来啦！全国百城训虾师招募启动！",
+      "digest": "与其焦虑被AI替代，不如成为驯服AI的人。",
+      "published": 1780028304,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5MTc5Mzk2OA==&mid=2247505134&idx=1&sn=0544da3273d1145402d4f674613f8510&chksm=cea25ac9ccee19c6e0f44bd843298c65716a34563fe17093c6823e87d75e2b0c032dd61b9fb0&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

@@ -10,6 +10,30 @@
       "archived_at": 1796616609
     },
     {
+      "account": "奇安信集团",
+      "title": "奇安信与阿尔富泰姆集团科技公司签署战略合作 共建阿联酋本地化网络安全运营服务能力",
+      "digest": "当地时间9月16日下午，在阿联酋迪拜GISEC Global 2026展会期间。",
+      "published": 1789643895,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633356&idx=1&sn=3f872b907add0c32974b39379e25bce4&chksm=face563d155135b47f608cbd74cd64c30aa8409839252cba13f88e74c51d4eb12d498f8f1d7b&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "奇安信连续八年入选“北京民营企业科技创新百强榜单”",
+      "digest": "9月17日下午，由北京市工商联（北京市商会）主办的“2026北京民营企业百强发布会”正式举行。",
+      "published": 1789643895,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633356&idx=2&sn=a69cbf2d7960c39569accfe008df8a38&chksm=faa62f05e3601d4acba2396c98a21b4e0387ad31df221fa66f1e0d74309ec3addfb1173e28a6&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "2026网络安全十大创新方向出炉，奇安信入选四大领域代表厂商",
+      "digest": "9月17日，国内网络安全产业研究机构数说安全正式发布《2026网络安全十大创新方向》。",
+      "published": 1789643895,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633356&idx=3&sn=9954ded2aaa18443a67c38d495bf9dec&chksm=fabb67ab70179fd77312c1558bd549a72546df7dc6e69bbf02bd28bfaef7935a0afa983677e8&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "绿盟科技",
       "title": "2026 网安周｜绿盟科技深度参与河南省电信日活动，斩获卓越支撑奖",
       "digest": "以安全保发展，以发展促安全",
@@ -34,12 +58,76 @@
       "archived_at": 1796616609
     },
     {
+      "account": "360数字安全",
+      "title": "国家信息安全漏洞共享平台认证！360揽获三项漏洞治理核心殊荣",
+      "digest": "再获认可！360斩获国家信息安全漏洞共享平台三大殊荣",
+      "published": 1789639811,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586940&idx=1&sn=f12393e9a73c08bbc753b5e7eb087a16&chksm=9e4a81b68ed13e89e97c7b456c99e4604a56d0a6aed3f03105b29b38a18e4455101d14a620b1&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "启明星辰集团",
       "title": "新品发布！启明星辰Token安全路由器：让企业AI调用安全可控",
       "digest": "",
       "published": 1789637406,
       "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739789&idx=1&sn=b9e572296e900ba89319d2b22f2aa40d&chksm=85787ec5b470fea420285a3b28b1716c1f0108dc255ad4b0a46c31e82c1f3f0a74148d80f3a4&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "深信服科技",
+      "title": "全球顶尖！深信服aStor统一存储高分登榜SPECstorage® EDA测试",
+      "digest": "",
+      "published": 1789636754,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650612901&idx=1&sn=4067453ca9d5d9830d62e81aed9970a1&chksm=bf6b3ca66d1b9e338d9ab3e2cc10193c5b34c756d65cab39945c8789b400a904391573dd5832&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服科技",
+      "title": "EMS巨头如何实现核心业务稳定承载并向AI演进？听产业大咖实战分享！",
+      "digest": "光弘科技AI数字中心副总经理亲述转型心得",
+      "published": 1789636754,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650612901&idx=2&sn=86f03ed6786e53bcba9881eee5c9dd61&chksm=bf9632bee08b3457b7725eb5260cca47c53318de5ec088754b83b7b014d1b5d55d61d53f7f97&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "夜鹰转向：APT-Q-95组织被曝攻击俄罗斯企业，Exchange后门GhostContainer再度现身",
+      "digest": "长期针对高科技、芯片半导体、量子技术、人工智能与军工领域的 APT 组织夜鹰，已将攻击目标扩展至俄罗斯企业——失陷 VPN 凭证初始接入、GitHub 伪装仓库托管工具、BlueKeep 利用、DCSync 攻击域控，最新攻击链全复盘。",
+      "published": 1789631133,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247520480&idx=1&sn=7d25d6e963d57e3fc70f5e37bd6c173c&chksm=eb9d577dca1d270f1aef59b6e493f4cd08cb3aa4c1c7ade8e957f4e8fdb9c2b77325e57b9b19&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "网安周观察｜AI要可信可控，APT防御怎么落地？众智维的答案是“本体+大模型”",
+      "digest": "给安全数据建一张 “关系网”",
+      "published": 1789628400,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247495874&idx=1&sn=2d7bcc1434066583b26fbf142565a6fb&chksm=ffe59ccb274ae2d5ef7673385c7fc6c9e5e84829a6a8009ce20c2844c6339457e783ae4430ac&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "AI自主时代，这九个问题，值得一场西湖论剑",
+      "digest": "9月23日2026全球数贸会·西湖论剑大会将在杭州大会展中心启幕！",
+      "published": 1789606971,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650652517&idx=1&sn=2cd062e57ae2f14276a77da2fb2359fc&chksm=bf86cf5cd8edf897102a4939606ec9529c2b7c85a4f147d95b8c18821d6280795c624171fff4&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "2026全球工业互联网大会｜安恒信息携手工联院发布漏洞挖掘智能体",
+      "digest": "基于恒脑AI代码审计智能体打造",
+      "published": 1789606971,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650652517&idx=2&sn=0360040bec7043f89ca4071c33d889c8&chksm=bf961404e88f4e4fc74f8a9205da6fcb04e32ba8b722abe32a69cba82d6ed271c9b77c34f1bc&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安天集团",
+      "title": "校企协同探索AI赋能安全新范式丨“从网安超级模型到网安超级智能”技术报告会成功举办",
+      "digest": "聚焦人工智能+网络安全，研讨网安超级模型向网安超级智能演进路径。",
+      "published": 1789606200,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215490&idx=1&sn=ec8125c78e7e05d63472566d860f828b&chksm=bf70b88ff1d69d1f504087c1e868e33dd3f32b8d21f283e880d14eecce836db96b47762c67d0&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "威努特安全网络",

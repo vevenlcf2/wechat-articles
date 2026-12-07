@@ -1,0 +1,13 @@
+{
+  "date": "2025-10-14",
+  "articles": [
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】用友 U8 Cloud pubsmsservlet 远程代码执行漏洞安全通告",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1760411378,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247492972&idx=1&sn=fca1072ac6d58aac2b7ba59035f874f8&chksm=973808e0a4816e73fc76f6a33e956807d0953ada57d65976c2e552367f325cf4e4c7d8db89ea&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

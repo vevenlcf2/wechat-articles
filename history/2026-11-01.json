@@ -2,6 +2,22 @@
   "date": "2026-11-01",
   "articles": [
     {
+      "account": "安天集团",
+      "title": "Cursor恶意扩展事件（Claude Code）样本分析报告",
+      "digest": "安天CERT分析Cursor恶意扩展文件，警惕凭证植入型供应链投毒。",
+      "published": 1793548380,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215698&idx=1&sn=2ca2922ded0c8464d3298cf24945ac9d&chksm=bf46b28f8df058203b58633dcc83b73284ebb8396bbbecc1fa881befb85413758e114b930409&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安天集团",
+      "title": "关于Cursor VS Code扩展市场中恶意Claude Code扩展的风险提示",
+      "digest": "Cursor扩展市场发生供应链投毒，恶意扩展植入SSH 后门。",
+      "published": 1793548380,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215698&idx=2&sn=0fc59f4b20f6f70bdf4304bfcbe331d1&chksm=bf3206521cd1fa91e3db906502721e64ae6359849fabbfa4a4acc2d4f0282188f444ed59d48f&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "兰花豆说网络安全",
       "title": "币安63亿美元被盗：企业最大安全隐患就在员工电脑里",
       "digest": "最近，币安遭遇了一起震动全球加密货币行业的重大安全事件。2026年10月29日，币安热钱包遭到攻击，约63亿美元的代币资产被盗。",

@@ -1,0 +1,45 @@
+{
+  "date": "2026-07-27",
+  "articles": [
+    {
+      "account": "华顺信安威胁情报中心",
+      "title": "Fastjson2 <= 2.0.62 远程代码执行已复现",
+      "digest": "让风险可见，让攻击可控",
+      "published": 1785150036,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247484515&idx=1&sn=7b4fbaada69c446b06912ff36ceabb05&chksm=f1146331e19cb26dc0c405b7dc6e51b8f45b303a1916d3cda837848465002f29a7598488c784&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "绿盟科技研究通讯",
+      "title": "AI与云安全事件案例分析周报2026.07.20 - 2026.07.24",
+      "digest": "AI与云安全事件案例分析周报2026.07.20 - 2026.07.24",
+      "published": 1785148708,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500111&idx=1&sn=5ae937cadf84a3c2a06fffbd2dd5d818&chksm=e93f942285c9941a3b1a038ec7d74c43c01bf55ada9fc43bb276e7e6cdc3f28d89be6bbceaf5&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "科来",
+      "title": "从网络到内核：科来“eBPF+AI”穿透复杂云原生业务",
+      "digest": "看清每一次调用、理解每一次异常，并让每一次故障定位都有据可循",
+      "published": 1785143233,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkyNzIwMjA5NQ==&mid=2247500126&idx=1&sn=14d740c8844bb21599f17b5a0724eba3&chksm=c3ff6bdba62891020e72e598bc85350478031f5c820d20d3e0370c13e1e0b854a9d3bfed6c68&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【原创0day】Fastjson2 远程代码执行漏洞",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1785134630,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493275&idx=1&sn=84a8090f201a655ff1e019c2edd57dba&chksm=971b03749ed3d0013d16a8c4f2c088c17af5d743c114d81a84f363d8249fb24f4ded5a48e299&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服科技",
+      "title": "深信服亮相APEC数字周，AI安全能力获亚太权威案例集认可",
+      "digest": "",
+      "published": 1785123000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650611260&idx=1&sn=57e42f51ca201693d7a42aa67b8d15fa&chksm=bf9aec6e9d935e42a04f54c8486eac831755e93232cfa24229a1b2a757d733732ed9ccb75b54&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

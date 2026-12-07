@@ -2,6 +2,38 @@
   "date": "2026-10-01",
   "articles": [
     {
+      "account": "墨云安全",
+      "title": "九州同欢，共贺祖国华诞",
+      "digest": "愿盛世永续，家国永安。 国庆快乐。",
+      "published": 1790836129,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODE2NDA3NA==&mid=2247497396&idx=1&sn=cbb0f0f471d3c0f19b54cb5c55ac61b6&chksm=ff296a0eeb28c1a5408b96231f7a51c592edd48972c8497fc9dca310299c2a761fb165462c11&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360安全应急响应中心",
+      "title": "守御数字疆土，同心礼赞华诞",
+      "digest": "",
+      "published": 1790829170,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkzOTIyMzYyMg==&mid=2247496660&idx=1&sn=25dc002a36fc13e034a1306e0dff3b0b&chksm=c3644e8759c7380658c94064c3052ae5f272b974cb26a25fcfabac6cd003ca0189c2520d887d&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360漏洞云",
+      "title": "云筑坚盾迎华诞，智护山河贺国庆",
+      "digest": "",
+      "published": 1790820000,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5MTc5Mzk2OA==&mid=2247505434&idx=1&sn=3fb8daef971244a35563d625209aca7f&chksm=ce1616257952bb09c37f15b06121e6baafbd7c7c0ed95001b902498e8596a5607a6f9729d193&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安天集团",
+      "title": "淬火成光｜国庆，致敬在有限中创造无限的中国工程师",
+      "digest": "国庆时刻，以AVL Code智能体生成的作品《我们自己的计算机》向前辈致敬。",
+      "published": 1790816391,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215593&idx=1&sn=0b1c053f6c0337dc9ec63c0651d286fe&chksm=bf1520ea599757634670b11635ecb7648432eacd1d466b73e5d4753c5ed1eac583d27eb2e37d&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "绿盟科技",
       "title": "欢度国庆 | AI响应快一步 游玩安全两不误",
       "digest": "",

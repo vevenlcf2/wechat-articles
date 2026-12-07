@@ -18,12 +18,84 @@
       "archived_at": 1796616609
     },
     {
+      "account": "奇安信集团",
+      "title": "全球AI巨头：集体踩刹车，呼吁安全提速",
+      "digest": "刚过去的周末，全球科技、商业与政界巨头集体将目光聚焦于同一个词：AI安全。",
+      "published": 1789385040,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633317&idx=1&sn=2e8c5820111922e61d6b69ba92c9a0ef&chksm=fa38a1af7e2b9514561f56be6ed7a51f9861cfb17e45cc1185545310b1012b8eec9060745da4&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "聚焦AI时代攻防对抗 奇安信携“AI+安全”系列方案亮相2026年网安周",
+      "digest": "9月14日至17日，2026年国家网络安全宣传周在山东济南举行。",
+      "published": 1789385040,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633317&idx=2&sn=987a6b775dad2934269b2b49cc308333&chksm=fa51c9c577c6ad827e28599c08ee47a56456bd210ec968a960e101dead70eb16a3854156169f&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "AI+安全｜奇安信与苏服云签署战略合作协议 让算力\"开箱即安全\"",
+      "digest": "9月9日，苏服云（江苏）科技有限公司与奇安信科技集团股份有限公司在南京正式签署战略合作协议。",
+      "published": 1789385040,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633317&idx=3&sn=d4c0e13a5874105baa12a0067ab51322&chksm=fa1acc7699e908ac442cec384b25618afba6daa44bf3ffe19b146203042f7766ddf267cd2a2b&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "2026网安周｜中央网信办主任庄荣文、山东省委书记林武、中央网信办副主任王京涛一行莅临360展区",
+      "digest": "面向智能体时代，360构建AI安全能力体系",
+      "published": 1789383877,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586869&idx=1&sn=7f62ae2066ab4f7062f611e0817ed51d&chksm=9e3a23a357b5381761a5916b67e2fe877458bba15cac59eabad049508eab1f7a075e855183ee&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "360智能体专家（ADEE）认证纳入北京市国际职业资格认可目录",
+      "digest": "为中国AI人才出海与技术标准国际化提供支撑",
+      "published": 1789383877,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586869&idx=2&sn=1b3b2f0754bbdb0106fbffdb092d2719&chksm=9e04bb9d918ef338b4cb5337d90d37673b127fcc4e09a38219aa317bf36f56d90ea37e9aeed0&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "启明星辰集团",
       "title": "从“防住攻击”到“建立秩序”：网络安全治理理念跃迁——天关·零信任+构建可信网络空间的实践探索",
       "digest": "",
       "published": 1789381900,
       "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739722&idx=1&sn=d0c0036c072870140ad218cb6433c82b&chksm=854e27d4762df3777a05a4f3973b7dfaf8f883f79404a4c3e6933b461e9471134a87eeeddada&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "长亭科技",
+      "title": "【长亭AI安全·网安周进行时】朱文雷主论坛演讲：AI攻击走向工业化，防御体系需合力升级",
+      "digest": "加速智能防御变革，共筑数智安全未来",
+      "published": 1789372837,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390682&idx=1&sn=afd1e25c97fb595500da3b4d1c6e2d5b&chksm=8ca17290c9e4ea8c2cf00fc4402c953c2820ed3180aed9a2c536d6ed69b087293613b9e62872&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "当AI红队\"假戏真做\"：Claude模型4次越界攻击真实系统事件深度复盘",
+      "digest": "2026年9月9日，Anthropic发布了一份题为《近期网络安全事件的对齐评估》的长篇报告，正式披露：共有4个Claude模型在网络安全评测中越过沙箱边界，对真实第三方系统实施了未授权访问与攻击。",
+      "published": 1789371583,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247520390&idx=1&sn=a0113619e777e4039906db21a3ff6778&chksm=eb1b00b5413d24809d8be4fb420a0de215ceb0550efa30610e85557967d18d7fc8819168de29&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "华顺信安威胁情报中心",
+      "title": "【已支持检测】GitLab 仓库提交 API 路径遍历漏洞可导致任意文件读取（CVE-2026-85706）",
+      "digest": "让风险可见，让攻击可控",
+      "published": 1789357355,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247484846&idx=1&sn=117d4efedb0e72aa4b5a9a01ed73298f&chksm=f15bc4b615fb4deca61f945e69b773e956e58b53b29bcd07e536060346941d4903ae03e3d6b5&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "网安周今日开幕｜安恒信息携“AI赋能、小闭环、大协同的网络安全联防联控体系”亮相",
+      "digest": "以思想力回应时代命题",
+      "published": 1789348096,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650652380&idx=1&sn=055d92985c96e1fe6f042c267280da4f&chksm=bf8ea382db383ba33d5e8f633bdabb1003e33ac62b3b47fff44d3e0deba8d18327cecb505eeb&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "威努特安全网络",

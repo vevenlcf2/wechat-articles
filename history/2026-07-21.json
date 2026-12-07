@@ -1,0 +1,45 @@
+{
+  "date": "2026-07-21",
+  "articles": [
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已支持检测&常见问题汇总】Fastjson 1.2.83 远程代码执行漏洞二次更新",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1784632028,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493266&idx=1&sn=2d09079d7c72f570bd9569981bfa06f0&chksm=97807bf15a4c136a94860a2769965d9b03852e06fc7f5ea3a2380491e7f9d6ea705f8479b003&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "360与朝阳区总工会共启ADE认证培训，协同打造人才培养“朝阳样板”",
+      "digest": "360携手朝阳区总工会启动ADE认证培训，共筑人才培养“朝阳模式”",
+      "published": 1784627519,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586637&idx=1&sn=16d7b6e3d39afbfd840fb94b41853206&chksm=9e578a02e72983f91d4690db516d238911710ff7f14a7916d4dd64654408e077c91f8311d6f2&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "360支撑香港网络安全实战演练 服务近百个政府部门",
+      "digest": "360为构建“粤港澳大湾区网络安全共同体”贡献力量",
+      "published": 1784627519,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586637&idx=2&sn=e664fbddd85590821882c77b953b64b3&chksm=9e1099a292fdd7f2bf381be90f914894c41c5a3aaa457960fd25cbccf3c1ed93045825bfaf1e&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "墨云安全",
+      "title": "墨云AI红队智能体多模型实测DeepSeek-V4-Pro与GLM-5.1漏洞检出能力对比",
+      "digest": "智能体自动完成无害化Payload验证，对检出结果做可利用性确认，并对验证结果进行复核以降低误报率；验证通过后，生成包含攻击链路、利用条件、修复建议的完整渗透报告。",
+      "published": 1784622465,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODE2NDA3NA==&mid=2247497267&idx=1&sn=240d261be61a8b4f9071aa44cca45c2b&chksm=ff00afe8235f618ac89eda09694e82e9ac4de2f3bbe9d3d91c8eeec3bc1e560d80e21f983092&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "华顺信安威胁情报中心",
+      "title": "Fastjson 1.2.68-83 无需 Gadget 的远程代码执行漏洞已复现",
+      "digest": "",
+      "published": 1784602513,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247484468&idx=1&sn=8d8db1120fb43534acddc8b7f9b8c285&chksm=f12e12b69a2be769501d7feac4467af4ba893abcbd12c5ca372807ab4b3b31c95bdcd69bbe36&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

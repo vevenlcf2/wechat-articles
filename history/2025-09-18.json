@@ -1,0 +1,13 @@
+{
+  "date": "2025-09-18",
+  "articles": [
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】用友 U8 Cloud IPFxxFileService 任意文件上传漏洞安全通告",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1758181571,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247492947&idx=1&sn=bc92f12f3d90bcd06f0abd74be0a7be4&chksm=97d416e585bcb6b26c9ec54b0d16ccd6fef2fa00e786e06c01898b0b3e1e92b9ad04c7834cf8&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

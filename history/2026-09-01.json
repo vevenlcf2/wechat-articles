@@ -1,0 +1,29 @@
+{
+  "date": "2026-09-01",
+  "articles": [
+    {
+      "account": "深信服科技",
+      "title": "MAIC 2026| 深信服邀您相约重庆，解锁医疗AI全旅程方案",
+      "digest": "从“AI构建”、“AI承载”、“AI安全”三个维度，深信服全景展示 AI与医疗场景深度融合的全旅程解决方案。",
+      "published": 1788256386,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650612165&idx=1&sn=fff2bc1ce1a660109c72d217bc8c819d&chksm=bf0f54c024286ad2c77a8f2c76e964d4deec73cfedf7c1e95d9efe0db03eaecd137924355858&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "启明星辰集团",
+      "title": "权威认可！启明星辰入选工信部NVDB五大漏洞专业库技术支撑单位",
+      "digest": "",
+      "published": 1788255000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739615&idx=1&sn=c650be82660636d693dc2694b053c8e7&chksm=85e14b39e773d8710bfeeab2dc80bea0054790bbab4f937a74d0f2c9ef666e10857d374aab27&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "兰花豆说网络安全",
+      "title": "从卖盒子到派工程师：AI时代的网络安全公司，也该有自己的FDE了",
+      "digest": "未来的网络安全，一定是AI对抗AI、模法对抗模法、智能体对抗智能体。而决定胜负的，不是谁家模型参数多，是谁更懂客户的业务，谁能把安全能力一厘米一厘米地嵌进客户的业务流程里。",
+      "published": 1788225062,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493833&idx=1&sn=e7d61f58f9602a0374440418e85468a4&chksm=ea39fe36c3bdd27722168753e9c89f2815c9ed5af67272a9264b7cac57c11d8733be2dee6717&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

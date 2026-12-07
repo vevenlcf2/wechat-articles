@@ -1,0 +1,21 @@
+{
+  "date": "2026-01-08",
+  "articles": [
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】n8n 前台远程代码执行漏洞（CVE-2026-21858）",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1767869197,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493050&idx=1&sn=a3d82655ccef7eef5f6df8f29024f162&chksm=974fd1ccfa0c02807e1dc0dfac8f1df5331590fce3bcb03513d3927640e496a28aa72dffb64a&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】ComfyUI-Manager 远程代码执行漏洞（CVE-2025-67303）",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1767869197,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493050&idx=2&sn=1f6febc527b5c1ebc9cfb93de814e380&chksm=975922e3501b84c12c6f7843ad4c29be1645360989fddf36b2f73f0c813904d3a98d414c946d&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

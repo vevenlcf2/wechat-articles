@@ -10,12 +10,108 @@
       "archived_at": 1796616609
     },
     {
+      "account": "奇安信集团",
+      "title": "海光信息董事长历军一行到访奇安信 深化国产AI安全协同合作",
+      "digest": "",
+      "published": 1792576500,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633633&idx=1&sn=dc5d307d0cbd58e91fa994afab2e238d&chksm=fa162a76b56b44e27f1528c542490499ca636b289e30ed5a934887a0b324cd18f9b59ed74842&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "PHP提醒注意两个未修复的严重0day漏洞",
+      "digest": "速修复",
+      "published": 1792576500,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633633&idx=2&sn=7abda38b1621617e9d10776ca1f5e2d9&chksm=fa36340c4259fa07b91deca8547e220b3f7a9a27863c28a3921650979635d6197896937da271&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】PHP远程代码执行漏洞(CVE-2026-109618/CVE-2026-109619)",
+      "digest": "2026年10月21日，深瞳漏洞实验室监测到一则PHP组件存在代码执行漏洞的信息，漏洞编号：CVE-2026-109618、CVE-2026-109619，漏洞威胁等级：严重。",
+      "published": 1792575937,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526241&idx=1&sn=7148a93324f8e461374e5b37b6ec63e3&chksm=cfadb9f0dae56621ea17e052e8adfcd66422c31d8d9b7b472ff29d5d20e8d307800445acd897&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Drupal Field UI远程代码执行漏洞(CVE-2026-108097)",
+      "digest": "2026年10月21日，深瞳漏洞实验室监测到一则Drupal组件存在代码执行漏洞的信息，漏洞编号：CVE-2026-108097，漏洞威胁等级：高危。",
+      "published": 1792575937,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526241&idx=2&sn=ae4cce66c988e7a011da267698a1e57a&chksm=cf17c669a24b793fde701ab93a89446f0df19004b8fe0108d01a4b32cacbb91f73902371a01a&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "“银狐”木马专项——恶意域名及恶意IP（七）",
+      "digest": "分享一篇文章。",
+      "published": 1792575937,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526241&idx=3&sn=72db0730f9306569930c32bbb7f2b46c&chksm=cf033ea097cea414f9c4bc661b3a4aadea77181bd905e3b2579ea6be5a64a6cd44a795dfbbf8&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服科技",
+      "title": "9 分钟应急处置！看全球光伏龙头固德威的安全托管落地实践",
+      "digest": "7x24小时全资产安全托管，助力企业开启安全建设新范式",
+      "published": 1792575600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650614509&idx=1&sn=6a31c9ab85cda16deeb978d9535261b2&chksm=bf6192d93c28e9c6ca47a8723394f70627f27d2223ed449130b4e0d631df080581bd6da62df8&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "华顺信安威胁情报中心",
+      "title": "【已支持检测】Plex Media Server 多漏洞串联未授权远程代码执行漏洞（CVE-2026-96652/96654/96655/96656）",
+      "digest": "",
+      "published": 1792570158,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247485001&idx=1&sn=9baaaa62cd0061d7ef8f6377fab88ea5&chksm=f1c8227f30c30c7b008328bc208742c1f61a836f86c59bcdeb4fa1d756701818b18ccc84cd45&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "一把钥匙开千扇门：ConnectWise Cloud Backup 凭据失窃致数百个 Microsoft 365 租户沦陷",
+      "digest": "攻击者持失窃的 Cloud Backup 应用凭据，以合法备份应用的身份直接登录客户租户——没有钓鱼、没有密码破解、没有 MFA 弹窗。Huntress 已确认 173 个租户存在未授权登录，Microsoft 定性为活跃的供应链攻击。",
+      "published": 1792564647,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247520968&idx=1&sn=29280cac2dacef5922199acdaab9b128&chksm=eb9e8ba67f774d513a0034eb4973f5eef692a0d100b83f8390322047c18875cc8117e17744d4&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现 UAF】php2shell：PHP Core 远程代码执行漏洞（CVE-2026-109618/109619）",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1792554739,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493443&idx=1&sn=36f659baea269658659eea7f1f4b482a&chksm=979fb4deebb0bd15ffa7ecb338ad007b8c7b65e27d2c355c78970e917f021d9f6a9e444ecafa&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "亮相2026物理AI与世界模型大会：众智维全栈安全能力筑牢智能底座",
+      "digest": "护航物理AI落地",
+      "published": 1792554602,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247495990&idx=1&sn=703ee07dda945815cd397c5166aa0a6e&chksm=ff4eed6c1002f31bae6cb0f546d037f73ab95cea82d8d0041c662c5250b423cd23ded415bcda&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【安全预警】PHP 远程代码执行漏洞(CVE-2026-109618、CVE-2026-109619)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1792550083,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507853&idx=1&sn=f53e9529e712062b6c91afb5aedd5357&chksm=ff6048c3f5e32121a8cfa01239cdf63c4c5f7b0defad29bf1f10e588fcc203c220fd16f25e9b&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "兰花豆说网络安全",
       "title": "一文讲透智能体安全的五要素：身份、权限、行为、数据、供应链",
       "digest": "身份解决“是谁”，权限解决“能做什么”，行为解决“正在做什么、做过什么”，数据解决“获取了什么、产生了什么、流向哪里”，供应链解决“依赖什么、调用什么、是否可信”。",
       "published": 1792545177,
       "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494087&idx=1&sn=c69bc99dc1ad7950a0b815a3164d266a&chksm=ea0699d9c72084094eb4e41240def1a4cb27e401fb251a7dfc95db78195e277aa40f5e9c6d1a&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "安恒信息",
+      "title": "证监会将发布金融行业AI安全合规应用意见",
+      "digest": "",
+      "published": 1792544944,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650653191&idx=1&sn=b9ef6d29e55880faf30b02161c25b37a&chksm=bfcd45d3f68179094975d69768a7c024237ff07838b225a74949b693df8bd7c8c60dbe7f17a4&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "威努特安全网络",

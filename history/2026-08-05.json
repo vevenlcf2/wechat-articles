@@ -1,0 +1,45 @@
+{
+  "date": "2026-08-05",
+  "articles": [
+    {
+      "account": "360数字安全",
+      "title": "“中国版Mythos”进入实战验证阶段，麒麟软件率先接入360图龙锋",
+      "digest": "360图龙锋为麒麟软件“体检” 以AI提升国产操作系统安全验证能力",
+      "published": 1785925368,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586685&idx=1&sn=a1a85f7f3ecfd76a44e6af4f27a25aa1&chksm=9e0ae40683132529327ffda90a10c5f5b6d7135d70bc9030f5dee46e5150cdd2514f681556d3&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "360 ADE认证首批国家信息技术紧缺人才培养工程专业技能证书下发，多领域学员成功获证",
+      "digest": "首批NITE证书下发，360 ADE“一考双证”模式取得关键进展",
+      "published": 1785925368,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586685&idx=2&sn=b5ccd9e7b6e182bdb19ec100110a3afe&chksm=9e932009b0355dc8e6ef958a62fd36494a655521f5dabaa3d94b90526646ebf47b675a3f199c&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服科技",
+      "title": "实力上榜！深信服AI算力网关入选工信部典型案例！",
+      "digest": "推动AI创新向前",
+      "published": 1785922200,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650611581&idx=1&sn=8cd652f7793191d44de2ba537b155cdd&chksm=bf1fd4f660f009618a27d22f80dbfa53f4bf9550736d1df8f72b40a98aa37e04bce383e4360c&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360威胁情报中心",
+      "title": "APT-C-24（响尾蛇）组织使用application文件钓鱼攻击活动分析",
+      "digest": "近期，360高级威胁研究院在APT威胁狩猎中发现该组织投递application文件，诱导用户点击后会从远程安装白加黑组件，样本会进行持久化操作，完成对受害主机的敏感信息窃取以及远程控制等行为。",
+      "published": 1785922200,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247508749&idx=1&sn=c46a8458976b23295f3cfd283145e31b&chksm=f83f8379251f647a81994343b7837140b4735d1599e85a16350acc11ffc924016e172c31d178&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安天集团",
+      "title": "科技日报丨探索AI时代网络安全攻防之道",
+      "digest": "AVL Code智能体+澜砥网安垂域模型",
+      "published": 1785918600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215249&idx=1&sn=b881f57b7289310a57786192a7a5f687&chksm=bfb8d039e1b431032277668218fb750b3d704a95ccc3f6d7cf386fe8a0828295ca7d66091b56&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

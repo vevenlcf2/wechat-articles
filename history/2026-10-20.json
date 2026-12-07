@@ -2,6 +2,38 @@
   "date": "2026-10-20",
   "articles": [
     {
+      "account": "奇安信集团",
+      "title": "权威机构推荐！奇安信“银狐”木马专项防护方案入选市场洞察报告",
+      "digest": "",
+      "published": 1792493552,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633625&idx=1&sn=52f403b4bef137d4cde2a507f46eabaf&chksm=fa3f3dce11f62f6e94877cc4bfa892cacdec48fccf707aca22b5900b513b728d27b6d4fc387f&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "护航网安赛场，培育江淮新锐｜奇安信支撑2026全国大学生信息安全竞赛安徽省赛",
+      "digest": "",
+      "published": 1792493552,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633625&idx=2&sn=370eecfd63402203cf6242d813525e51&chksm=fa2c28717ba908833707cef24401e5fbc6e4b2ba7413831a486baf696c844370f7d32511661c&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服科技",
+      "title": "体验提升80%，桌面云上新硬核AI能力！",
+      "digest": "AI桌小服，懂桌面、能动手、会兜底",
+      "published": 1792490451,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650614482&idx=1&sn=a0c13e14a454e1841de9a62707f6e3b1&chksm=bf6d1319f8ed494a62a7a34f1622c844de97cf4730e8c0fde840c1c2c8688c7263f0b4d72abd&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "强基东北AI人才体系！360 ADE智能体工程师认证培训长春站圆满收官",
+      "digest": "360 ADE认证培训走进长春，助力打通东北智能体产业人才供需链路",
+      "published": 1792490435,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587059&idx=1&sn=0b6d3fe0f461e336ba722b793ea3de10&chksm=9e0a27ac9c191836d576c9c53045da03b99b88773852f9c3f950eed231d76139a17c33e780f7&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "启明星辰集团",
       "title": "市场份额稳步提升！启明星辰以天关·零信任+铸牢数字安全底座",
       "digest": "",
@@ -16,6 +48,38 @@
       "published": 1792488225,
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480575&idx=1&sn=91c44bd4c9c69244d0506c2b40a02fcc&chksm=bf2180b42bc6d9de5451c355a2f4f9fc7ab3c79b6483206a68b5534b0e6e531e5194ce65c9c4&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【已复现】Drupal Field UI 远程代码执行漏洞(CVE-2026-108097)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1792487413,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507841&idx=1&sn=116fca8bcfc5601e178704c227389213&chksm=ff7a0fac79cb50663605cc967af2ac153e1e859b947d235bb4a505e934f50398575d263943d6&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "23小时、50美元：一名黑客如何把入侵百家企业的活儿\"外包\"给了AI",
+      "digest": "2026 年 9 月 25 日起，一名使用中文指令的黑客借助开源 AI 代理平台 Cairn，向美国、加拿大、澳大利亚、日本的 1,200 余个电商网站发起自主入侵，成功攻破超过 100 家——单次成功平均耗时约 23 小时、成本约 50 美元，人工指令不足 100 个汉字。",
+      "published": 1792479621,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247520959&idx=1&sn=ff4b7ec83feeab2d47766cd7ded54d7f&chksm=eb9d788305b746365ac990869f9385752500aa9c3918d06e5a3dcd754e3a4aa9abd557be3da4&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "江民科技",
+      "title": "案例精选｜江民恶意代码监测系统护航国网辽宁某电力有限公司",
+      "digest": "筑牢关键基础设施安全底座，保障区域电网稳定供电。",
+      "published": 1792463451,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3Mzg3Nzk3NQ==&mid=2649579241&idx=1&sn=a4f5a96852728e358d73001ed7dee300&chksm=86f547eb2d0765ab02d4004bb524b23ed5517d6b5a57bab4781248c580c0814f8cda7b864b85&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "客户问：想做代码审计，但没源码，只有部署程序，可以吗？",
+      "digest": "",
+      "published": 1792458315,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650653110&idx=1&sn=464a985e86d7603429f71711109e1204&chksm=bff5dd9c04b5283e2ef22aa1baf2a5908a6fc28ab3a3499121821e6175d311658d4319265436&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "威努特安全网络",

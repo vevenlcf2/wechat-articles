@@ -8,6 +8,46 @@
       "published": 1792932820,
       "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494117&idx=1&sn=ea9c4fd39fe1183fd312d435c84acaa6&chksm=eaa7ceb365d71c5fb3a3a3d9fb844dd10d53c10bf397806168111d8f2f61075407310bc8cd6a&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "江民科技",
+      "title": "江民科技正式加入全球智慧物联网联盟，携手鸿蒙生态共筑万物互联安全底座",
+      "digest": "共同守护万物互联时代的安全底线。",
+      "published": 1792929426,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3Mzg3Nzk3NQ==&mid=2649579541&idx=1&sn=2783ebf54964e5ad2a6fcce900ae9d89&chksm=86e615578579b13449cbc41530b9d68f4102bdfb2187d337a2bee30745c19d219ce5f611a0d0&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安天集团",
+      "title": "安天发布PHP2Shell漏洞专项系列加固工具",
+      "digest": "可扫描、可加固、可验证、可回滚",
+      "published": 1792909500,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215666&idx=1&sn=e0bd75319dab90290a2d2d16123aa030&chksm=bfb04e8adcc25befde72ecac16f738524fc98e3fce8b3c4a1118e89bf3ae5024c41ed4d7c1e1&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安天集团",
+      "title": "安天网络行为检测能力升级通告（20261025）",
+      "digest": "本期新增检测规则313条，升级改进检测规则37条。",
+      "published": 1792909500,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215666&idx=2&sn=46344606e57bbd0f57a4a26e15175725&chksm=bf5c29dc9c5777072f32ad4e2c9bf2104bffd53897fccae758d4af21000d687f404355c10349&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【攻击检测规则与迹象排查】PHP 远程代码执行漏洞(CVE-2026-109618、CVE-2026-109619)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1792907083,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507942&idx=1&sn=1d806a8c45e242baca7ea7cd201c68df&chksm=ff85df6466083855105eb8662d7cfe104db3d9e92eb2c1eec122fea8faf974d7ea785a040843&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服科技",
+      "title": "智算+通算一体化：曙光医院如何让AI数据中心“用得起、管得好、跑得稳”？",
+      "digest": "近日，深信服有幸邀请到上海中医药大学附属曙光医院计算机中心副主任徐平，与深信服科技云BG产品解决方案专家胡燕青、深信服科技医疗行业运营总监陈誉锋，围绕“AI时代医院数据中心如何用得起、管得好、跑得稳”展开深度对话。",
+      "published": 1792901721,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650614635&idx=1&sn=75e5d378e77ee28b470c43292132eb3c&chksm=bf24304a67fd0df370d5b490c7139a225027ab4d43996829d7458c0e0f5f4bb45ae2a44834ce&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     }
   ]
 }

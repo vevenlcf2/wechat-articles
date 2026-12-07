@@ -2,6 +2,46 @@
   "date": "2026-09-30",
   "articles": [
     {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Next.js next/og未授权远程代码执行漏洞(CVE-2026-94545)",
+      "digest": "2026年9月30日，深瞳漏洞实验室监测到一则NextJS组件存在代码执行漏洞的信息，漏洞编号：CVE-2026-94545，漏洞威胁等级：高危。",
+      "published": 1790762735,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526150&idx=1&sn=f60673803c2f1e1bd75704dbe5bb3683&chksm=cf72e3f6b69024480e630721b6562e6a880e43fe6663f3af2773de0f69c0a4246bdc0d2969db&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "奇安信助力香港警务处「耀冠」演练，筑牢国际重大活动网络安全屏障",
+      "digest": "香港警务处网络安全及科技罪案调查科（网罪科）在警察总部举办代号「耀冠」的大型活动桌面演练暨网络安全研讨会。",
+      "published": 1790762683,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633535&idx=1&sn=3713c5309ce480860294350f90230ef4&chksm=fa0d33b7b1eb70a1dd79e3c9c026c6f8b2c95aaca72e99df40a06cde5aed8504169fc6bbba3a&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "一周安全事件回顾：26亿元损失敲响警钟！安全保护已成经营底线",
+      "digest": "本周安全事件表明，网络安全正在进入“以保护能力定风险”的阶段。攻击难以避免，真正决定后果的，是机构能否守住关键业务。",
+      "published": 1790762683,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633535&idx=2&sn=7adcda9c495f472a15a120c8a725258a&chksm=fa408b0333c3dcc8526115924bab0f773042f65991e296f6db157982ecf964e35fb6a6cf4b12&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服科技",
+      "title": "AI与专家无缝协同，深小服让AI时代的服务更快、更稳、更安心",
+      "digest": "小事AI秒办，难事专家接力，事事闭环到底；让AI时代的服务更省时、更可靠、更安心。",
+      "published": 1790762131,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650614019&idx=1&sn=7afe12d88bea853b8dccbb7dbe5a008a&chksm=bf67acdc73338b69f341c69416db72df6379833e79f1e10bb3fd33f170fe757f39c93a4c112d&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "海量告警里揪出黑客诡计，360AI安全专家实锤0day RCE漏洞完整攻击链",
+      "digest": "从一声“敲门”到漏洞复现，360 AI安全专家全流程自主捕获高危RCE漏洞",
+      "published": 1790760561,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587009&idx=1&sn=e70de2131b6947e2e74a1790acc8bb15&chksm=9edc47e94e14b77d7e2686605632693b62caa5d643f10404f35055e8bb107d2bce22997106ef&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "启明星辰集团",
       "title": "中移香港联合启明星辰将隐私盾纳入“通话安全包合约计划” ，提升用户安全感",
       "digest": "",
@@ -10,12 +50,36 @@
       "archived_at": 1796616609
     },
     {
+      "account": "众智维安",
+      "title": "安全值守通知 | 众智维科技国庆不打烊",
+      "digest": "7*24小时为您安全值守",
+      "published": 1790754010,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247495921&idx=1&sn=3eff76e7f17df7dcf7c5ef0775e9a0f6&chksm=ff9cd7a2e6d34138864ee6e6ce0347a0670143528be9f266142e35c34f9411ccc261270a2dd0&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【已复现】Next.js next/og 未授权远程代码执行漏洞(CVE-2026-94545)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1790738809,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507702&idx=1&sn=3ead707a3e8112181c07e9fa2d7fbe55&chksm=ff518db8db7d3560c63408b279e7ef37211a0bbdfec3d2c0a08226a81c888dc6a6e42193cf49&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "兰花豆说网络安全",
       "title": "斗象科技谢忱：AI大模型改写漏洞攻防，旧规则已经失效",
       "digest": "9月22日，第十六届网络安全漏洞分析与风险评估大会（VARA）在重庆科学会堂举办。",
       "published": 1790730900,
       "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493972&idx=1&sn=9f07d1cc86ebf683489b778fd502bc44&chksm=ea97b9f80bdaa09ae308be3d387f6127fe015660bd56f5ee45a6379f5b3ac27e2d1f89214f8a&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "安恒信息",
+      "title": "2026杭网收官，安恒信息圆满完成保障任务",
+      "digest": "",
+      "published": 1790730329,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650652915&idx=1&sn=409bb5367c7a132945dabec2c2cb6687&chksm=bfdd2cf22f618e7d0473273e4d3ce7f7cf0973cab62afb0ed8b2a7d6309e11415612b5fc5e75&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "威努特安全网络",

@@ -1,0 +1,53 @@
+{
+  "date": "2026-08-12",
+  "articles": [
+    {
+      "account": "安天集团",
+      "title": "安天智甲Linux版本可有效防护 Sorry 勒索软件",
+      "digest": "统信、麒麟等国产化操作系统可实现有效防护。",
+      "published": 1786544400,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215294&idx=1&sn=4be93524242d1b277b99e1013867a959&chksm=bf4cd6187ef135948eeaf9a9ecb4bcd4460b62ee09aae484afcc8ea7fbe4608551480ea7bfc5&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "微软补丁日安全通告|8月份",
+      "digest": "2026年8月12日（北京时间），微软发布了2026年8月安全更新，共发布了421个CVE的补丁程序，比上月减少了201个。",
+      "published": 1786527378,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526084&idx=1&sn=539eb640053f4d3f1280a0381e25dd92&chksm=cf298a90b84f42651fe459d4bad1f639d85b1dd9eedff055903637b7500ce3a1888fb7fe08be&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "网络安全信息与动态周报2026年第32期（8月3日-8月9日）",
+      "digest": "分享一篇文章。",
+      "published": 1786527378,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526084&idx=2&sn=d5445da8d578b6658da25fae9de0b7d3&chksm=cf463da9ef9cb9428fbd35b3fb5c026d20318e0c318ebfbeed967b9bdb20c70694bcb2177e30&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360威胁情报中心",
+      "title": "APT-C-06（Darkhotel）近期利用朝鲜相关诱饵发起的攻击活动分析",
+      "digest": "APT‑C‑06（Darkhotel）自 2007 年起开展攻击活动，2014 年由卡巴斯基实验室首次披露。该组织以高端酒店网络作为渗透载体，针对周边国家政企高管、国防与电子工业关键机构实施持续性情报窃取攻击。",
+      "published": 1786527000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247508780&idx=1&sn=718830be7fd88519947419b3ed1a5ce6&chksm=f8ea6bb833bc5bb0723de54706ce2b00fb0908478f363fa32f73a7c30d7c6b42a09a84344ad5&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "华顺信安威胁情报中心",
+      "title": "【漏洞预警】Microsoft SharePoint JWT 认证绕过漏洞公开技术细节（CVE-2026-55040）",
+      "digest": "让风险可见，让安全可控",
+      "published": 1786519772,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247484603&idx=1&sn=8a28da0ac0263bd7af9a9ea0d7e78cc1&chksm=f11070e09f3d30ab9c31026f1bec70f9f9b898b1742a757255aa13e782959d38c0d58db20481&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "360图龙锋破解OpenAI自检盲区，最新发现Codex 6个高价值安全漏洞",
+      "digest": "“中国版Mythos”独家发现OpenAI旗下 Codex平台6个高价值漏洞，或影响亿级终端",
+      "published": 1786516621,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586730&idx=1&sn=1be19089145a9bea27019d9b50de329a&chksm=9e53d6af9e93f1997a78a8e804487709995668d5e0aecb0c85e4ec785ae49084b14ab78b482e&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

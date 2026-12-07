@@ -1,0 +1,37 @@
+{
+  "date": "2026-05-08",
+  "articles": [
+    {
+      "account": "长亭科技",
+      "title": "数智广电的安全命题，长亭科技在CCBN2026给了答案",
+      "digest": "强势围观",
+      "published": 1778235849,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390386&idx=1&sn=41aacc6c9e2703edb567211b7adf3c5a&chksm=8ca851bfe471e7895196da3e3e046bf9b59fd502414c3786087ec808ef8570113bafb746643b&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭科技",
+      "title": "【立即修复】Dirty Frag 漏洞已公开 EXP！一条命令阻断攻击路径",
+      "digest": "漏洞风险提示",
+      "published": 1778235849,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390386&idx=2&sn=6e77c1b10a9a6838b85e4ca9587ea430&chksm=8c50bf7104bc395a1be2c2d514fcedb45a6379df2169fb0fa5b704266b3be846934d181bc7e9&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "众智维科技实力入选数说安全《2026中国AI赋能网络安全全景图》核心领域",
+      "digest": "AI驱动安全运营",
+      "published": 1778223600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247495447&idx=1&sn=2d11deccc514b0a0b6391e00913d0da2&chksm=ff0cc867e5135267ea1f5cb087d157072bebe5e6dc2a19364136f1aa9ccb7c7fcaa83651e16c&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】Copy Fail 补丁失效——Linux 提权漏洞 Dirty Frag 紧急预警",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1778213295,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493223&idx=1&sn=951de34d09aadbbf791103bdc856deb1&chksm=973c878ef8618b25eb3784b3368d1259e98b5e0299c535866f977bf32640ae01ffb165074f75&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

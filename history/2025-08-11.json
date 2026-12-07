@@ -1,0 +1,21 @@
+{
+  "date": "2025-08-11",
+  "articles": [
+    {
+      "account": "华顺信安",
+      "title": "数据对接混乱，CAASM注定走向“灭亡”",
+      "digest": "再好的技术引擎如果没有数据源源头的处理，都是治标不治本。行业目前缺乏对于API接口的最佳实践，厂商“补丁式”开发，质量低下，间接制约了生态的发展，不论用户还是厂商都应加强API质量把控。",
+      "published": 1754908722,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUzNjg1OTY3Mg==&mid=2247492208&idx=1&sn=23820e0651a4de3ff95846ce3f8624da&chksm=fb08c04c660f82d8fd688abd4875dec9db96b34e6f23ae6f7e37b42d338e14bb03c7c0ab1aad&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "山石网科安全技术研究院",
+      "title": "发现废弃硬件中的0Day漏洞",
+      "digest": "当UPnP变‘后门通道’，固件降级成‘致命武器’——废弃设备的隐秘漏洞链正在吞噬你的安全！",
+      "published": 1754895000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUzMDUxNTE1Mw==&mid=2247512597&idx=1&sn=0a7b543b616720275a771dd7a24aaa4b&chksm=fb7ba82c530f97739204eacfd37105ed983551e8ade562b3ea31033050ef3c6989250cfa545b&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

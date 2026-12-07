@@ -1,0 +1,45 @@
+{
+  "date": "2026-05-21",
+  "articles": [
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Linux Kernel PinTheft 权限提升漏洞",
+      "digest": "2026年5月20日，深瞳漏洞实验室监测到一则Linux Kernel组件存在权限提升漏洞的信息，漏洞威胁等级：高危。",
+      "published": 1779357249,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525764&idx=1&sn=694c58e134be2843b714a5e85ae2c533&chksm=cf8e7e6b2afda6fd0d0c2f9a98d93a75f8f5df6a63e0b816e3ceee0061e477ef8b11393a2354&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "网络安全信息与动态周报2026年第20期（5月11日-5月17日）",
+      "digest": "分享一篇文章。",
+      "published": 1779357249,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525764&idx=2&sn=b3d6313afbccfae9df85ad80e8ddafc3&chksm=cfe3fbff4f93528bb5228b7b76ce77a1d43ee4ae0312a93c8934c373e796506ed395636453cb&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "科来",
+      "title": "科来应用接口可观测：一秒锁定慢接口根因",
+      "digest": "成百上千个应用接口怎么监控？全面拥抱“动态智能”告警体系",
+      "published": 1779354051,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkyNzIwMjA5NQ==&mid=2247499959&idx=1&sn=e611fddacca5b36370ac6358c77c995b&chksm=c3ebf0242f16c400a030feee387593f51d603eb3e89f8ed77887b90cf0d308fb8a230b26643c&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360漏洞云",
+      "title": "360漏洞云携安全龙虾亮相HPW白帽世界大会",
+      "digest": "",
+      "published": 1779353343,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5MTc5Mzk2OA==&mid=2247505129&idx=1&sn=b886267049920b17ef845f225e9e6f37&chksm=ce519b3daedf6fa1f4fdba81f70649b74014f57ebd16b9ae20dab992c07f40a1c486166be031&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "绿盟科技研究通讯",
+      "title": "AI靶场安全实战系列：从对话到指令劫持——输入与指令安全深度剖析",
+      "digest": "AI靶场安全实战系列：从对话到指令劫持——输入与指令安全深度剖析",
+      "published": 1779348419,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247499927&idx=1&sn=405df79b3d7a6aefeb439a85961a4c3f&chksm=e90090f83b630af359b9bd9132e5eea999cd8d00bd54fcff4bd36c673391774ac38c35b11911&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

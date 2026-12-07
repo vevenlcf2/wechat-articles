@@ -1,0 +1,45 @@
+{
+  "date": "2026-07-15",
+  "articles": [
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "微软补丁日安全通告|7月份",
+      "digest": "2026年7月15日（北京时间），微软发布了2026年7月安全更新，共发布了622个CVE的补丁程序，比上月增多了418个。",
+      "published": 1784111290,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526062&idx=1&sn=7e2b706ae953a771a05d02133c0a8cd6&chksm=cfd6565afd3e35f3c1d429a222bff3f90654a06bc8f41f97602dfa8fb70d21ff186806be1fe0&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "网络安全信息与动态周报2026年第28期（7月6日-7月12日）",
+      "digest": "分享一篇文章。",
+      "published": 1784111290,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526062&idx=2&sn=1cf59c53568c2e9499e0d4f8e4333d0f&chksm=cf3c4a130576b42e67d1fac4d6fb67711918d177da4df2969a32a937f363c6e9568a8d61c875&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360威胁情报中心",
+      "title": "疑似APT-C-26（Lazarus）组织升级监控程序的攻击行动分析",
+      "digest": "APT-C-26（Lazarus）是高危活跃 APT 组织，针对金融、政企、军工、航空航天等行业攻击，以牟利和窃取机密为目的，攻击手段多样、可跨系统运作，隐蔽性极强。其定制远程监控程序，近期新增键盘记录组件。",
+      "published": 1784108100,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247508744&idx=1&sn=889208d4f2064dc4dfe6edf3649a73b5&chksm=f82748922152e08f758c264b1a119cca3b542226f147003f14965776f4c6746a686a31a38a30&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "300余项隐患清零！360\"破阵子\"渗透测试智能体为国家重点行业做安全体检",
+      "digest": "360“破阵子”服务金融、政府等百余家机构 AI渗透测试能力实现规模化落地",
+      "published": 1784102189,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586594&idx=1&sn=58babab8123ebda61c036094d78d4d71&chksm=9e1fffead011e63a2c0560de891b98f0b57d680de87ac981e133f9621a36862900bdb35165ca&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "绿盟科技研究通讯",
+      "title": "绿盟科技与中山大学车联网安全研究成果入选国际顶会TIFS",
+      "digest": "",
+      "published": 1784079430,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500068&idx=1&sn=bffcd3a8f147ffb99aa0cd01cb3b1ca8&chksm=e998ecf0b5ade42085789bf5fc86afcaf3d921e3bf8f2f2c5ef3b746c87e285cadfdaeedbfd4&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

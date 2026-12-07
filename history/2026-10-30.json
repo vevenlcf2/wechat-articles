@@ -2,6 +2,14 @@
   "date": "2026-10-30",
   "articles": [
     {
+      "account": "奇安信威胁情报中心",
+      "title": "每周高级威胁情报解读(2026.10.23~10.29)",
+      "digest": "MythicRatatoskr 新型后门：滥用 Yggdrasil 去中心化网状网络搭建隐蔽 C2；APT-C-36组织使用新型RAT开展攻击活动；奇安信发布《网络安全威胁2026年中报告》；APT28（Swallowtail）入侵北约海军造船厂潜伏两个月",
+      "published": 1793360387,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521202&idx=1&sn=13ac31509e89a40cc492867b824b6296&chksm=ebd9be882bb7918e824d5041e31ed85f13fd0c596356fefc93933c59608db4bc8b9f94008cf8&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "绿盟科技研究通讯",
       "title": "AI与云安全事件案例分析周报｜2026.10.26 - 2026.10.30",
       "digest": "",
@@ -10,12 +18,60 @@
       "archived_at": 1796616609
     },
     {
+      "account": "360数字安全",
+      "title": "世界第一！360图龙锋登顶CyberGym国际AI安全榜单",
+      "digest": "360图龙锋刷新世界纪录！",
+      "published": 1793355881,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587151&idx=1&sn=c714df1e138abc1c8a9b13c8e76ba7ac&chksm=9ee6cfbb03db50ce3c89594d67c312d735cb37b75ad09c587df75c0fa23fe88cab928ffca2d7&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "“朝匠技弈”网安技能竞赛圆满收官，360助力打造数字安全工匠名片",
+      "digest": "“朝匠技弈”网安赛道总决赛收官，360以产业实践赋能人才生态建设",
+      "published": 1793355881,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587151&idx=2&sn=44c9a2662fe6d90b5822341b66be2925&chksm=9e16000ef3983a61531573c9c7c02e62244b90989e91412509662d23dc49b46b6d762974619d&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "启明星辰集团",
       "title": "护航电力工控系统安全！启明星辰斩获江西省科学技术进步奖一等奖🥇",
       "digest": "",
       "published": 1793355423,
       "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740132&idx=1&sn=0f6851c5050881e854199ed36a32656e&chksm=856783eec2108fe2c350716ba134c4b416a154c00016bff75c15812de69907932d77ac983edf&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "奇安信集团",
+      "title": "一周安全事件回顾：420亿元！史上最大黑客盗窃案叒刷新",
+      "digest": "本周币安突发安全事件，约 63 亿美元资产遭窃取，初步调查指向运维终端失陷，攻击者借内部服务提交非法提现",
+      "published": 1793354885,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633723&idx=1&sn=9f0919e616f774901fd2f5e24aebefb8&chksm=fa8efa52ee90e541c6171147bfd941f161ba4cfdeb723a1ceeb3d1db65c8d60fda8e5e220ed0&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "一图速览奇安信2026第三季度财报",
+      "digest": "",
+      "published": 1793354885,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633723&idx=2&sn=9d2faa257f7328cbf9cea376c0c165bd&chksm=fa03ae4507a497b7805fce765d1ba1f4b7c48575e8c9fc839f7e75833cb8eea8a545c2732f4f&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "保密领域技术交流应用研讨会在奇安信安全中心举行",
+      "digest": "10月29日下午，由中国保密协会与奇安信联合举办的\"保密领域技术交流应用研讨会\"在奇安信安全中心举行。",
+      "published": 1793354885,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633723&idx=3&sn=5c5ad8099939948bbe41fe75b5581e9b&chksm=fac7b61b3bc6d072e097296c3ab85900b1bfc4da6fb73c03ba31cb6ee2be3c398d313965df2b&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭科技",
+      "title": "3个正常的MCP工具，10次执行竟有8次泄密",
+      "digest": "关注智能体链路风险",
+      "published": 1793350817,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390827&idx=1&sn=cd89131ffc709d31be62baf052b254b3&chksm=8c32da39fe99ce045650d0b996ef29949ef6e31e6186a3b418c46d5c5f0bc77bbeb27f9a12f4&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "绿盟科技",
@@ -32,6 +88,30 @@
       "published": 1793350800,
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480973&idx=2&sn=1a268b9d4a85527b4e734722c43c65a1&chksm=bf3ed043786926ee6306256a2fa1c06717afb9fb9b5eb1bb4a8a43885765d06ae4df94a887dd&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "Linux Kernel IPv4 TCP 释放后重用漏洞(CVE-2026-98432)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1793336404,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507965&idx=1&sn=fbf6db8e968619c1d4e942ec19344bbd&chksm=ffdc41d6b764215791bbc50e5a5986aecba479e0d6d740733d35b60793b17a55ba3292894bca&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360漏洞云",
+      "title": "【开放申请】企业可自查PHP2Shell漏洞了！",
+      "digest": "360安全云正式发布PHP2Shell漏洞自查平台，现已面向政企、中小企业开放使用。",
+      "published": 1793331031,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5MTc5Mzk2OA==&mid=2247505450&idx=1&sn=ec0b3c62d688344bf7cbc7cf6bc04c98&chksm=ce6e5c62d5602c88c235426d1f5e16c18cfecde4dbc045461ad187d9ad642232300411ffd6ec&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "关于召开2026全国数字安全行业产教融合共同体大会的通知",
+      "digest": "报名截止时间为2026年11月30日",
+      "published": 1793322123,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650653495&idx=1&sn=b7f174b4e9dee543eb3e7221d5a26ca3&chksm=bfaee7811165a3200d0401d3644eeece7597f2cc69208b13b53fe4ea0573175c3829cc29b834&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "威努特安全网络",

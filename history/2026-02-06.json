@@ -1,0 +1,13 @@
+{
+  "date": "2026-02-06",
+  "articles": [
+    {
+      "account": "360威胁情报中心",
+      "title": "APT-C-28（ScarCruft）利用MiradorShell发起网络攻击的安全预警",
+      "digest": "APT-C-28（ScarCruft），又称Konni。近期在360高级威胁研究院在日常APT组织追踪分析过程中，发现Konni组织将攻击目标扩展至加密货币行业，通过伪装成PDF的LNK文件实施鱼叉式钓鱼攻击。",
+      "published": 1770371431,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247507801&idx=1&sn=e169339f921fd11a2fef8dfe068e616c&chksm=f80672ef9dce3de782b4a68690e0f6f56d6ad8ca9f3454a640b11ad363adf1ae1bbcaf82c70b&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

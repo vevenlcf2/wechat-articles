@@ -10,12 +10,52 @@
       "archived_at": 1796616609
     },
     {
+      "account": "深信服科技",
+      "title": "首份中国AI安全运营市场报告出炉，深信服领跑！",
+      "digest": "深信服AI安全运营，1600+用户的智能安全升级首选",
+      "published": 1788859800,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650612473&idx=1&sn=d071990b75a02b4a526bbd4de8109fb4&chksm=bf70a16ff691746a44d45bd9fd08ceead874b70ff3c4aa6572434866bf1ae82c7677312878d3&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "AI硬实力，双榜认证！众智维入选2026中国网安百强&新势力30强",
+      "digest": "实力与创新能力双认证",
+      "published": 1788859213,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247495840&idx=1&sn=1621e53beb8aeed74d692680f20b912d&chksm=ff470b27b213a6c1d4483a64c61d89cd84e6bc85ec879f5ae14fdded10e85e2baa12b2affc69&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "绿盟科技",
       "title": "2026网安周 | 绿盟科技100㎡AI安全主题展区即将登陆主会场",
       "digest": "9月13-17日，我们不见不散！",
       "published": 1788858181,
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479671&idx=1&sn=cb9e764129911d9fd14e8d71307cff98&chksm=bf36c26acb31aef3ed02824e4a27fef5dc4a36443b925478b12a47fcbab2093ae50919853981&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【已复现】Google Chrome V8 类型混淆漏洞(CVE-2026-85046)安全风险通告第二次更新",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1788853529,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507491&idx=1&sn=ee38556ebfeda36d8ae58c0868506374&chksm=ffbd9a36a2a39059098404c295e4306e8e45f062802ac4c1bc10c6b5eeaab07db6f5cb5bf0e2&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "14小时的信任劫持：Coder模块注册表供应链攻击事件深度复盘",
+      "digest": "Coder 披露其模块注册表 registry.coder.com 的底层 Cloudflare 基础设施遭到入侵：一名身份不明的攻击者向该注册表的服务器地址池中添加了未经授权的 IP 地址，这些地址上运行着一个被篡改的注册表副本，其中分发的 Terraform 模块携带了窃密代码。",
+      "published": 1788840164,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247520276&idx=1&sn=c79ece0e56c0524b4614b87ee868af99&chksm=ebd840c30ccf1c2bf7aab4192bf6a7720035a97f67b65681c99f7b82a598331ac5f66d6e6391&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "连续13年！安恒信息将携1+3+5重磅成果亮相2026国家网安周！",
+      "digest": "展位地址：山东省济南市山东国际会展中心6号馆D04",
+      "published": 1788829639,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650652201&idx=1&sn=c30dc15e939c5a48b83f5c6124ac0b1f&chksm=bfb065149f2c6c225338b9379d9468352d3da561afa7c3a932a180b683082b527bf0c6d2fe66&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "威努特安全网络",

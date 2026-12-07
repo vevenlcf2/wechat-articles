@@ -10,6 +10,46 @@
       "archived_at": 1796616609
     },
     {
+      "account": "安天集团",
+      "title": "安天专家参与CCF“科普进校园”，走进革命老区开展网络安全科普",
+      "digest": "安天始终把科普与社会责任摆在重要位置。",
+      "published": 1793099100,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215674&idx=1&sn=5a98b49e113cee382ac7cdbf05ab809f&chksm=bfb75f61826801be84bc9dcfbaea87a9f62bb4c929fa375fbc9ebb72b2d4904ee88cd74901c5&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "AI安全也有\"图灵测试\"了：360图龙锋全国唯一通过中国信通院评估",
+      "digest": "500家企业接入开展“AI安全图灵测试”",
+      "published": 1793096708,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587114&idx=1&sn=c7bc0d1ae4b7e358f95d7df63890d912&chksm=9e4e37ec0ea6153e87dea138508c428cfa68dfd3c528915500434ce75773bd2edaa1a49bd6c5&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "360图龙锋攻破“逻辑漏洞”难题！研究成果再斩国际顶会",
+      "digest": "图龙锋再登国际顶会",
+      "published": 1793096708,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587114&idx=2&sn=a46b40ae0cef68dfa06abcb1a304d1cb&chksm=9e5badf7f97ed3a59a4bcc41d0db2100b7abdf74e55b5a5fb1385f3a80c959fe06833524498e&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "齐向东带队拜访赛力斯集团，深化一体化安全运营战略合作",
+      "digest": "10月24日，赛力斯集团与奇安信集团举行战略合作阶段性座谈会，复盘双方在今年4月签订战略安全合作协议以来的阶段",
+      "published": 1793096241,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633689&idx=1&sn=78e87493aec42cff1466a6ab9ca39370&chksm=fa8341f98139a8e5b3d78803ad0cdf60c35933357509d869dcb8bb5878e628b20d524e402635&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "PHP安全漏洞震动全球： 黑客数百万次尝试攻击，AI时代攻防节奏变了",
+      "digest": "AI时代，漏洞正成为安全治理的重要课题。漏洞发现变成了流水线生产，攻防节奏从天级压缩到小时级甚至分钟级。",
+      "published": 1793096241,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633689&idx=2&sn=5af639ca3fd20e6e05df8319996e32e8&chksm=fadb9453756ce6f7fa5f962926fbeab02c6b74e86db27348181ef07ebfafd3a993106aae5895&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "绿盟科技",
       "title": "精彩回顾 | 绿盟科技2026 TechWorld智慧安全大会高光时刻",
       "digest": "驭智前行，攻防立序，再启新局",
@@ -18,12 +58,68 @@
       "archived_at": 1796616609
     },
     {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Linux exec POSIX CPU 定时器 UAF本地提权漏洞(CVE-2026-98260)",
+      "digest": "2026年10月27日，深瞳漏洞实验室监测到一则Linux Kernel组件存在权限提升漏洞的信息，漏洞编号：CVE-2026-98260，漏洞威胁等级：高危。",
+      "published": 1793094352,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526322&idx=1&sn=6214d1e2d21d46a9dc149f6b21030930&chksm=cf6ff15d0aa3a8aee0801379fb8c7ea6e71f8a9e5c1c6c5bc54f80514cd5438f3b8c7e1dbda7&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Oracle Java SE JSSE 中间CA证书信任漏洞(CVE-2026-91403)",
+      "digest": "2026年10月27日，深瞳漏洞实验室监测到一则Oracle Java SE组件存在访问控制错误漏洞的信息，漏洞编号：CVE-2026-91403，漏洞威胁等级：高危。",
+      "published": 1793094352,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526322&idx=2&sn=f9e23ff624acc2a6cfb809c24dee0a10&chksm=cf74778d676758a1849262b539b33a234475b324f2bfda152f8dd65321c3d333d12de9896a63&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360威胁情报中心",
+      "title": "APT-C-36组织使用新型RAT开展攻击活动",
+      "digest": "近期360监测发现，盲眼鹰组织在2026年8月实施了新一轮攻击活动，在本轮活动中，攻击者在攻击过程中混合使用了JavaScript、VB Script、PowerShell等脚本来隐蔽释放和加载载荷，最终使用一种新型远控木马Evolution RAT作为攻击工具，实现对受害者计算机的控制。",
+      "published": 1793094300,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247509069&idx=1&sn=c25306b5d9c104dbd59ed121786e888e&chksm=f8502ac17f0b854b52c74b25b4c6c6bc060b5153950bec59e962cf91b62e5898e0cd93d18efe&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "启明星辰集团",
       "title": "启明星辰周涛获评“2026 IDC中国网络安全十大人物”",
       "digest": "",
       "published": 1793093126,
       "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740079&idx=1&sn=7e0f3f6f4a9f2b08f1ee939960c993ff&chksm=8567efd3594d05c7787d864d269735de6c539bab0e9cef5b7dcefb5d234c90e62087a4228e19&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【已复现】Linux Kernel POSIX CPU timer 释放后重用漏洞(CVE-2026-98260)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1793086230,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507953&idx=1&sn=63d387c07e7193fafec342f7cbbe8b80&chksm=ff7bdbf55d422a3cd055df373212a59aac67fafb26eef25025de097de321726a0da59448cc47&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360漏洞云",
+      "title": "360漏洞云亮相看雪峰会｜人机共智·重构安全",
+      "digest": "",
+      "published": 1793084114,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5MTc5Mzk2OA==&mid=2247505445&idx=1&sn=acf676ddd4d436e172161ea835ac638c&chksm=ce1bb0d69d65cb3b80b611a4dbfd3254f84992348e5ed8c0558a23ace88898a6046f62697499&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "【原创】当 AI 盯上医院：四小时攻击链与两处独立节点的反制取证",
+      "digest": "在一次针对某医院 Web 服务器的入侵中，攻击者通过 Webshell 连续完成环境侦察、提权代码迭代、远控植入、IIS 模块持久化和定向清痕。",
+      "published": 1793072002,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521038&idx=1&sn=190318e18c61bd4dd02492fecd43a7c6&chksm=eb1d648420b78c597c055ecc42656e444554a07daddf7b12f7d7cbb40df0ee07a06ee70d25e9&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服科技",
+      "title": "0day攻击率先检出、威胁自动封禁：AI对抗AI的实战答卷",
+      "digest": "AI对抗AI，已经不是理念，而是经过实战检验的可行方案。",
+      "published": 1793071800,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650614736&idx=1&sn=58546ad906600d1808beec392e6b824f&chksm=bfaf7ebe7b29d668a012e1bcf47ed77be0344b6637849195f98be7d0e8207dd6e444220f52d7&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "威努特安全网络",

@@ -18,6 +18,62 @@
       "archived_at": 1796616609
     },
     {
+      "account": "奇安信集团",
+      "title": "金额5000万、覆盖76万终端，奇安信中标中国移动2026-2028年终端安全集采",
+      "digest": "近日，中国移动正式公布2026年至2028年终端安全软件集中采购结果。",
+      "published": 1792057812,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633600&idx=1&sn=194050178a2a7fe3a5bd4072441bc6fa&chksm=fa9a673ed6d178faaae97503ae8d3e75c78dd29d5ab5e7af73899cc9f400bb5fdbdd34e05b07&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "跨国零售巨头被黑，多国知名连锁超市网站及配送服务中断",
+      "digest": "国际零售业网络威胁态势严峻，部分巨头几乎每年都发生大型网络攻击事件",
+      "published": 1792057812,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633600&idx=2&sn=a32670733f43647f20d8bf2b83245dd1&chksm=fa4b9b90012c6a444c257c49859765f0413555e5b83253315044e345ce88d6e68f10b6c5620d&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360威胁情报中心",
+      "title": "APT-C-55（Kimsuky）组织多路径投递攻击活动分析",
+      "digest": "监测发现Kimsuky组织攻击：攻击者利用钓鱼邮件投递伪装保险金融文档的恶意文件，并污染开源代码仓库实施供应链攻击，目标覆盖韩日越德等国，涉及保险金融、科研等领域。",
+      "published": 1792056600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247509028&idx=1&sn=66b3cd8daa9371324409a3daab2d537c&chksm=f888b92415c0f63c238b306bab7d9d55e40c61e43424a97ba39c67a618027701024fed38484a&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】GitLab远程代码执行漏洞(CVE-2026-97229)",
+      "digest": "2026年10月15日，深瞳漏洞实验室监测到一则GitLab组件存在整数溢出漏洞漏洞的信息，漏洞编号：CVE-2026-97229，漏洞威胁等级：严重。",
+      "published": 1792055803,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526209&idx=1&sn=cce239ea2a7c2491a8f2b4fec613591d&chksm=cff4571b82a9e318296ad85847a69858e2e1a3d7bed2a9c4fc3ecd3b153f4bc6299ed8f626bb&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "网络安全信息与动态周报2026年第41期（10月5日-10月11日）",
+      "digest": "分享一篇文章。",
+      "published": 1792055803,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526209&idx=2&sn=8c5b16532aba181aa518ddeaebbd8581&chksm=cf741c3d620522f736dcbe22a020ec7cdfe760811242401ad0c817dc60a193c6750aa938602a&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "一把普通账号钥匙，打开AI网关的大门：LiteLLM两大高危漏洞深度解析",
+      "digest": "Check Point Research 披露最流行的开源 LLM 网关 LiteLLM 两枚高危漏洞（CVE-2026-35029 / CVE-2026-59823）：一个低权限账号即可任意读文件、接管管理员乃至远程代码执行；SSRF 还能窃走网关托管的全部上游 API Key。",
+      "published": 1792048147,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247520934&idx=1&sn=bb8b0ad66415622209dc02c9845737bb&chksm=ebdf6eda06db33c4921a736923dffaf25e2abfd0cddad8f328895aaa646523c4dae3e1bf376d&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "全院进入不烧心时代：规矩不能坏，安全”不烧心”，先把“规矩”立住，安全运营的路才能越走越宽!",
+      "digest": "翻墙隐患，交给自动化搞定",
+      "published": 1792047600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247495958&idx=1&sn=edc6f30d0cd35ee760a74539844bd022&chksm=ff95529183c36f8f7593c14603ae7c969598ec1e8541a2a8de97cc7fa9cd6e375ab4426727d0&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "威努特安全网络",
       "title": "威努特新一代AI融合安全网关荣登2026未来产业科创先锋百强榜",
       "digest": "AI安全创新实力获认可！",

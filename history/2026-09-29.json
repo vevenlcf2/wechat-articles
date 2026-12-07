@@ -2,12 +2,100 @@
   "date": "2026-09-29",
   "articles": [
     {
+      "account": "奇安信集团",
+      "title": "奇安信AI+代码卫士护航，湖北银行源代码安全获2026 IDC中国未来企业大奖",
+      "digest": "近日，全球领先的IT市场研究和咨询公司IDC正式揭晓2026年IDC中国未来企业大奖评选结果。",
+      "published": 1790680845,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633518&idx=1&sn=de7be5fd2f51fa5fac1583baeb62f41b&chksm=fa9711c7db224503ec8c638ec7908db0775875cbd34af155c5f646b5b394d480095e82dda528&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "连续入侵多国政府网站，智能体失控危机全面爆发？",
+      "digest": "近日，澳大利亚总理阿尔巴尼斯在联合国大会期间，当面向OpenAI CEO萨姆·奥特曼表达“极度关切”。",
+      "published": 1790680845,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633518&idx=2&sn=cebf8c89df118b344f827357e476d2f2&chksm=fa8e110227233c07a21ae2ecd5af43d5ab53d5bb771c75f99a40944a83bb59fb3d5ec886eb78&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Citrix NetScaler ADC/Gateway未授权命令注入漏洞(CVE-2026-88771)",
+      "digest": "2026年9月29日，深瞳漏洞实验室监测到一则Citrix NetScaler ADC/Gateway组件存在命令注入漏洞的信息，漏洞编号：CVE-2026-88771，漏洞威胁等级：严重。",
+      "published": 1790678015,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526138&idx=1&sn=70410f1fe1c0042913e9ee64f2d4a9c7&chksm=cffa3472653e855989e8c029877c812c80078a675502ad5f2bbeb4ace2e50fe2f7f91c823642&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】VMware vCenter存在目录遍历漏洞(CVE-2026-59310)",
+      "digest": "2026年9月29日，深瞳漏洞实验室监测到一则VMware-Server组件存在目录遍历漏洞的信息，漏洞编号：CVE-2026-59310，漏洞威胁等级：严重。",
+      "published": 1790678015,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526138&idx=2&sn=8c0ddbf92d010045b2836c96b11b30db&chksm=cff42ecf3b71ae6d8602f28579dffa9153435f7d02a1e04581de435b502c9512a19ecea1fb34&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "网络安全信息与动态周报2026年第38期（9月14日-9月20日）",
+      "digest": "分享一篇文章。",
+      "published": 1790678015,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526138&idx=3&sn=3b726998a777c7f2ab0ba4598ca57617&chksm=cfe439de599ffff614c3265cc0a60dceac4226af79013b8d2fd85a1816c45ffab5ea5ade8a4f&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "从中国首个获奖者到三度捧杯：360再获全球网络安全“黑客奥斯卡”大奖",
+      "digest": "荣获2026年The Pwnie Awards“最具创新研究奖”，彰显中国安全硬实力",
+      "published": 1790677794,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587000&idx=1&sn=cf75b98e9d22b71ca454f53659d34695&chksm=9ef3f7823192d480791d3ec3d28f5ab65fbed86b2cd2fc9cb0e8cc2cd8bdf68f13d624f060c6&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "绿盟科技",
       "title": "四次进化，绿盟科技将开拓怎样的安全新境？",
       "digest": "10月21日，TechWorld智慧安全大会见",
       "published": 1790676190,
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480244&idx=1&sn=b227f94086281954f343f0d7b56196d0&chksm=bff16170c0f338c1ab1f7ff6d8000adb8c6295cf3d67466ca9d01f23f008afae6f57758e17f4&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "深信服科技",
+      "title": "落地+1！全球汽车零部件巨头的内存分层实践：业务如期上线，三年 TCO 降 60%",
+      "digest": "",
+      "published": 1790673900,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650613800&idx=1&sn=a7d15ed7dc56c15c92a391e327e27099&chksm=bfbddfd5d3353ae7456db59b2f61b88ed0da7245ed59059faadfaefe90304bcb7aa9bc7dc57c&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "华顺信安威胁情报中心",
+      "title": "【漏洞预警】Citrix NetScaler ADC/Gateway 未认证远程代码执行漏洞已在野利用（CVE-2026-88771）",
+      "digest": "让风险可见，让攻击可控",
+      "published": 1790672478,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247484903&idx=1&sn=20a246fa46e404141684026f30cca555&chksm=f1321607f87de0c52440578abc4d0e3f35d56d777efef275ae1ccb929433862d1c1209e9af04&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【在野利用】Citrix NetScaler 命令注入漏洞(CVE-2026-88771)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1790670653,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507689&idx=1&sn=7ca9579de74f161317c0f46a233150eb&chksm=ff1cafaff13834985512c7632a00f796b1a0322ac9c16d841937f24f7fef54987d0d9a2d0809&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【在野利用】Citrix NetScaler 命令注入漏洞（CVE-2026-88771）",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1790658062,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493393&idx=1&sn=b02ade405eb7ef4f15a51c24677a2760&chksm=97c912a95c7be685da0e6a8e86b83b84db4f726eeaa86d7227a579d896c812232773a74d5f3d&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "安恒信息护航2026全球数贸会：拦截攻击近26万次，X安全数字员工完成首秀",
+      "digest": "即聘即用、7×24小时在线、按需扩展",
+      "published": 1790644333,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650652858&idx=1&sn=89b87eba4894b5e03563df1bf1c9a94e&chksm=bf04c09a217798c80fcdd2e5ba3a462e2bc9f312f710dff1eac8ff7de6e4ccfa3a3c584fdd47&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "威努特安全网络",

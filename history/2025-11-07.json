@@ -1,0 +1,13 @@
+{
+  "date": "2025-11-07",
+  "articles": [
+    {
+      "account": "360威胁情报中心",
+      "title": "警惕！APT-C-08（蔓灵花）组织首次借WinRAR漏洞CVE-2025-6218实施网络攻击",
+      "digest": "近期，我们捕获到 蔓灵花组织 利用CVE-2025-6218（WinRAR目录穿越漏洞）实施攻击的样本，鉴于该漏洞利用难度低、危害性高且系该组织首次使用，加之WinRAR程序一般不主动升级，我们决定披露这批样本，以便用户及时发现并规避风险。",
+      "published": 1762508700,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247507464&idx=1&sn=fa744e1c4a49e29091fc417d2ca74226&chksm=f845747f9b4650b021add5669cc5d35cac61e3ebaf6ffb47084e38f763d1dc01ed00dba33aee&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

@@ -10,12 +10,100 @@
       "archived_at": 1796616609
     },
     {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现 RCE】php2shell：PHP Core 远程代码执行漏洞（CVE-2026-109618/109619）",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1792666712,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493471&idx=1&sn=f25d2e82b40d9c695b94ff2f140b2502&chksm=978f22ee1d30beedbc4b18de82403fcdd9efa18b1d962da4c2ac201111bce2df9ba6306e60b8&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "已捕获数万次攻击，奇安信应对PHP漏洞行动指南来了！",
+      "digest": "",
+      "published": 1792666529,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633658&idx=1&sn=38ed72451d41b39371a8f88c5baa8b82&chksm=fa8bdc3080205a3b4cb8c4332beece91264c3022eb0b2d6c306a7849bd4bb23412aa66535962&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "“PHP2Shell”敲响企业漏洞警钟，奇安信天戟提供一键速查方案",
+      "digest": "",
+      "published": 1792666529,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633658&idx=2&sn=e5c02f5750405357adfbeca6b2562c35&chksm=fa5b851a30470da64fef3ac52c70a6d801cdcc6536222ecfc7e63e3a71a894762b4d20118975&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "威努特安全网络",
       "title": "PHP「php2shell」高危漏洞复现验证与工控场景风险分析",
       "digest": "PHP漏洞排查与处置建议。",
       "published": 1792664929,
       "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144743&idx=1&sn=23e63a1794b5a5856cd1000d3aee6431&chksm=81e93160865bf2e134cd23d7ce561b4e48bea85cbca5ef3667fcab6776b77ea0b266c03eb526&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "众智维安",
+      "title": "数据泄漏预警 | FulcrumSec声称窃取PingCAP TiDB Cloud 10.6TB数据：涉及18万租户组织、42万邮箱及多家知名企业",
+      "digest": "相关客户请立即开展凭据自查",
+      "published": 1792663068,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496047&idx=1&sn=c2194ffaddcab225bd849040ddd4e728&chksm=ff8d2aae068adb840a5546528dc917724d201c2ee0917a1be9e213cf4b16d3f001d81b3bad23&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "2027年全球性粮食危机产生的可能性报告及风险隐患和应对措施建议",
+      "digest": "干货分享",
+      "published": 1792663068,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496047&idx=2&sn=b90064e991c3341cc41f0de94e7dd9ac&chksm=ffe0352c6a173c718918e5c87b572e4e277fb52e79b5a2d74cc1931ef5417ed61348f69562e4&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "《日本经济下行的深层原因分析与未来走势预测报告》系列上篇",
+      "digest": "从广场协议到“失去的三十年”：日本经济下行的历史病根",
+      "published": 1792663068,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496047&idx=3&sn=72be4b8fc6e4a3b2e9502319331835ac&chksm=ff553646d20a5831c8ddcba73fb9c8adf30afca465ce710e24ed2329f2af9e9a805c84a14aa4&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "《日本经济下行的深层原因分析与未来走势预测报告》系列中篇",
+      "digest": "高市言论、霍尔木兹封锁与关税战：2026年日本经济的三重冲击",
+      "published": 1792663068,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496047&idx=4&sn=bf455b0b0abf26fa1e4dea7e2992fd80&chksm=ff70a89ef3ef7359081504421c86d59186fb393f4c8fce5b349c3eff520f2673e8d003d91dda&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "《日本经济下行的深层原因分析与未来走势预测报告》系列下篇",
+      "digest": "0.6%的增长与4.2%的国债收益率：日本经济未来五年走向预测",
+      "published": 1792663068,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496047&idx=5&sn=19935b86faf4de32eb718af579dc7aef&chksm=ffe6fdc4173f5950ffe2051d464923cdb786f37c8e6015b76df07a9c386e59dee2ebadb3be8b&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "免费！360开放图龙锋安全体检，帮企业排查PHP漏洞风险",
+      "digest": "PHP被曝“核弹级”漏洞 :360免费开放图龙锋安全体检服务 主动排查漏洞风险",
+      "published": 1792661546,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587080&idx=1&sn=e54d5d6dd6180bb9998281cd60ceb85b&chksm=9eea735ad553964bcba318845283a59a70402f7dfe914c74070c12a9da3765d7348cb127f39c&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "打通AI落地最后一公里，FDE+360智能体工程师专项培训正式开班",
+      "digest": "FDE风口正当时，FDE+360智能体工程师专项培训班在京开启",
+      "published": 1792661546,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587080&idx=2&sn=4459e180d2bb2faba7faa9f3fcc5d909&chksm=9e144c6fe3b645490d1be3276e15bebc36519f73c419a8f5be1d75c8c58479cc8af57402a403&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "墨云安全",
+      "title": "PHP远程代码执行漏洞分析：漏洞预警",
+      "digest": "JeecgBoot 积木报表 autoexport 远程代码执行漏洞技术分析｜墨云 VackBot 已实现检测覆盖",
+      "published": 1792660351,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODE2NDA3NA==&mid=2247497415&idx=1&sn=43dd88e5ca0d9c1380685d1911dd6794&chksm=ff9a7c1e88806ee407c46116956728af5a4261d1c05b2d3cc23fd8f46dde4b242c9d7a909c82&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "绿盟科技",
@@ -42,12 +130,52 @@
       "archived_at": 1796616609
     },
     {
+      "account": "奇安信威胁情报中心",
+      "title": "补丁未至，攻击先行：PHP2Shell 在野攻击全记录",
+      "digest": "两个潜伏约 14 年的 PHP 内核内存安全漏洞，在协调披露前夕被泄露——补丁落地前后数小时内，攻击尝试即进入规模化阶段",
+      "published": 1792657823,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521009&idx=1&sn=45841c97d342011631156787322a6e8d&chksm=ebfe545019c04a50fb7adf80d0cd52bd257fbfda2b4a3ae48ad685aa4498ef6bbd6ef2b052e9&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服科技",
+      "title": "【直播报名】CAD联盟元老现身，深度对谈芯片设计的存储底座演进，10月28日见",
+      "digest": "",
+      "published": 1792657800,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650614572&idx=1&sn=57b65669c251a58d90b54d1235cd2d38&chksm=bf44ee4db34193c2d03030db976b0eb78250eee8861ecdf708d5c0522c2ab8ce1f767615869d&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安天集团",
+      "title": "关于PHP核心远程代码执行漏洞的风险提示及研判思考",
+      "digest": "PHP2Shell漏洞背后的真正信号：补丁空窗期正在消失。",
+      "published": 1792648800,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215619&idx=1&sn=f05d1b820db4feca2afaa773b09fe016&chksm=bf6e8e7b7b16e5aa227f783b9d5df2a66cc515500e266bf2a3291e657fcb250b2f28620336ec&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【已复现】远程代码执行漏洞(CVE-2026-109618/CVE-2026-109619)",
+      "digest": "2026年10月22日，深瞳漏洞实验室监测到一则PHP组件存在多个代码执行漏洞的信息，漏洞编号：CVE-2026-109618、CVE-2026-109619，漏洞威胁等级：严重。",
+      "published": 1792643766,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526257&idx=1&sn=2d111f3c59ab931f6bfd16d1cec9083d&chksm=cf093bb21733083ba4475248e7bd672190c97d68f6e2b63fc905d50c33b1f33248103e79cec6&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "兰花豆说网络安全",
       "title": "驭智·HARNESS 以智慧安全重构攻防新秩序｜绿盟科技2026 TechWorld智慧安全大会在京召开",
       "digest": "共论智能时代下发展与安全共生之道",
       "published": 1792629000,
       "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494094&idx=1&sn=5392cbee9dc92a58c6735977c3ef1375&chksm=eaf1352765b99be0f2621608be302575a2b865aa742c3494b8b237f4891f19b87f5fd1d020a1&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【已复现可RCE】PHP 远程代码执行漏洞(CVE-2026-109618、CVE-2026-109619)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1792599791,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507882&idx=1&sn=55fdfe59d564f4ff9df5069d0254761e&chksm=ffef7320ffc1c286f3ecf0c3ddbb4350a09423a98b2b95b7e6dfb8dc73ca03cfd40af529bec1&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     }
   ]
 }

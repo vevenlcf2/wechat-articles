@@ -10,6 +10,38 @@
       "archived_at": 1796616609
     },
     {
+      "account": "奇安信威胁情报中心",
+      "title": "每周高级威胁情报解读(2026.09.25~10.08)",
+      "digest": "Earth Sirrush 威胁集群历经四年迭代间谍工具；Star Blizzard 采用 RedFlick 技术优化钓鱼与恶意软件投递；MuddyWater 租用俄语 MaaS 武器库针对以色列国防、能源机构实施间谍窃取；Blinder Tunnel（盲隧）攻击活动：针对伊拉克关键基础设施",
+      "published": 1791532219,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247520840&idx=1&sn=bba830f527aa62d391bfca37840ec58f&chksm=eb19e4c0d9e980ac78692a7fade25bc27f44a5fcca6075eb35a325e42cb1140e6158d008d365&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服科技",
+      "title": "上海电气司库信创升级录丨近4000 亿资产的“资金心脏”，如何装进国产底座？",
+      "digest": "",
+      "published": 1791518247,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650614044&idx=1&sn=688f986b80f0a27c37efc5afcd66e50a&chksm=bff091ed3d9e00df8e760e630397dc236f5016b35f3561645e8adbc1400fed42cebd12a129bc&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【原创发现】Handlebars.js validateAstNode 原型链绕过远程代码执行漏洞(CVE-2026-106446)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1791516006,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507735&idx=1&sn=e787ab40315e5de9c1896b2c728791e9&chksm=fff41effcd92305ccb411162318b6b9405372242c57672e4ff90739f9a557b0b374052d2dc80&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "国家数据局率先批复试点｜安恒参编安徽省汽车行业数据资源开发利用任务书",
+      "digest": "",
+      "published": 1791508559,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650652934&idx=1&sn=bc31a7c52a73a6e43a3fd8bcfe3b113f&chksm=bfec037faed29773a678ae846e3694a45f6e2185a74b68bf9b8e1cfb535ec013e4701eb6ab67&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "威努特安全网络",
       "title": "汽车工厂里，管理平台“够不着”的终端怎么管？",
       "digest": "重塑隔离网络环境下的终端管理范式。",

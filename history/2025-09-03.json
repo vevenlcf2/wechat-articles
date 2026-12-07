@@ -1,0 +1,29 @@
+{
+  "date": "2025-09-03",
+  "articles": [
+    {
+      "account": "墨云安全",
+      "title": "八十载烽火路，迈向伟大复兴新征程",
+      "digest": "纪念中国人民抗日战争暨世界反法西斯战争胜利80周年大会在北京天安门广场隆重举行",
+      "published": 1756877447,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODE2NDA3NA==&mid=2247497045&idx=1&sn=d8b235b49c78ff795e568520fb915342&chksm=ffb1a846e0ed027ddd0ceb53761406cbf1309864c8955c8932158492fb14ad3e6f81876f1522&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】用友 U8 Cloud 文件上传绕过漏洞安全通告",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1756870935,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247492940&idx=1&sn=1b650cecefe905020b49b313ab90c18e&chksm=971e60acf8d65a835a71215aa86f47b2bfdfa78f67160cfb0685e7b434830af24f7784d8835e&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "绿盟云",
+      "title": "绿盟科技重保服务，7x24小时捍卫关键节点",
+      "digest": "",
+      "published": 1756867562,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIxNzU1Mzg4NA==&mid=2247490774&idx=1&sn=429a6cb88e78474c7052df52f15ee47c&chksm=9639da2c28f45ebf370d895bb89b9447d404e2ed1d317464308c060449dbf0c6ffc0c747317d&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

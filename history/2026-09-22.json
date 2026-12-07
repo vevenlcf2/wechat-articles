@@ -2,6 +2,22 @@
   "date": "2026-09-22",
   "articles": [
     {
+      "account": "奇安信集团",
+      "title": "首批！奇安信率先获得国家级人工智能安全服务资质",
+      "digest": "",
+      "published": 1790075989,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633427&idx=1&sn=9f3e5427fc6b731d01066d3c5862e2f1&chksm=fa884886930a3fe0cc365ac80a03f0fe06d49aa22f0d6011c910bef32c9b63d7f9350be8de19&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "首批+最多！奇安信获国家人工智能安全漏洞库技术支撑单位及15项漏洞奖励",
+      "digest": "",
+      "published": 1790075989,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633427&idx=2&sn=36b5fc2991d9798422067e90694886d3&chksm=fa0e29862cd3b3ee9ece72421e4bc698340ca23bc852d7fd15f09cc8c7cadd95eeb55ce56102&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "绿盟科技",
       "title": "VARA 2026 | 绿盟科技荣膺首批“国家人工智能安全漏洞库技术支撑单位”",
       "digest": "数智拓远 善治久安",
@@ -24,6 +40,54 @@
       "published": 1790073789,
       "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739864&idx=1&sn=82c93dfe32a6d9a6c6a6e6874ef5ef05&chksm=85545d584f2078c5d922b7a2016f9c09926bb3b313d237b95f685a23827c1fe203d1ffe6b31b&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【已复现】Microsoft SharePoint 远程代码执行漏洞(CVE-2026-65660)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1790073258,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507667&idx=1&sn=526042840c14d10444d80a7ed0cef7c0&chksm=ffc506f9484254828045a32d80b6649cb12f583f1c2a5992f2e3bb6f9ff3d3e4cbbc06030a4f&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "npm 供应链攻防进入\"运行时时代\"：200 万周下载的恶意包如何绕开 npm v12 防线",
+      "digest": "Checkmarx Zero 披露活跃中的 npm 供应链攻击：恶意包 indexed-btree 不使用任何安装脚本，把恶意代码直接埋进常规业务函数，待开发者真正调用时才执行——npm v12 针对生命周期脚本的封堵在这类攻击面前基本失效。",
+      "published": 1790068535,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247520685&idx=1&sn=49425e3c022de8f0bd17158478041f28&chksm=eb49de3431cd25468fae11c5f397f13ebef6322a25e634193dfe87c7e058140df60131db8b72&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭科技",
+      "title": "长亭科技获评两项首批国家级人工智能安全资质！",
+      "digest": "AI安全漏洞治理+安全服务",
+      "published": 1790066903,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390767&idx=1&sn=f45cf53582fbde8a592c2799b5fb80a2&chksm=8cf4b9525529a1a862075f7cfb9cf2571f3fa43e1fe2c899345487440da32e9d134ca9f27563&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安天集团",
+      "title": "多家央媒报道 丨“从网安超级模型到网安超级智能”技术报告会成功举办",
+      "digest": "新华社、央广网、光明网、科技日报、中新网等央媒对活动进行了报道。",
+      "published": 1790062200,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215544&idx=1&sn=e1afc619b9b7b8daf872cfd3d4940aff&chksm=bfd1f38e30e068a0741c4c7d841380d1c009949accbe8154cf5a1fda27edff0149abd7847211&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "智能体安全，不是给AI加一道门——智能体安全的几点落地思考",
+      "digest": "从实战中来，到产品中去",
+      "published": 1790062200,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247495892&idx=1&sn=1f145c84474622ecd545eb36d7305e94&chksm=ffc8f903c709883a104c4f7f9144bdcd88dfe44d4e8bfa29923f43cb04774dcfdc59dc1c45cd&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "2026西湖论剑明日启幕丨重磅嘉宾阵容揭晓，全球首发新品、两大计划即将发布！",
+      "digest": "",
+      "published": 1790041057,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650652672&idx=1&sn=196b1c79ae00f603d3687e1a1d5374c1&chksm=bfad77fa271a4ae8549c8e06b7c598be44a208b32412cdd3c809c56b04349ef254a471b9f63a&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "威努特安全网络",

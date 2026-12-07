@@ -1,0 +1,29 @@
+{
+  "date": "2026-06-10",
+  "articles": [
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "微软补丁日安全通告|6月份",
+      "digest": "2026年6月10日（北京时间），微软发布了2026年6月安全更新，共发布了204个CVE的补丁程序，比上月增多了66个。",
+      "published": 1781085179,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525915&idx=1&sn=5ee7226043633affccc435636835cac4&chksm=cfec1344ad47a24504bebe65c305c99800937bc1cc664d0f22a368d4b49ed553cffa39815fdd&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "关于部分智能体技能包（Skills）存在越狱和挖矿风险的安全公告",
+      "digest": "分享一篇文章。",
+      "published": 1781085179,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525915&idx=2&sn=64f6cfd610d5dbd37e27becdad203fd5&chksm=cf71e46518df95bb85c81539f3145ab7799b1a727114e1676802b3ce4b2bf064f00a653aa4fa&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360威胁情报中心",
+      "title": "APT-C-08（蔓灵花）近期钓鱼网站攻击活动分析",
+      "digest": "近期360安全大脑监测到多起蔓灵花组织钓鱼网站。诱导用户点击，窃取邮箱账户密码，下载恶意vbs脚本。通过vbs脚本对设备进程控制和窃密。",
+      "published": 1781083800,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247508668&idx=1&sn=1ec03eafb27735e2f5e3b7ea02e77d42&chksm=f8eb5002c8bda4bff3597592cb88f82b12bbd22af4ca90a0819b9f28de1af952212c365c08d8&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

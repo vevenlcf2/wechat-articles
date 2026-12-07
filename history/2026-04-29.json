@@ -1,0 +1,37 @@
+{
+  "date": "2026-04-29",
+  "articles": [
+    {
+      "account": "墨云安全",
+      "title": "Black Hat Asia 2026 | 墨云AI红客团队闪耀亮相，以AI重构网络安全攻防世界",
+      "digest": "墨云科技携AI红客团队（AI Rad Team）精彩亮相本次国际顶级安全盛会，全方位展示了在AI智能体驱动网络安全攻防领域的突破性技术成果，成为展会期间备受关注的中国安全力量。",
+      "published": 1777455000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODE2NDA3NA==&mid=2247497214&idx=1&sn=656cf0d6b457b74e42ecc42e22b1fae0&chksm=ff27ef9247d1a5a5ed8e80f3b18694aa2a844b7f9dcea96693fbec9f8341c141e36e64f51bd4&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360威胁情报中心",
+      "title": "蔓灵花组织使用NUITKA打包的python样本进行投递",
+      "digest": "近期360安全大脑监测到多起蔓灵花组织攻击事件，通过直接投递NUITKA打包的python样本，或投递chm文件加载NUITKA打包的python样本",
+      "published": 1777453920,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247508516&idx=1&sn=a869f67294b5777615ad597c3730105e&chksm=f843e696fee6a8ab48a7323ae033eddc8630a734bdb2e2e211bcd69695008942db55046e59c7&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "绿盟科技研究通讯",
+      "title": "AI靶场安全实战系列：训练数据投毒——利用标签翻转实现内容审核定向漏判",
+      "digest": "AI靶场安全实战系列：训练数据投毒——利用标签翻转实现内容审核定向漏判",
+      "published": 1777446000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247499884&idx=1&sn=5d65fb971fbb00e7c92b236e86eaaed1&chksm=e9b6a4754c31ef91d549c39bd39f2b840116811a0ea810f7ccd03828a1404bc548cc86c214fd&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "告别工位束缚！RedOps AI安全运营助手把工作台装进口袋",
+      "digest": "让安全运营，一手掌握！",
+      "published": 1777422600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247495403&idx=1&sn=4cfad04d57d35b9367b05b6da0b75984&chksm=ff88731622c0a784907c74cce015663ffe35b46333a815fdaa32ed44c68e099ad977b46c3729&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

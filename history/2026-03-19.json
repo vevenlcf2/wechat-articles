@@ -1,0 +1,13 @@
+{
+  "date": "2026-03-19",
+  "articles": [
+    {
+      "account": "360威胁情报中心",
+      "title": "ComfyUI-Manager RCE（CVE-2026-22777）遭在野利用，数万台设备亟待修复",
+      "digest": "ComfyUI中检出XMRig挖矿木马，深入排查及溯源后发现攻击者利用ComfyUI-Manager 注入漏洞（CVE-2026-22777）进行入侵，全球数万台设备受此高危漏洞影响⚠️",
+      "published": 1773905645,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247508019&idx=1&sn=d6d9df690f1943dae9e64a641b1c9a92&chksm=f8585b9fdba7fa9762f0abb632b22e33ea9dd3f49c9b552c3ecc9a19f06ce59d3cdf7779fba7&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

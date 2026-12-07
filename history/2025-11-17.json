@@ -1,0 +1,21 @@
+{
+  "date": "2025-11-17",
+  "articles": [
+    {
+      "account": "360漏洞云",
+      "title": "【团队巅峰赛】年终冲榜ing，登顶豪享『出国行』",
+      "digest": "11月17日至12月31日，年终冲榜赢豪礼，速来组队参与！",
+      "published": 1763377606,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5MTc5Mzk2OA==&mid=2247503913&idx=1&sn=f90fc0f22b56f6be66761b05ce5384f8&chksm=cecb0645ed7b32af9bd1043a3599cc324a9a3d3f249f7d16adcf76b41a9f8f0802f1d738e321&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360威胁情报中心",
+      "title": "警惕！HitlerBot僵尸网络最强变种来袭",
+      "digest": "近期，360安全大脑监测发现一种僵尸网络正隐秘发起大规模DDoS攻击，分析其通信协议后确认为HitlerBot僵尸网络新变种。",
+      "published": 1763373000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247507522&idx=1&sn=7652b4d3d658e731ba5892ff93d13878&chksm=f8cc00ec9ea866534e67081b82dd960815901777bc35cc151196415f542803de9b3f88067a86&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "date": "2026-05-25",
+  "articles": [
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Drupal Core SQL注入漏洞(CVE-2026-9082)",
+      "digest": "2026年5月22日，深瞳漏洞实验室监测到一则Drupal组件存在SQL注入漏洞的信息，漏洞编号：CVE-2026-9082，漏洞威胁等级：高危。",
+      "published": 1779703256,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525807&idx=1&sn=d2d585508a04051bd1604794e648dd71&chksm=cf3a84d9a203c46f3cbd2f6adea09e1bbe63a759096e6f0312e322b28bd059ad209d16f196da&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】cPanel-WHM 任意文件读取漏洞(CVE-2026-29205)",
+      "digest": "2026年5月22日，深瞳漏洞实验室监测到一则cPanel-WHM组件存在任意文件读取漏洞的信息，漏洞编号：CVE-2026-29205，漏洞威胁等级：高危。",
+      "published": 1779703256,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525807&idx=2&sn=d883b4663246394babb72bb364b34d39&chksm=cfc37e3d0015e8ea3cc26b12c0f81057e855bc9824440bc85174a7d851ba3f40bba5d796b025&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360威胁情报中心",
+      "title": "YoroTrooper组织针对独联体及周边区域的攻击活动分析",
+      "digest": "YoroTrooper 针对独联体及周边目标实施定向攻击。攻击链路以 Telegram 投递恶意压缩包为入口，随后通过名称混淆注册伪装 Windows 系统服务实现持久化，并释放多款定制反向 Shell（含 TLS 加密与反分析机制）建立隐蔽远控通道。本文还原攻击流程并给出 IOC。",
+      "published": 1779702300,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247508637&idx=1&sn=31399d20fed27c8bfaf8e67aa2017bde&chksm=f8c2feb52d8e882f05454150bd573a616611f1ed75e0eb48e245f52f55dce9ebd77d041e51a7&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "科来",
+      "title": "医疗放射科信息系统运维破局，全链路溯源化解影像调阅难题",
+      "digest": "科来激活数据潜能，让技术精准回馈医疗本源",
+      "published": 1779699690,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkyNzIwMjA5NQ==&mid=2247499965&idx=1&sn=de23eb38d970d6675ad28c9d75da32dd&chksm=c3921e9e43fea70371b3c0718b4350955523f26ee5984f791deccc5c1c2cbf998598bd2fd3a3&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "绿盟科技研究通讯",
+      "title": "【公益译文】2026年AI指数报告（一）",
+      "digest": "执行摘要随着AI的持续快速发展，问题在于围绕它构建的系统能否跟上。追踪AI影响所需的治理框架、评估方法、教育",
+      "published": 1779673604,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247499931&idx=1&sn=e4ebbbfddcccf48ff2b5aceec7bb6641&chksm=e9610c59a3c715a0e331eff6521e88947dac9acdfd33d5b1dc54cf0a6af4b1a9f454924a8bfc&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

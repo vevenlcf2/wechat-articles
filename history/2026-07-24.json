@@ -1,0 +1,21 @@
+{
+  "date": "2026-07-24",
+  "articles": [
+    {
+      "account": "绿盟科技研究通讯",
+      "title": "【公益译文】2026年AI指数报告（八）",
+      "digest": "4.4. AI与政策制定立法情况反映了各国政府在国家战略之外应对AI的举措。",
+      "published": 1784860874,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500087&idx=1&sn=13bfb04dff6933146e288fd83e0a2d48&chksm=e92870135c5256b9aee44ac09097e8cfa546619c512052d7b2adfd4bb51d2854db07034dbffe&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "从手工作坊到AI流水线：众智维AI智能体构建引擎重塑企业级应用开发",
+      "digest": "AI让安全运营变“乐高”",
+      "published": 1784854800,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247495719&idx=1&sn=f5e40eac43b0ca6e1bb3de2ab34fe947&chksm=ff1ce5e1d5caca873f2b011bb840727b49fd50e994a95b2b1f017ae54575a60548e81dce9220&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

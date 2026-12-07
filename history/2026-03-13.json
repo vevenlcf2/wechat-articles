@@ -1,0 +1,21 @@
+{
+  "date": "2026-03-13",
+  "articles": [
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "OpenClaw安全使用手册：用户必须警惕的四大风险",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1773407896,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493113&idx=1&sn=0a4e6653967bc4a791462dab9550646f&chksm=973e87df434ec62a4d05e11d1d7339788ed4ca13dcd20cae5cf773860d5c85950429c4509f64&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭科技",
+      "title": "为OpenClaw们装上智能安全锁，长亭发布”守元”大模型安全围栏",
+      "digest": "持续进化，与AI共成长！",
+      "published": 1773394633,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390237&idx=1&sn=01693d264f03417cddbdf1b05d810e24&chksm=8c98393f8ccfc816b733fb9bfe9376b7bf5d3505334d08e3e1eb6231e719cc1548c733a2f83d&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

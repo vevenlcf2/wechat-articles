@@ -1,0 +1,61 @@
+{
+  "date": "2026-08-25",
+  "articles": [
+    {
+      "account": "启明星辰集团",
+      "title": "网安行业首个！启明星辰集团AIDR获智能体安全管理系统认证",
+      "digest": "",
+      "published": 1787649600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739537&idx=1&sn=ad8aa6fff4bc6b03226871f31a921640&chksm=85ef582d3ccaa2a47c6480348c2ee60b6bb63c32b8ed76290e6211f3d608486e3e74b858881e&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【已复现】Keycloak 账户接管漏洞(CVE-2026-18963)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1787648703,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507190&idx=1&sn=8b9fe8e62247221fdb783948f5170562&chksm=ffbc93ebcf253114f52ff03e8bd7708c9143e3f810aca4d4b210fd0015468ce392e72e2e0e22&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "360图龙锋发现Codex、Claude Code等高价值漏洞，入选工信部CAIVD最高级技术支撑单位",
+      "digest": "“中国版Mythos”发现多款国际主流AI漏洞，360入选工信部CAIVD技术支撑单位",
+      "published": 1787648495,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586769&idx=1&sn=0f567809a7e466240fcbd55ccd89b615&chksm=9eef9942608160d1c0f577dac3355f8bfab45f4a66d1f1a2f4a3399064479634cd612005ab5d&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "墨云安全",
+      "title": "0 成本预检测｜象限云AI 漏洞挖掘SAAS，无需付费即可查看资产安全风险",
+      "digest": "无需预先付费，即可启动安全检测，直接查看低危与信息类漏洞详情，实测验证资产安全现状。",
+      "published": 1787641357,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODE2NDA3NA==&mid=2247497292&idx=1&sn=649481585dba564e00eb2b5167f40d5b&chksm=ff4218303f8a6a827953b2c14fcb347fe411b4d7cf83b14de1420ceca7d186645277764b352e&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "众智维科技闪耀2026南京人工智能大会，首秀AISecOps认知安全防御体系",
+      "digest": "从自动化响应迈向认知安全防御新阶段",
+      "published": 1787641200,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247495791&idx=1&sn=ffa12e5414d36dc166a464ccaed6b4ab&chksm=ff7bead75046c8fb449846f01c8ae17d26c7c41f180cecc4ae9516b57aae081aeb2b1f88c38b&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "华顺信安",
+      "title": "华顺信安入选工信部NVDB信创政务产品安全漏洞专业库三星级技术支撑单位",
+      "digest": "华顺信安入选工信部NVDB信创政务产品安全漏洞专业库三星级技术支撑单位",
+      "published": 1787641096,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUzNjg1OTY3Mg==&mid=2247492995&idx=1&sn=c95a120b3fa6684ad768ba5598129816&chksm=fbf6d7f0b61c7ec7a997342ad17574992b25925e9e6c683565eca1aad16a79b9db242ad20cd6&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "华顺信安威胁情报中心",
+      "title": "【漏洞预警】Microsoft SharePoint CVE-2026-55040+63520 组合链致未认证代码执行漏洞（技术细节已公开）",
+      "digest": "让风险可见，让攻击可控",
+      "published": 1787638709,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247484687&idx=1&sn=107878bc4b8ee77bccd10b24a456ac04&chksm=f1d71ac25b807dba7f5329ec0f043fa4b1388280616f963983d9d0fb73be9d41d37fd53ba362&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

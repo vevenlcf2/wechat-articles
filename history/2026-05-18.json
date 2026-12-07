@@ -1,0 +1,37 @@
+{
+  "date": "2026-05-18",
+  "articles": [
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Linux Kernel ptrace 权限提升漏洞",
+      "digest": "2026年5月15日，深瞳漏洞实验室监测到一则Linux Kernel组件存在权限提升漏洞的信息，漏洞威胁等级：高危。",
+      "published": 1779100254,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525672&idx=1&sn=c337c05c9659b626d9c452f9d72c3e1b&chksm=cf31cc997d64c3e1d8632d1b687465261583a37941593c089d8931da90a6576a9cd3c05ab9be&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "华顺信安",
+      "title": "实力认证｜FOFA网络空间测绘系统漏洞收集平台通过工信部首批备案",
+      "digest": "“FOFA网络空间测绘系统漏洞收集平台”成功完成备案，获得国家级权威认证。",
+      "published": 1779100105,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUzNjg1OTY3Mg==&mid=2247492911&idx=1&sn=529c10730809d41ec9fce46d551910fc&chksm=fbc3cfd44b6088dd7dd7417c9cac83e8b9856553192e87a272184003bae56faf7c64e4de9324&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "科来",
+      "title": "网络排障实战：明明能Ping通，TCP却总是断联？警惕“非对称路由”吞噬你的确认包！",
+      "digest": "遇到网络架构中隐蔽的“杀手”——非对称路由怎么办？",
+      "published": 1779094850,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkyNzIwMjA5NQ==&mid=2247499940&idx=1&sn=5d79841999c96cc85d9b59e1fb7f802b&chksm=c39fbbda47fd658e4612e628057a04e2f1baf39ce72d88085bd2b5e59ed73962cdca0129075f&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "绿盟科技研究通讯",
+      "title": "复现Copy Fail漏洞（CVE-2026-31431）没环境？云攻防靶场一键开启，深度还原容器逃逸攻击链",
+      "digest": "复现Copy Fail漏洞（CVE-2026-31431）没环境？云攻防靶场一键开启，深度还原容器逃逸攻击链",
+      "published": 1779093677,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247499913&idx=1&sn=986f30c79aee4d990ca1feacd729705c&chksm=e9cbfe38c08928513707aa1efa83d8d78e7580f80e45606500057fed1a4348ad71bbb7cc90c6&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

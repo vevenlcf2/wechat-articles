@@ -2,12 +2,60 @@
   "date": "2026-09-07",
   "articles": [
     {
+      "account": "华顺信安威胁情报中心",
+      "title": "【已支持检测】Jenkins config.xml 反序列化远程代码执行漏洞（CVE-2026-84645）",
+      "digest": "让风险可见，让攻击可控",
+      "published": 1788774716,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247484804&idx=1&sn=69bc3c04efd9b13d350e813c38c37010&chksm=f18a9b52ecdee68fb93565a84707d366c3420d842d000c9e12a8d921bad077313e3d21e3f129&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "绿盟科技",
       "title": "绿盟科技正式加入中关村自主大模型产业联盟，共启AI安全新篇章",
       "digest": "共筑“人工智能+网络安全”新生态",
       "published": 1788771917,
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479654&idx=1&sn=68942b53b56bf9eae0b09d5cb5631a98&chksm=bf601ba6f757917bccc4b97509ab81e5134de145bbf691c69f41b5f3a7c3e5cc109f77aa59c4&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "科来",
+      "title": "科来：升级到“AI驱动运维”，让看监控走向智能决策",
+      "digest": "一个入口，一站式运维",
+      "published": 1788771670,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkyNzIwMjA5NQ==&mid=2247500328&idx=1&sn=98ab074a9ac018c312e08ac7f9cbbce2&chksm=c393a5b2cfbf44c7abd60dcffc0a92fe8b00b1be844d8a9de127aed4a9d068058fd8ae24da22&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "一枚硬币大小的植入设备，60秒接管波音737的“神经中枢”：Bus Driver攻击深度解析",
+      "digest": "Bus Driver攻击深度解析：从USENIX Security 2026顶会论文，深度解析针对波音737航电总线的物理植入中间人攻击",
+      "published": 1788769310,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247520263&idx=1&sn=9eea3168151bcc82f3f38b87b296646e&chksm=eb8be0cb9053697336d5f5a3f550eabb265857c0b928a40276eba04d30d043d7fbd6e89411b3&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【在野利用】RouterOS SSH 公钥认证绕过漏洞(CVE-2026-67276)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1788767406,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507476&idx=1&sn=f1433d6bb553cda49e0f0b79eeab6f47&chksm=fff1eeccb91e886342d2c762458d0897bee7a7ec32cd1d39d7725f777118e54ad4c35cfff6af&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服科技",
+      "title": "落地+1！内存分层技术助力中源协和不加预算不降性能，如期上线核心系统",
+      "digest": "",
+      "published": 1788754509,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650612430&idx=1&sn=ed842f218cc3c0d1885cb519b9fe49db&chksm=bfd563f6d858d199e793f59c6cbc3fd9f3b3f7815af6be8b470658f25d4d578a46daa4365344&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "安恒信息入选工信部NVDB五大专业漏洞库技术支撑单位",
+      "digest": "",
+      "published": 1788743111,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650652185&idx=1&sn=5a22e4d02ca8f07955b196d0912e8e19&chksm=bffb45721daa569a011ecc2f69833a389bd80c42e7f9449085848666c5b47b85e45de4c2e32a&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "威努特安全网络",

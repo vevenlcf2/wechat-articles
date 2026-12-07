@@ -1,0 +1,21 @@
+{
+  "date": "2026-08-03",
+  "articles": [
+    {
+      "account": "科来",
+      "title": "精准定位“隐形”丢包，大数据中心筑牢网络运行“生命线”",
+      "digest": "本文转自应急管理部大数据中心公众号",
+      "published": 1785747691,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkyNzIwMjA5NQ==&mid=2247500153&idx=1&sn=76b4cb58c1c689c4db59a990d4e3ca11&chksm=c31405ed21458bbe6b870bf407919a81fb4f093dbedca30ebf1291cdbbcd45bcbd60f26b1281&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服科技",
+      "title": "从 VMware 到拥抱国产：中国地质大学（武汉）的校园云平台升级之路",
+      "digest": "统筹考虑资源评估、存量设备利旧、超融合架构建设、统一云管理、云上安全防护、持续数据保护以及迁移服务等各个环节。",
+      "published": 1785729309,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650611508&idx=1&sn=8a0c513a1e2044aa7de544b9733b02b8&chksm=bf9d91da2000b831452234daaa0800e0f7687cae59c50b5be69469e732e2e4db54bbac4655e8&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

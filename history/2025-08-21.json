@@ -1,0 +1,29 @@
+{
+  "date": "2025-08-21",
+  "articles": [
+    {
+      "account": "360安全应急响应中心",
+      "title": "360大模型与智能体风险治理与防护实践｜“以模制模”打造纵深防御，护航AI业务安全落地",
+      "digest": "ISC.AI 2025 Agentic SOC：安全运营新范式论坛顺利召开",
+      "published": 1755775470,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkzOTIyMzYyMg==&mid=2247495449&idx=1&sn=658ce385cab123fc26219056636334eb&chksm=c3001cd90003d1e0b9fd6965f03ff69190c3b02fb878921fab7aa89480b457a7b88215679258&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360安全应急响应中心",
+      "title": "360SRC × ISC.AI大会 圆满落幕",
+      "digest": "",
+      "published": 1755775470,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkzOTIyMzYyMg==&mid=2247495449&idx=2&sn=2e680c2403fec8aff348f047aa270a6f&chksm=c32cbf1e4f3904f46d13ec98030dc1cc78314d9ad260a325b65ae72e0a482c11be596beffc2f&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "山石网科安全技术研究院",
+      "title": "下载量达 3000 万次的 npm 软件包如何传播恶意软件",
+      "digest": "从npm包到恶意加载器：Scavenger正隐身入侵您的开发环境！",
+      "published": 1755759000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUzMDUxNTE1Mw==&mid=2247512670&idx=1&sn=e3dbdf3adafe203dff4b45c5b21e3040&chksm=fba31975de59712511d9b29e17821a30210ff809221b6e9eaa66f89f9c9d4687b920392137ce&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

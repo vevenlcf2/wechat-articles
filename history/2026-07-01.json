@@ -1,0 +1,13 @@
+{
+  "date": "2026-07-01",
+  "articles": [
+    {
+      "account": "360威胁情报中心",
+      "title": "APT-C-20利用explorer劫持和LSB隐写等技术实施隐蔽攻击活动分析",
+      "digest": "近期360 高威胁研究院跟踪 APT-C-20 攻击发现：该组织利用带恶意宏的诱饵文档投毒，通过 COM 劫持持久化、加载恶意 DLL，从隐写图片提取 Shellcode，依托 Filen.io 云平台搭建无文件远控框架。",
+      "published": 1782898200,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247508724&idx=1&sn=32fa81b1b5252242419bdb06df6423c4&chksm=f83712b5f936b51568ca90f118b199345911aa65b74b119a1ab7d7d6e46a10cf9e031a8ff6d8&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

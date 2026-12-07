@@ -1,0 +1,21 @@
+{
+  "date": "2026-06-24",
+  "articles": [
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Joomla JCE Editor 与 SP Page Builder 文件上传漏洞(CVE-2026-48907/CVE-2026-48908)",
+      "digest": "2026年6月24日，深瞳漏洞实验室监测到Joomla组件存在任意文件上传漏洞的信息，漏洞编号：CVE-2026-48907/CVE-2026-48908，漏洞威胁等级：高危。",
+      "published": 1782298242,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525956&idx=1&sn=c39c853322d0a417d4b054ed9c794974&chksm=cf7058741e9780ff1350b3636dc64225f9ba5ca6b39dbc7274422f2b41b98f688038a2beb31e&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "刷屏的这封“情书”，给AI上了一堂什么课？",
+      "digest": "从《给阿嬷的情书》票房奇迹，到阿云嘎“AI代笔”争议，我们看到了比算法更珍贵的东西。",
+      "published": 1782268200,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247495640&idx=1&sn=c923bd29e059ebef2c91e64ce23a7b76&chksm=ffec2822b485ec244813e0a2f1891667990967e4f8c649aa9acb2e65e65988798e43f03438e9&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

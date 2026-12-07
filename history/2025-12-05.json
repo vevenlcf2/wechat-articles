@@ -1,0 +1,21 @@
+{
+  "date": "2025-12-05",
+  "articles": [
+    {
+      "account": "360威胁情报中心",
+      "title": "APT-C-53（Gamaredon）利用CVE-2025-8088进行网络钓鱼攻击活动",
+      "digest": "360高级威胁研究院近期监测数据显示，Gamaredon组织正在利用CVE-2025-8088（WinRAR路径遍历漏洞）进行鱼叉式网络钓鱼攻击。",
+      "published": 1764927000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247507617&idx=1&sn=9a64ed18ff9ef62dc3e66b76b1ac6a8b&chksm=f8d66f9ef307fe9a52574b3788c876a8ba100f9a342ff6b6c6569cf4377c031e57efcd67bd58&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "墨云安全",
+      "title": "以新质战斗力引领“AI+”时代网络安全白皮书发布，墨云获评优秀案例单位",
+      "digest": "《关键信息基础设施安全保护支撑能力白皮书——以新质战斗力引领“AI+”时代网络安全（2025年）》",
+      "published": 1764903829,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODE2NDA3NA==&mid=2247497115&idx=1&sn=f83a6b16b63bc4504cb6492dbf924335&chksm=ffa214a812dcb685919e9043d4ffbd1845f852376cd2950e592c87cf34bb31bf917846d3e7da&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

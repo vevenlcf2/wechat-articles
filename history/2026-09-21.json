@@ -2,6 +2,30 @@
   "date": "2026-09-21",
   "articles": [
     {
+      "account": "奇安信集团",
+      "title": "广西自治区交通运输厅党组书记、厅长刘可与奇安信集团董事长齐向东进行座谈",
+      "digest": "",
+      "published": 1789986690,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633408&idx=1&sn=57d2800dce7ae40017fd5304e5722242&chksm=fa40cae44c24bce4761891f1d61337303d16246139234c75880a78ed0e35e7cb322de3341269&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "奇安信出席2026中国无线电大会 携手共建电磁空间安全技术与产业发展联合实验室",
+      "digest": "",
+      "published": 1789986690,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633408&idx=2&sn=c8315e1f218f0f292b68d2f844bb0438&chksm=fa969243907c5ed8a371b7a2fa7dece9997496ea0ddc0612404633f4ac319f59b99038a3de40&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "奇安信亮相第23届中国—东盟博览会",
+      "digest": "",
+      "published": 1789986690,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633408&idx=3&sn=da4802993a9b00b7bab49b77fd54597c&chksm=fa73e034237f764a316c77549ae84279b79dc2dbcfaa7fe035df31569b7e5f14a58123d224da&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "绿盟科技",
       "title": "定档 | 2026 TechWorld 智慧安全大会，10月21日见",
       "digest": "驭智·HARNESS 以智慧安全重构攻防新秩序",
@@ -34,12 +58,36 @@
       "archived_at": 1796616609
     },
     {
+      "account": "奇安信威胁情报中心",
+      "title": "当 Telegram 变成 C2：拆解监控后门 HEAVYGRAM 与 Handala Hack 的\"马甲\"游戏",
+      "digest": "Group-IB 披露的新型监控后门：以 Telegram Bot API 为命令与控制信道，伪装 KeePass / Telegram 等合法应用，针对伊朗异见人士、记者与反伊朗政府立场人士——从 DOJ 查封宣誓书到第二阶段植入体的完整拆解。",
+      "published": 1789978740,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247520675&idx=1&sn=63212e269c0244c2d144e2bce19d4be5&chksm=eb2e602e3aacac41a5ac94ee26cea8d7bb68a821faa6303ffb4ce1ee7bf6f229baab67461616&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "2026西湖论剑｜最全参会指南，一键收藏",
+      "digest": "",
+      "published": 1789955737,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650652652&idx=1&sn=f58a367bff02fc6364308a3688480b1e&chksm=bff2fe54fa638d4f3f441788a060f2d806fa79ced23b14621970c0242c36bef814d348e2a63c&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "威努特安全网络",
       "title": "勒索攻击“围猎”制造业，如何同时守住办公与生产安全？",
       "digest": "以主动防御，应对未知勒索威胁。",
       "published": 1789948800,
       "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144315&idx=1&sn=e0ae3eddb3edbdb45198379861e595cd&chksm=812cb7d1c5747088a603d0b4a223447dc5888a68db8edd1629cb08d2867e23939f414d8412b9&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "安天集团",
+      "title": "安天捕获一起针对我开源AI模型代码仓的潜伏式污染攻击事件",
+      "digest": "新型投毒模型揭示开源大模型仓库PR机制的供应链风险",
+      "published": 1789947000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215540&idx=1&sn=42bb4aa7a364adbaf84f092127b2fce8&chksm=bf0c102a8dc8c8280885a788d2cfaba6c47e91654adcb491c501120f236a5638b2ae084b84b4&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "兰花豆说网络安全",

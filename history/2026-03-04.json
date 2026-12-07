@@ -1,0 +1,13 @@
+{
+  "date": "2026-03-04",
+  "articles": [
+    {
+      "account": "360威胁情报中心",
+      "title": "Confucius组织针对巴基斯坦部署AnonDoor后门的攻击活动分析",
+      "digest": "Confucius组织是一个具有长期针对南亚地区的APT组织，自2013年活跃至今，主要目的是窃取敏感信息。近期我们在日常威胁狩猎中观察到该组织持续发起新型攻击，采用多层“白加黑”利用技术，并结合Pyc功能模块内存加载恶意代码，用于隐蔽恶意行为。",
+      "published": 1772616600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247507824&idx=1&sn=3427f455307e1b5e2e1fe6001ecbb8e7&chksm=f8956da6c244db2f6df55b263640393980a440061a5f8aad0eb0d113384c24ee5f41283e4b77&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

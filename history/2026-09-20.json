@@ -10,6 +10,54 @@
       "archived_at": 1796616609
     },
     {
+      "account": "奇安信集团",
+      "title": "齐向东：智能体重构软件，效率要提上来、风险要管得住",
+      "digest": "9月20日，第28届中国国际软件博览会暨智能体创新应用大会在郑州国际会展中心开幕。",
+      "published": 1789899381,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633393&idx=1&sn=717d66476286b410867ffd25301d81c9&chksm=fada936c63fa4082a63201829c0ffe708a0132e3275a8221c521208c894044402c52982a3dda&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "奇安信集团2026年国家网络安全宣传周活动圆满落幕",
+      "digest": "9月14日-20日，2026年国家网络安全宣传周在全国范围内统一开展，主会场活动于9月13日至17日在山东济南",
+      "published": 1789899381,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633393&idx=2&sn=0f71fef350b4697ab2cc2004450fdc6f&chksm=fa0e6dc9fd869e9cc531f67199a16216972faa3aae3a135bcf8a441d254c482fae5df01c4702&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "360发布“U+隐私搜索”，护航中国—东盟AI数据安全合作",
+      "digest": "中国—东盟AI部长圆桌会议举行，360发布“U+隐私搜索”",
+      "published": 1789898514,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586957&idx=1&sn=259e8bed2c5a35f8456f21037ffcefe7&chksm=9e3574efe5b2d620c0c7ef44564c71600587f066633343b4e830b65f1f9bacf29350045ea0ea&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "360数字安全集团与星链南天达成京东渠道战略合作",
+      "digest": "以高品质数字安全服务惠及政企单位",
+      "published": 1789898514,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586957&idx=2&sn=9d10202db0d0467beecdfe79e2c8aec8&chksm=9e1342c3836347c5dfb9cbb0179c1e62cce155d8d42b726decb7c317f9576c55416e33d5876f&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360安全应急响应中心",
+      "title": "安全有你·与AI同行｜2026年360网络安全周活动回顾",
+      "digest": "",
+      "published": 1789897967,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkzOTIyMzYyMg==&mid=2247496638&idx=1&sn=fc8a49d17c280db6556e96e42da80934&chksm=c34096153580de3dfddc98e4c410785049d51dbbcea17e291abcdd598091d4596199af97f725&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "Plugin4Shell：四大主流AI编程智能体同陷零点击RCE，插件市场\"SHA锁定\"防线被绕过",
+      "digest": "首个针对 AI 智能体生态分发层（插件市场）的供应链漏洞：攻击者只需控制插件上游仓库，即可让受害者本地\"钉死\"的安全版本在后台自动更新中被静默替换为恶意代码——全程无需用户点击。",
+      "published": 1789896383,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247520649&idx=1&sn=a09ca3fe6541d3517fac5ee58b6fc9a4&chksm=ebbb0b4d274a7cd0335cbc958d1d822ea40efb2e6b2d621c6b967007c86cef11b13c2d82eb4b&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "绿盟科技",
       "title": "国内唯一 | 绿盟科技入选Gartner® AI应用安全新兴市场象限",
       "digest": "以实力 见锋芒",
@@ -40,6 +88,38 @@
       "published": 1789896300,
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480094&idx=4&sn=c860d6bc71e8b1a095a3e2120c9ded47&chksm=bf98042e98ecc1684ee8024d942222363c7cf438128c74da432bd090f15e9a50c09a0b57264a&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【已复现】WordPress Click2Shell 核心预认证远程代码执行漏洞(QVD-2026-70986)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1789891746,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507652&idx=1&sn=e065cea7a0b67f4c462701e2cfc0c551&chksm=ff7bb2d2bcf10bd9c9fadd8a715cf599413c9c3b1d93a2d74a47c24aa6e634e9e3625d240c8b&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "连续13年同行｜2026网安周，安恒智护96城！",
+      "digest": "",
+      "published": 1789876352,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650652629&idx=1&sn=a7117de66739d903a1c450ccf79e1907&chksm=bfc8999017b51e570f3959b8511be8d668a2b17d5c36d74b161ca39e37273655b3979540371f&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安天集团",
+      "title": "科技日报 丨国家网络安全宣传周电信日：发展网安超级智能 不能幻想大模型会搞定一切",
+      "digest": "发展网安超级智能，跳出 “模型唯大论”，推动垂域模型深度适配防御场景",
+      "published": 1789874400,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215519&idx=1&sn=e1b5807d22f4697aa4074b54d8a52fc7&chksm=bf66c599bec45a686f42119eeafbe59b17a0273c6f1eff1efbd90f9753ce10ebfeed0083dd5e&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "墨云安全",
+      "title": "IBM Langflow OSS 高危漏洞分析：VackBot 已实现检测覆盖",
+      "digest": "JeecgBoot 积木报表 autoexport 远程代码执行漏洞技术分析｜墨云 VackBot 已实现检测覆盖",
+      "published": 1789872349,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODE2NDA3NA==&mid=2247497385&idx=1&sn=1c790d979b89776b652336679982670b&chksm=ff1fd32286182557e68508dd21bf7b9adddf86d67b4915e2ce0a8e2e581e0f8785cfb657469f&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "兰花豆说网络安全",

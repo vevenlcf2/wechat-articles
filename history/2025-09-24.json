@@ -1,0 +1,13 @@
+{
+  "date": "2025-09-24",
+  "articles": [
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】用友 U8 Cloud NCCloudGatewayServlet 命令执行漏洞安全通告",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1758716539,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247492955&idx=1&sn=16b38de2e215d8c2866b501a9545db06&chksm=9704e1d1ef9b458e9b3b0d2c98632c7ac6c80e10706243c0561a71702d917d7cf34529b50f1e&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

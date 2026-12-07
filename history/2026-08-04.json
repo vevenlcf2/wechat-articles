@@ -1,0 +1,21 @@
+{
+  "date": "2026-08-04",
+  "articles": [
+    {
+      "account": "安天集团",
+      "title": "仿站投递、解密注入及中文系统校验丨游蛇（银狐）技战术追踪",
+      "digest": "持续考验安全产品检测与防御能力。",
+      "published": 1785825900,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215247&idx=1&sn=66a9911a4b8cb28a393af234870dafec&chksm=bfb42a560385b5d940e977156e9f997e8b97409b7705737953099b8dc976d59a2a7985ba5dc6&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服科技",
+      "title": "8.11直播丨Agent大赛冠军分享：思路到实战",
+      "digest": "",
+      "published": 1785814427,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650611537&idx=1&sn=d6dae9b28e6cae6aa54218c20f91b125&chksm=bf40e3b7b2f4ce90c86818985d26b82f86efb96344cae5f96f241415c522fe1be5768bb11520&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

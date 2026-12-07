@@ -1,0 +1,21 @@
+{
+  "date": "2025-12-16",
+  "articles": [
+    {
+      "account": "华顺信安",
+      "title": "测绘过去，预测未来 | FOFA 5.0发布会完美收官！！！",
+      "digest": "FOFA 5.0 来啦 🎉🎉🎉 华顺信安FOFA 5.0线上发布会于12月12日正式召开！",
+      "published": 1765880633,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUzNjg1OTY3Mg==&mid=2247492478&idx=1&sn=b22ad21745198e21dfee2238b8ebda95&chksm=fbd27bc40aa20a49839a754be33fa9b978b8049bbee96383c532737f5f22c5ee5c92a74a508c&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】FineReport 帆软报表前台远程代码执行漏洞",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1765878888,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493026&idx=1&sn=335ea08dbc624b131e892b228237a17a&chksm=973daa8956207599fce5920ca7a117fbf6ec5eb45470090722f9cb31a6aad9d651d9c43ae4af&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

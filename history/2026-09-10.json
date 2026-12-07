@@ -2,6 +2,22 @@
   "date": "2026-09-10",
   "articles": [
     {
+      "account": "奇安信集团",
+      "title": "奇安信亮相 2026全球工业互联网大会：给工业AI装上安全护栏",
+      "digest": "",
+      "published": 1789034913,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633271&idx=1&sn=e90f8ce9de9f4ab51103ea6e56c45df8&chksm=fa58300663fd003d28c4aeb115375af304f0a15f21ee05c4e155e2fb810bd1e3162797ad245f&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "一枚硬币大小的植入设备，60秒接管波音737的“神经中枢”：Bus Driver攻击深度解析",
+      "digest": "",
+      "published": 1789034913,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633271&idx=2&sn=54105761d718a7c3e50277857114b183&chksm=fafd43b40d9e1cb15a422170b37d46d1dae90e94603a6bcb1b3a2dafcd62efeae9ac1aeba7bc&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "绿盟科技",
       "title": "精彩剧透 | 绿盟科技携AI安全重磅成果，邀您共赴2026网安周",
       "digest": "年年赴约 场场出新",
@@ -26,12 +42,76 @@
       "archived_at": 1796616609
     },
     {
+      "account": "360威胁情报中心",
+      "title": "APT-C-55（Kimsuky）组织利用伪装安装包植入远控木马的攻击链分析",
+      "digest": "近期360捕获到 Kimsuky 组织攻击活动，其通过恶意LNK文件和PowerShell投递，经环境检测、内存加载载荷后，利用伪装成Chrome更新的计划任务实现持久化，以达到长期控制目的",
+      "published": 1789032600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247508878&idx=1&sn=d67dbc1305acff320756e665c0c923de&chksm=f80681404d01b6c8599642b8303f6aaaa17bd5743203b6431500c549931ca46b23f64da20f86&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "26秒攻陷11家机构：一场由数百个AI智能体编排的PaperCut全球攻击行动",
+      "digest": "GreyNoise观测到一名疑似俄语背景的攻击者利用IP地址45.142.193.132，借助人工智能开发、测试并投放了针对打印管理软件PaperCut NG/MF两个在野漏洞（CVE-2026-81578、CVE-2026-82078）的利用代码，发动了一场全球性的大规模攻击行动。",
+      "published": 1789027152,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247520315&idx=1&sn=a3fdb128f4f336bd12525bb09f93e54a&chksm=ebb08e0b0dd6c34dc04249c2198571d0ae43932100d8654f6e25aa3f88cbaf1064667d9c177e&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "高淳区区长李蓓率队走访众智维科技，政企共话AI安全高质量发展",
+      "digest": "",
+      "published": 1789023604,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247495844&idx=1&sn=e36cc814eb6d8ce5eb94a2be3eec1b3e&chksm=ff3d209731a58aad73f8275a26ca513bc9a050c5e6315ff10acbc83a9851c1874d3948608604&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安天集团",
+      "title": "2026年9月微软补丁日风险提示",
+      "digest": "本报告由安天澜砥N2.6 威胁检测分析大模型整理生成。",
+      "published": 1789021200,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215463&idx=1&sn=1c748a6dbbafcdf51d412617c09c6b1b&chksm=bfeaf7a5c5c77e3aca5132307af59ed93700439f6c06287fb3f1a160c064b99d0bbe5855ae8c&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "兰花豆说网络安全",
       "title": "参编邀请 | 全国首部“AI生成内容合规”标准，欢迎加入编制组！",
       "digest": "欢迎各单位和专家 加入起草与研讨",
       "published": 1789018200,
       "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493890&idx=1&sn=010dae1fdb791cf9eb2db0679ab498a7&chksm=ea4572e0b6ea9ff5bd3a06033cde68e032154c2ff39f2f0b54f8c1be308e17b8218b077311e0&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "深信服科技",
+      "title": "深信服aStor统一存储全面升级，打造最适合AI时代的数据底座",
+      "digest": "统一承载各类业务，统一治理全域数据，统一存储任意规模数据。",
+      "published": 1789012150,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650612671&idx=1&sn=7045985d1c786fa65fd38c70aed6a58d&chksm=bf82a3fe800fe7964dabecad9d35f5a0e646f21570027ead88a50d2f02183c209acc17bff349&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【在野利用】Google Chrome V8 越界写入漏洞(CVE-2026-87491)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1789008094,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507534&idx=1&sn=1afaf71f958bac541e8fa7a000f514b9&chksm=ffd48537c525645ec37b2dfc808109d27b831f74ad4f2d32cd0113653c5dc8c980d677c85389&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "安恒信息连续3年入选全国工商联民营企业发明专利500家",
+      "digest": "",
+      "published": 1789002359,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650652288&idx=1&sn=4382507645a2f163066850f538f49bc9&chksm=bfd9e71a94fc455818b5ead4bcca067a3dab1fbefc3b03b721654b5a2aec6c0656a47f363015&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "走进青岛啤酒、海尔：安恒专家分享AI时代网络安全防御体系",
+      "digest": "",
+      "published": 1789002359,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650652288&idx=2&sn=e347aabb359dc2ece6f6a3083574d2c6&chksm=bfe85bc024e57c09f5cadaf909148892dbdc88a964855b7417a7016e9a594436b3c51a515f99&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "威努特安全网络",

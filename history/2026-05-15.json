@@ -1,0 +1,53 @@
+{
+  "date": "2026-05-15",
+  "articles": [
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Palo Alto Networks PAN-OS身份绕过认证漏洞（CVE-2026-0265）",
+      "digest": "2026年5月15日，深瞳漏洞实验室监测到一则Palo Alto Networks PAN-OS组件存在绕过认证漏洞的信息，漏洞编号：CVE-2026-0265，漏洞威胁等级：高危。",
+      "published": 1778840702,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525652&idx=1&sn=1b0f5add038e08a736263f502e4cd35b&chksm=cfcad1849c0898bd34431a4a42f7f3f5aa9c46d70b7ef731099d12428f467e5fc6ecddbc6208&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Nginx ngx_http_rewrite_module 缓冲区溢出漏洞(CVE-2026-42945)",
+      "digest": "2026年5月14日，深瞳漏洞实验室监测到一则Nginx组件存在缓冲区溢出漏洞的信息，漏洞编号：CVE-2026-42945，漏洞威胁等级：高危。",
+      "published": 1778840702,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525652&idx=2&sn=cf15a9fe232a95f5f9af354e449ed6f6&chksm=cf445f492c7acde3f04eecb5cf9e4214e382bed2fba5f880901122a707c05bb1d4a15506910a&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Linux Kernel Fragnesia 权限提升漏洞(CVE-2026-46300)",
+      "digest": "Linux内核（Linux Kernel）是一个开源的操作系统内核，它是Linux操作系统的核心组件，负责管理计算机的硬件资源，并提供了许多系统服务，如进程管理、内存管理、文件系统管理和设备驱动程序等。",
+      "published": 1778840702,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525652&idx=3&sn=71147ace39e5cb83bb48d2dc74302c28&chksm=cff206f4708d7d4812bc5a7af1694559c0001c64ce62f3c6f53350e4c2167b03698e83256b18&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭科技",
+      "title": "中国移动成功举办2026年\"赋能建功\"网络安全技能总决赛｜长亭科技全栈技术支撑",
+      "digest": "强势围观！",
+      "published": 1778835600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390400&idx=1&sn=47996f2b271ba48d345de4057143b46b&chksm=8c9d949762e80228cb805db8750e7afd5d01ba1a7e929b3cd21391a30700e81698cc01d228a0&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭科技",
+      "title": "又一个AI能力认可！长亭百智云大模型通过国家网信办备案",
+      "digest": "👍 👍 👍",
+      "published": 1778835600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390400&idx=2&sn=8e1b07a456f7617b8c65cf8308397453&chksm=8c1a9c06e12b6a8d28777d83d519a1a72b4217d8ac49b0ace9485c4afde22a39f259c447cff5&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "绿盟科技研究通讯",
+      "title": "【公益译文】2026年国际AI安全报告（七）",
+      "digest": "往期推荐：2026年国际AI安全报告（六）3.4.开放权重模型权重是使模型能够处理输入并生成输出的数学参数，",
+      "published": 1778833283,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247499898&idx=1&sn=ba7c2c7da58ce5e68471b1b543ec72c7&chksm=e927de2d855621226b05c9a39ed2aecd02efe9f0d956700156f3b4526591a943fbd15663a3e4&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

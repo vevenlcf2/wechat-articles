@@ -2,6 +2,78 @@
   "date": "2026-10-16",
   "articles": [
     {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Windows 健康与优化体验服务权限提升漏洞(CVE-2026-85884)",
+      "digest": "2026年10月16日，深瞳漏洞实验室监测到一则whesvc组件存在权限提升漏洞的信息，漏洞编号： CVE-2026-85884漏洞威胁等级：高危。",
+      "published": 1792142964,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526221&idx=1&sn=b7b487fce38b4722baca62c596d58193&chksm=cfe0875912c274ef9dbdd36bfc58b37d7dce45ee1a8b1faff57d8c0ada1200f1edec8aab1f33&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭科技",
+      "title": "长亭发布AI安全新品驭元（Sentra），构建Agent安全治理闭环",
+      "digest": "Agent时代的第一道安全闸",
+      "published": 1792141221,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390806&idx=1&sn=6c409b457cba6245c77403f0003d4794&chksm=8c1ba70d5e9f8780f54edf755ab83e5af1e0dfeb26366714431ea1755f548c3609b2fe6cde33&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "墨云安全",
+      "title": "Ivanti Connect Secure 未认证 RCE 与提权漏洞链分析：VackBot 已实现检测覆盖",
+      "digest": "JeecgBoot 积木报表 autoexport 远程代码执行漏洞技术分析｜墨云 VackBot 已实现检测覆盖",
+      "published": 1792138419,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODE2NDA3NA==&mid=2247497411&idx=1&sn=06af441b5afd6447815626c305ee6ee2&chksm=ff810bee8aae15c705d56db94696900ff909787124fde670d5004261863d789bbb5bde9879f6&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "每周高级威胁情报解读(2026.10.09~10.15)",
+      "digest": "Kimsuky 的 GitPower 间谍行动针对乌克兰；疑似 TraderTraitor 利用植入木马的 Terraform Provider 投放跨平台恶意软件；与 UAC-0099 有关的 MATCHBOIL 窃密木马推出新变种；UAT-6275团伙针对独联体多国政府与关键基础设施开展间谍活动",
+      "published": 1792132380,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247520935&idx=1&sn=8c4ebf54ba2432f8de1857bd8a6971f4&chksm=ebc89e4a4c86440faac8b232d25769d45a3b41570724a190edf3ae38f800a4e3601e018bf60c&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】Ivanti Connect Secure 未认证 RCE 与提权漏洞链（CVE-2026-104935）",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1792123405,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493416&idx=1&sn=cd3df6995c8ed67c9c0b41ae7e1c4b00&chksm=9754403bde23db4e7b3ab012224188a2704f51a07e377b572ccb29fd14db4067dc4977a4039b&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "江民科技",
+      "title": "邀请函 | 江民科技携鸿蒙杀毒，与您相约CEIC2026消费电子创新大会",
+      "digest": "CEIC2026即将启幕，江民科技携鸿蒙杀毒参展，展示鸿蒙全场景终端安全方案，原生适配分布式架构，兼顾消费体验与信创合规，期待线下交流。",
+      "published": 1792122567,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3Mzg3Nzk3NQ==&mid=2649579232&idx=1&sn=af09cc677926631e04e8dc1e7a615fe8&chksm=86be1d9dd26db8cb502e03a02ae56019df61de818a6b6e446c23c104b9685fdc3aa23562654b&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "邀请函 | 众智维科技与您相约2026物理AI与世界模型大会",
+      "digest": "期待与您的相遇",
+      "published": 1792120204,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247495969&idx=1&sn=f22004acad3a4f95d2c0d5e0f76f001c&chksm=ff333ce4afd9560ae5b2213f092f6824b0c32573440259dd4e9c2576a84a9cb9a3c3d0c57cdc&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【已复现】Windows 健康与优化体验服务权限提升漏洞(CVE-2026-85884)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1792119604,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507799&idx=1&sn=27f79114146357700bf5e65569734dd5&chksm=ff31d16ffbd889048760c29f1fcaed2cbddc08d594a81ad3143015d2a46ccfdea076db8dfd36&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "权威报告｜五项满分、综合评估第一，安恒信息获数管平台技术评估最高评级",
+      "digest": "IDC《中国GenAI赋能的数据安全管理平台技术评估，2026》报告",
+      "published": 1792112804,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650653058&idx=1&sn=6a231bfbc90e0a0d9aa4451703641565&chksm=bf7be3f0c3c4501e5cee0074ac6b0b960994ce4c65a258366d68706cb7b1e848f52d45f6e7d2&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "威努特安全网络",
       "title": "工控系统安全管理国标征求意见：五大变化，企业必看！",
       "digest": "对照新旧条款，提前查漏补缺。",

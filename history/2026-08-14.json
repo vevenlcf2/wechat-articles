@@ -1,0 +1,53 @@
+{
+  "date": "2026-08-14",
+  "articles": [
+    {
+      "account": "绿盟科技研究通讯",
+      "title": "AI与云安全事件案例分析周报｜2026.08.10 - 2026.08.14",
+      "digest": "AI与云安全事件案例分析周报｜2026.08.10 - 2026.08.14",
+      "published": 1786704254,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500201&idx=1&sn=370ff8950605b5c12f7470302acd11af&chksm=e90b2a8c02f63b9368fc1f28701eee9873bd10c8d6c28005ae5a09689567811cc3869ed4fe4d&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360安全应急响应中心",
+      "title": "【安全无界 · 8载深耕】360SRC携手OSRC8周年庆！12家SRC联合狂欢，给你带来惊喜好礼！",
+      "digest": "活动时间：8.17～8.31",
+      "published": 1786701600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkzOTIyMzYyMg==&mid=2247496547&idx=1&sn=54d972a204c5a3f0b4501228f15c0c0e&chksm=c3f51b08bf6aa9cb54ca1292b24602d372f8579908311389c08e7b8d9104eda45b8b1dea3045&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "360图龙锋落地首都在线 为云上AI安全治理提供实践参考",
+      "digest": "首都在线接入\"中国版Mythos\"图龙锋",
+      "published": 1786700403,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586747&idx=1&sn=d09978696f258eea99531c26db203e07&chksm=9e036b1621670bd3e364e66aaebe5e09d51c0b85e715c676174d5559c2ef137291efec6570d0&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "360与厦门安防科技职业学院战略签约，共建数智安全产业学院",
+      "digest": "360数智安全产业学院即将落户厦门，校企共建产教融合示范基地",
+      "published": 1786700403,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586747&idx=2&sn=4dde29dd36e26d1594ee5ccc635fa219&chksm=9e3ec534d88835f9b9e542c6c5fab882b866fdcf9a4bd25b93f92f5275560dbe3266e868ab0b&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭科技",
+      "title": "MonkeyScan 硬刚 Codex Security：多找回22个真实漏洞，成本仅1/5",
+      "digest": "我们用MonkeyScan 和 Codex Security 做了一场真实的AI代码审计测试。",
+      "published": 1786694311,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390595&idx=1&sn=88dc66c3106aa277fa1f7e49e4636723&chksm=8cab88312ed825d8993991b5bf7bc3c389693aa4e0a714b3920f013a5c32c1a217d00de101ed&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360Quake空间测绘",
+      "title": "起底AI中转站",
+      "digest": "起底AI中转站",
+      "published": 1786674599,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzk0NzE4MDE2NA==&mid=2247488152&idx=1&sn=e70ca79b0539ef9bafed30a68cd923f2&chksm=c21da4cd6781e4e88e3166ce734e778383bf22ed93e507fedd310d660fe02b9509178c8ea71f&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

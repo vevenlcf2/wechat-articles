@@ -1,0 +1,21 @@
+{
+  "date": "2026-06-08",
+  "articles": [
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Apache Solr 硬编码凭据漏洞(CVE-2026-44825)",
+      "digest": "2026年6月8日，深瞳漏洞实验室监测到一则Apache Solr组件存在使用硬编码凭证漏洞的信息，漏洞编号：CVE-2026-44825，漏洞威胁等级：高危。",
+      "published": 1780910432,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525873&idx=1&sn=68c4717d3f89c67bcc8a51edeee798c6&chksm=cf9adf17e4ae02ace45c5ae27087e33354874911929d83364610ff4079e9d54d3fee39fdd97a&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "网络安全信息与动态周报2026年第22期（5月25日-5月31日）",
+      "digest": "分享一篇文章。",
+      "published": 1780910432,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525873&idx=2&sn=e7737202c27e94112df1fd2af1497679&chksm=cf633c3d388a38543fbcade7646512e91b40d37ac49878dfcfad29ae82cb4c44d2e559001176&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

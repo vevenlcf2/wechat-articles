@@ -1,0 +1,61 @@
+{
+  "date": "2026-08-28",
+  "articles": [
+    {
+      "account": "360数字安全",
+      "title": "覆盖车联网、信创、AI等领域，360入选工信部六大漏洞专业库技术支撑单位",
+      "digest": "360入选工信部六大漏洞专业库",
+      "published": 1787912723,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586805&idx=1&sn=100520e51a2f849ecbc36a5f435f18a4&chksm=9ecdd842a8a3a3ef96a9400d7cee01c75064910ab400326ee4f87e99efda00c79e26ccb2ce17&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "绿盟科技研究通讯",
+      "title": "AI与云安全事件案例分析周报｜2026.08.24 - 2026.08.28",
+      "digest": "本周风险集中在高能力智能体失控后的横向协作、AI 基础设施被现实攻击流量穿透，以及本地模型与共享 GPU 的隔",
+      "published": 1787912038,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500244&idx=1&sn=a44b628931360a58d55a9461443cd48b&chksm=e93a325c35bebb9b7dfbae8f4056dc6874e64a90bacc531836d323fc8906d1602603a2d01476&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "启明星辰集团",
+      "title": "启明星辰多项成果荣获CCIA“2026年网络安全优秀创新成果大赛”优胜奖",
+      "digest": "",
+      "published": 1787908800,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739599&idx=1&sn=a3d87ef1644abc2757bd88bb46c22a8b&chksm=8594ba7d77e73e264aa2a37a16d6c944c423a68022e016b70fb6fedbfba4b935e8186a0fd63f&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭科技",
+      "title": "红队专挑半夜上强度，长亭 AIMDR 这波顶住了",
+      "digest": "AIMDR 接走重复、耗时、标准化的活，让安全人员只做真正需要判断的事。",
+      "published": 1787905800,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390640&idx=1&sn=7d50eef9b1e1d517b4cf27f0617c1834&chksm=8cc7f35314ab06cdd660eeee80377a51c3f1666016ff8e79c6a86e9ccc247b2017a5b35ddc6d&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "华顺信安威胁情报中心",
+      "title": "【已支持检测】Nacos 鉴权作用域错配权限绕过可导致管理员账户接管",
+      "digest": "让风险可见，让攻击可控",
+      "published": 1787903205,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247484758&idx=1&sn=fb2b99f6f0c5cc6cf85097dbe6dff3df&chksm=f1de304f3bfdb84df2a377fd7f91d6823e05fc0f0fb20c53c69db76452d034841ed7099bc002&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】Nacos 管理接口权限绕过漏洞",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1787901981,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493348&idx=1&sn=ae0eb736ac5b93b210441f45ad157735&chksm=97baf5ee079b2bcd426ba1d82a9c268906be4df75aa9253b4a32c41956c635be809e5ca8b6a1&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【已复现】Nacos 权限绕过漏洞(QVD-2026-59388)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1787884946,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507264&idx=1&sn=3658b007d3d1b06af4409856271cfc8b&chksm=ff012536ab39a84052f17101237938791f596d8c5641c4895b01e288fd4e27fad401700a225d&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

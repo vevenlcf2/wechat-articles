@@ -1,0 +1,13 @@
+{
+  "date": "2026-04-15",
+  "articles": [
+    {
+      "account": "绿盟科技研究通讯",
+      "title": "OpenClaw安全实战系列三：利用网关劫持实现 OpenClaw控制端1-Click RCE (CVE-2026-25253)",
+      "digest": "本文深入解析OpenClaw（原Clawdbot/Moltbot）控制端UI存在的关键逻辑漏洞CVE-2026",
+      "published": 1776242042,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247499830&idx=1&sn=7e8e642a37a47609bbff7a318c88da55&chksm=e961772f0049a27d21a8441c770b716d8148abf83163e90843664d9207c86ac40f94e1cd543f&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2025-12-19",
+  "articles": [
+    {
+      "account": "360威胁情报中心",
+      "title": "APT-C-36（盲眼鹰）利用Hijackloader开展攻击活动",
+      "digest": "360高级威胁研究院监测发现，盲眼鹰组织在2025年10月份实施了新一轮攻击活动，在本次攻击活动中，攻击者使用了Hijackloader加载恶意载荷。",
+      "published": 1766136600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247507733&idx=1&sn=3d730c508c604d313fa8b3a035ba9d44&chksm=f8e04587466c0b595931a6ede1e0cea7a067e1a9313324eb25cd7afaeea541263b9cef4dd16c&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "山石网科安全技术研究院",
+      "title": "“银狐”系木马综合监测与防护报告",
+      "digest": "分析银狐木马（SilverFox）技战术变更与对抗技术演进，持续云网端监控与检测银狐系工具及变种。",
+      "published": 1766115841,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUzMDUxNTE1Mw==&mid=2247512779&idx=1&sn=4b615c35a961e7e4555adc8aa9ea167d&chksm=fb2aa0179ca3a060b194bda69309f807213807e5352706c70fb6a3f67fa91a2dc910bf663a59&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

@@ -26,12 +26,92 @@
       "archived_at": 1796616609
     },
     {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】GitLab 路径遍历漏洞（CVE-2026-85706）",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1789122717,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493379&idx=1&sn=38e19e19fa7201f09eee02ec06296d11&chksm=978c1ace4daf28bf3a272942a7530ae78bf77a744186ca6cc25b1e17393516c892323e670518&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "Gartner®发布中国EPP/EDR市场概览，奇安信入选代表厂商",
+      "digest": "",
+      "published": 1789121539,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633288&idx=1&sn=d707ebad94f848dce8715fc799a05ca6&chksm=fa96d639044de304a9b0879eee9faabf513838f5f82eb99369f66ab0a24aab3a5a4118828e20&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "泄露用户敏感数据，企业投入数千万元赔偿和安全升级",
+      "digest": "数百万用户用药、过敏、家族病史等敏感信息泄露",
+      "published": 1789121539,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633288&idx=2&sn=3a325e3aef154bb5beeabe80f29cb95b&chksm=faaff503975bceda20923bde28580f9f861cd8668041a508b107415a302628e50fb4880ae374&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "倒计时3天｜以AI对抗AI！360亮相2026国家网络安全宣传周",
+      "digest": "携「安全+AI」全栈能力重磅登场",
+      "published": 1789121180,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586848&idx=1&sn=35bac60f5e4cd34e1b556d9a91ad5889&chksm=9ed72254d336e85d5c8f48f4c6c41bd9ef9f7c36d4190ec5b4e84872d4bb84a085d8357fa372&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "近八成中招设备防护缺位，360发布8月勒索软件态势报告",
+      "digest": "8月全球共有1162个组织或企业遭遇双重勒索、多重勒索攻击",
+      "published": 1789121180,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586848&idx=2&sn=f0f3997a4d5ca4b1f491f748191a4149&chksm=9e758326b9b4bfd7e72bfa6ce6b6086517f290ad329df28a34bcdda85a4bff2c34918087b08a&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "安全热点周报：Chrome V8 零日漏洞已被利用，可在沙箱内执行代码",
+      "digest": "",
+      "published": 1789119728,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507573&idx=1&sn=b55e03dabef3b8904766eeabb3450f58&chksm=ffcdcb00855b143ade7e0acbfec38cf4f8cfcbe1aff141e17788b263f81016d3a46d02f8a00b&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "绿盟科技研究通讯",
       "title": "AI与云安全事件案例分析周报｜2026.09.07 - 2026.09.11",
       "digest": "AI与云安全事件案例分析周报｜2026.09.07 - 2026.09.11",
       "published": 1789118321,
       "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500282&idx=1&sn=58b38a42bf158d96cdeb8a9bd997d082&chksm=e907c7384e6a64f5c970a822bcccafcc755a4a9f60dd7fad5403be1ab0ebb6ddcd4b4e374bfc&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "每周高级威胁情报解读(2026.09.04~09.10)",
+      "digest": "透明部落近期攻击活动分析；Kimsuky 团伙推出新型 LNK 恶意程序，采用分功能 C2 服务器架构超越；Lazarus：解析朝鲜国家级网络作战力量组织体系；Kimsuky 借助 AI 代理 opencode 生成诱饵文件；Lazarus 组织动用 CVE‑2026‑68820 与 FudModule 3.1 实施攻击",
+      "published": 1789108740,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247520365&idx=1&sn=9d2e4b5465a23952ae40c62cc3b593fa&chksm=eb56f3753298d91c48653e2840bed6b15d0b467ecf401a0f0c44abb3bd21298eb0b05b6bcfa8&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "墨云安全",
+      "title": "揭秘：企业WiFi的11个隐形漏洞，你的网络中了几个？",
+      "digest": "揭秘常见风险点，点击查看1小时完成全量检测的自动化方案。",
+      "published": 1789100344,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODE2NDA3NA==&mid=2247497352&idx=1&sn=c74b2c0c5fc71a75ccb2a1a69dca0689&chksm=fff8b3b038e58f087af8130b6688dbab6c1f0be2607c39ce8be5a1468ba103eeacc2ee4fe7f0&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服科技",
+      "title": "2026网安周 | 深信服邀您看直播、答竞赛，提升AI安全意识，赢取丰厚好礼！",
+      "digest": "即日起开赛，9月15日16:00直播",
+      "published": 1789097520,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650612706&idx=1&sn=36ae42c9387e1c9d190b0d8be469b128&chksm=bf2f13d3c57c962d8e478f15d5a7fe17502b976d9d5a5cefe26ec7ea07d15c5a544f4c826bd5&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "安恒信息与中国联通签约共建数据安全产业链",
+      "digest": "",
+      "published": 1789088875,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650652298&idx=1&sn=e327815937f59c69fa2fea327146d7b5&chksm=bf39f0880aedadfc90b2daa2a6dc14f1b5239635bf9aff789c4b9bb1e412dae13fca106ce959&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "威努特安全网络",

@@ -1,0 +1,21 @@
+{
+  "date": "2025-11-28",
+  "articles": [
+    {
+      "account": "360安全应急响应中心",
+      "title": "首届AI安全挑战赛，全球白帽集结，360SRC邀您上海GDPS开战！",
+      "digest": "",
+      "published": 1764324799,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkzOTIyMzYyMg==&mid=2247495674&idx=1&sn=9b536022292e0a31c194f674302f14d9&chksm=c3e70ae99f99b916b24eec63598b6fc6c51e0638641d7d8a7b634a916e288658919e3632ada9&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360威胁情报中心",
+      "title": "APT-C-35（肚脑虫）近期针对巴基斯坦新型木马攻击活动分析",
+      "digest": "近期360安全大脑监测到肚脑虫组织针对巴基斯坦的攻击活动，此次活动中使用新型的远控木马--ShadowAgent,该木马对进程图标进行伪装，诱使用户点击，使用WebSocket+HTTP与服务器进行通信。",
+      "published": 1764322200,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247507603&idx=1&sn=af41be456f6393a24771846328e8d7f2&chksm=f842318c4e1afb971d3fb51c8c6480aefd988a4778fb32a4e1df0417ccdc6d911d5400d64bb2&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

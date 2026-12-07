@@ -1,0 +1,13 @@
+{
+  "date": "2025-10-09",
+  "articles": [
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】Oracle E-Business Suite 远程代码执行漏洞安全通告(CVE-2025-61882)",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1759982425,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247492964&idx=1&sn=e59c4e934ae95d74b1ca53b50431d310&chksm=975a47ac95b8e6ef518d90675c7750660c7c83ca7e8b0de88a2465193f6992b164b757ea901e&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "date": "2026-05-13",
+  "articles": [
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】LiteLLM 远程代码执行漏洞(CVE-2026-42203)",
+      "digest": "2026年5月13日，深瞳漏洞实验室监测到一则LiteLLM组件存在代码执行漏洞的信息，漏洞编号：CVE-2026-42203，漏洞威胁等级：高危。",
+      "published": 1778667169,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525589&idx=1&sn=a0baa79de2e0db34d1820583c6d9fe37&chksm=cf594259e7663fcd906c36d836744b8f70f27b62083220bf0615778198bd5203b72b2bab0289&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360威胁情报中心",
+      "title": "APT-C-55（Kimsuky）组织依托GitHub+Dropbox分发恶意载荷的攻击活动分析",
+      "digest": "一次看似 “正常下载” 的流程，背后是一条用 Dropbox → GitHub → PowerShell → .NET 反射 串起来的分层投递链；前脚回传主机画像，后脚按需下发 AsyncRAT 插件。",
+      "published": 1778664720,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247508584&idx=1&sn=3983faed8f799809ecc23eb552e73548&chksm=f8f53c8b72e7327f28271fdc5042c4ec3c838f9fab5bcaa51d321c2ca5ef0a1e269e234456a3&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "绿盟科技研究通讯",
+      "title": "虚拟汽车靶场：让汽车攻防、教学与竞赛真正落地",
+      "digest": "智能汽车普及，安全人才却严重短缺随着车路云一体化国家战略加速推进，智能网联汽车正以前所未有的速度进入普通消费者",
+      "published": 1778638913,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247499894&idx=1&sn=e1e353b32b1981ba7307208a9214540b&chksm=e9fa223fff66664e467dce93c87d967cb90aab7ecaf8b2804d5b8b80d1a8f80136f455badd4c&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

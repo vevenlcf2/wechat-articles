@@ -26,12 +26,92 @@
       "archived_at": 1796616609
     },
     {
+      "account": "奇安信集团",
+      "title": "2026网安周 | 连续8年！奇安信再获CNVD等多项国家级漏洞治理荣誉",
+      "digest": "9月14日至20日，2026年国家网络安全宣传周在全国同步开展。",
+      "published": 1789557839,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633348&idx=1&sn=b2b98a2c830a3e08dd8fed83e5313e26&chksm=fae400a87876de0b5070cdd3d83b130c70ab74187f3db02c97f9492f6526d68109c3020b4029&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "奇安信斩获国家信息安全漏洞库CNNVD两项重磅荣誉",
+      "digest": "奇安信斩获国家信息安全漏洞库CNNVD两项重磅荣誉2026年9月15日，2026年国家网络安全宣传周成都系列活动",
+      "published": 1789557839,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633348&idx=2&sn=a56d8714795cf83aa8f2e0c70eb01cf5&chksm=fac06e3833bfeea4a41b9cfdb5facd17708f68bc495fea0b3e57bf91e5c895efabeda4690b3b&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "中国-东盟博览会｜2026 面向东盟的人工智能安全治理论坛即将召开",
+      "digest": "",
+      "published": 1789557839,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633348&idx=3&sn=8d5c83be6b438ddea2765c7c8f9f05a8&chksm=fa5165ff658692153c04c74251b97fa8ff1a72b59f8f78fe9110da5342b5f4e09c60e87cc5ab&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "16部门指导AI安全测试揭榜 360大模型卫士获国家级测试第一",
+      "digest": "AI安全实力再获国家级实测验证",
+      "published": 1789554716,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586921&idx=1&sn=005a92c25dc52042af61b57e9dd0b473&chksm=9e4bad788ddc0f1a43cf49388730a4d8b3569912078fecea9f9563c7dac1154187d28f12ec6d&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "360深度参与昆明网安周，以实景攻防演练护航智能时代网络安全",
+      "digest": "持续探索以人工智能提升安全攻防能力",
+      "published": 1789554716,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586921&idx=2&sn=9b290cc4612c51b04060a39dc1ff212e&chksm=9e0e090ef95ebc6894b1aef7f259e9ecd0a46214cc841edf479feed390cd43ae8a4a3824c976&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "启明星辰集团",
       "title": "2026网安周 | 启明星辰以硬核实力斩获多项权威荣誉！",
       "digest": "",
       "published": 1789550400,
       "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739788&idx=1&sn=c8bb7c8f28c3373ce05e45b38fe8fc2e&chksm=8553a36d86e34ec84a42789b343da8a8c3e4c9e6e868532429467ab4c2939c3dd64a5146c5b5&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "华顺信安",
+      "title": "华顺信安荣获CNVD“2025年度漏洞应急工作突出贡献单位”",
+      "digest": "华顺信安荣获CNVD“2025年度漏洞应急工作突出贡献单位”",
+      "published": 1789548908,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUzNjg1OTY3Mg==&mid=2247493034&idx=1&sn=83181ce10bd427cf8a5bad14b14fdf17&chksm=fbd52a1f6c0d40d22afd3422a13bd5cdca005aabedf1c8d5a836c1b614196195a758afca4050&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "浏览器的\"信任\"被伪造：KREMLIN 攻破 Chrome 完整性校验，1500+ 巴西网银主机沦陷",
+      "digest": "不上架应用商店、无需用户授权——攻击者伪造 Chromium 自身的完整性校验值，让浏览器“自愿”加载恶意扩展；C2 配置写入以太坊智能合约充当“死信箱”，1,515 台受感染主机已被观测，98.75% 位于巴西。",
+      "published": 1789545485,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247520463&idx=1&sn=15fc3f9babb8f6b469ebd32ec58827ca&chksm=eb3155fda628fd68ed007acd90f0527486266f9a1f029082147f65f43a6fd17554d1e7d68bb1&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360安全应急响应中心",
+      "title": "2026网安周｜报名360安全生态开放日，邀你现场看懂AI真实风险",
+      "digest": "9月18日，2026年度360网络安全周将首次向公众开放。",
+      "published": 1789529860,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkzOTIyMzYyMg==&mid=2247496574&idx=1&sn=754d7b1e09a09d9bac1ed2de13487d07&chksm=c351539c60a6234ebe58c1117b0a28767e71d4e97fe761f7ba689548b1ae5388b201758c4fb1&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭科技",
+      "title": "【长亭AI安全·网安周进行时】9奖齐发！漏洞治理见真章，AI成果树标杆",
+      "digest": "护航 AI 时代的漏洞治理体系",
+      "published": 1789528475,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390745&idx=1&sn=02b45b9edf89fc3991d74fd99820cb83&chksm=8c84222773d7082cc202589f83cab59f3e6c3fa5295023348bc36d6faeab0c64da3adb63a5d3&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "【连续9年发布】《AI时代网络安全产业人才发展报告（2026）》：AI越强大，越需要会判断的“主导复合型”人才",
+      "digest": "AI时代需要什么样的人才？",
+      "published": 1789520716,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650652445&idx=1&sn=ec48bb907f395667a834f17e6144e774&chksm=bf7931dad90c065dec1716b258241ec30a7d02c23ba63a9355d7aa4837a3e3a18cfa0bfbe394&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "威努特安全网络",

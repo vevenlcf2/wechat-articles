@@ -1,0 +1,37 @@
+{
+  "date": "2026-01-09",
+  "articles": [
+    {
+      "account": "360漏洞云",
+      "title": "2025年度荣耀盛典｜冠军战队集结，下一站：马来西亚！",
+      "digest": "2025荣耀收官，年度白帽盛典与海外游学启航！",
+      "published": 1767957290,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5MTc5Mzk2OA==&mid=2247504048&idx=1&sn=610ff351d117d65ff459e2cacb47db37&chksm=ce252b9c9c122720fbd79c4b988b08cd9bcb576b78a3930bfb5ddeb3c4ba37537fd95718c7cb&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360安全应急响应中心",
+      "title": "360SRC 2025白帽英雄榜",
+      "digest": "以热爱为名，赴安全之约",
+      "published": 1767955050,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkzOTIyMzYyMg==&mid=2247495743&idx=1&sn=9547a43495901d881f981ba4009d271a&chksm=c3817f1dc00600fbc5dc7dbbd97d4384cf64ae52d887561351877229b0f6914a57807afb6552&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭科技",
+      "title": "科创领航+人才赋能！长亭科技双项荣誉彰显智能网安领军实力",
+      "digest": "👍 👍 👍",
+      "published": 1767949929,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390047&idx=1&sn=e02d04b4fb41da9f40f696743e364a4b&chksm=8cb2dd8a0042e40fcde8e86d66c78130cfa91238c8c6ae922c657488f015af832cfec6a52e8f&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【0day预警】ComfyUI-Manager CRLF注入导致远程代码执行漏洞",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1767944036,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493058&idx=1&sn=945121473d6b788598234ceef4ea3bf2&chksm=97c9e57d705286dcedaf6486afda2c957678c0176c84c8bb4a316fb90c5416f7f21fd6a6a2ba&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

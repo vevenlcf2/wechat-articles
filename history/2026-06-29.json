@@ -1,0 +1,29 @@
+{
+  "date": "2026-06-29",
+  "articles": [
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Linux Kernel Dirty Clone 权限提升漏洞(CVE-2026-43503)",
+      "digest": "2026年6月29日，深瞳漏洞实验室监测到一则Linux Kernel组件存在权限提升漏洞的信息，漏洞编号：CVE-2026-43503，漏洞威胁等级：高危。",
+      "published": 1782727539,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526016&idx=1&sn=a6ec5b9eef9fc1828b48803fed9d4c82&chksm=cfad5933a952800b9929e7b22dceb6e577d4f1235102309a132142cec2a9be1322ba99d7b604&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360漏洞云",
+      "title": "「智弈」AI智能体攻防实战沙龙 · 6.24圆满落幕",
+      "digest": "文末附沙龙完整回放",
+      "published": 1782717960,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5MTc5Mzk2OA==&mid=2247505166&idx=1&sn=bf7a7f8a99ebc0d2ca6e835a1eabd512&chksm=ce1136b4f645f1e93990db78f3fdd7e2be3e2d66e6220b5dc8117c614be5b7d9b0326456668b&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360安全应急响应中心",
+      "title": "「智弈」AI智能体攻防实战沙龙 · 6.24圆满落幕",
+      "digest": "文末附沙龙完整回放",
+      "published": 1782715785,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkzOTIyMzYyMg==&mid=2247496315&idx=1&sn=43f1d12c1bb9982a6fc42b9cadcbfa5b&chksm=c365d8816c308b6a063809a455133e73f19a974f381a984b37273f8cd76c30a509786853ebe2&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

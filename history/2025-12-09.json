@@ -1,0 +1,13 @@
+{
+  "date": "2025-12-09",
+  "articles": [
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【在野利用】Dify Docker部署仍存在React2Shell风险",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1765210593,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493008&idx=1&sn=c505b477745f63016701ff8addf4c514&chksm=978e6bc49e65606c0d0f76c7f24c0ebfb4ee6f0fcaa3b501e5a13485054b29711ac4a99b2ea2&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

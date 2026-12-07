@@ -1,0 +1,29 @@
+{
+  "date": "2026-06-03",
+  "articles": [
+    {
+      "account": "360威胁情报中心",
+      "title": "APT-C-26（Lazarus）组织利用CVE-2025-55182与Copperhedge组件的攻击行动分析",
+      "digest": "我们观察到Lazarus组织使用了与CVE-2025-55182漏洞相关的恶意组件，并辅以内网横向移动工具MultiRelay、用户账户控制（UAC）绕过工具，以及Copperhedge恶意软件家族的痕迹。",
+      "published": 1780479000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247508667&idx=1&sn=3557c4427627029226bda2a9de3a81ca&chksm=f86a9476ac597cb93cbcc98e843eba1f43e785704b156e1f46f0a2017598566ffc05b0e98b32&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "深化校企合作，共育网安英才 | 南京工程学院管理工程学院与众智维科技签约授牌",
+      "digest": "双向赋能，共融发展",
+      "published": 1780452000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247495563&idx=1&sn=b03b8808308f6925196742a809d1e727&chksm=ffd12d1b5b3dc40ade50e7ee81f1d59fd853e833c2700d9cce6d8a2b725a6e30e2e4aa7e5efb&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "绿盟科技研究通讯",
+      "title": "花真金白银，买了个寂寞？解密大模型“影子API”的地下黑产",
+      "digest": "近期，来自CISPA（亥姆霍兹信息安全中心）的安全研究团队发布了一篇名为《Real Money, Fake Models: Deceptive Model Claims in Shadow APIs》[1]的论文。这是学术界首次针对大模型“影子API”黑市进行的系统性安全审计。",
+      "published": 1780444800,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247499988&idx=1&sn=e435452d906e8e9889e8d8d09c1e6a83&chksm=e9fadb75d82e8553c27f00b61c84d2e70744c80e97fb92cd4e8e620254bed16bf4caafb2833a&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

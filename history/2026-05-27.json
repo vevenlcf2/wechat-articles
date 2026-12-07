@@ -1,0 +1,13 @@
+{
+  "date": "2026-05-27",
+  "articles": [
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】NGINX ngx_http_rewrite_module 堆缓冲区溢出漏洞(CVE-2026-9256)",
+      "digest": "2026年5月26日，深瞳漏洞实验室监测到一则NGINX组件存在缓冲区溢出漏洞的信息，漏洞编号：CVE-2026-9256，漏洞威胁等级：高危。",
+      "published": 1779874219,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525835&idx=1&sn=84f87c4476ff4e967561fef371be747a&chksm=cf5936fedca9ffc7fd4735196af3362713851e77da9adaad3e8655554a16c1121d7624f68bbe&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

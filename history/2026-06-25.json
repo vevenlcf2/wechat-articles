@@ -1,0 +1,61 @@
+{
+  "date": "2026-06-25",
+  "articles": [
+    {
+      "account": "华顺信安威胁情报中心",
+      "title": "【漏洞预警】低权可利用！Gogs 满分漏洞可导致 Git Hooks 远程代码执行(CVE-2026-52813)",
+      "digest": "让风险可见，让攻击可控。",
+      "published": 1782382182,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247484368&idx=1&sn=cd876fb248208d6efc787485b084c757&chksm=f11f9eefbe35d4078910f859a1bb329b5524d9b718488516db4109653e199283b17c1a5acdb1&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "墨云安全",
+      "title": "告别人工扒HAR！AI Web爬虫智能体，精准读懂Web数据写入与回显逻辑",
+      "digest": "针对以上行业痛点，墨云科技推出AI Web应用爬虫智能体。产品摒弃传统脚本驱动模式，升级为策略驱动自主探索+全量流量采集+AI语义智能分析，可全自动完成Web业务流量摸底，精准研判数据写入与回显的完整链路。",
+      "published": 1782381872,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODE2NDA3NA==&mid=2247497259&idx=1&sn=869ae48b6452a8e74019b25775f9a85c&chksm=ff9e4fe979ac7b8e34e4b13746e44e73bf003f6e7c8ff233c99921d3874dec0d6e72f79958b5&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】FFmpeg MagicYUV PixelSmash 解码器堆越界写入漏洞(CVE-2026-8461)",
+      "digest": "2026年6月25日，深瞳漏洞实验室监测到一则FFmpeg组件存在越界写入漏洞的信息，漏洞威胁等级：高危。",
+      "published": 1782381569,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525981&idx=1&sn=d4dd00ac4babcd8f28fa3470d74cdafa&chksm=cf3b4c60db7ba890d51ea57b6fbaeeadf909451f7a855ffa1a2eaccfa592ec1b827b0f8ffb11&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Cisco Unified Communications Manager WebDialer 服务器端伪造请求漏洞(CVE-2026-20230)",
+      "digest": "2026年6月25日，深瞳漏洞实验室监测到一则Cisco Unified Communications Manager组件存在服务器端伪造请求（SSRF）漏洞的信息，漏洞编号：CVE-2026-20230，漏洞威胁等级：高危。",
+      "published": 1782381569,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525981&idx=2&sn=2bc0ce71e97816891cf1068afa06d4e7&chksm=cf197b99d72d64f5bb5bab8dceea8b93c91ba59a72e6652f6451a008b4fdfbffb85a31baa942&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "网络安全信息与动态周报2026年第25期（6月15日-6月21日）",
+      "digest": "分享一篇文章。",
+      "published": 1782381569,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525981&idx=3&sn=a274416c705346ebec2aa57182730cac&chksm=cfdf650ff897816510effdc43186876bc2fe96ced7265ee2ef4478a900a19bbb12ff5c6f74bb&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360威胁情报中心",
+      "title": "APT-C-36近期针对哥伦比亚境内的活动分析",
+      "digest": "360高级威胁研究院监测到盲眼鹰组织发起新一轮网络攻击。攻击者新增JavaScript、PowerShell编写的下载器，沿用Hijackloader加载恶意载荷，最终落地Remcos远控木马控制受害设备。同时，本轮捕获的恶意代码存在显著的AI生成特征。",
+      "published": 1782380100,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247508673&idx=1&sn=daeb4f0be09db6a3012e51ac7e7be079&chksm=f83440adf196b5b291a6b3a42639c9020ca074cbb8b856970365438b421a6f2c030019b97bd6&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】Gogs 组织名称路径遍历导致 Git hooks 远程代码执行漏洞（CVE-2026-52813）",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1782375308,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493232&idx=1&sn=af7a21ab113b9f220345289c75ef5b3c&chksm=97b305f4c48a6608ea5adc391aafa7d2f5eddafd8c1b71831ff24314be19b1041ba549816d58&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

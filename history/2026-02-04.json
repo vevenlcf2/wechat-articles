@@ -1,0 +1,13 @@
+{
+  "date": "2026-02-04",
+  "articles": [
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】大蚂蚁 (BigAnt) 即时通讯系统任意文件上传漏洞",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1770193045,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493091&idx=1&sn=c92a2154e012e66e1f5b25ac34742bc5&chksm=97d9a6b753b09cb95b07c9918f69cf3391603d677232bb7d463811942d66e664abe5470992fc&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

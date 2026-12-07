@@ -120,11 +120,102 @@
       "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740206&idx=1&sn=acd074ec7d6eec35e79dc45613810ba0&chksm=857a4b40f2f39a0b5af129fb3e4e17f36adb86ca6bf5a65b9155ed85a672cf7956e59e35584e&scene=0&xtrack=1#rd"
     },
     {
+      "account": "360数字安全",
+      "title": "双项成果闪耀鸿蒙办公产业峰会，360擘画政企安全新格局",
+      "digest": "“一奖一标”双突破！360亮相2026鸿蒙办公产业峰会",
+      "published": 1793958518,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587193&idx=1&sn=6460523d73bd129b9ba07ce15a5845d1&chksm=9e05de0b3521e538dd302f9168017a20eb6b90c0c726a0933b83249b2dba634720fbc6f5e66c&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "奇安信与鸿蒙共筑商用PC内生安全新底座，两产品获 \"商用市场同舟奖\"",
+      "digest": "",
+      "published": 1793958194,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633792&idx=1&sn=14032154e6f020e583909cef19dab62e&chksm=fafb9c7571e76c72049e1f9c73a974ab37482fc7f5da29e993481e372f6c29a90f646c0ee798&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "奇安信参编的《安全防范行业数字安全建设指南》正式发布",
+      "digest": "",
+      "published": 1793958194,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633792&idx=2&sn=48943cdfbf6f57143b02f3c030076b4d&chksm=fac09a2655df7b5c26b4cdcf858989e464cfedfc3c5fdbfdd7d96e6e8be16d33ff20ad06a49d&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】Amazon Redshift JDBC 驱动远程代码执行漏洞（CVE-2026-119084）",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1793957472,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493507&idx=1&sn=861a2db2f4242498d7594b053eb06d50&chksm=97437a10cdcfa3dcdc17194532c7ee67c56d52859a680a66732681520671a01824517176185f&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】musl 无 PAM 环境可绕过口令认证——OpenSSH sshd 认证绕过漏洞（CVE-2026-123158）",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1793957472,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493507&idx=2&sn=20fd2ebdcbe5b1736a9db2e6bef1dfe0&chksm=978f9d2b37e0498c97d52a3f4b9f5e9e92730b5867ae868b0fb6078355e77eb1bc0a3f6582c4&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "长亭科技",
+      "title": "从实战中来！长亭“蜂群”多智能体协同攻防平台正式发布",
+      "digest": "实战见真章，蜂群共破局",
+      "published": 1793955696,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390863&idx=1&sn=5e439c2a86110f14b899deb3621f578a&chksm=8c70b7f696e918ca1d4c1335229fb20bdf1cad1fb7019f87a21762e59c597eb790c96d6f338f&scene=0&xtrack=1#rd"
+    },
+    {
       "account": "绿盟科技",
       "title": "绿盟科技出席华泰证券2027年度投资峰会，以“智慧安全4.0”重构AI时代的安全价值",
       "digest": "把AI从“外挂”变成“内生”",
       "published": 1793955600,
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481059&idx=1&sn=f6c59bf3e5f47729a444a0f12d313012&chksm=bf68f8a3c4301ce08e5fd70054e5fde5503579c8df217791085be354285b1e09820a33200100&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "深信服科技",
+      "title": "以AI对抗AI，共筑智能时代安全底座",
+      "digest": "深信服亮相2026年世界互联网大会乌镇峰会",
+      "published": 1793950389,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650615002&idx=1&sn=b3c6b4c06d4394c03aa5e69895891344&chksm=bf76b7a8af0f2c6aa59c399d7cb943944057c7a91aeb190e94cd79ef166d77f93df1436bf0c8&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "安天集团",
+      "title": "人民政协报丨全国政协习近平新时代中国特色社会主义思想学习座谈小组第一组召开2026年第四季度学习座谈会",
+      "digest": "",
+      "published": 1793947200,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215708&idx=1&sn=a8c2b07a2de890fd45f3757baddb3737&chksm=bf581f83c85140c20066165b64773a982d3a23b8082e505cb6fd70b9f1653907bd55d81a9d06&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】OpenSSH musl 密码认证绕过漏洞",
+      "digest": "2026年11月6日，深瞳漏洞实验室监测到一则OpenSSH组件存在绕过认证漏洞的信息，漏洞威胁等级：严重。",
+      "published": 1793941519,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526379&idx=1&sn=ba2a13b0a899a5255ef162d9e82673db&chksm=cf2ad793cad95106f2cb98aad1f552c30626a237f8de758593bc3f08a1d879177da224ff97cc&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "华顺信安威胁情报中心",
+      "title": "【漏洞预警】OpenSSH 在 musl 环境下密码认证绕过漏洞（CVE-2026-123158）",
+      "digest": "让风险可见，让攻击可控",
+      "published": 1793935265,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247485070&idx=1&sn=5894787c8a896a3ec9313e1e7dfb4258&chksm=f129c5303c5d13bfeda7a4a64757da198045dde6162a37b17fa31b40d41193cf7999a8b65b07&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "【原创】瞄准国内某西南省份:多款国产小型软件更新供应链攻击行动披露",
+      "digest": "恶意更新包校验受害者地理位置、定向云南省目标；DoH TXT 记录作死信箱下发 C2 配置，.NET 植入体插件化内存加载不落盘——投递机制、武器组件、C2 架构与同源判据完整披露。",
+      "published": 1793933519,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521280&idx=1&sn=98bc4049fa5f0723d874dd6f1089b196&chksm=eb61b1ab8984076eb608eae97593f963d2cf256e462b03cddc269285badb683c13b19b5cfad4&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【已复现】OpenSSH/musl 密码认证绕过漏洞(QVD-2026-104595)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1793928619,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508041&idx=1&sn=298ed9e842bc1bb98241c38a3c69b57d&chksm=ffc9755cc1db6f49dda4bb197f8761914627eebdb2d654a3b9184d12f0d4f80ea60db94826ed&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "安恒信息",
+      "title": "连续13年护航乌镇峰会，安恒X安全数字员工协同值守",
+      "digest": "",
+      "published": 1793927034,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650653730&idx=1&sn=8bdedc2b0ce28a9c96e32902c83134f7&chksm=bf82d5922934fbe46e5dccb73e9129c91675c4758e79b01fec576c3b9d080e2f31c0a2038118&scene=0&xtrack=1#rd"
     },
     {
       "account": "威努特安全网络",
@@ -148,6 +239,55 @@
       "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494170&idx=1&sn=3e1ec62d6f5f892dc3be52360a1e0ac2&chksm=ea48b6c6d9522ead1aeca568496f2292d01bc782c7fd182e2d2d88673e819c274db2004fb750&scene=0&xtrack=1#rd"
     },
     {
+      "account": "奇安信集团",
+      "title": "欧洲多国超市冷链遭破坏 奇安信专家：对涉及民生的控制系统，要守住底线思维",
+      "digest": "",
+      "published": 1793879601,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633782&idx=1&sn=8657386813c538276d5378c6d050fac6&chksm=fa987e7b4931a2959ea097e371051d54eba20cfa6e688404144260e9c0d061ae8fb89d4352d5&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "AI访问权限遭盗用，多家企业损失近千万元",
+      "digest": "",
+      "published": 1793879601,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633782&idx=2&sn=e892dd1980672bd6b80acb337ff0e3eb&chksm=faf44893e4f5553f1b95d13f66ebdea86b5090df9f18bed5985030697da22a7aba19145fcd8e&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【已复现】Synology DSM 身份认证绕过漏洞(CVE-2026-13639)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1793879261,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508031&idx=1&sn=be47d2b6316db564dc261a0d5a42bcd1&chksm=ffa1580a82ed3820a5d80585af5459e6292e762be6f86e26488f06a1316d316a392a4e8352ba&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】WordPress 更新条件竞争远程代码执行漏洞(CVE-2026-119977)",
+      "digest": "2026年11月4日，深瞳漏洞实验室监测到一则WordPress组件存在条件竞争漏洞的信息，漏洞编号：CVE-2026-119977，漏洞威胁等级：高危。",
+      "published": 1793872327,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526358&idx=1&sn=622f133ce8965c60bf31a4a225cfae5f&chksm=cf47764e46b93b56b046fc21e3d7b9149f26dab40e5a8bdf09dea0484fa585e2249da4e94cb4&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【高级威胁追踪(APT)】一起针对第三方支付机构的定向攻击工具包披露",
+      "digest": "近期，深瞻情报实验室发现位于 91.224.92.16 的 18128 端口存在未授权可列目录。目录内完整存放着一个用于入侵某国内第三方支付机构生产环境的整套工具链，共计 91 个文件，涵盖内存马、JVM 注入器、隧道组件、Metasploit 载荷与数据窃取脚本。",
+      "published": 1793872327,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526358&idx=2&sn=ec2dc65ec3b9c03bfb8689c7ce09e59c&chksm=cf9e3d45d0bfbf1898f270a2843aa6aee2d58e860c5983fced34f2703fea886713f554b3a6e2&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "深信服科技",
+      "title": "华泰证券×深信服，携手打造新一代数智基础设施！",
+      "digest": "实现大规模桌面云迁移、以AI赋能业务发展",
+      "published": 1793871000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650614975&idx=1&sn=33421bfec5a321cf9258716cd8d36607&chksm=bfebbe1d678413aa7e3407bd16957c7979b7b85575a6145f941f10f98d5dc73dcca029dfae89&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "当“加载模型”变成“执行未知代码”：AI 供应链中的 GPU 挖矿陷阱",
+      "digest": "模型权重只有 42 字节、不含任何张量的“模型仓库”，真正发挥作用的是仓库里的一段 Python 代码——两波 31 个恶意仓库、超 3 万次下载的 Load/Mine 活动全景复盘。",
+      "published": 1793869538,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521244&idx=1&sn=e8992e0f55281e055dbc99ffe2538195&chksm=eb59d82fc6869ac434733bd39dca9c68e69eeccbd966fc16d1d36df254e2c57cb9c3203c13f7&scene=0&xtrack=1#rd"
+    },
+    {
       "account": "绿盟科技",
       "title": "首张！人工智能渗透测试系统（增强级）检测证书揭秘",
       "digest": "将专家能力工程化、规模化、持续化",
@@ -162,6 +302,13 @@
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481050&idx=2&sn=a7a31cd74a6284b359defa50ed3336e1&chksm=bf63f0089efe3ecb92c2523e4a1fdce4504e861cd49c9a829d791acf0ccc958bde1dec79beda&scene=0&xtrack=1#rd"
     },
     {
+      "account": "安恒信息",
+      "title": "上市七载，邀您共读“恒”的深意",
+      "digest": "恒者行远，远者恒新",
+      "published": 1793840759,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650653711&idx=1&sn=17c21c76463c20871647214c1c796e77&chksm=bfae1c0c2d73550aef2647174d94a4059c2934bfb3fa51e096fe94e0c1724fb53d14c3ce359b&scene=0&xtrack=1#rd"
+    },
+    {
       "account": "威努特安全网络",
       "title": "威努特自来水厂工业组网方案：筑牢通信底座，守护城市水脉",
       "digest": "让数据跑得稳、设备管得住、安全守得牢。",
@@ -169,11 +316,95 @@
       "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144963&idx=1&sn=5522b34d22d01affd6e071ace07eae55&chksm=812f142f7a682df0de206eb251721a76c69b096cf3f106f95112ccd4d33af51e30114f51facd&scene=0&xtrack=1#rd"
     },
     {
+      "account": "华顺信安威胁情报中心",
+      "title": "【漏洞预警】WordPress 核心更新流程条件竞争远程代码执行漏洞（CVE-2026-119977）",
+      "digest": "让风险可见，让攻击可控",
+      "published": 1793779858,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247485053&idx=1&sn=b76b80afc79c9710c8626c75a4b38186&chksm=f14b5fba261c1949be7eba8c419c7cfabd969f493d568a2ee3a9ea4c3f1c8470d3bc91d07d29&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "众智维安",
+      "title": "《美国AI泡沫的结构性风险与破裂前景分析报告》系列上篇",
+      "digest": "从300亿注水到5180亿负债：Anthropic困局与美国AI泡沫的顶点样本",
+      "published": 1793775600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496112&idx=1&sn=51adfb0d7690cf1f05bb10190c214f6e&chksm=ffffa27c27a8fd0619cecf1c63f37e9b4105df1cfdc93a0c05119632b13aedca0db98fee2c96&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "众智维安",
+      "title": "《美国AI泡沫的结构性风险与破裂前景分析报告》系列中篇",
+      "digest": "从稀土阀门到信仰资本：美国AI泡沫的结构性根源与历史镜鉴",
+      "published": 1793775600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496112&idx=2&sn=4ae7f88f5f641130c0f1e0d9396df38b&chksm=ff3f093b34276f21d527bacde04debf43eb99635f3a38b4c4c58e7f599beff4e1691accbdb19&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "众智维安",
+      "title": "《美国AI泡沫的结构性风险与破裂前景分析报告》系列下篇",
+      "digest": "潮水退去之后：美国AI泡沫破裂的情景推演与中国的应对之道",
+      "published": 1793775600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496112&idx=3&sn=6fd71da3b06a2ea80239be7d227768bf&chksm=fff2ccf398b6923b7561e6cf3ac411b69272b9a279653004a4fe3b6a403d570f36ab6e9b55ed&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "众智维安",
+      "title": "《美国AI泡沫的结构性风险与破裂前景分析报告》系列补充篇",
+      "digest": "补充说明",
+      "published": 1793775600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496112&idx=4&sn=6e22dde8cb0400780498d1b2cccfd894&chksm=ffbfe41c12edbbb0a86e1f201568275ae9a5a1e8cdcfabc30e0099591638fa950642b45a1fd8&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "安恒信息",
+      "title": "世界互联网大会｜安恒信息重磅发布AI安全治理一站式解决方案",
+      "digest": "首创AI安全治理方法论DAPA",
+      "published": 1793755033,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650653608&idx=1&sn=d7c1ee2d417dbdefa3d504281e8f17ba&chksm=bfcedd14d3ae298ce615ef3507cc924642a260136152ef018304ffb1b89b128c22e72382d969&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "以安全为基，寻AI破局者：安全创客汇全面升级为AI创客汇",
+      "digest": "",
+      "published": 1793712113,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633759&idx=1&sn=34ba589671f2fdad2591cbd01cfd14f9&chksm=fa9f877868263727fe57a4a353ec7dabf95e7e7acf763f818c5e0fc318b12065783bbfdd2974&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "又一知名AI应用平台被黑，警告所有用户更换托管密钥",
+      "digest": "近一个月来AI密钥盗用攻击猖獗",
+      "published": 1793712113,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633759&idx=2&sn=9119f15dbc885834f7575dd74dbc0658&chksm=fabec65ac40f61c8ab4c884311f85bc2239579bea721063fd85df87fd7a545bd30a208f2aa4c&scene=0&xtrack=1#rd"
+    },
+    {
       "account": "启明星辰集团",
       "title": "启明星辰亮相2026世界互联网大会“互联网之光”博览会",
       "digest": "",
       "published": 1793701845,
       "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740150&idx=1&sn=2090e450e5558be7ecd579b3a6704ea0&chksm=8540421bb94cfb306a27143567d4ba98c6270edc5809acd262bd978db230f39f2a9bb9e8c600&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "360数字安全",
+      "title": "360获世界互联网大会杰出贡献奖，系唯一获此殊荣的AI安全企业",
+      "digest": "",
+      "published": 1793700129,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587178&idx=1&sn=709cfd714b4712c616af9dcfadc05d5f&chksm=9e6d93e32d605208d2a680ea39a8828204992b26c8174c1df641ac3d4c4c869ff2efaf914681&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "360数字安全",
+      "title": "香港网安攻防演练告捷！360斩获大陆厂商第一，“破阵子”7小时测试资产超5万",
+      "digest": "“破阵子”7小时测试资产超5万！360斩获香港网安攻防演练大陆厂商第一",
+      "published": 1793700129,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587178&idx=2&sn=d82251261cdd2ff7229a637347ae7e6d&chksm=9ef3b2a6e108a49071dfc929d48f27294faafc4e54807b00e9dc3ec4a49c34f1942f9cbdcf44&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "360数字安全",
+      "title": "360终端安全多租户平台正式发布，赋能先进制造业集群安全治理",
+      "digest": "分层智能体释放专家治理能力，360搭建先进制造业终端安全托管底座",
+      "published": 1793700129,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587178&idx=3&sn=3c7699c7c626a3cfa646f9867f73eda7&chksm=9e721c074aa4964532fc8564de23d4e262acec21424017d51375aec063f8ca24d5ad38ea04d3&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【已复现】Linux Kernel IPv4 TCP 释放后重用漏洞(CVE-2026-98432)安全风险通告第二次更新",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1793699019,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507998&idx=1&sn=be5814f110096f1e65ec30a7a35c573f&chksm=ff04f76ac1456b871f8e36dda9fcca1db803b67d9f687ff5a82d411e956eae4709829a850746&scene=0&xtrack=1#rd"
     },
     {
       "account": "绿盟科技",
@@ -197,6 +428,27 @@
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481010&idx=3&sn=4f71577a8c5eec0a5953ae9800bf98ad&chksm=bf4138b5044a493325faf8c82887c9045685eeae01c9f9ab911e9b6b119287485df6fd9b3f60&scene=0&xtrack=1#rd"
     },
     {
+      "account": "奇安信威胁情报中心",
+      "title": "AI 智能体 12 小时进入 Anthropic 内部系统：真正的入口是第三方业务软件",
+      "digest": "一家以先进 AI 模型闻名的公司，被 AI 智能体辅助的安全研究人员从日常业务软件一侧进入内部系统。被利用的不是 Claude，也不是 Anthropic 自研代码，而是未具名的第三方行政与销售软件。",
+      "published": 1793691564,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521216&idx=1&sn=2ef126b26e8ef91f178654694d91e947&chksm=eba55372432949034a01c5b54f9f6964e500948e32113307bccb0e186e4c7cc39967d092cfbf&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "安恒信息",
+      "title": "2个月完成891个代码项目审计：这家大型企业为什么选择数字员工安小虎？",
+      "digest": "",
+      "published": 1793667921,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650653558&idx=1&sn=99e368ea5f21dfd65dc59776f05ae119&chksm=bfdec3478dd5334e261c06b0161586bc756ebdbf3e8a7c987efa87fc645c89921fc5f44f8489&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "众智维安",
+      "title": "登顶黄金名册！众智维科技实力入选毕马威「新质领袖」榜单",
+      "digest": "荣誉认证",
+      "published": 1793667600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496083&idx=1&sn=5a8d0fa84f80bf85608706796029b0cb&chksm=ff04585517844f53a4ccba292cbd840f29dd2097b1f56b30d0a0d36288f6678f0ea35e7094a9&scene=0&xtrack=1#rd"
+    },
+    {
       "account": "威努特安全网络",
       "title": "威努特上网行为审计系统：让医院上网行为查得清、管得住",
       "digest": "从日常用网场景，拆解医院管理难点。",
@@ -218,11 +470,74 @@
       "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740137&idx=1&sn=b71e7a313c20957e4702905bff641cb2&chksm=85857b599175537f65de0e49371d77a63e314106d5c142323b31eeab44d5c21b8a527907b5cd&scene=0&xtrack=1#rd"
     },
     {
+      "account": "奇安信集团",
+      "title": "奇安信九大领域入选《中国AI赋能的网络安全软件技术发展路线图》",
+      "digest": "",
+      "published": 1793615407,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633742&idx=1&sn=e243edc70d50988a159af999ad53098e&chksm=fa6bcf9ad00e8f5a26d1ecfb8b3949fc814684cb0db2157e25455960e3aa0311a7a863d748b3&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "三所全A！奇安信洞鉴陕西所获诚信A级与年度考核优秀",
+      "digest": "",
+      "published": 1793615407,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633742&idx=2&sn=d4ffbdc120ae7b05e39019733339a6bf&chksm=fa3746af41bf1903446850c409afacac9de7e5093615a5c9477b1040e6fdab51b2df2332082f&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "奇安信联合发布《智能体技术金融领域安全应用联合倡议》",
+      "digest": "",
+      "published": 1793615407,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633742&idx=3&sn=824c1ec937a92dd417be9ee9a2ca38d7&chksm=faca99f7dbd1a967dd011b3f62a4a66ed2f760b63a689b2d5a9de3d20b3d5f77730771a7b811&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "360数字安全",
+      "title": "中央网信办副主任王京涛一行莅临360乌镇展区 “AI+安全”成果亮相世界互联网大会",
+      "digest": "",
+      "published": 1793614544,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587162&idx=1&sn=9689e5d62a09fa06d78cd87c26943022&chksm=9e63a1decd1f026870f2ded670feb95aa574ff924b85fc6813ed4c327fe3e670b66087aa03af&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "360数字安全",
+      "title": "赋能职场AI能力建设，“智汇北京CBD”智能体工程师（ADE）认证培训及技能竞赛成功举办",
+      "digest": "360ADE 认证培训走进北京 CBD，激活商务区职工 AI 实践成长潜能",
+      "published": 1793614544,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587162&idx=2&sn=94128fc351e09e2d7b00762170836c3f&chksm=9ef694972f7a2642313ae11849bbe2d44f0c211cd306f4fbce3cef48113e4ca5c645f9d9f6dc&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "360数字安全",
+      "title": "共探AI时代安全新路径，中国保密协会一行莅临360调研交流",
+      "digest": "中国保密协会一行赴360参观调研，共商涉密场景安全能力建设",
+      "published": 1793614544,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587162&idx=3&sn=86e576eb29755e250f5b60504ac56686&chksm=9e4cd2e87914cb9b8ef41c0c4a9ec1eee3241c81a6e5a7e1ab63009be0d54f16ce41940ebeaf&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "供应链安全威胁档案周报——W44",
+      "digest": "本周 3 起事件分别落在 IDE 扩展、浏览器扩展和共享前端脚本。商店上架、扩展签名或统一业务脚本都不是安全终点，版本、发布者、文件完整性与异常外连仍需持续核查。",
+      "published": 1793612977,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521210&idx=1&sn=83f4ae1f12a139105f4fc43d2d3e8144&chksm=eb8eb0523a72e8de1eb52eeb23d601a661b789d3f7eed6c27f56d7e6d2a6f8caab53a88a7034&scene=0&xtrack=1#rd"
+    },
+    {
       "account": "绿盟科技",
       "title": "商务部网络安全与信息对抗研修班参访绿盟科技，探寻数字安全前沿",
       "digest": "共享安全智慧 共促安全生态",
       "published": 1793610000,
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480982&idx=1&sn=004874a1ba05f096f25c66f01d346f5f&chksm=bf6e3ff4ed1593214894dec640b4b1b4885a5a571f947ce6334ec04d681d80ef50684d5b9a43&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【已复现】Windows Update Stack 本地权限提升漏洞(CVE-2026-81963)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1793609404,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507987&idx=1&sn=0725706555a43c3a36e4f766b32e7427&chksm=fff3f71b26e03a5a0ac7f65f25a7dad9ba8f8a510a5820b1e4e465854a2a4a04418fb671ebc8&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "安恒信息",
+      "title": "安恒信息作为首批合伙人，助力安徽六安市首笔公共数据授权运营交易落地",
+      "digest": "",
+      "published": 1793581578,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650653530&idx=1&sn=0d269dfca221315959ff0d598ebf2025&chksm=bf00fcf3166064a5a29cdadfa8e5b133aec5b0a91387dc9eb8bf8007544b9114e9fcf986b796&scene=0&xtrack=1#rd"
     },
     {
       "account": "威努特安全网络",
@@ -232,11 +547,32 @@
       "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144919&idx=1&sn=b87b90d2c3c10a045f445df9d5366480&chksm=817447ce051531c296c9cf69d3ce39820c86d1851868b576e80a5529287526ed938139815ca2&scene=0&xtrack=1#rd"
     },
     {
+      "account": "安天集团",
+      "title": "凭证植入型供应链投毒成为攻击AI开发者的典型范式——Cursor恶意Claude Code扩展事件的关联研判",
+      "digest": "凭证植入型攻击警示：信任凭证管理亟待升级，严防授信配置遭恶意篡改。",
+      "published": 1793576400,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215701&idx=1&sn=cca86347b2e09fa112ce3da91070bb86&chksm=bf1fd8af5beb7be84b5b864e12d53011c44b4c1035078def54e2264fae3edd543fe9b0debc22&scene=0&xtrack=1#rd"
+    },
+    {
       "account": "兰花豆说网络安全",
       "title": "迪普科技三年三季报：营收原地踏步，利润却涨了31%？",
       "digest": "一个不缺钱、不亏损、也不长个儿的安全厂商，靠什么把利润做厚了？",
       "published": 1793574000,
       "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494164&idx=1&sn=c3fe8595bae7ec73854e18675af1a335&chksm=eaee4a7fdc4b17b61068d168ef1249dd3e15205409eca941c26d6660c2c3f69d18d6cc36530a&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "安天集团",
+      "title": "Cursor恶意扩展事件（Claude Code）样本分析报告",
+      "digest": "安天CERT分析Cursor恶意扩展文件，警惕凭证植入型供应链投毒。",
+      "published": 1793548380,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215698&idx=1&sn=2ca2922ded0c8464d3298cf24945ac9d&chksm=bf46b28f8df058203b58633dcc83b73284ebb8396bbbecc1fa881befb85413758e114b930409&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "安天集团",
+      "title": "关于Cursor VS Code扩展市场中恶意Claude Code扩展的风险提示",
+      "digest": "Cursor扩展市场发生供应链投毒，恶意扩展植入SSH 后门。",
+      "published": 1793548380,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215698&idx=2&sn=0fc59f4b20f6f70bdf4304bfcbe331d1&chksm=bf3206521cd1fa91e3db906502721e64ae6359849fabbfa4a4acc2d4f0282188f444ed59d48f&scene=0&xtrack=1#rd"
     },
     {
       "account": "兰花豆说网络安全",
@@ -246,11 +582,32 @@
       "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494154&idx=1&sn=d0968b1cb082d439e69ba25ee2e26808&chksm=eaf459f2a449824449048aece8fffbc4670db3a2f3515b1e2f447b078708fef673d2d96a166a&scene=0&xtrack=1#rd"
     },
     {
+      "account": "安天集团",
+      "title": "安天集团党委传达学习贯彻党的二十届五中全会精神",
+      "digest": "坚守“国家安全是我们的唯一立场和第一视角”",
+      "published": 1793427300,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215690&idx=1&sn=f8e4d3fd62a9b1e03b718012c054a97c&chksm=bfe7637f243a1fe32109e4c0f5be8178e77abb47aaf9951a63e248a164bea51ab3da3bcd8886&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "安天集团",
+      "title": "安天AVL SDK反病毒引擎升级通告（20261031）",
+      "digest": "新增可检测恶意代码家族30个，新增可检测恶意代码变种7,583个",
+      "published": 1793427300,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215690&idx=2&sn=174b70c7defc1e4cb8e3367d6005ea61&chksm=bff5ba98b88680e92b32279a138de9dee08211917ec06e9e39ad8462fc0facc6e045473d459b&scene=0&xtrack=1#rd"
+    },
+    {
       "account": "兰花豆说网络安全",
       "title": "深信服三年三季报：从亏6亿到赚5.7亿，它到底靠什么翻的身？",
       "digest": "作为一个盯了深信服好几年的老安全人，我最近把它的2024、2025、2026三年三季报一字排开，连着看了两遍。",
       "published": 1793419241,
       "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494149&idx=1&sn=f1d51f7c1513172ced153d10f7948feb&chksm=ea28f420557e2c7c8bba5a92f4d452a432785022c6ffc084790b856868306d414fe164ab205d&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "每周高级威胁情报解读(2026.10.23~10.29)",
+      "digest": "MythicRatatoskr 新型后门：滥用 Yggdrasil 去中心化网状网络搭建隐蔽 C2；APT-C-36组织使用新型RAT开展攻击活动；奇安信发布《网络安全威胁2026年中报告》；APT28（Swallowtail）入侵北约海军造船厂潜伏两个月",
+      "published": 1793360387,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521202&idx=1&sn=13ac31509e89a40cc492867b824b6296&chksm=ebd9be882bb7918e824d5041e31ed85f13fd0c596356fefc93933c59608db4bc8b9f94008cf8&scene=0&xtrack=1#rd"
     },
     {
       "account": "绿盟科技研究通讯",
@@ -260,11 +617,53 @@
       "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500407&idx=1&sn=23020f43c7b5cecb266b7fe062cd2e88&chksm=e97e803415c922c496c96b1b2b1008ee7e34208ffa68a634727634e147039e56a5fd567f2694&scene=0&xtrack=1#rd"
     },
     {
+      "account": "360数字安全",
+      "title": "世界第一！360图龙锋登顶CyberGym国际AI安全榜单",
+      "digest": "360图龙锋刷新世界纪录！",
+      "published": 1793355881,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587151&idx=1&sn=c714df1e138abc1c8a9b13c8e76ba7ac&chksm=9ee6cfbb03db50ce3c89594d67c312d735cb37b75ad09c587df75c0fa23fe88cab928ffca2d7&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "360数字安全",
+      "title": "“朝匠技弈”网安技能竞赛圆满收官，360助力打造数字安全工匠名片",
+      "digest": "“朝匠技弈”网安赛道总决赛收官，360以产业实践赋能人才生态建设",
+      "published": 1793355881,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587151&idx=2&sn=44c9a2662fe6d90b5822341b66be2925&chksm=9e16000ef3983a61531573c9c7c02e62244b90989e91412509662d23dc49b46b6d762974619d&scene=0&xtrack=1#rd"
+    },
+    {
       "account": "启明星辰集团",
       "title": "护航电力工控系统安全！启明星辰斩获江西省科学技术进步奖一等奖🥇",
       "digest": "",
       "published": 1793355423,
       "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740132&idx=1&sn=0f6851c5050881e854199ed36a32656e&chksm=856783eec2108fe2c350716ba134c4b416a154c00016bff75c15812de69907932d77ac983edf&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "一周安全事件回顾：420亿元！史上最大黑客盗窃案叒刷新",
+      "digest": "本周币安突发安全事件，约 63 亿美元资产遭窃取，初步调查指向运维终端失陷，攻击者借内部服务提交非法提现",
+      "published": 1793354885,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633723&idx=1&sn=9f0919e616f774901fd2f5e24aebefb8&chksm=fa8efa52ee90e541c6171147bfd941f161ba4cfdeb723a1ceeb3d1db65c8d60fda8e5e220ed0&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "一图速览奇安信2026第三季度财报",
+      "digest": "",
+      "published": 1793354885,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633723&idx=2&sn=9d2faa257f7328cbf9cea376c0c165bd&chksm=fa03ae4507a497b7805fce765d1ba1f4b7c48575e8c9fc839f7e75833cb8eea8a545c2732f4f&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "保密领域技术交流应用研讨会在奇安信安全中心举行",
+      "digest": "10月29日下午，由中国保密协会与奇安信联合举办的\"保密领域技术交流应用研讨会\"在奇安信安全中心举行。",
+      "published": 1793354885,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633723&idx=3&sn=5c5ad8099939948bbe41fe75b5581e9b&chksm=fac7b61b3bc6d072e097296c3ab85900b1bfc4da6fb73c03ba31cb6ee2be3c398d313965df2b&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "长亭科技",
+      "title": "3个正常的MCP工具，10次执行竟有8次泄密",
+      "digest": "关注智能体链路风险",
+      "published": 1793350817,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390827&idx=1&sn=cd89131ffc709d31be62baf052b254b3&chksm=8c32da39fe99ce045650d0b996ef29949ef6e31e6186a3b418c46d5c5f0bc77bbeb27f9a12f4&scene=0&xtrack=1#rd"
     },
     {
       "account": "绿盟科技",
@@ -281,6 +680,27 @@
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480973&idx=2&sn=1a268b9d4a85527b4e734722c43c65a1&chksm=bf3ed043786926ee6306256a2fa1c06717afb9fb9b5eb1bb4a8a43885765d06ae4df94a887dd&scene=0&xtrack=1#rd"
     },
     {
+      "account": "奇安信 CERT",
+      "title": "Linux Kernel IPv4 TCP 释放后重用漏洞(CVE-2026-98432)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1793336404,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507965&idx=1&sn=fbf6db8e968619c1d4e942ec19344bbd&chksm=ffdc41d6b764215791bbc50e5a5986aecba479e0d6d740733d35b60793b17a55ba3292894bca&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "360漏洞云",
+      "title": "【开放申请】企业可自查PHP2Shell漏洞了！",
+      "digest": "360安全云正式发布PHP2Shell漏洞自查平台，现已面向政企、中小企业开放使用。",
+      "published": 1793331031,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5MTc5Mzk2OA==&mid=2247505450&idx=1&sn=ec0b3c62d688344bf7cbc7cf6bc04c98&chksm=ce6e5c62d5602c88c235426d1f5e16c18cfecde4dbc045461ad187d9ad642232300411ffd6ec&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "安恒信息",
+      "title": "关于召开2026全国数字安全行业产教融合共同体大会的通知",
+      "digest": "报名截止时间为2026年11月30日",
+      "published": 1793322123,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650653495&idx=1&sn=b7f174b4e9dee543eb3e7221d5a26ca3&chksm=bfaee7811165a3200d0401d3644eeece7597f2cc69208b13b53fe4ea0573175c3829cc29b834&scene=0&xtrack=1#rd"
+    },
+    {
       "account": "威努特安全网络",
       "title": "AI都这么强了，为什么还找不到你电脑里的文件？",
       "digest": "从找合同讲起，看AI如何让找资料更省力。",
@@ -295,11 +715,60 @@
       "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740127&idx=1&sn=a5d6066a1c4d3c50c3b83fc21f7c06db&chksm=85ee2be618aea5c94ca1eb7f3a4d06639782d9b54f93c92d228a81e4ee50a7ee7c23776e375b&scene=0&xtrack=1#rd"
     },
     {
+      "account": "360数字安全",
+      "title": "部署可私有，业务不重构，安全有兜底，360 AI企业工作台正式发布",
+      "digest": "360 AI企业工作台正式发布，搭载企业安全浏览器与纳米Work双引擎",
+      "published": 1793270404,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587130&idx=1&sn=75e9c99dded036513a77db8c8b91ad97&chksm=9eb041c038d5813390bd9839f7eef43818f2c9defcace6d0115d0bb51029e485a1efe8633553&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "360数字安全",
+      "title": "补丁已发，为何仍有NAS被锁？360 AI安全专家还原Cerber攻击链",
+      "digest": "一场赶在补丁普及前发动的勒索，360 AI安全专家从样本揪出幕后元凶",
+      "published": 1793270404,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587130&idx=2&sn=4d35a757c244c729761e137782cac87f&chksm=9eaebf896f607a2d63659f62241898163348588579ee1b1cd5c07d0e3038bc8b6a201772bc74&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "信息化“十五五”规划发布：网络安全单列成章，AI安全被重点强化",
+      "digest": "近日，中央网络安全和信息化委员会印发《国家信息化\"十五五\"规划》（以下简称《规划》），围绕\"建设三个体系、提升",
+      "published": 1793269294,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633709&idx=1&sn=a87cfced20b9e492395880186289b571&chksm=fa4109d50d56cd211f2549b8cf926a028c2be16a5f83885c4632328eaf2ed06dcb78197c56bc&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "广西交科与奇安信集团签订战略合作协议",
+      "digest": "",
+      "published": 1793269294,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633709&idx=2&sn=e69537753165f6978db5650ae5afa0af&chksm=fab9a10609f7dc2db5b673d60ad58a6416fbdb1fecf519811e9253c398b7f517b86bd6d80452&scene=0&xtrack=1#rd"
+    },
+    {
       "account": "绿盟科技",
       "title": "乘风破浪，已然启程 | 绿盟科技2026应届生入职培训圆满收官",
       "digest": "一场关于热爱与成长的旅程",
       "published": 1793264400,
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480942&idx=1&sn=4e9f9f488e99c4bdd6e5e337fa6b6611&chksm=bfd6531bb4dd37e2a3d3755217686c3300c6c8e336b751c20c714b2fda8390a8810d5c418e5f&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "深信服科技",
+      "title": "某四大行×深信服 | 以AI破解“无特征攻击”检测难题，入选2026 IDC金融AI创新案例50",
+      "digest": "IDC中国2026年最具代表性的金融数智化升级实践案例。",
+      "published": 1793260735,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650614823&idx=1&sn=3d520933892c807e11765553ce0d6465&chksm=bfb39ca99eac8141ee995d09c9f2ebf976aa387e954198b7b97d2255384c6612a7991dba0f3d&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "众智维安",
+      "title": "蝉联南京市培育独角兽！众智维科技以“AI+全域安全”筑牢硬核护城河",
+      "digest": "实力诠释科技先锋魅力",
+      "published": 1793257200,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496062&idx=1&sn=f677b062d06d935e89a621f025f213a0&chksm=ff2cd0e2fb4b0d7a351eebc4d611a6059b37a0e45414a840bebc8a2e7e8de8a01119f736c568&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "网络安全威胁2026年中报告",
+      "digest": "199篇公开报告、84个攻击组织、37例在野漏洞……《网络安全威胁2026年中报告》系统还原APT、勒索、黑产、漏洞利用与AI安全风险全景。",
+      "published": 1793253594,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521175&idx=1&sn=17b10496d5774fd3a46748981630b9b7&chksm=eb17c6ed70a216335425f5eaf2d15ccc17ff9114e25d179cad888d0973ac08eab2511ef0ba62&scene=0&xtrack=1#rd"
     },
     {
       "account": "兰花豆说网络安全",
@@ -309,11 +778,81 @@
       "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494144&idx=1&sn=4416978d61961f095eff5f943daeb690&chksm=ea44627e30aba97bdf593159fd1300b7c58fdf251fbf20868488cecbbc77977a7e82979e2c38&scene=0&xtrack=1#rd"
     },
     {
+      "account": "360数字安全",
+      "title": "一线攻防走进高校课堂，360携手北邮未来学院打造实战人才培养新路径",
+      "digest": "实训开班与基地共建同步落地，360携手北京邮电大学未来学院推动实战人才培养走实",
+      "published": 1793182185,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587115&idx=1&sn=fad0d973eb245ef0448b064db72090c5&chksm=9e85471f32d5b371f711380907b630ccab6956f272f08920572fe910c5f26d01dafb605b5117&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "三大赛道登顶！奇安信蝉联终端、数据、安全分析与运营市场第一",
+      "digest": "近日，国际数据公司（IDC）正式发布《2026年上半年中国IT安全软件市场跟踪报告，（非公有云）》（简称《报告",
+      "published": 1793180893,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633698&idx=1&sn=5c291d4488961afc206f8ee2b898fc42&chksm=fa0dcaa3f678a1b875810163855caa8f268bc7dfd1d2092b7a6f3c5054767ef3441eac9dd840&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "关于举办2026（第二届）智慧安防数字安全论坛的通知",
+      "digest": "2026（第十八届）中国国际社会公共安全产品博览会（以下简称安博会）将于11月3日至6日，在北京・中国国际展览中心...",
+      "published": 1793180893,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633698&idx=2&sn=cf1d8e9b81f2bad05b8b51453407e626&chksm=fa33d784cebf27a87ae5b1d75fa5d9a1ca241502bb25a67252a5d4714b1d071b7bc4921e0d23&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "他 Root 了自己的三星电视，然后 OpenAI 封了他的号：一场智能电视隐私追踪拆包实录",
+      "digest": "一场智能电视隐私追踪拆包实录：常驻语音、ACR 截屏、借来的麦克风，以及一个 2012 年的 AI 模型如何烧干电视 CPU。",
+      "published": 1793173368,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521055&idx=1&sn=c998188c101a0702e3ef1120feb2093d&chksm=ebee52f0363a2466ae8dcda83f8baaba7cd256a528804c6143547cd63a94ad770d30d7ec6f2e&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "江民科技",
+      "title": "银狐钓鱼新手法：从ISO镜像投递到内核层进程保护",
+      "digest": "⚠️赤豹反病毒实验室持续追踪银狐木马病毒",
+      "published": 1793167231,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3Mzg3Nzk3NQ==&mid=2649579769&idx=1&sn=2054b3a631f88baedbd5b729538e2f06&chksm=869310fe88102110a6c708bff20bf8e07a9f5ee15262cc5f146ec0b11ee41b21fd2ad500d0c8&scene=0&xtrack=1#rd"
+    },
+    {
       "account": "兰花豆说网络安全",
       "title": "船舶和港口也有漏洞库了！海事网络安全，不能再靠“事后补洞”",
       "digest": "近日，由多家海事与网络安全机构联合发起的 Blue Initiative正式亮相，推出面向海事行业的免费公开漏洞数据库，为船舶和港口系统的漏洞识别、风险评估与安全治理提供新的基础设施。",
       "published": 1793104142,
       "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494136&idx=1&sn=a7fad1fb8e3b865b80af47b313fb1eba&chksm=ea8499c6d85a143f80e7eb3b60760c58956e311461723790d8f8fbaeaf4587bebce9c342c7af&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "安天集团",
+      "title": "安天专家参与CCF“科普进校园”，走进革命老区开展网络安全科普",
+      "digest": "安天始终把科普与社会责任摆在重要位置。",
+      "published": 1793099100,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215674&idx=1&sn=5a98b49e113cee382ac7cdbf05ab809f&chksm=bfb75f61826801be84bc9dcfbaea87a9f62bb4c929fa375fbc9ebb72b2d4904ee88cd74901c5&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "360数字安全",
+      "title": "AI安全也有\"图灵测试\"了：360图龙锋全国唯一通过中国信通院评估",
+      "digest": "500家企业接入开展“AI安全图灵测试”",
+      "published": 1793096708,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587114&idx=1&sn=c7bc0d1ae4b7e358f95d7df63890d912&chksm=9e4e37ec0ea6153e87dea138508c428cfa68dfd3c528915500434ce75773bd2edaa1a49bd6c5&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "360数字安全",
+      "title": "360图龙锋攻破“逻辑漏洞”难题！研究成果再斩国际顶会",
+      "digest": "图龙锋再登国际顶会",
+      "published": 1793096708,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587114&idx=2&sn=a46b40ae0cef68dfa06abcb1a304d1cb&chksm=9e5badf7f97ed3a59a4bcc41d0db2100b7abdf74e55b5a5fb1385f3a80c959fe06833524498e&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "齐向东带队拜访赛力斯集团，深化一体化安全运营战略合作",
+      "digest": "10月24日，赛力斯集团与奇安信集团举行战略合作阶段性座谈会，复盘双方在今年4月签订战略安全合作协议以来的阶段",
+      "published": 1793096241,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633689&idx=1&sn=78e87493aec42cff1466a6ab9ca39370&chksm=fa8341f98139a8e5b3d78803ad0cdf60c35933357509d869dcb8bb5878e628b20d524e402635&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "PHP安全漏洞震动全球： 黑客数百万次尝试攻击，AI时代攻防节奏变了",
+      "digest": "AI时代，漏洞正成为安全治理的重要课题。漏洞发现变成了流水线生产，攻防节奏从天级压缩到小时级甚至分钟级。",
+      "published": 1793096241,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633689&idx=2&sn=5af639ca3fd20e6e05df8319996e32e8&chksm=fadb9453756ce6f7fa5f962926fbeab02c6b74e86db27348181ef07ebfafd3a993106aae5895&scene=0&xtrack=1#rd"
     },
     {
       "account": "绿盟科技",
@@ -323,11 +862,60 @@
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480852&idx=1&sn=fc43db223eec8e7c09f9c0f4d1715c53&chksm=bf9b431f8385cbe8a281d35ad560182bbf54879877fb3b93e4f24682305908622090dc6864ff&scene=0&xtrack=1#rd"
     },
     {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Linux exec POSIX CPU 定时器 UAF本地提权漏洞(CVE-2026-98260)",
+      "digest": "2026年10月27日，深瞳漏洞实验室监测到一则Linux Kernel组件存在权限提升漏洞的信息，漏洞编号：CVE-2026-98260，漏洞威胁等级：高危。",
+      "published": 1793094352,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526322&idx=1&sn=6214d1e2d21d46a9dc149f6b21030930&chksm=cf6ff15d0aa3a8aee0801379fb8c7ea6e71f8a9e5c1c6c5bc54f80514cd5438f3b8c7e1dbda7&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Oracle Java SE JSSE 中间CA证书信任漏洞(CVE-2026-91403)",
+      "digest": "2026年10月27日，深瞳漏洞实验室监测到一则Oracle Java SE组件存在访问控制错误漏洞的信息，漏洞编号：CVE-2026-91403，漏洞威胁等级：高危。",
+      "published": 1793094352,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526322&idx=2&sn=f9e23ff624acc2a6cfb809c24dee0a10&chksm=cf74778d676758a1849262b539b33a234475b324f2bfda152f8dd65321c3d333d12de9896a63&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "360威胁情报中心",
+      "title": "APT-C-36组织使用新型RAT开展攻击活动",
+      "digest": "近期360监测发现，盲眼鹰组织在2026年8月实施了新一轮攻击活动，在本轮活动中，攻击者在攻击过程中混合使用了JavaScript、VB Script、PowerShell等脚本来隐蔽释放和加载载荷，最终使用一种新型远控木马Evolution RAT作为攻击工具，实现对受害者计算机的控制。",
+      "published": 1793094300,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247509069&idx=1&sn=c25306b5d9c104dbd59ed121786e888e&chksm=f8502ac17f0b854b52c74b25b4c6c6bc060b5153950bec59e962cf91b62e5898e0cd93d18efe&scene=0&xtrack=1#rd"
+    },
+    {
       "account": "启明星辰集团",
       "title": "启明星辰周涛获评“2026 IDC中国网络安全十大人物”",
       "digest": "",
       "published": 1793093126,
       "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740079&idx=1&sn=7e0f3f6f4a9f2b08f1ee939960c993ff&chksm=8567efd3594d05c7787d864d269735de6c539bab0e9cef5b7dcefb5d234c90e62087a4228e19&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【已复现】Linux Kernel POSIX CPU timer 释放后重用漏洞(CVE-2026-98260)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1793086230,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507953&idx=1&sn=63d387c07e7193fafec342f7cbbe8b80&chksm=ff7bdbf55d422a3cd055df373212a59aac67fafb26eef25025de097de321726a0da59448cc47&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "360漏洞云",
+      "title": "360漏洞云亮相看雪峰会｜人机共智·重构安全",
+      "digest": "",
+      "published": 1793084114,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5MTc5Mzk2OA==&mid=2247505445&idx=1&sn=acf676ddd4d436e172161ea835ac638c&chksm=ce1bb0d69d65cb3b80b611a4dbfd3254f84992348e5ed8c0558a23ace88898a6046f62697499&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "【原创】当 AI 盯上医院：四小时攻击链与两处独立节点的反制取证",
+      "digest": "在一次针对某医院 Web 服务器的入侵中，攻击者通过 Webshell 连续完成环境侦察、提权代码迭代、远控植入、IIS 模块持久化和定向清痕。",
+      "published": 1793072002,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521038&idx=1&sn=190318e18c61bd4dd02492fecd43a7c6&chksm=eb1d648420b78c597c055ecc42656e444554a07daddf7b12f7d7cbb40df0ee07a06ee70d25e9&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "深信服科技",
+      "title": "0day攻击率先检出、威胁自动封禁：AI对抗AI的实战答卷",
+      "digest": "AI对抗AI，已经不是理念，而是经过实战检验的可行方案。",
+      "published": 1793071800,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650614736&idx=1&sn=58546ad906600d1808beec392e6b824f&chksm=bfaf7ebe7b29d668a012e1bcf47ed77be0344b6637849195f98be7d0e8207dd6e444220f52d7&scene=0&xtrack=1#rd"
     },
     {
       "account": "威努特安全网络",
@@ -351,11 +939,67 @@
       "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740069&idx=1&sn=d54d5c2ed6549c3498c6ae066337cf71&chksm=854cf5f3d5f4a1ee4d567a0734c5e326959ee52eeb97d499bddf4281645d6fb3a73e03c06c88&scene=0&xtrack=1#rd"
     },
     {
+      "account": "奇安信集团",
+      "title": "中国汽研与奇安信集团签署战略合作协议",
+      "digest": "10月25日，奇安信集团董事长齐向东一行到访中国汽研，中国汽研党委书记、董事长周玉林出席接待。",
+      "published": 1793009372,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633678&idx=1&sn=87ad529fbfbfc6bae731dfb38defc893&chksm=fa704182d86c1010354f98e1638c9a6e8629e258b0eed156122a80cf88ee2c741c0c72f06878&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "从攻防前线到AI安全先锋：奇安信龚玉山入选“2026 IDC中国网络安全十大人物”",
+      "digest": "近日，全球知名市场研究机构IDC发布“2026 IDC中国网络安全十大人物”榜单。奇安信人工智能科技有限公司CEO、信息安全高级工程师龚玉山上榜。",
+      "published": 1793009372,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633678&idx=2&sn=dca7b5ae85fa24dc51c7f564b9360162&chksm=faecc9184352ad893c541f800be157b03f89bccfb6d65e05a290c3f31d29b20c2ff34267db37&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "360数字安全",
+      "title": "热点 | 韩国多家金融机构遇袭，元凶竟是攻防赛登顶的开源AI工具",
+      "digest": "AI工具武器化攻陷韩国多家银行，开源AI渗透暗藏严峻挑战",
+      "published": 1793008849,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587098&idx=1&sn=c90cbaa6ec7e7e0fa4b7a69dbfa61728&chksm=9ea34fc3e746635b022422a40fc17c016865d62b4a4e7e6eb2fa69c1f8723cd6d1d681e91d7f&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "4946 条请求背后：从攻击日志深度拆解 PHP2Shell 攻击",
+      "digest": "`PHP_SESSION_UPLOAD_PROGRESS` 只是入口特征，不是漏洞利用成功的证明。近期流量中，批量扫描、传统会话投毒、管理员会话伪造、命令执行验证和恶意脚本投放混在一起。",
+      "published": 1793008158,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521029&idx=1&sn=0b6b3b208022efa1acba99058de3ae12&chksm=eb474b9999ee3c66d21f690504e49e0c472cd4055e4d4065aa0f54655b643997d0fa239cd470&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【深信服解决方案】PHP远程代码执行漏洞(CVE-2026-109618/CVE-2026-109619)",
+      "digest": "2026年10月22日，深瞳漏洞实验室监测到一则PHP组件存在多个代码执行漏洞的信息，漏洞编号：CVE-2026-109618、CVE-2026-109619，漏洞威胁等级：严重。",
+      "published": 1793008029,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526287&idx=1&sn=91f90ba5fde2a55a925295df2c74121d&chksm=cf33b475e06373961f476fcfc99ddef40eacdec26516034f91744eea9f14f77099a9f8adece2&scene=0&xtrack=1#rd"
+    },
+    {
       "account": "绿盟科技",
       "title": "“一底座两主线”助力水电工控系统安全联防联控——绿盟科技参与第七届水电、新能源工业控制系统安全技术交流会",
       "digest": "智护水电，筑牢工控防线",
       "published": 1793005200,
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480744&idx=1&sn=6e3f291298ced57ddbbace4f8a7cc853&chksm=bfe0344624b4a21f4f6659964fec5fb481c420890c1748dfb6177b8be1de1b7ab4f66b701fee&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "江民科技",
+      "title": "SDC 2026安全开发者峰会｜江民科技荣获看雪年度优秀合作伙伴",
+      "digest": "持续打磨智能化安全能力，直面AI时代日趋复杂多变的终端安全风险，为政企客户筑牢终端安全防线。",
+      "published": 1793000194,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3Mzg3Nzk3NQ==&mid=2649579560&idx=1&sn=80c7e3908a743b27e8bf77b037d9f72e&chksm=861d6b21bb5049892b99cb33cb21563c1abd782f3b6bf493eac09796250ea98daac13079b6ba&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "长亭科技",
+      "title": "长亭开源企业级 AI 办公软件，10 人以内免费用，另送 1000 元算力补贴!",
+      "digest": "AI 办公用百智",
+      "published": 1792998000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390820&idx=1&sn=2f8ffeaf9426bdb9745e4a6fe26d4d64&chksm=8c37a8c63fa334486c95bdcfb4615f28b975fa2a9cf3395415408490c1460bc660584f2df0c2&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "安恒信息",
+      "title": "苗春雨入选2026 IDC中国网络安全十大人物",
+      "digest": "",
+      "published": 1792977734,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650653343&idx=1&sn=c407dfa51ff46410e3798d6e39837421&chksm=bfdd1fa335ed16b64c48217caf4739568827f99faa9069d65b03594c61401f0184f79ec06eae&scene=0&xtrack=1#rd"
     },
     {
       "account": "威努特安全网络",
@@ -372,11 +1016,60 @@
       "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494117&idx=1&sn=ea9c4fd39fe1183fd312d435c84acaa6&chksm=eaa7ceb365d71c5fb3a3a3d9fb844dd10d53c10bf397806168111d8f2f61075407310bc8cd6a&scene=0&xtrack=1#rd"
     },
     {
+      "account": "江民科技",
+      "title": "江民科技正式加入全球智慧物联网联盟，携手鸿蒙生态共筑万物互联安全底座",
+      "digest": "共同守护万物互联时代的安全底线。",
+      "published": 1792929426,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3Mzg3Nzk3NQ==&mid=2649579541&idx=1&sn=2783ebf54964e5ad2a6fcce900ae9d89&chksm=86e615578579b13449cbc41530b9d68f4102bdfb2187d337a2bee30745c19d219ce5f611a0d0&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "安天集团",
+      "title": "安天发布PHP2Shell漏洞专项系列加固工具",
+      "digest": "可扫描、可加固、可验证、可回滚",
+      "published": 1792909500,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215666&idx=1&sn=e0bd75319dab90290a2d2d16123aa030&chksm=bfb04e8adcc25befde72ecac16f738524fc98e3fce8b3c4a1118e89bf3ae5024c41ed4d7c1e1&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "安天集团",
+      "title": "安天网络行为检测能力升级通告（20261025）",
+      "digest": "本期新增检测规则313条，升级改进检测规则37条。",
+      "published": 1792909500,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215666&idx=2&sn=46344606e57bbd0f57a4a26e15175725&chksm=bf5c29dc9c5777072f32ad4e2c9bf2104bffd53897fccae758d4af21000d687f404355c10349&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【攻击检测规则与迹象排查】PHP 远程代码执行漏洞(CVE-2026-109618、CVE-2026-109619)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1792907083,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507942&idx=1&sn=1d806a8c45e242baca7ea7cd201c68df&chksm=ff85df6466083855105eb8662d7cfe104db3d9e92eb2c1eec122fea8faf974d7ea785a040843&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "深信服科技",
+      "title": "智算+通算一体化：曙光医院如何让AI数据中心“用得起、管得好、跑得稳”？",
+      "digest": "近日，深信服有幸邀请到上海中医药大学附属曙光医院计算机中心副主任徐平，与深信服科技云BG产品解决方案专家胡燕青、深信服科技医疗行业运营总监陈誉锋，围绕“AI时代医院数据中心如何用得起、管得好、跑得稳”展开深度对话。",
+      "published": 1792901721,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650614635&idx=1&sn=75e5d378e77ee28b470c43292132eb3c&chksm=bf24304a67fd0df370d5b490c7139a225027ab4d43996829d7458c0e0f5f4bb45ae2a44834ce&scene=0&xtrack=1#rd"
+    },
+    {
       "account": "兰花豆说网络安全",
       "title": "GEEKCON 2026停赛之后：真正的安全，不怕漏洞被发现",
       "digest": "顶级信息安全赛事GEEKCON 2026被迫停赛",
       "published": 1792846211,
       "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494108&idx=1&sn=ef860da99464229cd2bb5e87092338a3&chksm=ea2cebd405cd7c1843fae862d0fc3187ad4731265e6a71d0be4e9d7c9ad690482392963b3d4e&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【新增产线解决方案】PHP 远程代码执行漏洞(CVE-2026-109618、CVE-2026-109619)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1792828508,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507922&idx=1&sn=82033e97fa3b85bf4568719ff8828401&chksm=ff91076647e1297ec8a0dd18ddf964dd753eaf15bb44ac562c3fb2d8037f9b974b2119d38394&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "安恒信息",
+      "title": "2026世界青科会｜世界青年科学家联合会&安恒信息“2026AI星火计划”正式启动",
+      "digest": "计划详情及后续安排，请持续关注安恒信息官微、官网",
+      "published": 1792826714,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650653338&idx=1&sn=7262ff309f8270842f3db0708d1ea023&chksm=bff55791815f3fd1e849b22383a07b92d841e3121991383cbc0456b8b1099e70817c95269865&scene=0&xtrack=1#rd"
     },
     {
       "account": "绿盟科技研究通讯",
@@ -386,11 +1079,32 @@
       "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500394&idx=1&sn=ca20557177ad2d6f49d3ae22b17edb99&chksm=e9164b04ba6eb7539a7c037aab9258aa2d5a6dc6c1e00c34e384c173e9654489ea32f74f3d7e&scene=0&xtrack=1#rd"
     },
     {
+      "account": "安天集团",
+      "title": "PHP2Shell漏洞处置与响应指引",
+      "digest": "漏洞资产摸排、风险判定、漏洞验证、安全加固、效果核验以及持续监测",
+      "published": 1792809600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215653&idx=1&sn=06a4f8c48466ac09836b830e78437138&chksm=bfa7ef1de3accc22ccbfa00ae62c63acd133023fffff9ea21636efdd5aec9aa0ac500118f8f1&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "安天集团",
+      "title": "安天AVL SDK反病毒引擎升级通告（20261024）",
+      "digest": "新增可检测恶意代码家族36个，新增可检测恶意代码变种7,124个",
+      "published": 1792809600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215653&idx=2&sn=777293792728746125bda04350710122&chksm=bf33d2e4a85c861de075eed2a52e1da5c965aaef8a36628ee7b50301adf48ba52ece9ca45595&scene=0&xtrack=1#rd"
+    },
+    {
       "account": "绿盟科技",
       "title": "绿盟科技集团科学家、天枢实验室主任顾杜娟博士获评 “2026中国网络安全十大人物”，前沿研发实力获行业认可",
       "digest": "笃研前沿，斩获殊荣",
       "published": 1792807200,
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480741&idx=1&sn=3b5844285398b859174d615e832dde92&chksm=bf8e1d2338add006cd7dcef3e4c3e6bab1d92a4abbe6692894aa74aaf77347660ee610495725&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "一周安全事件回顾：百字指令攻破百家企业，AI正在重塑网络攻击成本",
+      "digest": "",
+      "published": 1792803600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633669&idx=1&sn=c0b4510af482ad2f1e23c16869347254&chksm=fab2ea0d3faa2b85f648c8e4113a91e1f844d278fed0a93e7ab9a5ffaa8a68fa2bf6a7e97724&scene=0&xtrack=1#rd"
     },
     {
       "account": "兰花豆说网络安全",
@@ -400,11 +1114,60 @@
       "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494101&idx=1&sn=52dc61c0da0f268c83362d00a1b3a3ea&chksm=eab071dab43f0401d8ed7abbeeb5dc6c5c686999119bc563bcccabf8b790e538d3237523193a&scene=0&xtrack=1#rd"
     },
     {
+      "account": "长亭安全应急响应中心",
+      "title": "【在野利用】PHP Core 远程代码执行漏洞（CVE-2026-109618/109619）",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1792751723,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493488&idx=1&sn=b73f0826551149f36dfe65369ec64281&chksm=9717d62a44451d7f4f2b3074ad13fd7adf673a6ae4f19343ec02f392412633e9400de9ae2ff0&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "360数字安全",
+      "title": "多重风险或加剧PHP高危漏洞威胁，360图龙锋开放免费安全体检",
+      "digest": "PHP2Shell漏洞在野利用风险扩散，360图龙锋助力政企排查隐患",
+      "published": 1792750823,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587089&idx=1&sn=420e4f66aad00df23e4045fc76d47312&chksm=9ee637c8b5964b90a229400b5d3d13d1a68a83ef93e690e6a2b506839b3c53e3ba382edec78d&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "AIIA发布AI SOC能力评估规范，奇安信AISOC首家通过权威检验",
+      "digest": "",
+      "published": 1792749655,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633666&idx=1&sn=4f613e5e0115ef56b957571d78fafe9d&chksm=fa91f8441b7c04ff16c27f52f72ca3cfc0609f1a92b219e523916d9226d50805af3cf194a42d&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "警惕！！！别从软件官网下到病毒",
+      "digest": "",
+      "published": 1792749655,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633666&idx=2&sn=ecf29e5a5f18580ba3f93d36da45fcdd&chksm=faccc8eb39a994bfe7138465e330156cbf99177af6060572a0dac5fbe969c1254d4b5a324955&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Node.js 多个安全漏洞(CVE-2026-105482 / CVE-2026-111497)",
+      "digest": "2026年10月23日，深瞳漏洞实验室监测到Node.js组件存在防御绕过和代码执行漏洞的信息，漏洞编号：CVE-2026-105482、CVE-2026-111497，漏洞威胁等级：高危。",
+      "published": 1792748789,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526285&idx=1&sn=1a277192a85ab850df14484d6436587c&chksm=cffbb43b92d302fd4599935d4b04c7603220f458c61e41146945bb06f35dacafa9f175a65e78&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】GitLab未认证远程代码执行漏洞(CVE-2026-110264)",
+      "digest": "2026年10月23日，深瞳漏洞实验室监测到一则GitLab组件存在代码执行漏洞的信息，漏洞编号：CVE-2026-110264，漏洞威胁等级：严重。",
+      "published": 1792748789,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526285&idx=2&sn=cb7cf0a10ef1a0db0c12509407c364a0&chksm=cf9e2d65effb11309beaf68807a9adc9a01195c436d66425673cb038a4e049fcf09927d84cc3&scene=0&xtrack=1#rd"
+    },
+    {
       "account": "启明星辰集团",
       "title": "PHP远程代码执行漏洞来袭，启明星辰提供解决方案",
       "digest": "",
       "published": 1792747852,
       "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740059&idx=1&sn=7789f50d2d7df9bdfdee328761ec9d9a&chksm=85b0cbabd8e4bc1276af397d37aaef953e92beade66e38d55b60a3588c9c12597101eff21e06&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "安全热点周报：黑客在 PHP2Shell 漏洞公开披露前4天就试图利用该漏洞",
+      "digest": "",
+      "published": 1792747667,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507917&idx=1&sn=c0266b07d6a78bf955e592bdfd4b1846&chksm=ffb4926e492b378434a77be18b8f5a68da6c9d744bae70fd2bfc8ec50f1f3d006dbabd7727c1&scene=0&xtrack=1#rd"
     },
     {
       "account": "绿盟科技",
@@ -421,6 +1184,41 @@
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480730&idx=2&sn=cf33969a15c8c314b902d3386e76173f&chksm=bf173a611aa1e919ed49e60aa685331827e3c929b415713a62ea3f253e3c025dafa052e86cd6&scene=0&xtrack=1#rd"
     },
     {
+      "account": "深信服科技",
+      "title": "没有算法团队，怎么搭出30+智能体？年收百亿的制造企业的AI转型实践",
+      "digest": "",
+      "published": 1792745339,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650614594&idx=1&sn=d93cc093ef448fbba2a95b97ae258477&chksm=bf429b246cd72ff28be2e7f8bdf5c9922356cbcaa32487d995874898382f2b7bc48a7d624ee6&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "每周高级威胁情报解读(2026.10.16~10.22)",
+      "digest": "FlashHole 行动：Lazarus突破安全防线，规避管控；Swallowtail 团伙针对两个北约国家国防企业实施网络间谍活动；AI 赋能间谍活动：针对政府 Linux 基础设施的网络间谍行动；SideCopy组织向印度机构投递ReverseRAT远控木马",
+      "published": 1792737960,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521011&idx=1&sn=033a8d339775d9a200037a94fa2b43b9&chksm=eb25d6eba322a9d515f7c94c58bff6f316b786ffc437fa416b2c16da981360cc298dcbe9d7e0&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "江民科技",
+      "title": "数安聚力·宁启新程——安创会2026华东AI网络安全生态峰会圆满举办",
+      "digest": "共建良性生态，为护航数字经济高质量发展贡献网安力量。",
+      "published": 1792727038,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3Mzg3Nzk3NQ==&mid=2649579430&idx=1&sn=45f5ccfab6900751bb28b939d7178d6c&chksm=8633c46cf9fa2509421f0aaa1b0d7b1e70e14667534e5f4828b373277538a1139b25e5ae2ff3&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "安天集团",
+      "title": "CVE-2026-109618、CVE-2026-109619（PHP2Shell）漏洞FAQ",
+      "digest": "梳理漏洞基础、资产识别、攻击原理、防护边界、自查应急、威胁态势",
+      "published": 1792722000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215632&idx=1&sn=58bb9d14311e8757f28334bddf6394be&chksm=bfe2b581ddc92c7af2890c571940cec091589cc52d4143cc3ee80837322d387142b2d041e5c0&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "安恒信息",
+      "title": "企业AI转型五大短板、三大共识、三步落地路线图，一一拆解给你看",
+      "digest": "",
+      "published": 1792717829,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650653292&idx=1&sn=ef6fae05b94de31052ff9edf1c24c434&chksm=bf91515fdef707a080f04b88a6c78a3ebb6e67b47579d81254feba960631251c04c076e40a92&scene=0&xtrack=1#rd"
+    },
+    {
       "account": "威努特安全网络",
       "title": "从泵站到调度，威努特四层防护筑牢城市排水工控安全防线",
       "digest": "巩固排水安全防线，守护城市水动脉。",
@@ -435,11 +1233,88 @@
       "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740051&idx=1&sn=beb8339252da43779685e8245a63d584&chksm=85fea3141906c0dbde87e04018c9d3a7bbedefbcc6f2e49352f2360356dc13b260e4d4881e46&scene=0&xtrack=1#rd"
     },
     {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现 RCE】php2shell：PHP Core 远程代码执行漏洞（CVE-2026-109618/109619）",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1792666712,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493471&idx=1&sn=f25d2e82b40d9c695b94ff2f140b2502&chksm=978f22ee1d30beedbc4b18de82403fcdd9efa18b1d962da4c2ac201111bce2df9ba6306e60b8&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "已捕获数万次攻击，奇安信应对PHP漏洞行动指南来了！",
+      "digest": "",
+      "published": 1792666529,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633658&idx=1&sn=38ed72451d41b39371a8f88c5baa8b82&chksm=fa8bdc3080205a3b4cb8c4332beece91264c3022eb0b2d6c306a7849bd4bb23412aa66535962&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "“PHP2Shell”敲响企业漏洞警钟，奇安信天戟提供一键速查方案",
+      "digest": "",
+      "published": 1792666529,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633658&idx=2&sn=e5c02f5750405357adfbeca6b2562c35&chksm=fa5b851a30470da64fef3ac52c70a6d801cdcc6536222ecfc7e63e3a71a894762b4d20118975&scene=0&xtrack=1#rd"
+    },
+    {
       "account": "威努特安全网络",
       "title": "PHP「php2shell」高危漏洞复现验证与工控场景风险分析",
       "digest": "PHP漏洞排查与处置建议。",
       "published": 1792664929,
       "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144743&idx=1&sn=23e63a1794b5a5856cd1000d3aee6431&chksm=81e93160865bf2e134cd23d7ce561b4e48bea85cbca5ef3667fcab6776b77ea0b266c03eb526&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "众智维安",
+      "title": "数据泄漏预警 | FulcrumSec声称窃取PingCAP TiDB Cloud 10.6TB数据：涉及18万租户组织、42万邮箱及多家知名企业",
+      "digest": "相关客户请立即开展凭据自查",
+      "published": 1792663068,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496047&idx=1&sn=c2194ffaddcab225bd849040ddd4e728&chksm=ff8d2aae068adb840a5546528dc917724d201c2ee0917a1be9e213cf4b16d3f001d81b3bad23&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "众智维安",
+      "title": "2027年全球性粮食危机产生的可能性报告及风险隐患和应对措施建议",
+      "digest": "干货分享",
+      "published": 1792663068,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496047&idx=2&sn=b90064e991c3341cc41f0de94e7dd9ac&chksm=ffe0352c6a173c718918e5c87b572e4e277fb52e79b5a2d74cc1931ef5417ed61348f69562e4&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "众智维安",
+      "title": "《日本经济下行的深层原因分析与未来走势预测报告》系列上篇",
+      "digest": "从广场协议到“失去的三十年”：日本经济下行的历史病根",
+      "published": 1792663068,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496047&idx=3&sn=72be4b8fc6e4a3b2e9502319331835ac&chksm=ff553646d20a5831c8ddcba73fb9c8adf30afca465ce710e24ed2329f2af9e9a805c84a14aa4&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "众智维安",
+      "title": "《日本经济下行的深层原因分析与未来走势预测报告》系列中篇",
+      "digest": "高市言论、霍尔木兹封锁与关税战：2026年日本经济的三重冲击",
+      "published": 1792663068,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496047&idx=4&sn=bf455b0b0abf26fa1e4dea7e2992fd80&chksm=ff70a89ef3ef7359081504421c86d59186fb393f4c8fce5b349c3eff520f2673e8d003d91dda&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "众智维安",
+      "title": "《日本经济下行的深层原因分析与未来走势预测报告》系列下篇",
+      "digest": "0.6%的增长与4.2%的国债收益率：日本经济未来五年走向预测",
+      "published": 1792663068,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496047&idx=5&sn=19935b86faf4de32eb718af579dc7aef&chksm=ffe6fdc4173f5950ffe2051d464923cdb786f37c8e6015b76df07a9c386e59dee2ebadb3be8b&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "360数字安全",
+      "title": "免费！360开放图龙锋安全体检，帮企业排查PHP漏洞风险",
+      "digest": "PHP被曝“核弹级”漏洞 :360免费开放图龙锋安全体检服务 主动排查漏洞风险",
+      "published": 1792661546,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587080&idx=1&sn=e54d5d6dd6180bb9998281cd60ceb85b&chksm=9eea735ad553964bcba318845283a59a70402f7dfe914c74070c12a9da3765d7348cb127f39c&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "360数字安全",
+      "title": "打通AI落地最后一公里，FDE+360智能体工程师专项培训正式开班",
+      "digest": "FDE风口正当时，FDE+360智能体工程师专项培训班在京开启",
+      "published": 1792661546,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587080&idx=2&sn=4459e180d2bb2faba7faa9f3fcc5d909&chksm=9e144c6fe3b645490d1be3276e15bebc36519f73c419a8f5be1d75c8c58479cc8af57402a403&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "墨云安全",
+      "title": "PHP远程代码执行漏洞分析：漏洞预警",
+      "digest": "JeecgBoot 积木报表 autoexport 远程代码执行漏洞技术分析｜墨云 VackBot 已实现检测覆盖",
+      "published": 1792660351,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODE2NDA3NA==&mid=2247497415&idx=1&sn=43dd88e5ca0d9c1380685d1911dd6794&chksm=ff9a7c1e88806ee407c46116956728af5a4261d1c05b2d3cc23fd8f46dde4b242c9d7a909c82&scene=0&xtrack=1#rd"
     },
     {
       "account": "绿盟科技",
@@ -463,11 +1338,46 @@
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480689&idx=3&sn=6fd266157a7a7fd5d33c9dcfe803a6eb&chksm=bf77a6ee129b4bd43e08d4dad3f53475d37795fd8bbef7f46133f6ac640a115ba76244b2203c&scene=0&xtrack=1#rd"
     },
     {
+      "account": "奇安信威胁情报中心",
+      "title": "补丁未至，攻击先行：PHP2Shell 在野攻击全记录",
+      "digest": "两个潜伏约 14 年的 PHP 内核内存安全漏洞，在协调披露前夕被泄露——补丁落地前后数小时内，攻击尝试即进入规模化阶段",
+      "published": 1792657823,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521009&idx=1&sn=45841c97d342011631156787322a6e8d&chksm=ebfe545019c04a50fb7adf80d0cd52bd257fbfda2b4a3ae48ad685aa4498ef6bbd6ef2b052e9&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "深信服科技",
+      "title": "【直播报名】CAD联盟元老现身，深度对谈芯片设计的存储底座演进，10月28日见",
+      "digest": "",
+      "published": 1792657800,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650614572&idx=1&sn=57b65669c251a58d90b54d1235cd2d38&chksm=bf44ee4db34193c2d03030db976b0eb78250eee8861ecdf708d5c0522c2ab8ce1f767615869d&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "安天集团",
+      "title": "关于PHP核心远程代码执行漏洞的风险提示及研判思考",
+      "digest": "PHP2Shell漏洞背后的真正信号：补丁空窗期正在消失。",
+      "published": 1792648800,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215619&idx=1&sn=f05d1b820db4feca2afaa773b09fe016&chksm=bf6e8e7b7b16e5aa227f783b9d5df2a66cc515500e266bf2a3291e657fcb250b2f28620336ec&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【已复现】远程代码执行漏洞(CVE-2026-109618/CVE-2026-109619)",
+      "digest": "2026年10月22日，深瞳漏洞实验室监测到一则PHP组件存在多个代码执行漏洞的信息，漏洞编号：CVE-2026-109618、CVE-2026-109619，漏洞威胁等级：严重。",
+      "published": 1792643766,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526257&idx=1&sn=2d111f3c59ab931f6bfd16d1cec9083d&chksm=cf093bb21733083ba4475248e7bd672190c97d68f6e2b63fc905d50c33b1f33248103e79cec6&scene=0&xtrack=1#rd"
+    },
+    {
       "account": "兰花豆说网络安全",
       "title": "驭智·HARNESS 以智慧安全重构攻防新秩序｜绿盟科技2026 TechWorld智慧安全大会在京召开",
       "digest": "共论智能时代下发展与安全共生之道",
       "published": 1792629000,
       "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494094&idx=1&sn=5392cbee9dc92a58c6735977c3ef1375&chksm=eaf1352765b99be0f2621608be302575a2b865aa742c3494b8b237f4891f19b87f5fd1d020a1&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【已复现可RCE】PHP 远程代码执行漏洞(CVE-2026-109618、CVE-2026-109619)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1792599791,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507882&idx=1&sn=55fdfe59d564f4ff9df5069d0254761e&chksm=ffef7320ffc1c286f3ecf0c3ddbb4350a09423a98b2b95b7e6dfb8dc73ca03cfd40af529bec1&scene=0&xtrack=1#rd"
     },
     {
       "account": "绿盟科技",
@@ -477,928 +1387,18 @@
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480636&idx=1&sn=acc9ef0e2ed85246b5559191e8e2de0a&chksm=bff6c9b87bfa55b58284ead366b4c5398439023224a2f69c86c42ccf104620718c87bbcd73ab&scene=0&xtrack=1#rd"
     },
     {
-      "account": "兰花豆说网络安全",
-      "title": "一文讲透智能体安全的五要素：身份、权限、行为、数据、供应链",
-      "digest": "身份解决“是谁”，权限解决“能做什么”，行为解决“正在做什么、做过什么”，数据解决“获取了什么、产生了什么、流向哪里”，供应链解决“依赖什么、调用什么、是否可信”。",
-      "published": 1792545177,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494087&idx=1&sn=c69bc99dc1ad7950a0b815a3164d266a&chksm=ea0699d9c72084094eb4e41240def1a4cb27e401fb251a7dfc95db78195e277aa40f5e9c6d1a&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "GPU集群越扩越大，大模型训练提速为何却“打折”？",
-      "digest": "打通网络瓶颈，释放算力潜能。",
-      "published": 1792540800,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144711&idx=1&sn=317d6459a21b91c6b1cc1005fe6163b0&chksm=812c7d1fb142658a896573de03a9f38c9ac25de9e4f43578b931d9122bdebf91251a0be3895b&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "启明星辰集团",
-      "title": "市场份额稳步提升！启明星辰以天关·零信任+铸牢数字安全底座",
+      "account": "奇安信集团",
+      "title": "海光信息董事长历军一行到访奇安信 深化国产AI安全协同合作",
       "digest": "",
-      "published": 1792488734,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739996&idx=1&sn=80291cf6a834c01265cecff0c29723eb&chksm=850208e0f5ef5664f8281932100a746b9d0f5b0092a0f58c5abea25a16b687c2d8f1d1e42f2a&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "倒计时1天 | 2026 Tech直通车特辑大放送（内含直播预告）",
-      "digest": "10月21日，2026 TechWorld智慧安全大会，不见不散！",
-      "published": 1792488225,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480575&idx=1&sn=91c44bd4c9c69244d0506c2b40a02fcc&chksm=bf2180b42bc6d9de5451c355a2f4f9fc7ab3c79b6483206a68b5534b0e6e531e5194ce65c9c4&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "储能电站并网“硬门槛”：二次安防建设，哪些关键不能漏？",
-      "digest": "为新型电力系统建设保驾护航。",
-      "published": 1792454400,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144694&idx=1&sn=e63a66de352f2b7fa2224624f4dc14bb&chksm=8104ecb577183e615e1984600d12c4abba7eff3143dedca70d8b72a49eccecaa4523a94744c0&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "倒计时2天 | 双轮并驱，AI创新成果集中亮相",
-      "digest": "10月21日，不见不散！",
-      "published": 1792405548,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480527&idx=1&sn=fd2af7350bf82de366622fcebde48d86&chksm=bf5076c3c997367cac89b5c52495548391f32a18f7e446621616207bdcaf8e9ab559428f20b2&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "启明星辰集团",
-      "title": "从“防住攻击”到“建立秩序”：启明星辰Agentic SOC开启自主安全运营新范式",
-      "digest": "",
-      "published": 1792401911,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739987&idx=1&sn=715ecdff4b419193c370ece5e397fe81&chksm=85fd89d54de7d91349e0149adbf4b2ef9270c0b7b968b53b63e41ed38d761bd444a49f1bb1a3&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "WinClaw新版本：你积累的知识，现在可以“变现”了！",
-      "digest": "知识付费问答服务重磅上线。",
-      "published": 1792368000,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144672&idx=1&sn=c69ddc24d2d7db0fd3d3fa07fb75459c&chksm=81637eb8ec2720ddd00a32468f161912b3e01b8069fb2bc1f2ed8b0d97bc68231eb551741cdc&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "你刷的每条广告，可能都是一次零点击黑客攻击",
-      "digest": "一条卖耳机的广告，你没点、甚至没细看，手机或电脑就已经被装上了间谍软件。",
-      "published": 1792363336,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494076&idx=1&sn=583f8d237eee30778a0d625002c5753e&chksm=ea052ff5c80e9ea7aab246499c04978cda7875a140ab7d3a604cd2b1152cfb8492c3f045424b&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "工控系统安全管理国标征求意见：五大变化，企业必看！",
-      "digest": "对照新旧条款，提前查漏补缺。",
-      "published": 1792109002,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144605&idx=1&sn=ea095c739c0fb8769f430f118316999e&chksm=81861e0001fc2318307ab27562bb70a9a3f6973adc3017fc100c33191c67b6127603d08acff3&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "某公司员工将等保备案测评模板材料和测评脚本上传至境外某平台被罚款6万",
-      "digest": "银川一公司被罚5万、员工罚1万，这不是黑客攻击，是\"自己人\"泄密。数据安全最脆弱的一环，往往不是墙，是人。安全同行都该看看。",
-      "published": 1792081647,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494054&idx=1&sn=b806ad5a4e55dd280de13962a5e03803&chksm=ea04f0f4387fa01bab30753f86430ee48948b4a10d2302f4e1cae00d95d4145fec59632f239a&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "第41次全国计算机安全学术交流会 | 绿盟科技以AI自主攻防范式，为“十五五”网络安全升级注入新动能",
-      "digest": "产学研协同，护航新质生产力发展",
-      "published": 1792068809,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480454&idx=1&sn=6cd7e9369e417e960c2692df2d68a849&chksm=bfe6e912a8f08fb4607a64ad5cad10135c797a8a5784bda26e802b1e45fe27629df84a3f84ce&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "《大模型安全网关产品安全指南》国家标准试点验证会顺利召开",
-      "digest": "推动人工智能安全生态的规范化、体系化发展",
-      "published": 1792068809,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480454&idx=2&sn=b4904edfdebb40374acdf02b6a28a9a0&chksm=bf1ec9accd58db0d59b300902a250a9782bfde3663dc7248c68eb1675432728274e93b58cbfd&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "威努特新一代AI融合安全网关荣登2026未来产业科创先锋百强榜",
-      "digest": "AI安全创新实力获认可！",
-      "published": 1792022400,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144593&idx=1&sn=659136dade10f94d6b40bcfd8af17ec2&chksm=8191bbacbc14d775250dc38b2349964d9f8dd37fdcb1816b3c763e5f7ed963fc6ac29e65d9e9&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "网络安全工程师必知：Function Calling 和 MCP，到底是什么？",
-      "digest": "AI 时代，安全的关键不只是让模型更聪明，而是让它在正确的权限下，执行正确的操作，并且始终处于可控、可审计的边界之内。",
-      "published": 1791992018,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494049&idx=1&sn=d47aeba36a0fc4c546855621066e818a&chksm=eaabe581a8877c9e8a43b3930e7e52e32d973f6600a79a21fc73f7d45bd4ee813ba0f2a9a2cd&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "超前剧透 | 驭智·HARNESS：以智慧安全重构攻防新秩序",
-      "digest": "10月21日，2026 TechWorld智慧安全大会，一同见证！",
-      "published": 1791968510,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480406&idx=1&sn=4c20aeaaad04e557949790ed2c47fd2e&chksm=bf2c989b8a3e4bb609daa4ba4eff22077137c8c5d3d7bbf45c25c3c1eb405150d479e48019b4&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "售后工程师亲测：我用WinClaw实现了AI自动巡检",
-      "digest": "手把手教你搭建运维skill。",
-      "published": 1791936000,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144581&idx=1&sn=a0fd1dc12abbb79be62877be41485efc&chksm=8193580738cb4f4c89bac7c855bbf7b9bd0fe7c1d4ed90967acbf942dd360b31a79011279251&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "启明星辰集团",
-      "title": "综合评分第一！启明星辰领跑中国数据安全管理平台市场",
-      "digest": "",
-      "published": 1791883444,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739941&idx=1&sn=8ac46e937fa950382aff0c4060646a04&chksm=85d96ac7f50f3595c582c1eeb7f46b9a6ad627f4db5b8dab10f967c5c0f17825a6af03522cbd&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "绿盟科技登榜\"2026 IDC中国金融科技中坚力量50\"",
-      "digest": "数智金融，安全护航",
-      "published": 1791882000,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480385&idx=1&sn=047aa6a4dd3bc537a8f66cab203144c0&chksm=bf0a61270a6af0453ec8d53eb4be7a15f75101702fe3976e9de644f51b097e0af1fdbc888d09&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "智启安全新局 共话学术前沿 | 绿盟科技与您相约第41次全国计算机安全学术交流会",
-      "digest": "10月15日，共襄学术盛举，共筑安全未来",
-      "published": 1791882000,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480385&idx=2&sn=78b32d8d48c2de7b6e10e87992411d80&chksm=bfd141200a38b5bf182a3e3c65ebd9bf7b931f43eba656675442592bf04785bbe4b9e51c377d&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "解读《关于发展新质生产力的意见》：新质生产力中的网络安全逻辑",
-      "digest": "发展新质生产力，筑牢安全内生力",
-      "published": 1791882000,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480385&idx=3&sn=e7bdc092bdc42cc6214f2f792ea36f58&chksm=bf31a8bd4741c4d246d39669dda406f9930166296b1a379bd0bbfb4d78147d727050368728de&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技研究通讯",
-      "title": "论文解读：《FragFuse: Bypassing Access Control of Large Language Model Agents via Memory-Based Query Fragmentation and Fusion》",
-      "digest": "1. 概述随着大语言模型能力的提升，智能体逐渐从对话生成工具发展为能够规划任务、调用外部工具并持续与环境交互的",
-      "published": 1791861192,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500359&idx=1&sn=d449f368cbafbdeef11d8dd70d684ec9&chksm=e9a7ed2da2fa7a116b0e0db170077c914e7ba6b3c3c74a05467988985b68af6efcd5ada0d770&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "坚守工控安全阵地，威努特为水利行业筑牢安全防线",
-      "digest": "一文看懂水利工控安全防护重点。",
-      "published": 1791849600,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144571&idx=1&sn=d850aa1205f5abe8b69464e3074900e4&chksm=81e3c09be7abad66e4a554d8c9ace241847359d79cbb6ac0cc45f82ae7c90553af6d1786da6f&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "网络安全人士必知的AI Agent网络攻防能力基准测试框架BountyBench",
-      "digest": "BountyBench：斯坦福给 AI Agent 出了一套真实攻防考题，结果值得网络安全行业关注。",
-      "published": 1791820800,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494039&idx=1&sn=87bb44dc7cad9b7270a3aee5bb2f4c92&chksm=ea0d794540cc410125f6eb6c646106dc25e55c66bac54187997aa30e83e9bcfae308e8051616&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "如何防范“数字员工”越权风险？绿盟科技智能体安全秋季成果重磅发布",
-      "digest": "清风拂境·智御全域",
-      "published": 1791792347,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480365&idx=1&sn=a7f057b596922da3d4703d9c6db51c35&chksm=bfa4aee51032e201eec61a8ebaf823e50e9e15cb85866fd1164fc3ab5fc44c457ba2709bca9b&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "看得更广 查得更深 | AI资产风险发现与研判能力进阶",
-      "digest": "AI 资产风险精准研判",
-      "published": 1791792347,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480365&idx=2&sn=c09e5c866c6d14e080259bcd6b25c82c&chksm=bf36ba16b884fff3b9a30cf2566ae2f558de1fbb48e7a35e6b9962095b07469ba39c02e90865&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "井下防爆信号传输方案，破解“无视频不作业”数据回传难题",
-      "digest": "以可靠传输支撑矿山安全监管。",
-      "published": 1791763200,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144557&idx=1&sn=34da82488bd71b87fc4241c523d68226&chksm=81ce0d7a317c6c63f41e4822b07e6b415a288bc36013d46cbd8cce4c73899fa31a63377d391f&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "一文讲透 SCA 与 SBOM：软件供应链安全，为什么两者缺一不可？",
-      "digest": "软件供应链安全越来越受到重视，SCA 和 SBOM 也成为安全建设中的两个高频概念。",
-      "published": 1791761400,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494031&idx=1&sn=6eeaf68397e78efa5250f925ca23c698&chksm=eae41145c1abc9292c080ad30ea12e5587a6b6e5f1be567bcbb9e3fd7e87155f472abc811fbd&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "Anthropic 免费开放 AI 漏洞扫描：开源软件安全，正在进入 AI 自动化时代",
-      "digest": "Anthropic 推出 OSS Scanner，面向符合条件的开源项目免费提供 AI 漏洞扫描服务。",
-      "published": 1791689868,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494024&idx=1&sn=2cc3ebdedd571e5e963dbe7e61c3233c&chksm=eabe5a6eea8582d40a13de6c4ecd33cf513a3265df9d9fbb37c6312ad44df47d237876b024da&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "网安人必看！REA 开源工具，让 AI 直接参与软件逆向分析",
-      "digest": "过去，想要搞清楚一个软件内部是怎么工作的，往往需要逆向工程师在反汇编器、反编译器、调试器之间反复切换。",
-      "published": 1791646535,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494018&idx=1&sn=32fd85c8956a1d070d22eb90b66171be&chksm=ea73bf96c5e18cabdd8250cab39f623409c927de0e6e37e529b4700b7219fac3cda89f319cfd&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "启明星辰集团",
-      "title": "六大维度全五星！启明星辰集团XDR稳居IDC技术评估头部阵营",
-      "digest": "",
-      "published": 1791624606,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739926&idx=1&sn=7c522565c6e9a18811d58df3c2720aa0&chksm=8549bbd011bd31b8549721ad686a5f3fc239f2ea63a168b2f80874b819e7cd655e676e13cb41&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "议程速递 | 绿盟科技集结群贤，邀您共赴驭智之约",
-      "digest": "10月21日，2026 TechWorld智慧安全大会见！",
-      "published": 1791619200,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480331&idx=1&sn=5e6f24731cb2395baca76c019eb32f97&chksm=bf87933bf62c2bec72655a7786480d2b3fb59fd0f39671e94cf3134b67618a7838a54338560d&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "传统BOT防护不够用？意图分析才是未来",
-      "digest": "读懂BOT，守护业务",
-      "published": 1791619200,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480331&idx=2&sn=157cb23163a24736f239bf7819711cdc&chksm=bf9a6d206d91511a19cf751c39de9db77841fbdf265d21ebc0239bc120ac2613610aa01beeb3&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技研究通讯",
-      "title": "AI与云安全事件案例分析周报｜2026.09.28 - 2026.10.09",
-      "digest": "",
-      "published": 1791600858,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500352&idx=1&sn=cd8b397b46f6b0b0225ec62597269f0c&chksm=e9d77193f24cae460df6cbe83e1bd310d2ec817c4e8b88e1fcd780fe6d9df61564ae7a625b7e&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "芯片产线如何御敌？解码半导体制造的工控安全防线",
-      "digest": "筑牢安全防线，守护芯片生产。",
-      "published": 1791590400,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144508&idx=1&sn=c393ec283b8709471cbf20770e5b650c&chksm=8173fdd9a9b7d123d488e0fb980d0c370356c8bb2eca2bb9e0e4621309c59c30f84c1f78989c&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "湖南网信办约谈4家大模型企业：安全不是上线后的补丁",
-      "digest": "你公司的大模型上线前，安全团队签字了吗？大概率没有。或者说，签了，那行字也轻飘飘的，没几个人真当回事。",
-      "published": 1791553439,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494013&idx=1&sn=34051aafe36f02b173ed5f1c317a7381&chksm=eac93c6cf679c134449824e4167ba20bf0fddee2413f4d1b8e1e5d10b51a194719ccf132c374&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "汽车工厂里，管理平台“够不着”的终端怎么管？",
-      "digest": "重塑隔离网络环境下的终端管理范式。",
-      "published": 1791504000,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144491&idx=1&sn=2781cb42412b44154ced9547ef23a5c5&chksm=814fb2157beba748e412cb99b9e6e062df82525314667f569c57c5c0e64ce83686faf9179eac&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "国庆假期，没出去旅游，没出去聚会，刷着大家的朋友圈，看着祖国的山山水水，世界的风土人情，算是大家带着我神游了一把。看着靓男俊女们的潇洒，属实让我有点羡慕，作为中登的我，也有老登一说，有点厌倦人从众，不爱凑热闹，只喜避开喧闹，独处清醒。 趁着国庆长假，清空思想，在家研究学习AI，有不少感悟，聊表几点。 第一，AI本质是放大器。我是在2023年初开始使用chatgpt，也算是最早一批用户，当时还没有r",
-      "digest": "",
-      "published": 1791421665,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494006&idx=1&sn=081d89855759f209a6dc586a31c989b5&chksm=ea1fcd500ce911d9b500448930779eedbd3951c437a57445cc15b15ead80cb392f3811368c7b&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "USB综合管控方案：管好每一支U盘，守护全生命周期安全",
-      "digest": "高频安全事件前十类中，25%由USB即插即用触发。",
-      "published": 1791417600,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144475&idx=1&sn=fcec64301a40fda8e77f25df8c1e03e7&chksm=815250782170f022982bece1f0c03f92a958c4c11b5747c9e021915888b5cfa73fdeacc8b5e1&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "欢度国庆 | AI响应快一步 游玩安全两不误",
-      "digest": "",
-      "published": 1790812800,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480229&idx=1&sn=46fb645b599111ad783401ee27493e2e&chksm=bf399133fcea63caede878efa5debd81f53e8e97bdb0dcb548b01d63761529d5aa5fcd29621f&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "威努特国庆假期业务保障通知",
-      "digest": "假期安心相伴，服务时刻在线。",
-      "published": 1790812560,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144474&idx=1&sn=8a953e422566ea2d337e7c489ad65b09&chksm=8151ec480fd354c66ba2c948308da758a95f1011414c5d2c76a613e94ad5b506ec1a7f1b6954&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "启明星辰集团",
-      "title": "中移香港联合启明星辰将隐私盾纳入“通话安全包合约计划” ，提升用户安全感",
-      "digest": "",
-      "published": 1790755200,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739919&idx=1&sn=30e059b341f0d7873f1e4fb955a3b518&chksm=8506fca3b320dc884eb1284fc13d2613ec67ed7e942b031dced2108592b2dc2bd9188c5e458d&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "斗象科技谢忱：AI大模型改写漏洞攻防，旧规则已经失效",
-      "digest": "9月22日，第十六届网络安全漏洞分析与风险评估大会（VARA）在重庆科学会堂举办。",
-      "published": 1790730900,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493972&idx=1&sn=9f07d1cc86ebf683489b778fd502bc44&chksm=ea97b9f80bdaa09ae308be3d387f6127fe015660bd56f5ee45a6379f5b3ac27e2d1f89214f8a&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "当AI智能体“抱团”绕过安全限制，企业如何设防？",
-      "digest": "管住权限，看清行为。",
-      "published": 1790726400,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144448&idx=1&sn=455e97c5de992ddf458d64024c8eac88&chksm=814830b981cc921819b3b909bdb14bffc560de4f5f7e3a26a85d6f287b9a7984f4e21a26c341&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "四次进化，绿盟科技将开拓怎样的安全新境？",
-      "digest": "10月21日，TechWorld智慧安全大会见",
-      "published": 1790676190,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480244&idx=1&sn=b227f94086281954f343f0d7b56196d0&chksm=bff16170c0f338c1ab1f7ff6d8000adb8c6295cf3d67466ca9d01f23f008afae6f57758e17f4&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "被曝失联30小时！能源运输船接连遭受网络攻击",
-      "digest": "拆解船舶网络安全风险与防护重点。",
-      "published": 1790640000,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144407&idx=1&sn=a25ff4eac29364cdfec414b67434b0b8&chksm=81a76e5b7632116fe6a897b8ebcabc3dcf6dde82c210158f26d46f4ac6f00e2bfc90fb5baa61&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "绿盟科技入选Gartner®《2026中国网络安全技术成熟度曲线》11项细分领域",
-      "digest": "以实力 见锋芒",
-      "published": 1790588454,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480228&idx=1&sn=d028295c22c99e79a258e6735d18c5f2&chksm=bf398c5cb211dea725e46d0df5a35b3c18e87880ab8174f73633f808ca947da75a1a9feac2d8&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "关于新型僵尸网络FlyLegit大范围传播的风险提示",
-      "digest": "本报告由国家互联网应急中心（CNCERT）与绿盟科技集团股份有限公司共同发布。一、概述近期，CNCERT与绿",
-      "published": 1790588454,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480228&idx=2&sn=c8152caa0abcd367f9f8db575059b2b2&chksm=bf8b2c5bdd2b173f7da1ce942ed8339f981a85d06b4c75251e898041cc2304cde005ba73b2ee&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "启明星辰集团",
-      "title": "移动云&启明星辰大模型应用防火墙筑牢金融AI安全底座",
-      "digest": "",
-      "published": 1790588419,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739904&idx=1&sn=0ebe803ddf25855e645b208040a735b6&chksm=8545b86bc70750ee2a3cc48a6dac687d36fba16350f2e0580a84cf1ffa55e4dfd37b5dfafcf9&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "2026 CSA大中华区大会 | 绿盟科技方案入选《AI+安全创新实践案例集》“标杆案例”，分享智能体安全防护实践",
-      "digest": "智序·本体：为可信智能时代筑基",
-      "published": 1790160257,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480181&idx=1&sn=210b9606ebca2b70b3e757d30e60843d&chksm=bf316a89fd4b69774fbeb30c8e0fbe79d8eac3947e450e2c18f5ce5d02619a0ce9c5892dc24f&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "绿盟科技出席北京工业大学网络安全前沿及信息产业发展学术论坛系列活动，携手共育网安人才",
-      "digest": "积极推动产学研深度融合",
-      "published": 1790160257,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480181&idx=2&sn=386963210e94074dba922810950c3813&chksm=bf2412a282bdbb879b4eb2261723111998a7f3fbf196c5523996e490d8a6fe2f84cc542e1681&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "绿盟科技协办｜2026年\"经纬杯\"交通运输网络安全大赛报名火热进行中",
-      "digest": "以赛促学、以赛促练、以赛促防",
-      "published": 1790160257,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480181&idx=3&sn=6c822a32a12addf72001e8f3181d1100&chksm=bf8f6efed807508030874ceac644ba727d0a67e164c0a9e9aa60d3e44fe980c1c4c39461e4b2&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "启明星辰集团",
-      "title": "2026北京互联网大会 | 启明星辰周涛：智能体安全风险与治理实践",
-      "digest": "",
-      "published": 1790155200,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739889&idx=1&sn=114fe305a41ef4dcabcff97792096237&chksm=859b4aa4b6ac6b6d2150a1b3f16da13d01d692675cd11d56efaa23a639d4b39524afdd958559&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "威努特超融合一体机亮相华为全联接大会",
-      "digest": "全栈自主可控，极简弹性部署。",
-      "published": 1790121600,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144335&idx=1&sn=16b16a59aceb2f8c15a73bad78502c5a&chksm=81109c42a21342e17cd0d2c7cde72660bcd3779626d943f3c7dd792f0f33e0b5f830c1981fd3&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "100小时长征：史上首个Agent自主不间断渗透完整战报",
-      "digest": "",
-      "published": 1790119800,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493933&idx=1&sn=c55f0d54acac7a5ad4c9a0eb78c3fbbc&chksm=ead4c5ac5a1826a94c50f14e30772c31f141f86bfa5a90760b29b017bf595d27da58f741fc99&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "VARA 2026 | 绿盟科技荣膺首批“国家人工智能安全漏洞库技术支撑单位”",
-      "digest": "数智拓远 善治久安",
-      "published": 1790074714,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480158&idx=1&sn=96228b2d285d8903e7ba9ccd3a7288ef&chksm=bf7e043081175e3c1b14b04d0b14ae2ac7ffbef413b92a7a42a5ae373768e876a8aee3d35674&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "AI赋能攻防新格局｜绿盟科技受邀出席2026北京互联网大会",
-      "digest": "以攻促防 以智赋能",
-      "published": 1790074714,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480158&idx=2&sn=98520b4215fee911eeddb7c4785a2d97&chksm=bff519a543b093c1e86559cfe1c170bd53a196e8931e03d64a0c01d95fd4cb2dd92a43c56de0&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "启明星辰集团",
-      "title": "启明星辰荣膺中电联2026年度电力创新奖一等奖",
-      "digest": "",
-      "published": 1790073789,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739864&idx=1&sn=82c93dfe32a6d9a6c6a6e6874ef5ef05&chksm=85545d584f2078c5d922b7a2016f9c09926bb3b313d237b95f685a23827c1fe203d1ffe6b31b&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "10月1日正式实施《公安机关网络空间安全监督检查办法》",
-      "digest": "读懂检查重点，落实安全责任。",
-      "published": 1790035200,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144327&idx=1&sn=f1b4504b854c59eb5324e02015662bf5&chksm=81e86d9206525eab38b8d68c1d4f636e0dc72e5d4e98c2c5e156136d537032bb682ea985127d&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "定档 | 2026 TechWorld 智慧安全大会，10月21日见",
-      "digest": "驭智·HARNESS 以智慧安全重构攻防新秩序",
-      "published": 1789982129,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480120&idx=1&sn=9e04704f1f3219ca13c510f99dc93c2e&chksm=bf24d8526f18cee3c076f704c5066a2c96abaed8ed730543dc521361a388cbb6cbc673b22f51&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "圆满收官｜绿盟科技2026年国家网络安全宣传周精彩回顾",
-      "digest": "网络安全为人民 网络安全靠人民",
-      "published": 1789982129,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480120&idx=2&sn=e50c04096f303a07672744362618eea2&chksm=bfec025c83721cfdb14fd3ff42df4f5ccf415b7f3b80905d2c99f4e845084aaa8d04aaeb5725&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "喜报｜绿盟科技再次荣获“湖湘杯”网络安全应急演练一等奖",
-      "digest": "以攻防能力守护数字安全",
-      "published": 1789982129,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480120&idx=3&sn=3d18689981d039c6c1d00bf280700316&chksm=bfe4050b7050a7e820deec8a5ee2a4e7a7459ba9684bde51efa4225f5a876923edabd9eafbb2&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "中文互联网基础语料4.0等三类高质量数据集正式发布",
-      "digest": "",
-      "published": 1789982129,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480120&idx=4&sn=24cc71ce756faeae6e37d31cfa0f22db&chksm=bfea8865356d36601cb092713b700ff2d1424e129a38263239a8cdbed784bf85c44116e3834f&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "勒索攻击“围猎”制造业，如何同时守住办公与生产安全？",
-      "digest": "以主动防御，应对未知勒索威胁。",
-      "published": 1789948800,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144315&idx=1&sn=e0ae3eddb3edbdb45198379861e595cd&chksm=812cb7d1c5747088a603d0b4a223447dc5888a68db8edd1629cb08d2867e23939f414d8412b9&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "特朗普要搞\"AI部队\"：未来战争，最该护的不是导弹井，是算力",
-      "digest": "特朗普重返白宫后，美国推出了\"AI行动计划\"，五角大楼紧接着发布\"人工智能加速战略\"，要把美军改造成一支\"AI优先\"的作战力量。说白了——美国正在认真组建一支\"AI部队\"。",
-      "published": 1789920000,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493928&idx=1&sn=b1114bf14ddf54215d1a290c744213e4&chksm=eaba10ccf0bc816d150b12a0018c415fd472fa04e272b049d9975195916e0373f70fc22752dd&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "启明星辰集团",
-      "title": "启明星辰集团多年蝉联IDS/IPS、UTM、数据安全市场排名第一",
-      "digest": "",
-      "published": 1789899542,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739838&idx=1&sn=ea70e29b520a4c99cf23b96cd86c63b0&chksm=85a324730641f524a25798e924e8ca464ee7908fa9a527fc44e0c618b43b91946a3193af98bf&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "国内唯一 | 绿盟科技入选Gartner® AI应用安全新兴市场象限",
-      "digest": "以实力 见锋芒",
-      "published": 1789896300,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480094&idx=1&sn=b0f5d81c49c01d44a75c9cee09d44ca1&chksm=bf4d6ab5366ddd998d42abb166d75da238228a0198be7666358851760221dc9de60d7aa8e1ca&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "人工智能赋能网络安全应用测试获奖能力揭秘：大小模型协同的智能网络流量安全威胁检测",
-      "digest": "智测流量，御网络风险",
-      "published": 1789896300,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480094&idx=2&sn=01bbfd4e5976ccda5bbeb9d71c2032f3&chksm=bf2ad7bf6e02efa36f23a385d8ffcb89cd0577894df700a62f556d2ab8f5bb051135ea03f28e&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "2026网安周｜绿盟科技受邀参加“智护未来 网安同行”网络安全进校园活动",
-      "digest": "网络安全为人民，网络安全靠人民",
-      "published": 1789896300,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480094&idx=3&sn=5394da59b3c4048951113676351462ba&chksm=bf234fedd0433f022d0c0e770b90a7ea946351899f3fd20eece5b508c0c0f815543e803693a7&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "2026网安周｜绿盟科技共同发布云南APT攻击监测联合创新倡议",
-      "digest": "网络安全为人民，网络安全靠人民",
-      "published": 1789896300,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480094&idx=4&sn=c860d6bc71e8b1a095a3e2120c9ded47&chksm=bf98042e98ecc1684ee8024d942222363c7cf438128c74da432bd090f15e9a50c09a0b57264a&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "当勒索软件用上AI：攻击者已经不需要人了",
-      "digest": "这两年，关于\"AI会不会取代人\"的讨论铺天盖地。但很少有人认真想过一个问题：当攻击者把AI用在了勒索攻击上，最先被取代的，可能是攻击者自己。",
-      "published": 1789866532,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493923&idx=1&sn=af2f693af32d9d04df2749b325bd50f9&chksm=eab94ea797f04560e8be6a33787a03043264b46b27a52a6c94b56ab5335df129764410fb1385&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "从虚拟化到超融合，一文看懂企业IT底座如何演进",
-      "digest": "干货分享。",
-      "published": 1789862400,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144275&idx=1&sn=230a01e20be4707cfdbc3776befb0bbe&chksm=81cda377f45ad1fed1306086b3a6bf96e2746273936b12e353a4bad17fe425096367595836f3&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "JumpServer越权漏洞：URL里加个参数，管理员Access Key直接裸奔",
-      "digest": "JumpServer曝高危越权漏洞：普通用户加一个_rel=not参数即可读取管理员Access Key明文，v3.10.23/v4.10.19前版本全中招。",
-      "published": 1789778294,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493918&idx=1&sn=5467886e8faa5229b93229d1dfd4e5aa&chksm=ea4768dc872b5e03e8da7db48c5d48357bdfb344f4921c55c0df4d53d6e3de3ccdaa88f9a087&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "网信办最新通报的10个案例，每一个都像在说你公司",
-      "digest": "国家网信办9月16日通报10起执法典型案例，弱口令、测试数据不删、安全设备过期失效、AI不标识……每一条都对应着企业的真实死法。",
-      "published": 1789745127,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493912&idx=1&sn=d69ea89513c346d56af1ac05c7454e68&chksm=ea33148632696504a8a87b80a4f3d7dca6b436d33fff00e6034f4c56a2d25b52c2636534634f&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "启明星辰集团",
-      "title": "国际首证！启明星辰集团AIDR获赛可达“东方之星”认证",
-      "digest": "",
-      "published": 1789722600,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739825&idx=1&sn=79fb857a09b485c91f6f60ceb9f41e85&chksm=857230a7deec98b4d6393409b854ea1b04904c90d0592306c74f23a79a938a6ac70626344668&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "启明星辰集团",
-      "title": "🥇首届“闽盾杯”第一名！",
-      "digest": "",
-      "published": 1789722600,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739825&idx=2&sn=86e8f3b0f4b6639d5806d1d7df8578b5&chksm=85e1d8444dd863d5252900f0a284d2b5dfd181d98683f7af06cda945e83a0121019326f10680&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "最高星级认可 | 绿盟科技实力登顶GenAI赋能的暴露面管理方案技术评估",
-      "digest": "以实力 见锋芒",
-      "published": 1789722000,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480018&idx=1&sn=ef7ba476f0c0d5e69811631946184799&chksm=bf026ee2cffc37159c575adcc37a9b0ff8d37a6309a7911894d243f9d0dafe4575d5fa319390&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技研究通讯",
-      "title": "AI与云安全事件案例分析周报｜2026.09.14 - 2026.09.18",
-      "digest": "AI与云安全事件案例分析周报｜2026.09.14 - 2026.09.18",
-      "published": 1789719923,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500300&idx=1&sn=801a881290e1f047de6c1cdabab2b19a&chksm=e94722c814d8947af4b56040402d0c24cedc9b59a3c51d4fce961c22012b655c65a117f41cbe&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "年年整改，年年出事：电力USB安全管控到底难在哪？",
-      "digest": "守住接口安全，才能守护能源网络命脉。",
-      "published": 1789689600,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144221&idx=1&sn=3c3ef4c5cd52edf02e0abc2c0573814f&chksm=814d63ec9c775ddcc3c7f797d013b3616042624838019f46b198c492e5aa867b62f9aa164cda&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "湖南7家大模型运营单位出现安全围栏漏洞",
-      "digest": "9月17日，网信湖南的一条通报，让\"安全围栏\"这个词，第一次以官方约谈理由的身份，走到了台前。",
-      "published": 1789656533,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493907&idx=1&sn=da9d419af5e83b4ee65e4e05f8264bcd&chksm=ea2500380ec454b4d81bc42fd163b5bab7a3be8eccf81d148e5be2f210f74186d3fa337f2c39&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "2026 网安周｜绿盟科技深度参与河南省电信日活动，斩获卓越支撑奖",
-      "digest": "以安全保发展，以发展促安全",
-      "published": 1789642356,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480004&idx=1&sn=6a8823fbf34805426d1f7445af3c2d15&chksm=bfbd09a534a14a8dd55d13d870676cf65ac2b15e9ac2131f6f98cd090a997d8fbe00da3a140d&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "2026网安周 | 绿盟科技受邀为华润集团开展网络安全专题宣讲",
-      "digest": "网络安全为人民，网络安全靠人民",
-      "published": 1789642356,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480004&idx=2&sn=7edb17dbce7e8b4bef6c51746010b675&chksm=bfb9825c950bf86bf6c33029225ccf4cf19b48960b707fd32e8a96bfde49d30a2e5a4a02c465&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "2026北京民营企业百强发布，绿盟科技连续五年上榜“科技创新百强”",
-      "digest": "以实力 见锋芒",
-      "published": 1789642356,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480004&idx=3&sn=b0a611fdb74eafd5df4610bc3055f860&chksm=bf634e83cdb3c8cf6b29dbefc6bb7aba4ee71148a1bc095db1b642be76bb3b0f8eef760bfec5&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "启明星辰集团",
-      "title": "新品发布！启明星辰Token安全路由器：让企业AI调用安全可控",
-      "digest": "",
-      "published": 1789637406,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739789&idx=1&sn=b9e572296e900ba89319d2b22f2aa40d&chksm=85787ec5b470fea420285a3b28b1716c1f0108dc255ad4b0a46c31e82c1f3f0a74148d80f3a4&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "构建上网行为管控体系，防范校园“翻墙”行为",
-      "digest": "守护校园网络空间安全。",
-      "published": 1789603200,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144182&idx=1&sn=ad4bdf7b946c7db3f7b2a41b5cbb770e&chksm=8166f361ce77a338e328c5139e0561596457a497df7d248792e10d2ac32f4701114c74b7ef0f&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "电信日 | 绿盟科技携手网络安全卓越验证示范中心，共筑AI安全产业新生态",
-      "digest": "筑牢安全新屏障 智领通信新格局",
-      "published": 1789558034,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479968&idx=1&sn=0858292d4e6a1b3d2ef73b0dc53c8772&chksm=bfb8f0a9fa195ac67d52ffaa47d650256be07182585704512137a12570f6e2a13738bbfe1a48&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "2026 网安周 | 绿盟科技CCS 2026再获CNNVD权威认可",
-      "digest": "维护网络安全是全社会共同责任",
-      "published": 1789558034,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479968&idx=2&sn=de49b67b103d26918c6cd163233d11ac&chksm=bfc1118b041011c23d0372d93ebd922212ee865cdbac46a710bca0ff8abe5429bad541a88c76&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "绿盟进行时｜2026国家网络安全宣传周第三日",
-      "digest": "守护网络安全，绿盟科技在行动",
-      "published": 1789558034,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479968&idx=3&sn=aa893c3c599a23bd8d1133c351925a32&chksm=bfe34b9a6d6f4b8b747efb97474a71c7dc015859d469e76135dcddc346cbcf99061a4c55dcde&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "启明星辰集团",
-      "title": "2026网安周 | 启明星辰以硬核实力斩获多项权威荣誉！",
-      "digest": "",
-      "published": 1789550400,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739788&idx=1&sn=c8bb7c8f28c3373ce05e45b38fe8fc2e&chksm=8553a36d86e34ec84a42789b343da8a8c3e4c9e6e868532429467ab4c2939c3dd64a5146c5b5&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "告警太多，研判太慢：如何快速锁定真正的风险？",
-      "digest": "AI让风险发现与处置更高效。",
-      "published": 1789516800,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144135&idx=1&sn=e504f3ec7b4523b42e9ba675d8ba81df&chksm=8174783ff2231c836e0f97f8e32da0e19369a461028acef9d8e87eea1ef276aa75ce7b0014ee&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "从AI安全运营到智能渗透测试，绿盟科技在2026网安周给出“以AI对抗AI”的答案",
-      "digest": "坚持筑牢国家网络安全屏障",
-      "published": 1789480014,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479941&idx=1&sn=4b1ca8d0a8e7fd386a9fe5d659d31d74&chksm=bf4f9c18f2e1904ad7eaa28aea32498f12202dd501a95469b42a9157adb029b2216810021585&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "2026网安周 | 绿盟科技位居国家级AI安全应用测试结果前列",
-      "digest": "印证AI实力在攻防场景下的落地效能",
-      "published": 1789480014,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479941&idx=2&sn=1174847b1f0a2772a31b07a41d230fc2&chksm=bf63f8cd440911ecece55f06285e7148ad378197adeece09099bc7c96dbf67c082f949432dde&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "2026重庆网安周｜AI趋势下的安全挑战和机遇",
-      "digest": "网络安全为人民，网络安全靠人民",
-      "published": 1789480014,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479941&idx=3&sn=b2c91a1536a74bf4b9423d1c69aea1ee&chksm=bf6c0e81552c141a0451063823ea4450bf327f8ef07cbcd655902f010a857adb31ae92badb8c&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "2026年网安周天津西青区启动活动走进绿盟科技，深化产教融合，共护智能时代网络安全",
-      "digest": "共话网络安全产教融合新发展",
-      "published": 1789480014,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479941&idx=4&sn=51fcfe53f45a287951cb98d546eb984a&chksm=bfa1e22ba7cc9af9754af896bfe0b0c3d832929cedff9989e911bc4309808390ec4dd2223a70&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "MEET NSFOCUS AT C70 | 绿盟科技携全栈安全方案亮相 GISEC Global 2026",
-      "digest": "智驱安全，共筑数字防线",
-      "published": 1789480014,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479941&idx=5&sn=d5dbd91ca124c8b803216da6ab5319b1&chksm=bf9fe9a8a5c08e5bdd13a7cba9667cfe7c2a6c79d04a37ed1e784f30369574004be177031263&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "绿盟进行时｜2026国家网络安全宣传周第二日",
-      "digest": "守护网络安全，绿盟科技在行动",
-      "published": 1789480014,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479941&idx=6&sn=fcd5cbdab509cb41591980b956f10b5b&chksm=bf8551360ae1289e6956ac2607bca51954e3cc2be4428bfa391be3ff7ad3cbe5692c4af95ef0&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "启明星辰集团",
-      "title": "启明星辰亮相2026年国家网络安全宣传周主会场",
-      "digest": "",
-      "published": 1789464392,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739770&idx=1&sn=bc437ac8aa48182a5f8f4de5f5a3416e&chksm=853d6841a20116b58364e8374540a6d0bd89f4bf0bc47eab46d46bd00b468984c0903a02b558&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "启明星辰集团",
-      "title": "启明星辰出席四川省卫健安全培训班，赋能医疗业务数据安全可信建设",
-      "digest": "",
-      "published": 1789464392,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739770&idx=2&sn=14a2b022186decd0507d474aefb109ac&chksm=85b3d1fde7924c1361a80c67e3a6f83052dabec37cbd0671e7ac03f6d9e521fcc577953c6b63&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "集团分支越多，安全风险越大？威努特给出一体化方案",
-      "digest": "统一架构、集中管控、安全互联。",
-      "published": 1789430400,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144091&idx=1&sn=ef35fe3b0b28fc4a77eb35a6c99a027e&chksm=812542c5ad7a092e00113fd5668f9bd418ddd3cc4f298023ae7eaeac9e1c075d290f9b9a871d&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "网安周开幕 | 绿盟科技话攻防，展实景，AI安全成果亮相主会场",
-      "digest": "以安全保发展，以发展促安全",
-      "published": 1789386246,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479886&idx=1&sn=eadd4fb2c51dd7d72d09595b64b045dc&chksm=bf40d9da51001d73792bbfe883882d0f0a100fd65631f6c725bb633c81a78c4d09cd778e0dad&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "绿盟进行时 | 2026国家网络安全周",
-      "digest": "守护网络安全，绿盟科技在行动",
-      "published": 1789386246,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479886&idx=2&sn=83619130d9464b07482d62170c4d4f20&chksm=bf1b6df402f1f01408e3befa6bf3dc3bd3a168ea9d087bd0f7bb1db638c4c4aa8cb825f1ac35&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "启明星辰集团",
-      "title": "从“防住攻击”到“建立秩序”：网络安全治理理念跃迁——天关·零信任+构建可信网络空间的实践探索",
-      "digest": "",
-      "published": 1789381900,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739722&idx=1&sn=d0c0036c072870140ad218cb6433c82b&chksm=854e27d4762df3777a05a4f3973b7dfaf8f883f79404a4c3e6933b461e9471134a87eeeddada&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "工信部划定智能体安全红线，WinClaw交出企业级落地答案",
-      "digest": "让企业AI既安全可控，也真正提质增效。",
-      "published": 1789344000,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144080&idx=1&sn=535f4b5c707bcb011d5e0b0d5dd51a19&chksm=81c2f11fc8a8fee2f9c4c9cc898b2805f5443da24d2e7adef5b0f3f59409bac649cc3b34f92d&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "网络安全的春天，真的来了",
-      "digest": "最近，黄仁勋谈到一个值得整个安全行业认真思考的判断：网络安全，将成为AI时代的下一个重要战场。",
-      "published": 1789314024,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493902&idx=1&sn=5b5bc0912422d61454d0cb50b8be93d0&chksm=ea4d37311ea6665829fd5f4b1a983fd67fe35013e4f0469d497267e40c189144e0de8b932c29&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "多维领跑AI安全 | 绿盟科技以多项成果开启2026国家网络安全宣传周序章",
-      "digest": "以AI安全实绩开启网安周序章",
-      "published": 1789301417,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479810&idx=1&sn=3974a9583f73c5979bdd6cb4b95ca751&chksm=bfffab60571130b48a039cac7eea260f03317e1d6090a4137ff3bf17d4b684c0dc0033e5f36c&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "绿盟科技受邀出席2026中国算力大会，以安全能力护航算力产业高质量发展",
-      "digest": "筑牢AI时代的可信底座",
-      "published": 1789208324,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479786&idx=1&sn=b739de4079c2b2dc19edff8241739505&chksm=bf58a6175057ee69b0d5cb2368ccb2bc1c79f6514c36b1954809c022a57e42c5ab7120209424&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "启明星辰集团",
-      "title": "媒体声音 | 健全网络安全治理体系，推动构建网络空间命运共同体",
-      "digest": "",
-      "published": 1789124400,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739704&idx=1&sn=1651f3a0554143290ded811ac00ea972&chksm=852b0d87be6cced65dd254afd26b3071a81fb368e172b1bdb70adc185eb32ee6b83525a02bd0&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "向智同行 护航未来｜绿盟科技出席2026中国联通合作伙伴大会",
-      "digest": "共同推动网络安全产业协同发展",
-      "published": 1789123184,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479775&idx=1&sn=e69772152e94af3e9945151f35c86a1a&chksm=bf21214b9cb13525c4d3a18c6a58e99a0f51b8786b294917e89be2d055cf00e79ed9346ce34e&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "绿盟科技AI安全围栏获评获评信通院2026年“大模型安全围栏能力评测” 最高等级认证",
-      "digest": "以实力 见锋芒",
-      "published": 1789123184,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479775&idx=2&sn=6d52d1ea45155711cf565eb26370b20c&chksm=bfac77f624d44755e6f16ba4b1b1cc76f9e8dcc4b56cb05234db11ea647f9f9ed2b59d4bbfe7&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技研究通讯",
-      "title": "AI与云安全事件案例分析周报｜2026.09.07 - 2026.09.11",
-      "digest": "AI与云安全事件案例分析周报｜2026.09.07 - 2026.09.11",
-      "published": 1789118321,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500282&idx=1&sn=58b38a42bf158d96cdeb8a9bd997d082&chksm=e907c7384e6a64f5c970a822bcccafcc755a4a9f60dd7fad5403be1ab0ebb6ddcd4b4e374bfc&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "世纪工程！威努特护航新中国首条通江达海智慧运河",
-      "digest": "护航平陆运河安全通航、智慧运行。",
-      "published": 1789084800,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651143990&idx=1&sn=340f74a5ced62c211f5d65150ed5a93e&chksm=811ebaac9b4e551afe8f9afbba20d9faa531918488c0210676a4dde07aa881aaefd03de7e68b&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "微信史诗级零点击漏洞：一通语音电话，账号就被隔空接管",
-      "digest": "Calif Research披露首个微信零点击蠕虫WeWorm，拨打语音电话即可跨iOS/安卓劫持账号，腾讯已完成全网缓解。",
-      "published": 1789056000,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493895&idx=1&sn=4669be4aaa362b64af3764102226d2cb&chksm=ea2495f7a8f2b920145c850c189e6571b79019b4db68479e760e88bf0f2a218977aef8f2ffb4&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "精彩剧透 | 绿盟科技携AI安全重磅成果，邀您共赴2026网安周",
-      "digest": "年年赴约 场场出新",
-      "published": 1789034355,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479729&idx=1&sn=155a5224407de357dfd715f49e82c16e&chksm=bf30536f4454cf25b0d660b31dcb08a59ef244d19a7397dc575ca208d0d214b0100d6e962dd4&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "绿盟科技中标中国移动2026年入侵防御设备（IPS）集中采购项目",
-      "digest": "推进运营商数字化、安全化高质量发展",
-      "published": 1789034355,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479729&idx=2&sn=b6c01ff56a8163d7bb89cdd3b3d53601&chksm=bf8fc1ceee1b9bc9dee1b7a297e299b13ccf5a1afd6c21e88f5e8db5693ea77380329fd735da&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "启明星辰集团",
-      "title": "启明星辰发布天镜安全效能评测系统，构建安全度量新范式",
-      "digest": "",
-      "published": 1789032608,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739695&idx=1&sn=086ca7a5ad8c900d73cb4802b31a0670&chksm=857b345a88b0a8b07a5f8f3bdb90f4b43c18e1dc35bc93c0f7cd25714fa2e79a1ac278000e23&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "参编邀请 | 全国首部“AI生成内容合规”标准，欢迎加入编制组！",
-      "digest": "欢迎各单位和专家 加入起草与研讨",
-      "published": 1789018200,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493890&idx=1&sn=010dae1fdb791cf9eb2db0679ab498a7&chksm=ea4572e0b6ea9ff5bd3a06033cde68e032154c2ff39f2f0b54f8c1be308e17b8218b077311e0&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "当水厂越来越“智慧”，如何守住城市供水安全底线？",
-      "digest": "智慧水务，更需要安全同行。",
-      "published": 1788998400,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651143959&idx=1&sn=7c733953f7628aebfd56910dbe33004c&chksm=815d12e3976285d9b4b5a8eabd4c2916cf9e6bd5d841c24d20cb338c6ca7250d76484ca0c06c&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "绿盟清风卫 AIDR 正式发布｜四步管好每一位 AI 数字员工——发现它、认出它、授权它、约束它",
-      "digest": "让每位 AI 数字员工，有档可查、有权可用、有规可循。",
-      "published": 1788946564,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479699&idx=1&sn=c63bc98b8b7d796ce8e92f011839c878&chksm=bf77169b771a2f2a0abf769a0bf469ccab636c69711eb908240bee8ae15e8a15bdd0ec3cd894&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "绿盟科技入选数世咨询“智能网联汽车安全代表企业”",
-      "digest": "护航智能汽车产业高质量发展",
-      "published": 1788946564,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479699&idx=2&sn=36135d062853b029d69f99a3878dd03b&chksm=bf337dddd6953a90690b799e82c3a105811cdb538881312e2a3a625d6a761542216de1c52e25&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "AI+安全案例集 I AI智能体走向应用，安全如何跟上？答案即将揭晓",
-      "digest": "从辅助问答到任务执行，AI正在逐步进入企业业务流程。",
-      "published": 1788946564,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479699&idx=3&sn=db766bb280801de1680242b95f87dba0&chksm=bf5b33adb799144de426e6cfb03de1f75c096068c327238d88d9e649f077bf82d284882aceee&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "IDC认证！威努特实力入选中国安全运营智能体主要厂商",
-      "digest": "适配安全运营实战需求。",
-      "published": 1788912000,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651143902&idx=1&sn=c79c29c13c8b6be499a34cc36e78b641&chksm=818caf163d2e24475ac01361a9ecdbd3b944d24dff74f0466dcba29ec9da957918877bc856ce&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "启明星辰集团",
-      "title": "启明星辰以最大份额入围中国移动入侵防御设备(IPS)集采",
-      "digest": "",
-      "published": 1788860717,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739676&idx=1&sn=8256930fe434bf7875cae9b76e62a6bb&chksm=854f0c7f1b6d3a48d22821bb624a79da9f0b0603f62a63919ca1b4c46f5448d9171b38c1d280&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "2026网安周 | 绿盟科技100㎡AI安全主题展区即将登陆主会场",
-      "digest": "9月13-17日，我们不见不散！",
-      "published": 1788858181,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479671&idx=1&sn=cb9e764129911d9fd14e8d71307cff98&chksm=bf36c26acb31aef3ed02824e4a27fef5dc4a36443b925478b12a47fcbab2093ae50919853981&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "补丁无效、防火墙拦不住：AI正批量攻击工控PLC！",
-      "digest": "AI在改写工控攻防规则。",
-      "published": 1788825600,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651143873&idx=1&sn=8595c5301930173cf4ad053cd3f2b977&chksm=81eacd0aa3d0868a590f0e5642156f55a85d910e603c88e725476dd5bda74bc5570ca12055c6&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "绿盟科技正式加入中关村自主大模型产业联盟，共启AI安全新篇章",
-      "digest": "共筑“人工智能+网络安全”新生态",
-      "published": 1788771917,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479654&idx=1&sn=68942b53b56bf9eae0b09d5cb5631a98&chksm=bf601ba6f757917bccc4b97509ab81e5134de145bbf691c69f41b5f3a7c3e5cc109f77aa59c4&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "境外间谍盯上无人机！威努特UAG守护通信链路可信",
-      "digest": "比断网更危险的是链路失真。",
-      "published": 1788739200,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651143846&idx=1&sn=1483161474dfa6e71ad30ca62a80096a&chksm=815faeb492be37511de41d33deccd5c5236b3fbf61f45ba12133d713a2298bc9937268f2374c&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "从一块钱一条到国家安全：快递数据，正在成为间谍情报的\"富矿\"",
-      "digest": "快递行业的网络安全问题得重视！",
-      "published": 1788711512,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493881&idx=1&sn=eeddea24695a55934d8a98deca12dd36&chksm=ea574d0be07c6430f6572e591ec2746e53966aaa7faade3e4e7f1eb1b94da168fde3c82afdc4&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "AI替代了售前和商务，替代不了销售和交付：网安人的护城河到底在哪？",
-      "digest": "你怎么看？你们公司现在用AI替代了哪些岗位？欢迎在评论区聊聊。",
-      "published": 1788705475,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493870&idx=1&sn=217bf58118c99d553afdfe11fa1e2701&chksm=ead600899c4217bb7350a7f2176e34f0b1003b479fbb7800fa9d93c2b42ee01d8023809e1ddf&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "数字认证2026半年报：营收微增4.52%，亏损收窄近五成，密码龙头的\"慢变量\"突围",
-      "digest": "在信创与数据安全双重政策驱动下，这家以密码为根的北京国资龙头，会在2026年下半年交出第一份盈利的季报，还是继续在结构性优化里耐心蓄力？",
-      "published": 1788705475,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493870&idx=2&sn=f484d24760ee9e99fca216d9b0ca9260&chksm=eaa63aa535e527e70e14d2dad6966da622b016c2b43509a2ce88ffd8dc6522380200579d2014&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "绿盟科技受邀出席第八届“纵横”网络空间安全创新论坛，解读大模型时代的无人系统安全之道",
-      "digest": "助力智能无人系统高质量发展",
-      "published": 1788680900,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479643&idx=1&sn=daa2a8466b0988378d2cc627d8e60a83&chksm=bfe29f4ae73579bf1398a9e5d844c30c783a04ffd66bd113019453fb9225563bdfb0c1835fca&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "当攻击者不眠不休：AI时代，纵深防御才是防守方的底牌",
-      "digest": "过去我们常说，网络安全是一场攻防博弈，攻与守各有胜负，大家比拼的是技术、耐心和运气。但AI时代的到来，正在打破这种微妙的平衡。",
-      "published": 1788621494,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493857&idx=1&sn=5cf65a35600d607b5716ba0ccf1317b6&chksm=ea9df92192393b3fe791004e4d42fbce93a7038f28ac1cccfbf8511572c5e6c030e6077ed4cc&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "AI Agent安全治理第三步：识别Agent的异常轨迹",
-      "digest": "绿盟科技Agent安全治理系列（三）",
-      "published": 1788512518,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479626&idx=1&sn=92e74c6b283fed1135be7b47b5124f4f&chksm=bf7fb1f416858c54c6f696e560f4de56708e170e8277fd249346d2ceffd1a2806e037857c216&scene=0&xtrack=1#rd"
+      "published": 1792576500,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633633&idx=1&sn=dc5d307d0cbd58e91fa994afab2e238d&chksm=fa162a76b56b44e27f1528c542490499ca636b289e30ed5a934887a0b324cd18f9b59ed74842&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "PHP提醒注意两个未修复的严重0day漏洞",
+      "digest": "速修复",
+      "published": 1792576500,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633633&idx=2&sn=7abda38b1621617e9d10776ca1f5e2d9&chksm=fa36340c4259fa07b91deca8547e220b3f7a9a27863c28a3921650979635d6197896937da271&scene=0&xtrack=1#rd"
     }
   ]
 }

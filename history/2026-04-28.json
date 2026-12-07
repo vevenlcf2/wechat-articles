@@ -1,0 +1,21 @@
+{
+  "date": "2026-04-28",
+  "articles": [
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【WAF集体沦陷】Java \"幽灵比特位\"（Ghost Bits）引发的新型 WAF 绕过与注入攻击",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1777365251,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493202&idx=1&sn=ba0de89223f151234d296d5d883419e3&chksm=97e0c64d7658c81c2a5f58dcde2b125f478a04e8b77e72b8d75eef4621f4fe1789a577a751b4&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "绿盟科技研究通讯",
+      "title": "OpenClaw安全实战系列(四)：幽灵连通性 — 揭秘CVE-2026-32038沙箱网络隔离绕过与靶标实战",
+      "digest": "OpenClaw安全实战系列(四)：幽灵连通性—揭秘CVE-2026-32038沙箱网络隔离绕过与靶标实战",
+      "published": 1777341600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247499862&idx=1&sn=615174d4044f15bd9f7a7d9bf6a88372&chksm=e90959c00e43939b9a48be173f715469ed80a941f822e494c937ff9ca249179dcbeaa21815bb&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

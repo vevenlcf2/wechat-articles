@@ -1,0 +1,29 @@
+{
+  "date": "2026-07-07",
+  "articles": [
+    {
+      "account": "科来",
+      "title": "智慧能源：真正的“全域一张图”，要看得见资产，也看得懂链路",
+      "digest": "能源行业“全域一张图”护航",
+      "published": 1783418004,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkyNzIwMjA5NQ==&mid=2247500047&idx=1&sn=e00fb1e74dd005a9ca7e9aef5c92ab15&chksm=c3d22f391df2cc4ab1a808e711509be4de3123b56bf612e0f6880b55dc82cb8c30740998ac0f&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "绿盟科技研究通讯",
+      "title": "【公益译文】2026年AI指数报告（六）",
+      "digest": "往期推荐：2026年AI指数报告（五）3.5.负责任的人工智能政策制定负责任的人工智能治理取决于各国是否采纳",
+      "published": 1783382775,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500049&idx=1&sn=fd6a39c0289197aa68ac496a727ee223&chksm=e9c38af6418811d1ed1a03ccedf8c12052fd5cb09fc2bb7e9ebe51d5aa97f9ffa5da052455f1&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "华顺信安威胁情报中心",
+      "title": "【热点安全风险】7月7日 |SharePoint Server CVE-2026-45659进入KEV，低权限用户可触发远程代码执行",
+      "digest": "",
+      "published": 1783380600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247484409&idx=1&sn=1ee9c3e896d75844d03335dd1153fc23&chksm=f1ca114f1b1f469395ceec80dea08c01e9c476d414814a5d6bcf0deb3bcb76a0205c502ffb91&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

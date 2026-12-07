@@ -10,12 +10,60 @@
       "archived_at": 1796616609
     },
     {
+      "account": "奇安信集团",
+      "title": "AI赋能全覆盖，奇安信蝉联《2026年中国网络安全市场全景图》最全厂商",
+      "digest": "",
+      "published": 1792404362,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633618&idx=1&sn=6afade1b8a857bcd0fc7e144843ac3b4&chksm=fa79f5fd0d9bfda5f6a70836f741d51ae0f818d3d97d9faea6761f99b2705e00910bf82b3f99&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "聚焦金融AI安全治理，2026奇安信大湾区AI安全论坛在深圳举办",
+      "digest": "",
+      "published": 1792404362,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633618&idx=2&sn=9381b597138756c7233e37cc145e33bf&chksm=fa9fcd1e054c94daad7d8e14ff26e812045fc2fe8694b083e3feaf78b0d151f1c76e14b462a9&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "启明星辰集团",
       "title": "从“防住攻击”到“建立秩序”：启明星辰Agentic SOC开启自主安全运营新范式",
       "digest": "",
       "published": 1792401911,
       "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739987&idx=1&sn=715ecdff4b419193c370ece5e397fe81&chksm=85fd89d54de7d91349e0149adbf4b2ef9270c0b7b968b53b63e41ed38d761bd444a49f1bb1a3&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【已复现】Windows Shell 安全功能绕过漏洞(CVE-2026-96951)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1792396859,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507824&idx=1&sn=f728bbc888c3471db48ed9decc634776&chksm=ff9b3ace47b542ab327303014414216b363393fb2617836a6ce0cd16fcb8100d1d3d96ca795c&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "从一封“密钥泄露”邮件说起：OpenCode 蒸馏攻击事件全解析",
+      "digest": "开源 AI 编码工具 OpenCode 的托管服务 OpenCode Console 遭入侵，约 1.4% 的 Console 用户存储的第三方 AI 服务商 API 密钥疑似泄露并遭大规模调用。本文梳理事件时间线、攻击逻辑与影响面，附个人开发者与企业安全团队的排查处置清单。",
+      "published": 1792394080,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247520943&idx=1&sn=5c950426f02eff0ae6768e1def0b2447&chksm=eb533eebf698a56a0a5727aeaa3dd814a750302f2fd0d46ec32c13089024cd6932f60e4b96a4&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】PwnEscape：Linux 内核 IPv4 校验和缺陷可致虚拟机逃逸（CVE-2026-99999）",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1792382519,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493423&idx=1&sn=4a1dd9bd2b6ddbc6a90da96666717fa3&chksm=97f1ba9369c8e44cb65a6bf7cb0688acad2f3123b15f3697830a13cd3993bb44afb5ef34045c&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "一周懿语 | 第一百零二期",
+      "digest": "",
+      "published": 1792371600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650653077&idx=1&sn=d3899d520edc385cd55812e452c9a42b&chksm=bfc41b15734ed4eaafe7007701b7def7cb6d07d635f2f591621921dd8bbd895ebfb131d17df3&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "威努特安全网络",

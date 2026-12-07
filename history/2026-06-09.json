@@ -1,0 +1,29 @@
+{
+  "date": "2026-06-09",
+  "articles": [
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Google Chrome V8 越界读写漏洞(CVE-2026-11645)",
+      "digest": "2026年6月9日，深瞳漏洞实验室监测到一则谷歌-Chrome组件存在越界读写漏洞的信息，漏洞编号：CVE-2026-11645，漏洞威胁等级：高危。",
+      "published": 1780998340,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525890&idx=1&sn=d975402cc61c1dc6621effdc2840e123&chksm=cff1916907e7ee0f6bd4a219263afb9556d020dde97992e54e974992812f316a796ad3986a3d&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360Quake空间测绘",
+      "title": "QuakeV10.2.1，有AI, 有福利！",
+      "digest": "QuakeV10.2.1 ， 有AI, 有福利！",
+      "published": 1780991429,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzk0NzE4MDE2NA==&mid=2247488058&idx=1&sn=95868a6200609c87967e2a8426ebf684&chksm=c2ff0072b61d5870e27028d10b8bc09d84e9a4bcb52c02dbaaf61598197ec746faaa3c0b496a&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "AI应用市场分析报告——知识库领域",
+      "digest": "本文基于近一个月全国知识库相关招标采购信息982条真实数据，对知识库采购市场进行系统分析。",
+      "published": 1780988400,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247495592&idx=1&sn=64a1572f5dd69eb52422f24089038dc6&chksm=ff468860b184a34acb9eac8b05acffedd9af01478806c8b3184dc785f30872f793eac374a011&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

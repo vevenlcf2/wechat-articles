@@ -2,12 +2,100 @@
   "date": "2026-09-04",
   "articles": [
     {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】ShowDoc 未授权PHP代码注入漏洞",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1788514325,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493370&idx=1&sn=19499d426d12ced370a6f652e680a09f&chksm=975e1c752edf9c041d791e1465b80646df20f2b57bc7cc46f8d42930dc8124826249b480ef1e&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "绿盟科技",
       "title": "AI Agent安全治理第三步：识别Agent的异常轨迹",
       "digest": "绿盟科技Agent安全治理系列（三）",
       "published": 1788512518,
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479626&idx=1&sn=92e74c6b283fed1135be7b47b5124f4f&chksm=bf7fb1f416858c54c6f696e560f4de56708e170e8277fd249346d2ceffd1a2806e037857c216&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "长亭科技",
+      "title": "海外爆火，半年 50 万用户！MonkeyCode 从 Coding 走进办公",
+      "digest": "浏览器、桌面端、移动端、私有化、本地AI工作台",
+      "published": 1788509762,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390675&idx=1&sn=6e953debfb2c360fdc9c5672d25b260e&chksm=8c9b633c737afb14e9c747593c429cb176d8e3f6643a9e47c616abf2c072fc165b6f40ce5368&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "每周高级威胁情报解读(2026.08.28~09.03)",
+      "digest": "Dark Caracal 卷土重来：使用新型恶意软件攻击原有目标群体；Mirage Kitten 利用全新恶意工具集，针对中东与非洲地区航空业及金融科技行业发起攻击；新的 Kimsuky 攻击诱饵伪装成海鲜食材采购申请；分析Blind Eagle GitHub Loader 背后的操作机制",
+      "published": 1788504060,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247520246&idx=1&sn=b2b753df228dbb998ddc0fa321b9fa3d&chksm=ebbef5bd1fab69ffc68b0319a7f1c196bad4e7ce8e1478ae71a9eef41a49a52ab01feff46572&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安天集团",
+      "title": "新威胁出现｜安天移动安全披露Android 设备接管型远控木马（NightDragon）分析报告",
+      "digest": "该木马值得关注的技术特征：将两款合法开源工具武器化。",
+      "published": 1788493500,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215438&idx=1&sn=86167ea99b67e958e7e4979cb51ecbef&chksm=bf2a623d4aadd2c1d704225aa75f68b4cb6e9874bd8f079f14e6c6ed79a98c78b1f2bb8c8d69&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "绿盟科技研究通讯",
+      "title": "AI与云安全事件案例分析周报｜2026.08.31 - 2026.09.04",
+      "digest": "AI与云安全事件案例分析周报｜2026.08.31 - 2026.09.04",
+      "published": 1788489948,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500260&idx=1&sn=153ecfd011d5dad999197f3d77da6c4c&chksm=e951529eee28dda0355681391dd6b6ba2ba250354903af6301bdbb43f9f1f9bf098294b07ff4&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【在野利用】Google Chrome V8 类型混淆漏洞(CVE-2026-85046)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1788488310,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507407&idx=1&sn=c415219ad5472fa169305a57edd7a56c&chksm=ff34e4e1a5e2e4f7f3e81eb86edcb3eaf409e1ffdb8eca0c2a09280e99b2f29779fc3776fc1e&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "第七届国际反病毒大会｜安恒信息分享从EDR到Agent DR演进新路径",
+      "digest": "",
+      "published": 1788483851,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650652167&idx=1&sn=d1963cceb483922c430c5b92651af447&chksm=bf49725e56dabec5cc06741b53c6b310e27a07a71c56e4632097353185f51a894c1807e15960&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "以数据流为核心，构建制造业MES全栈纵深防护体系",
+      "digest": "完善可靠的防护方案",
+      "published": 1788480000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651143800&idx=1&sn=81b61776aa3bfbca4fbe9fa464c55938&chksm=81bb6c1bbb373f9f13d47422604bb64c03ca4c60bc31fed440f11ac27a5e977779527991a860&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "兰花豆说网络安全",
+      "title": "国安部点名了：你家的巡检无人机，可能正在给境外间谍\"直播\"",
+      "digest": "国安部8月27日发文预警，境外间谍情报机关持续渗透我国网联无人机巡检平台，某大型企业平台已被入侵，巡检记录和飞行日志等敏感数据遭窥探，涉及国家安全。",
+      "published": 1788451498,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493852&idx=1&sn=4cadb683ad942d9baf0bd1763b5dfbfa&chksm=ea71271f7272e12295f7e1d705272698a5840cab884ea1623eb1125b1774ef9590d688c96c2e&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "兰花豆说网络安全",
+      "title": "亏损收窄57%、研发砍掉17%：三未信安这份半年报，写满了密码行业的难",
+      "digest": "",
+      "published": 1788451498,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493852&idx=2&sn=0829d5ad78ed3ed6903fc37f5c5e09be&chksm=eacdef14644ba84396a265f059778793940b5a0d5e03097f3006923822ec9508f555753883e1&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "兰花豆说网络安全",
+      "title": "营收砍掉 27.89%，毛利率却涨了 9.6 个点：中孚信息这份半年报，藏着一场主动的\"断腕\"",
+      "digest": "",
+      "published": 1788451498,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493852&idx=3&sn=f1314f95c2cee12672d614d11cdbd56b&chksm=ead26dd8f9c1288e29cc0e382df54cf215002adebb7704fa259defe4c4fc8e38d908e4d4f449&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     }
   ]
 }

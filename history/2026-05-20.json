@@ -1,0 +1,29 @@
+{
+  "date": "2026-05-20",
+  "articles": [
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Next.js 服务器端请求伪造漏洞(CVE-2026-44578)",
+      "digest": "2026年5月20日，深瞳漏洞实验室监测到一则Next.JS组件存在服务器端伪造请求（SSRF）漏洞的信息，漏洞编号：CVE-2026-44578，漏洞威胁等级：高危。",
+      "published": 1779273916,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525731&idx=1&sn=2c7d1aac21ffcef30868bb9e53450933&chksm=cf041dc4779c86184169584c181dab54797d864a6ff876d303faa201d538dd01f72161ea1234&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】n8n多个节点远程代码执行漏洞(CVE-2026-44789/CVE-2026-44790/CVE-2026-44791)",
+      "digest": "2026年5月19日，深瞳漏洞实验室监测到一则n8n组件存在代码执行漏洞的信息，漏洞编号：CVE-2026-44789、CVE-2026-44790、CVE-2026-44791，漏洞威胁等级：高危。",
+      "published": 1779273916,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525731&idx=2&sn=cd67147630c31a649d9985873792a2eb&chksm=cfefe803ed5f6b546885a494e4121e055c5b695ecdcaa9e7ecdbf388229093e57581df2bf595&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Microsoft Exchange Server OWA跨站脚本漏洞(CVE-2026-42897)",
+      "digest": "2026年5月19日，深瞳漏洞实验室监测到一则微软-Exchange Server 组件存在跨站脚本攻击（XSS）漏洞的信息，漏洞编号：CVE-2026-42897，漏洞威胁等级：高危。",
+      "published": 1779273916,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525731&idx=3&sn=a9e7a28b0943020656cea0634dd29feb&chksm=cf578411efd11afb93c3255a655ef117266ec9771d9cd6dd06540759a48b88da6a65b534e1df&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

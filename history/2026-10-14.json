@@ -10,12 +10,100 @@
       "archived_at": 1796616609
     },
     {
+      "account": "奇安信集团",
+      "title": "网络安全首次写入国防动员法，推动网安建设“刚性化”",
+      "digest": "2026年10月1日，新修订的《中华人民共和国国防动员法》正式施行。",
+      "published": 1791973028,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633593&idx=1&sn=24e617e45bbf492bb96a464a0a68459a&chksm=fadc26469b2e043e8bb6b810c8cfb6d62b81b917fba174e5016ea13eb335c0a0cb53ee58ebcd&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "奇安信亮相香港LSCM物流高峰会 AI安全护航智慧跨境供应链",
+      "digest": "10月14日，2026香港物流高峰论坛在香港科学园顺利举办。作为香港物流及供应链领域年度顶级行业盛会",
+      "published": 1791973028,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633593&idx=2&sn=73d8216a9ecfc71edc24287d3b4282e0&chksm=faaa24ef22cd013dfd0401170ebcef4aa7e4eeea6bbceea44299264e3ade3744dafd828302fb&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "微软补丁日安全通告|10月份",
+      "digest": "2026年10月14日（北京时间），微软发布了2026年10月安全更新，共发布了1413个CVE的补丁程序，比上月增多了439个。",
+      "published": 1791972809,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526197&idx=1&sn=63966d8adcd5b9e514e8b8ee00fb9231&chksm=cfed7349ae7448d009f303f77ece09fa77d213609fe64139947e19dbe71ced07b3ab9a5d0116&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安天集团",
+      "title": "2026年10月微软补丁日风险提示",
+      "digest": "本报告由安天澜砥N2.6 威胁检测分析大模型整理生成。",
+      "published": 1791972240,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215613&idx=1&sn=3e5649d5630933cccfa8626987b1efd4&chksm=bf201c007cee21880a416f95aa91d4cdb50e963802a4ef9ab151d88c47bd616b3d83561967a1&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服科技",
+      "title": "世界500强制造企业 x 深信服：千C级VMware替换，筑牢数智化自主底座",
+      "digest": "为大型制造企业的VMware替换路径打造实践样本",
+      "published": 1791969900,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650614231&idx=1&sn=e0ddef845f7c7e9017af55a1ed234740&chksm=bfe73eb28aa1133cfca9fef990090f5baa899f015d92c023e7ac9f15f743615554681986b2bd&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "绿盟科技",
       "title": "超前剧透 | 驭智·HARNESS：以智慧安全重构攻防新秩序",
       "digest": "10月21日，2026 TechWorld智慧安全大会，一同见证！",
       "published": 1791968510,
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480406&idx=1&sn=4c20aeaaad04e557949790ed2c47fd2e&chksm=bf2c989b8a3e4bb609daa4ba4eff22077137c8c5d3d7bbf45c25c3c1eb405150d479e48019b4&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "华顺信安威胁情报中心",
+      "title": "【漏洞预警】GitLab CI/CD 正则表达式编译器未授权远程代码执行漏洞PoC已公开（CVE-2026-97229）",
+      "digest": "让风险可见，让攻击可控",
+      "published": 1791967848,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247484951&idx=1&sn=34612b477b5c1a1221d75fec477f706c&chksm=f10ab3e8d12b6abe5767ed6ddb64b47658899f6f9939ab03d839754e6a3716445e56373ddf9e&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "墨云安全",
+      "title": "Atlassian 多产品预认证任意文件读取漏洞分析：VackBot 已实现检测覆盖",
+      "digest": "JeecgBoot 积木报表 autoexport 远程代码执行漏洞技术分析｜墨云 VackBot 已实现检测覆盖",
+      "published": 1791965364,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODE2NDA3NA==&mid=2247497405&idx=1&sn=38a2903e4fb96789c417295427884fba&chksm=ff1fe947f8ea53db011cd4eeef4c12dfd7cf79e6323e36bce72f729fc32b213f53cbdbbf32db&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】GitLab 未认证远程代码执行漏洞（CVE-2026-97229）",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1791964779,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493410&idx=1&sn=78dc1b059ab1b615bb098ed0c5c92167&chksm=97a1272ea0a5052232baab595593cc6495c5aded88f375a62b67f631f31a5433248d47708b75&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "AI 蠕虫预警：15 台 55 美元电视盒子，跑起 260 亿参数模型",
+      "digest": "Anthropic 前沿红队实验证明：小型 AI 模型距“在商用 IoT 设备上自我复制”或仅剩数月——当模型权重本身成为恶意软件载荷，“数字黏菌”式蠕虫离我们还有多远？",
+      "published": 1791961798,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247520896&idx=1&sn=4f25137305c30f83f32b95c65f31a6e4&chksm=eb19da5e9edc969fb2b6b937951a96c702041bcd36b782c1b88746227e3e2ed21231ad5c57f6&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "微软10月补丁日多个产品安全漏洞风险通告：1个在野利用、36个紧急漏洞",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1791940204,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507773&idx=1&sn=823c603b215ae5a98e0a2fce23c33029&chksm=ff37f56cc5f37bc363b96a83964c818696d030363acbbc09f6495a3220cf9e696e7ae74beb3f&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "无源码也能看透？安恒推出“明鉴纵深风险检测系统”破解风险审查难题",
+      "digest": "看不见的风险，也能被看见、被验证。",
+      "published": 1791939644,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650653029&idx=1&sn=3b0f05617dc8008b189d8ecb1ddeaf16&chksm=bf21a4efa499cdf93e81cfbca88be1454af69dba5654e30f8725f239604aacb9ff69e456b6ca&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "威努特安全网络",

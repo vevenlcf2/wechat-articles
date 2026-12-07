@@ -1,0 +1,21 @@
+{
+  "date": "2026-07-28",
+  "articles": [
+    {
+      "account": "深信服科技",
+      "title": "全球前四、国内第一：深信服AI高分登榜CyberGym权威安全评测",
+      "digest": "不止于登榜，创新成果正走进企业研发流程",
+      "published": 1785237540,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650611412&idx=1&sn=6ad11a2c9081fa6ff5cb870ae45b555d&chksm=bf2327130ff1d2e0067a2f5e979434ad078697607365f7697039e47e6dc3b732ab6f8f7346a4&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "华顺信安威胁情报中心",
+      "title": "【热点安全风险】7月28日 | Fortinet FortiSandbox 漏洞 CVE-2026-25089 与 CVE-2026-39808 进入 KEV",
+      "digest": "",
+      "published": 1785195000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247484506&idx=1&sn=fdc48b7f71d72aa924eff899def96d6f&chksm=f15333316b0eda002635f3b76e13d711d0fb16589dbe6c51cace79f191f20ded63acb69fe52d&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

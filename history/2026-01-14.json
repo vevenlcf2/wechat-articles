@@ -1,0 +1,13 @@
+{
+  "date": "2026-01-14",
+  "articles": [
+    {
+      "account": "360威胁情报中心",
+      "title": "APT-C-06（DarkHotel）利用U盘内安装程序传播恶意载荷的攻击活动报告",
+      "digest": "继APT-C-06（DarkHotel）在2025年6月份使用恶意软件展开一波攻击活动[1]后， 我们又在2025年下半年监测观察到另一波相似的攻击活动。",
+      "published": 1768383000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247507786&idx=1&sn=b66895d9e7266b8b68e975fea5b15f96&chksm=f83ebfe11203856ffcd4645bbdf564755de14f1eb22694da66a8cec1a54630257d83ab7be8d6&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

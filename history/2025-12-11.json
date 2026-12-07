@@ -1,0 +1,29 @@
+{
+  "date": "2025-12-11",
+  "articles": [
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】Gogs 远程命令执行漏洞（CVE-2025-8110）",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1765448007,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493018&idx=1&sn=0a45ee7bc43dbddbde2b6433963eca36&chksm=972744b6ce182721394a6c718b5bc7fcdaee8c4e722754668fa5896ca750c6fea8317d0d02b0&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "科来",
+      "title": "从人工到实时，电力用采的运维升级之路",
+      "digest": "科来保障电力用采全链路，提升运维效率，助力“双碳”目标达成。",
+      "published": 1765443809,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkyNzIwMjA5NQ==&mid=2247499566&idx=1&sn=406baa01a31e743fa3b38e50e2de7bb0&chksm=c3f96a32b7d2385b9da8422dc2086ad6d2b2df967ff2e66b918871a2d712df240413feaa28ac&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360漏洞云",
+      "title": "报告发布 | 漏洞情报选型指南报告",
+      "digest": "数世咨询专业报告深度解读，360漏洞情报解决方案助力企业构筑精准主动防御能力，实现漏洞风险先知先防。",
+      "published": 1765437720,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5MTc5Mzk2OA==&mid=2247503919&idx=1&sn=56528995065564e314b3c11a7ae15573&chksm=ce89d1d01f882b3b20d0c7d69fc60a0f203d2279e0a1f37d37c2b5f22a0ac8614a8f911841c4&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

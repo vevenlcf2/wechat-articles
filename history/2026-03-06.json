@@ -1,0 +1,29 @@
+{
+  "date": "2026-03-06",
+  "articles": [
+    {
+      "account": "360安全应急响应中心",
+      "title": "赛博龙虾安全养殖指南：你的 AI 心腹，可能是隐藏大患",
+      "digest": "养虾一时爽，风险要设防，别让「心腹」变「心腹大患」！",
+      "published": 1772797771,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkzOTIyMzYyMg==&mid=2247496043&idx=1&sn=95d878252ec69974dcb36f53ef9f194c&chksm=c3d630cb2366063996bbad8011f4359f9b38edbb847704b733dfd3085c6c800a3ba2a3a903a4&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭科技",
+      "title": "PR堆积如山？Code Review太费时间？长亭科技发布免费 AI Code Review 机器人",
+      "digest": "强势围观！",
+      "published": 1772787600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390206&idx=1&sn=5104c2afaf53abac161392d16be35259&chksm=8c8bc6d9508fc2435762b2c983be48a5444a7274a2c787d05888dfc1a28209c4c0895552d621&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭科技",
+      "title": "开年连中三元！长亭科技全栈智能安全能力获国家级采购全面认可",
+      "digest": "👍 👍 👍",
+      "published": 1772787600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390206&idx=2&sn=a47b74ff63dfcc66fe4e252bac989a5c&chksm=8cbefce28bdaf7c72fc8ab9b33a00640d2f84fe51a2158614f053ded8fd69334a3204baa2d76&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

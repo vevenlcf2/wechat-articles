@@ -1,0 +1,13 @@
+{
+  "date": "2026-03-25",
+  "articles": [
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【安全预警】AI模型网关LiteLLM遭PyPI供应链投毒",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1774435436,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493169&idx=1&sn=dad5f5a722804171fc503e0b1a9987f8&chksm=97d69f63ebdc22c4412d8eb7a7a1cf1166b072140a56a3e31f35a2133db88296201c3407d7e9&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2026-03-16",
+  "articles": [
+    {
+      "account": "长亭科技",
+      "title": "长亭「捕虾」工具开源首发！企业级 OpenClaw 风险监控实战指南",
+      "digest": "文末下载长亭自研开源“捕虾”小工具ClawLens",
+      "published": 1773656810,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390246&idx=1&sn=266f92ba5eebd701022b3a2567036cbf&chksm=8ce57a506d583fd9a2fa0bcd7eea6f80e2e59e0b25e310940d9342fdb7acc792e311701e6f76&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】泛微 E-cology10 多个远程代码执行漏洞",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1773651573,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493123&idx=1&sn=428ca62b9d879f3ef4f433194519e90d&chksm=97902756c7fb042a33ffa811d1e43c6eb43c6689ba2bf1707759ebce6a398e02247eb5870c52&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

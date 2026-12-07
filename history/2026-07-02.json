@@ -1,0 +1,29 @@
+{
+  "date": "2026-07-02",
+  "articles": [
+    {
+      "account": "科来",
+      "title": "告别“有数据无全局”，赋能临床信息系统数字化精准运维",
+      "digest": "科来让流量转化为保障临床信息系统连续性的数字生产力。",
+      "published": 1782982929,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkyNzIwMjA5NQ==&mid=2247500023&idx=1&sn=ae47255cbe7464bfe79859b4a6ae9d71&chksm=c333bdfdfb5f790a45b53040ca39cef5821e1207cfcde9245fd0ced52cd4cbfc9d81c395afe1&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360安全应急响应中心",
+      "title": "智能体风险视角下的AI Native安全运营演进实践",
+      "digest": "从Agent风险监测到Agentic SOC：智能体风险视角下的AI Native安全运营实践",
+      "published": 1782961965,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkzOTIyMzYyMg==&mid=2247496367&idx=1&sn=00c8dfac685784401a9ee6301568739a&chksm=c34aa982cf8a2fbda8001140cdee614024c6a4f5eccd4b2de76a49e9078f387fcc9734752aa7&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "华顺信安威胁情报中心",
+      "title": "【热点安全风险】7月2日 | Microsoft Defender本地提权漏洞CVE-2026-33825（BlueHammer）已被勒索攻击利用",
+      "digest": "",
+      "published": 1782948600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247484396&idx=1&sn=448dc62912f167f0396e4dc947b9d2d9&chksm=f199328b8d91f0293007f8c5c43def6c13e7d3cb5a69f811cf617670dbb5109ad258c6066101&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

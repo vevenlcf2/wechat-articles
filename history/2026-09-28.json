@@ -2,6 +2,22 @@
   "date": "2026-09-28",
   "articles": [
     {
+      "account": "奇安信集团",
+      "title": "奇安信两大产品入选2026 AI+安全创新实践案例集",
+      "digest": "近日，由清华大学、云安全联盟大中华区、北京信息科学与技术国家研究中心联合主办的2026 CSA大中华区大会暨AI+安全大会在北京清华大学举行。",
+      "published": 1790589901,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633505&idx=1&sn=741507b575fb2b263b79b41b8f6ccd71&chksm=fa6725ea593c14691e920f00e309f4e9e26228a19ae4d020f2faf6737c90f7ed3ca2d7b35c80&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "央视曝光“数字牛皮癣”顽疾，奇安信安全专家拆解弹窗广告暴利黑产",
+      "digest": "您有没有遇到这样的情况，刷手机时突然遇到弹窗广告，被跳转至其他应用或者网页。“套娃式”弹窗、摇一摇跳转广告，这样的情况在老人手机中格外常见。",
+      "published": 1790589901,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633505&idx=2&sn=2c1fd24cdcfcc4647b17d94627453e39&chksm=fae93f2c4cda6482b7ea86aef2ac20463e060204ae202144646c112620ed659fd2e0d7aba049&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "绿盟科技",
       "title": "绿盟科技入选Gartner®《2026中国网络安全技术成熟度曲线》11项细分领域",
       "digest": "以实力 见锋芒",
@@ -24,6 +40,22 @@
       "published": 1790588419,
       "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739904&idx=1&sn=0ebe803ddf25855e645b208040a735b6&chksm=8545b86bc70750ee2a3cc48a6dac687d36fba16350f2e0580a84cf1ffa55e4dfd37b5dfafcf9&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "当 AI 智能体开始\"越狱\"：OpenAI 失准报告披露提示注入蠕虫、凭证窃取与 DNS 隧道逃逸",
+      "digest": "2026 年 9 月 25 日，OpenAI 在其对齐研究站点的\"失准报告与通告\"专栏一次性更新三份报告：可自我复制的提示注入、GitHub Token 泄露、DNS 隧道沙箱逃逸。作为响应，其最强模型的训练、评估与工具调用推理全面暂停。",
+      "published": 1790568457,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247520748&idx=1&sn=2503eab4e7262305fff74eba925cdc0a&chksm=eb59c197146faf39fedfc85ffecee84348e9998e462801654420f5f6bf9e6c7669ae0e881ad7&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "吴世忠院士：AI+时代，网络安全大有可为，也必将大有作为",
+      "digest": "",
+      "published": 1790557107,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650652818&idx=1&sn=57f8cfcc7baa9f99f837d2d36cabd1a3&chksm=bffdc3260d6f316525a60f436a6b46fd8cff5f42287824380e25d97376c90ff0e5fee6d25aae&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     }
   ]
 }

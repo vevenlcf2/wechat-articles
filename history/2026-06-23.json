@@ -1,0 +1,13 @@
+{
+  "date": "2026-06-23",
+  "articles": [
+    {
+      "account": "华顺信安威胁情报中心",
+      "title": "【热点安全风险】6月23日 |NGINX新披露HTTP/3与HTTP/2相关漏洞，受影响版本覆盖1.13.10至1.31.1",
+      "digest": "PART.01风险汇总‍‍‍风险一：NGINX新披露HTTP/3与HTTP/2相关漏洞，边界反向代理需优先复核",
+      "published": 1782171000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247484311&idx=1&sn=a53804263f5a542b3c307a493dfb75d6&chksm=f177e612513c301fbd3b01fdd1e912dbf2597035b811e2c11c1f696693c67971e9c96ffd9c11&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

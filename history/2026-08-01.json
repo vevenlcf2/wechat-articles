@@ -1,0 +1,21 @@
+{
+  "date": "2026-08-01",
+  "articles": [
+    {
+      "account": "深信服科技",
+      "title": "启用内存分层后，超融合还能抗住核心业务吗？联合生态测试给出权威答案！",
+      "digest": "",
+      "published": 1785546510,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650611504&idx=1&sn=7109f7794eeb56276fce9a5a6dfe7737&chksm=bfe7a824dc1cbf4d3ec9b6d8f5c2f7d031d37e1e88c737bef75b7cef36981c02fa78fc5a82c4&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "绿盟科技研究通讯",
+      "title": "AI与云安全事件案例分析周报｜2026.07.27 - 2026.07.31",
+      "digest": "",
+      "published": 1785542400,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500125&idx=1&sn=c6044ad7a82c26c1f2f9e3f16d088e27&chksm=e9f60911d0180a904f48004d906f344a36df4c617b00580c59bc46b9a8f00dfd27f14fff4f64&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

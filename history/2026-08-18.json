@@ -1,0 +1,45 @@
+{
+  "date": "2026-08-18",
+  "articles": [
+    {
+      "account": "众智维安",
+      "title": "邀请函 | 众智维科技与您相约2026南京人工智能产业技术合作交流暨企业科协赋能发展大会",
+      "digest": "期待您的到来！",
+      "published": 1787045414,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247495774&idx=1&sn=f0a77bf9045b2c98cfbfde21b78dc013&chksm=ff81bb5cdc4ec6cccc05fce55fe7638c3dfae6f73d0202be482c2ad7031fb8e5090523caa9f7&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "启明星辰集团",
+      "title": "启明星辰周涛：AI重塑漏洞攻防范式",
+      "digest": "",
+      "published": 1787045003,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739440&idx=1&sn=fd9cd033facb8c637a5900f204e19927&chksm=85dab84328bedb6daa10fe64a81de589f6e9e2e5cadda7419d9c8f18c2bd721f2c095c79a2c9&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "华顺信安威胁情报中心",
+      "title": "【漏洞预警】PostgreSQL to_char 堆缓冲区溢出漏洞可导致远程代码执行 (CVE-2026-14669)",
+      "digest": "让风险可见，让攻击可控",
+      "published": 1787038376,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247484636&idx=1&sn=b9bc8e64c4e2c6348aedbbe66eb0d88e&chksm=f100b27e791c75435229d958c69c5d72a5472d3e231e30ca991409fd12ef3646e16bc12e8adc&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【已复现】PostgreSQL 远程代码执行漏洞(CVE-2026-14669)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1787034920,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507128&idx=1&sn=5a09999ea6e550e3265d69024d1d4a15&chksm=ff59db35d7f3d4f843da72a3a3215a0ea15c2fb9e9540f2e240388f0ffd86bfcc9243d924438&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安天集团",
+      "title": "用 AVL Code 手搓一个基于 FPGA 的 TF 卡仿真器",
+      "digest": "用FPGA“手撕”一个SD卡仿真器，有用又有趣！",
+      "published": 1787024100,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215319&idx=1&sn=144d38ebcbdcea90ca1168c62bc95030&chksm=bf4bdc50fc525ba40ca1621d740e7d60fe81830a6aa19bf656a430418eea06dac9bafdd21d44&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

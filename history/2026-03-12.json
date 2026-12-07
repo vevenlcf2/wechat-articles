@@ -1,0 +1,21 @@
+{
+  "date": "2026-03-12",
+  "articles": [
+    {
+      "account": "华顺信安",
+      "title": "OpenClaw爆火背后的安全风险与加固指南",
+      "digest": "国家工信部NVDB发布预警，企业部署AI智能体需警惕陷阱配置",
+      "published": 1773308077,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUzNjg1OTY3Mg==&mid=2247492781&idx=1&sn=915fced5a868cc9a8a4330e1c0b7fc7c&chksm=fb1d2601293ce8296f2eac52d908e9c100534a448605d371bfbbaeb22e6d15af759d1c9096d8&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360漏洞云",
+      "title": "关于防范OpenClaw（“龙虾”）开源智能体安全风险的“六要六不要”建议",
+      "digest": "",
+      "published": 1773288088,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5MTc5Mzk2OA==&mid=2247505073&idx=1&sn=0449f4fd03af7b7aab1c9a6d467b018b&chksm=ce4b1ed79ae0fea62a702615aadcc7d801a9c51ae152041a91299e87162be979a1b241b8f63e&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

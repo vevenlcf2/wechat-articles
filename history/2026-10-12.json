@@ -2,6 +2,30 @@
   "date": "2026-10-12",
   "articles": [
     {
+      "account": "深信服科技",
+      "title": "网数一体、AI驱动——大唐华银电力如何以AI重构发电企业安全防线",
+      "digest": "安全运营不再是“成本中心”，而是让业务跑得更稳的“助推器”",
+      "published": 1791802564,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650614193&idx=1&sn=e91159baa8f7edd7c56dcc55b1e67f1f&chksm=bfe1cfa18f931e8d79cabb31e14fc33e116d76207a9c7638de5af64c5736a59a4bc09e91881b&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "国务院发文推动新质生产力，AI安全写入顶层设计",
+      "digest": "近日，中共中央、国务院印发《关于发展新质生产力的意见》，围绕5方面部署19项重点举措，全面规划新质生产力发展路",
+      "published": 1791798991,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633573&idx=1&sn=4520dd4f96ef1e6d9de43b3ed753c9e5&chksm=fa3595d3be023986301b4c813a2418daf23200dca1087374d695becd45a2fc8ddf6c48203f8e&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "AI网络犯罪黑市已经成型：售卖商品激增，ChatGPT会员0.7元起售",
+      "digest": "AI 网络攻击工具完全商业化，导致企业蒙受千万损失",
+      "published": 1791798991,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633573&idx=2&sn=5860cbbf05c2e7d842f0ec36cbbf6237&chksm=fa9e61e3138b0b3a6e6c93e65e359eb6b4ea6064355210fdc7b338fd41128455d37254d0d0e5&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "绿盟科技",
       "title": "如何防范“数字员工”越权风险？绿盟科技智能体安全秋季成果重磅发布",
       "digest": "清风拂境·智御全域",
@@ -16,6 +40,30 @@
       "published": 1791792347,
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480365&idx=2&sn=c09e5c866c6d14e080259bcd6b25c82c&chksm=bf36ba16b884fff3b9a30cf2566ae2f558de1fbb48e7a35e6b9962095b07469ba39c02e90865&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "窃密木马盯上 AI Agent：Warden Stealer 三个月蹿红，专偷 Claude、Cursor 的\"钥匙\"",
+      "digest": "在 Lumma 被多国执法机构联合打击后留下的市场真空里，一批新窃密木马正在疯狂补位——Warden Stealer 是其中蹿升最快的一个：Rust 编写、构建级变形、自带加载器，更最早把目标对准了 AI 助手与 AI 编程工具的本地凭证。",
+      "published": 1791787231,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247520870&idx=1&sn=f213058551e4aba138cd49b241f61abe&chksm=eba656cd76a802dda44c5813893d85c9c1f72914671f72504940047e4d1d3fe29fc646b55c8f&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "一周年回顾：深度剖析“漏洞工厂”，揭秘中国版Mythos的构建之路",
+      "digest": "",
+      "published": 1791767101,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650652984&idx=1&sn=4991b0811fbe76ac0734860232420f2c&chksm=bf76576c34f3472ffddc5d4fe32d5007c932d8c18e256eca1bfad5cb8f6bf72e1ca12c741bb1&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "光明网报道|当AI学会自己攻击，安全如何以“实招、实战、实效”同步进化?",
+      "digest": "",
+      "published": 1791767101,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650652984&idx=2&sn=9d042e69d5df0d60c8a7a95f4471aff1&chksm=bfc0bd27bb2aed47ba240724e31ce79efe0a1c0f08ede0e7455271c0958a07a06081a0079bfc&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "威努特安全网络",

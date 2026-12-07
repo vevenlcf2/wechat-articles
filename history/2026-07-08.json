@@ -1,0 +1,45 @@
+{
+  "date": "2026-07-08",
+  "articles": [
+    {
+      "account": "360安全应急响应中心",
+      "title": "面向客户端漏洞挖掘 Agent 的设计与实践之路",
+      "digest": "本文介绍我们针对客户端场景设计的漏洞挖掘 Agent 系统：TianTi文章从实战案例出发，逐步拆解其架构与设计理念",
+      "published": 1783505931,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkzOTIyMzYyMg==&mid=2247496453&idx=1&sn=a49e0e80d8fde3b37eb4c719eb55fc66&chksm=c382aae88a3d7c86922920d1d65a12de8733b4598d1bec048716dd418a907d086e47806c21db&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360安全应急响应中心",
+      "title": "[Agentic Skills 投毒]：免杀技术、语义混淆与三层防御框架",
+      "digest": "[Agentic Skills 投毒]：免杀技术、语义混淆与三层防御框架",
+      "published": 1783505931,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkzOTIyMzYyMg==&mid=2247496453&idx=2&sn=28bf9918ad8ddbe4c59a19cb15fad224&chksm=c3eb600c0cbf3d0b28b1dcde252135b2dc65d1b6d2fdae959411bab2c1c027f3738520da3708&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360安全应急响应中心",
+      "title": "用 AI 挖 AI：多 Agent 协同时代的链式逃逸",
+      "digest": "",
+      "published": 1783505931,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkzOTIyMzYyMg==&mid=2247496453&idx=3&sn=3b01aef9d16348c291bb38217cfe0d1c&chksm=c3d8e843032c8ccd0ed63190b6fb7ebac15754ea8966a68ac98232620202b9d2dcd37b6c43cd&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360威胁情报中心",
+      "title": "APT-C-36使用新加载器开展攻击活动",
+      "digest": "360 高级威胁研究院监测到，2026 年 5 月盲眼鹰 APT 组织发起新一轮攻击，其利用搭载.NET AOT 编译技术的新型加载器加载 DCRat 远控木马，依靠原生机器码提升隐蔽性以控制受害主机。",
+      "published": 1783503000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247508740&idx=1&sn=7462e1127fcbe10281f7af3e1ea494d6&chksm=f81a078feb60eb4bb4c64d52677aa9ca842684e07c21d307c36dc787c49e39417ab6231428e8&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "华顺信安威胁情报中心",
+      "title": "【热点安全风险】7月8日 |BeyondTrust RS/PRA修复多项漏洞、Gitea Docker镜像CVE-2026-20896出现探测",
+      "digest": "",
+      "published": 1783467000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247484413&idx=1&sn=87f13156ab975ff09886b23a0ead9e73&chksm=f1219c95acc016dc832e1f64103a439254b540c00f455b8b98563e5b94157b138e1fcfcbb610&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

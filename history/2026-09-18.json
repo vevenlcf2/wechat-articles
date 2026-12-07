@@ -10,6 +10,22 @@
       "archived_at": 1796616609
     },
     {
+      "account": "奇安信集团",
+      "title": "华为全联接大会2026：奇安信联合华为昇腾发布智能体安全联合解决方案",
+      "digest": "9月17日，以“智启新未来”为主题的华为全联接大会2026在上海正式开幕。",
+      "published": 1789735810,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633366&idx=1&sn=d0001bfb84b7904ad520693b42f54358&chksm=faf6df736e6a283e0efe2e13b0bb7dc1ef823303fc8097685318808adb9cdf8676896e92f90f&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "迪拜GISEC｜奇安信面向全球发布代码安全智能体Qcode Agents",
+      "digest": "该产品以多智能体协同架构为核心，将代码安全能力深度嵌入软件开发生命周期，旨在为政企客户提供应对人工智能时代软件供应链安全挑战的创新解决方案",
+      "published": 1789735810,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633366&idx=2&sn=b48ad258c86411912b2615b2b92fd7e8&chksm=fa25520a5aacd5a80dac1c8290d24fe1ddbcbe53d31124ecbec090c9076a80403e0373e16cab&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "启明星辰集团",
       "title": "国际首证！启明星辰集团AIDR获赛可达“东方之星”认证",
       "digest": "",
@@ -34,12 +50,68 @@
       "archived_at": 1796616609
     },
     {
+      "account": "安天集团",
+      "title": "2026中国网络安全创新创业大赛 | 安天AVL Code获奖",
+      "digest": "安天\"AI+安全\"融合创新路径再获认可",
+      "published": 1789722000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215515&idx=1&sn=1dea52c669e041d35f049f0fdce5bb1e&chksm=bf968d8ab21db361dec1a2b68348f5964995c6b9cfed5795cdc720dcd57ca5830d9eafc08881&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安天集团",
+      "title": "新华社 | “从网安超级模型到网安超级智能”技术报告会举办",
+      "digest": "聚焦人工智能+网络安全，研讨网安超级模型向网安超级智能演进路径。",
+      "published": 1789722000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215515&idx=2&sn=2056ea075a7464fb082b3cb9a5f8973e&chksm=bf97b60f5208b4fc386a126c151e9b321bb951c7fa7f8bc7c0d42feeed3e3143a351b21185b7&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "绿盟科技研究通讯",
       "title": "AI与云安全事件案例分析周报｜2026.09.14 - 2026.09.18",
       "digest": "AI与云安全事件案例分析周报｜2026.09.14 - 2026.09.18",
       "published": 1789719923,
       "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500300&idx=1&sn=801a881290e1f047de6c1cdabab2b19a&chksm=e94722c814d8947af4b56040402d0c24cedc9b59a3c51d4fce961c22012b655c65a117f41cbe&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "一张图片打进 OpenAI 内部代码库：Claude 助攻的 72 小时攻击链复盘",
+      "digest": "Hacktron AI 针对 OpenAI 的授权安全研究：一张特制 HEIF 图片打穿 Discourse 社区论坛服务器，SSO 令牌横向进入员工 ChatGPT / Codex 账户上下文，最终借 GitHub 连接器触达内部 Monorepo——三层边界、完整时间线与防守启示全复盘。",
+      "published": 1789719580,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247520635&idx=1&sn=3c4e4803b0c06c11bd1c0072d499aee2&chksm=ebbde18b190ad095c64f0efd901f61cead584485ea2b3b9b31e467874b0aa82fb7db733cb1f7&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "每周高级威胁情报解读(2026.09.11~09.17)",
+      "digest": "APT36 发起 RapidRust 攻击，投放 RUSTYSHADE 等多组件恶意套件；夜鹰（NightEagle）团伙针对俄罗斯企业实施定向攻击；朝鲜 IT Worker 利用 Discord 群组招募中间人实施求职欺诈；Cyclops Blink 新版本现身，增强嗅探与内网侦查能力",
+      "published": 1789719580,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247520635&idx=2&sn=bfc3819c83ad27cf38b330b18da89f40&chksm=eb6f11dde2a43ab99687711aa4c45d65dce6a560d462f7e87a14a670ed5e9b46a78ebe4385fc&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【已复现】CUPS 本地权限提升漏洞(QVD-2026-70361)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1789714200,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507636&idx=1&sn=287f2ab9ef346511394206fe57e15917&chksm=ff768fc85b4bc27ca4c01587e4fa9d06a9ba8fc75200b50ef95ae8f9d6736bfc14bb08fd7839&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "安恒信息荣获华为2026数通最佳合作伙伴奖！",
+      "digest": "华为面向全球生态伙伴体系的年度重磅奖项",
+      "published": 1789693193,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650652553&idx=1&sn=31d2bd895681624c99aac107058273d9&chksm=bf07685e30c6653051fcf86a9c13dafe55c506288cfbac7e1ee6108bcf8ac8ceadbd0dab7ff9&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服科技",
+      "title": "网安周双料第一，深信服AI原生护航智能时代！",
+      "digest": "深信服AI原生安全能力，获国家级权威认可",
+      "published": 1789692000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650612928&idx=1&sn=0ada498ecb08aa4a9db6afa11fee5678&chksm=bfaf5cc0d61e3cc2133d1c7764eed1dd17a88698323492cd67dfb106c7c5217423bf749b2d75&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "威努特安全网络",

@@ -10,12 +10,68 @@
       "archived_at": 1796616609
     },
     {
+      "account": "360数字安全",
+      "title": "部署可私有，业务不重构，安全有兜底，360 AI企业工作台正式发布",
+      "digest": "360 AI企业工作台正式发布，搭载企业安全浏览器与纳米Work双引擎",
+      "published": 1793270404,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587130&idx=1&sn=75e9c99dded036513a77db8c8b91ad97&chksm=9eb041c038d5813390bd9839f7eef43818f2c9defcace6d0115d0bb51029e485a1efe8633553&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "补丁已发，为何仍有NAS被锁？360 AI安全专家还原Cerber攻击链",
+      "digest": "一场赶在补丁普及前发动的勒索，360 AI安全专家从样本揪出幕后元凶",
+      "published": 1793270404,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587130&idx=2&sn=4d35a757c244c729761e137782cac87f&chksm=9eaebf896f607a2d63659f62241898163348588579ee1b1cd5c07d0e3038bc8b6a201772bc74&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "信息化“十五五”规划发布：网络安全单列成章，AI安全被重点强化",
+      "digest": "近日，中央网络安全和信息化委员会印发《国家信息化\"十五五\"规划》（以下简称《规划》），围绕\"建设三个体系、提升",
+      "published": 1793269294,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633709&idx=1&sn=a87cfced20b9e492395880186289b571&chksm=fa4109d50d56cd211f2549b8cf926a028c2be16a5f83885c4632328eaf2ed06dcb78197c56bc&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "广西交科与奇安信集团签订战略合作协议",
+      "digest": "",
+      "published": 1793269294,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633709&idx=2&sn=e69537753165f6978db5650ae5afa0af&chksm=fab9a10609f7dc2db5b673d60ad58a6416fbdb1fecf519811e9253c398b7f517b86bd6d80452&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "绿盟科技",
       "title": "乘风破浪，已然启程 | 绿盟科技2026应届生入职培训圆满收官",
       "digest": "一场关于热爱与成长的旅程",
       "published": 1793264400,
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480942&idx=1&sn=4e9f9f488e99c4bdd6e5e337fa6b6611&chksm=bfd6531bb4dd37e2a3d3755217686c3300c6c8e336b751c20c714b2fda8390a8810d5c418e5f&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "深信服科技",
+      "title": "某四大行×深信服 | 以AI破解“无特征攻击”检测难题，入选2026 IDC金融AI创新案例50",
+      "digest": "IDC中国2026年最具代表性的金融数智化升级实践案例。",
+      "published": 1793260735,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650614823&idx=1&sn=3d520933892c807e11765553ce0d6465&chksm=bfb39ca99eac8141ee995d09c9f2ebf976aa387e954198b7b97d2255384c6612a7991dba0f3d&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "蝉联南京市培育独角兽！众智维科技以“AI+全域安全”筑牢硬核护城河",
+      "digest": "实力诠释科技先锋魅力",
+      "published": 1793257200,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496062&idx=1&sn=f677b062d06d935e89a621f025f213a0&chksm=ff2cd0e2fb4b0d7a351eebc4d611a6059b37a0e45414a840bebc8a2e7e8de8a01119f736c568&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "网络安全威胁2026年中报告",
+      "digest": "199篇公开报告、84个攻击组织、37例在野漏洞……《网络安全威胁2026年中报告》系统还原APT、勒索、黑产、漏洞利用与AI安全风险全景。",
+      "published": 1793253594,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521175&idx=1&sn=17b10496d5774fd3a46748981630b9b7&chksm=eb17c6ed70a216335425f5eaf2d15ccc17ff9114e25d179cad888d0973ac08eab2511ef0ba62&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     }
   ]
 }

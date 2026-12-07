@@ -1,0 +1,37 @@
+{
+  "date": "2026-07-20",
+  "articles": [
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】无需 gadget、黑名单失效--Fastjson 1.2.83 远程代码执行漏洞",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1784545380,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493249&idx=1&sn=117bdf1acec5e7493910c2335141d0c5&chksm=9724795991bd29e2ee1356adce1aa55098ae1be8d71f9c5603a91732424a478991c4aca4882f&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "WAIC 2026智聚长三角·AI安全赋能产业创新论坛圆满举办，政产学研共建产业协同防线",
+      "digest": "聚焦 AI 原生安全 长三角探索跨域协同治理新范式",
+      "published": 1784544925,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586627&idx=1&sn=c068495536523a8ef6774f7d0fb4d4b8&chksm=9e2c7168c93678b6c42eab8168e36e5ecc3cee00a5fea8ecd3fe38082362b5315a8dbd3eb9f1&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "国家级赛事“天网杯”启动 360提供全方位技术支持",
+      "digest": "聚焦大模型与智能汽车安全风险 360深度支撑“天网杯”",
+      "published": 1784544925,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586627&idx=2&sn=740f8373141d683595032abef6b82f15&chksm=9e8f15c5eff5a5ecfc1d74e378e8bfad35d30b68138c7e644de247e399760923464fe63f962b&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "华顺信安威胁情报中心",
+      "title": "【已支持检测】影响千万级资产！WordPress Core 未授权场景下可致RCE (CVE-2026-63030/CVE-2026-60137)",
+      "digest": "让风险可见，让攻击可控",
+      "published": 1784515595,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247484455&idx=1&sn=2b3489983ae2dd932139f05185d279a5&chksm=f1b0802acb221439472aa67bac789c3a8d2271618f910f4abf6b9d170c915a3fea683f4edf06&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

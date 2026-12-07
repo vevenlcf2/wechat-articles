@@ -2,12 +2,60 @@
   "date": "2026-11-03",
   "articles": [
     {
+      "account": "奇安信集团",
+      "title": "以安全为基，寻AI破局者：安全创客汇全面升级为AI创客汇",
+      "digest": "",
+      "published": 1793712113,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633759&idx=1&sn=34ba589671f2fdad2591cbd01cfd14f9&chksm=fa9f877868263727fe57a4a353ec7dabf95e7e7acf763f818c5e0fc318b12065783bbfdd2974&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "又一知名AI应用平台被黑，警告所有用户更换托管密钥",
+      "digest": "近一个月来AI密钥盗用攻击猖獗",
+      "published": 1793712113,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633759&idx=2&sn=9119f15dbc885834f7575dd74dbc0658&chksm=fabec65ac40f61c8ab4c884311f85bc2239579bea721063fd85df87fd7a545bd30a208f2aa4c&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "启明星辰集团",
       "title": "启明星辰亮相2026世界互联网大会“互联网之光”博览会",
       "digest": "",
       "published": 1793701845,
       "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740150&idx=1&sn=2090e450e5558be7ecd579b3a6704ea0&chksm=8540421bb94cfb306a27143567d4ba98c6270edc5809acd262bd978db230f39f2a9bb9e8c600&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "360数字安全",
+      "title": "360获世界互联网大会杰出贡献奖，系唯一获此殊荣的AI安全企业",
+      "digest": "",
+      "published": 1793700129,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587178&idx=1&sn=709cfd714b4712c616af9dcfadc05d5f&chksm=9e6d93e32d605208d2a680ea39a8828204992b26c8174c1df641ac3d4c4c869ff2efaf914681&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "香港网安攻防演练告捷！360斩获大陆厂商第一，“破阵子”7小时测试资产超5万",
+      "digest": "“破阵子”7小时测试资产超5万！360斩获香港网安攻防演练大陆厂商第一",
+      "published": 1793700129,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587178&idx=2&sn=d82251261cdd2ff7229a637347ae7e6d&chksm=9ef3b2a6e108a49071dfc929d48f27294faafc4e54807b00e9dc3ec4a49c34f1942f9cbdcf44&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "360终端安全多租户平台正式发布，赋能先进制造业集群安全治理",
+      "digest": "分层智能体释放专家治理能力，360搭建先进制造业终端安全托管底座",
+      "published": 1793700129,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587178&idx=3&sn=3c7699c7c626a3cfa646f9867f73eda7&chksm=9e721c074aa4964532fc8564de23d4e262acec21424017d51375aec063f8ca24d5ad38ea04d3&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【已复现】Linux Kernel IPv4 TCP 释放后重用漏洞(CVE-2026-98432)安全风险通告第二次更新",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1793699019,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507998&idx=1&sn=be5814f110096f1e65ec30a7a35c573f&chksm=ff04f76ac1456b871f8e36dda9fcca1db803b67d9f687ff5a82d411e956eae4709829a850746&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "绿盟科技",
@@ -32,6 +80,30 @@
       "published": 1793696753,
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481010&idx=3&sn=4f71577a8c5eec0a5953ae9800bf98ad&chksm=bf4138b5044a493325faf8c82887c9045685eeae01c9f9ab911e9b6b119287485df6fd9b3f60&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "AI 智能体 12 小时进入 Anthropic 内部系统：真正的入口是第三方业务软件",
+      "digest": "一家以先进 AI 模型闻名的公司，被 AI 智能体辅助的安全研究人员从日常业务软件一侧进入内部系统。被利用的不是 Claude，也不是 Anthropic 自研代码，而是未具名的第三方行政与销售软件。",
+      "published": 1793691564,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521216&idx=1&sn=2ef126b26e8ef91f178654694d91e947&chksm=eba55372432949034a01c5b54f9f6964e500948e32113307bccb0e186e4c7cc39967d092cfbf&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "2个月完成891个代码项目审计：这家大型企业为什么选择数字员工安小虎？",
+      "digest": "",
+      "published": 1793667921,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650653558&idx=1&sn=99e368ea5f21dfd65dc59776f05ae119&chksm=bfdec3478dd5334e261c06b0161586bc756ebdbf3e8a7c987efa87fc645c89921fc5f44f8489&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "登顶黄金名册！众智维科技实力入选毕马威「新质领袖」榜单",
+      "digest": "荣誉认证",
+      "published": 1793667600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496083&idx=1&sn=5a8d0fa84f80bf85608706796029b0cb&chksm=ff04585517844f53a4ccba292cbd840f29dd2097b1f56b30d0a0d36288f6678f0ea35e7094a9&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "威努特安全网络",

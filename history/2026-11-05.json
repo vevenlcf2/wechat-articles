@@ -18,6 +18,62 @@
       "archived_at": 1796616609
     },
     {
+      "account": "奇安信集团",
+      "title": "欧洲多国超市冷链遭破坏 奇安信专家：对涉及民生的控制系统，要守住底线思维",
+      "digest": "",
+      "published": 1793879601,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633782&idx=1&sn=8657386813c538276d5378c6d050fac6&chksm=fa987e7b4931a2959ea097e371051d54eba20cfa6e688404144260e9c0d061ae8fb89d4352d5&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "AI访问权限遭盗用，多家企业损失近千万元",
+      "digest": "",
+      "published": 1793879601,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633782&idx=2&sn=e892dd1980672bd6b80acb337ff0e3eb&chksm=faf44893e4f5553f1b95d13f66ebdea86b5090df9f18bed5985030697da22a7aba19145fcd8e&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【已复现】Synology DSM 身份认证绕过漏洞(CVE-2026-13639)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1793879261,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508031&idx=1&sn=be47d2b6316db564dc261a0d5a42bcd1&chksm=ffa1580a82ed3820a5d80585af5459e6292e762be6f86e26488f06a1316d316a392a4e8352ba&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】WordPress 更新条件竞争远程代码执行漏洞(CVE-2026-119977)",
+      "digest": "2026年11月4日，深瞳漏洞实验室监测到一则WordPress组件存在条件竞争漏洞的信息，漏洞编号：CVE-2026-119977，漏洞威胁等级：高危。",
+      "published": 1793872327,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526358&idx=1&sn=622f133ce8965c60bf31a4a225cfae5f&chksm=cf47764e46b93b56b046fc21e3d7b9149f26dab40e5a8bdf09dea0484fa585e2249da4e94cb4&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【高级威胁追踪(APT)】一起针对第三方支付机构的定向攻击工具包披露",
+      "digest": "近期，深瞻情报实验室发现位于 91.224.92.16 的 18128 端口存在未授权可列目录。目录内完整存放着一个用于入侵某国内第三方支付机构生产环境的整套工具链，共计 91 个文件，涵盖内存马、JVM 注入器、隧道组件、Metasploit 载荷与数据窃取脚本。",
+      "published": 1793872327,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526358&idx=2&sn=ec2dc65ec3b9c03bfb8689c7ce09e59c&chksm=cf9e3d45d0bfbf1898f270a2843aa6aee2d58e860c5983fced34f2703fea886713f554b3a6e2&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服科技",
+      "title": "华泰证券×深信服，携手打造新一代数智基础设施！",
+      "digest": "实现大规模桌面云迁移、以AI赋能业务发展",
+      "published": 1793871000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650614975&idx=1&sn=33421bfec5a321cf9258716cd8d36607&chksm=bfebbe1d678413aa7e3407bd16957c7979b7b85575a6145f941f10f98d5dc73dcca029dfae89&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "当“加载模型”变成“执行未知代码”：AI 供应链中的 GPU 挖矿陷阱",
+      "digest": "模型权重只有 42 字节、不含任何张量的“模型仓库”，真正发挥作用的是仓库里的一段 Python 代码——两波 31 个恶意仓库、超 3 万次下载的 Load/Mine 活动全景复盘。",
+      "published": 1793869538,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521244&idx=1&sn=e8992e0f55281e055dbc99ffe2538195&chksm=eb59d82fc6869ac434733bd39dca9c68e69eeccbd966fc16d1d36df254e2c57cb9c3203c13f7&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "绿盟科技",
       "title": "首张！人工智能渗透测试系统（增强级）检测证书揭秘",
       "digest": "将专家能力工程化、规模化、持续化",
@@ -32,6 +88,14 @@
       "published": 1793869200,
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481050&idx=2&sn=a7a31cd74a6284b359defa50ed3336e1&chksm=bf63f0089efe3ecb92c2523e4a1fdce4504e861cd49c9a829d791acf0ccc958bde1dec79beda&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "安恒信息",
+      "title": "上市七载，邀您共读“恒”的深意",
+      "digest": "恒者行远，远者恒新",
+      "published": 1793840759,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650653711&idx=1&sn=17c21c76463c20871647214c1c796e77&chksm=bfae1c0c2d73550aef2647174d94a4059c2934bfb3fa51e096fe94e0c1724fb53d14c3ce359b&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "威努特安全网络",

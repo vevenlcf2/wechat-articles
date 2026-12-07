@@ -1,0 +1,61 @@
+{
+  "date": "2026-06-18",
+  "articles": [
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Linux Kernel net/sched act_pedit 权限提升漏洞(CVE-2026-46331)",
+      "digest": "2026年6月18日，深瞳漏洞实验室监测到一则Linux Kernel组件存在权限提升漏洞的信息，漏洞编号：CVE-2026-46331，漏洞威胁等级：高危。",
+      "published": 1781774329,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525944&idx=1&sn=0068a85063edf376b9e29d4bdf0baf00&chksm=cfaa68af4b57f4ce772d41df81703752c7eefba6b3948b020ef78b5d245d71b33f4ff67f8a3c&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "网络安全信息与动态周报2026年第24期（6月8日-6月14日）",
+      "digest": "分享一篇文章。",
+      "published": 1781774329,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525944&idx=2&sn=d1d54a74d6c3a9d6be66bda1c71c7ef1&chksm=cf00a1061ed9415433ae6ee097858b79f599fe63fcbb4c366b5c14d2adf020e1861682b35b9f&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "绿盟科技研究通讯",
+      "title": "供应链投毒——利用仿冒PyPI实现AI助手定向误导",
+      "digest": "供应链投毒——利用仿冒PyPI实现AI助手定向误导",
+      "published": 1781772831,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500004&idx=1&sn=3ffecb7ed784c2ead09472ad7965f49a&chksm=e9dec7c98284c341a99d622e7829a05ec887262dd9599085df5579c44817383517f0ad802eb1&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "又快又好！关于网络日志存留专项治理落地实施，众智维一站式解决方案",
+      "digest": "日志全覆盖 · 留存全达标 · 督查零问题",
+      "published": 1781771400,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247495639&idx=1&sn=c4d47e4a1928cd4076138253b894b641&chksm=ff251a888326c5db05af51b3946532369fb46327e1eb65f30e64c981f84e5485bc3af9b46cdd&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "安全值守通知 | 众智维科技端午不打烊",
+      "digest": "24小时为您服务",
+      "published": 1781771400,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247495639&idx=2&sn=0a2b9ccaee81fd47701c726c89b4300a&chksm=ffd6c8689f58cdf6e01e339f553238c999f2ead3acc847819fd4733a4e86c3a167d31be7f550&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭科技",
+      "title": "领导者！长亭入选 IDC WAAP 2026年报告",
+      "digest": "再获权威认证！",
+      "published": 1781770576,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390498&idx=1&sn=241566edf99871d5625c2af2695ebf57&chksm=8c21e8e5440a7c2f93b1c71066b00d14f775a6ba7d2c40f0cc7b4d332c318f010549f08d0a4c&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭科技",
+      "title": "节日安康 安全不打烊",
+      "digest": "端午假期，长亭售后守护不停。",
+      "published": 1781770576,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390498&idx=2&sn=bbc9f37bcb62bb885b5071ddd040d6a2&chksm=8c3a2f5f19d34b3bdd410ee7400b1b5eea5568c71b9c47198f45eb8f63a9b81cc093ae28bd94&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

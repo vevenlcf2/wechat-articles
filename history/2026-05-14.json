@@ -1,0 +1,29 @@
+{
+  "date": "2026-05-14",
+  "articles": [
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "微软补丁日安全通告|5月份",
+      "digest": "2026年5月13日（北京时间），微软发布了2026年5月安全更新，共发布了138个CVE的补丁程序，比上月减少了109个。",
+      "published": 1778753528,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525604&idx=1&sn=4b178540cb7d9488b0e84b5fdfb8b2a8&chksm=cf935c4d0b0c2ff8ffc2afe2c7a04b357cf0a473b5c1ba17ebfbf148c27e0d22d67161027238&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "网络安全信息与动态周报2026年第19期（5月4日-5月10日）",
+      "digest": "分享一篇文章。",
+      "published": 1778753528,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525604&idx=2&sn=f599fa74f39255bca946a31c941946b3&chksm=cf7149b6f7f7621f556661b7a2c7ff66ef65d42ea736fb5414720702e0c5a509d664f9298747&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "御知智能平台正式发布：以最佳知识治理+Agent智能体实践征服企业知识管理痛点，驱动AI行业应用落地",
+      "digest": "企业的智能知识大脑",
+      "published": 1778745600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247495511&idx=1&sn=23e81c778e3b06600e996c562da94b50&chksm=ff1e9b52ebccb705115f1418beebfd0940862ff402ef05c016958c6a185f09ab63ababf1655e&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

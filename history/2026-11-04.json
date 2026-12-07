@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-04",
+  "articles": [
+    {
+      "account": "华顺信安威胁情报中心",
+      "title": "【漏洞预警】WordPress 核心更新流程条件竞争远程代码执行漏洞（CVE-2026-119977）",
+      "digest": "让风险可见，让攻击可控",
+      "published": 1793779858,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247485053&idx=1&sn=b76b80afc79c9710c8626c75a4b38186&chksm=f14b5fba261c1949be7eba8c419c7cfabd969f493d568a2ee3a9ea4c3f1c8470d3bc91d07d29&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "《美国AI泡沫的结构性风险与破裂前景分析报告》系列上篇",
+      "digest": "从300亿注水到5180亿负债：Anthropic困局与美国AI泡沫的顶点样本",
+      "published": 1793775600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496112&idx=1&sn=51adfb0d7690cf1f05bb10190c214f6e&chksm=ffffa27c27a8fd0619cecf1c63f37e9b4105df1cfdc93a0c05119632b13aedca0db98fee2c96&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "《美国AI泡沫的结构性风险与破裂前景分析报告》系列中篇",
+      "digest": "从稀土阀门到信仰资本：美国AI泡沫的结构性根源与历史镜鉴",
+      "published": 1793775600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496112&idx=2&sn=4ae7f88f5f641130c0f1e0d9396df38b&chksm=ff3f093b34276f21d527bacde04debf43eb99635f3a38b4c4c58e7f599beff4e1691accbdb19&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "《美国AI泡沫的结构性风险与破裂前景分析报告》系列下篇",
+      "digest": "潮水退去之后：美国AI泡沫破裂的情景推演与中国的应对之道",
+      "published": 1793775600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496112&idx=3&sn=6fd71da3b06a2ea80239be7d227768bf&chksm=fff2ccf398b6923b7561e6cf3ac411b69272b9a279653004a4fe3b6a403d570f36ab6e9b55ed&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "《美国AI泡沫的结构性风险与破裂前景分析报告》系列补充篇",
+      "digest": "补充说明",
+      "published": 1793775600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496112&idx=4&sn=6e22dde8cb0400780498d1b2cccfd894&chksm=ffbfe41c12edbbb0a86e1f201568275ae9a5a1e8cdcfabc30e0099591638fa950642b45a1fd8&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "世界互联网大会｜安恒信息重磅发布AI安全治理一站式解决方案",
+      "digest": "首创AI安全治理方法论DAPA",
+      "published": 1793755033,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650653608&idx=1&sn=d7c1ee2d417dbdefa3d504281e8f17ba&chksm=bfcedd14d3ae298ce615ef3507cc924642a260136152ef018304ffb1b89b128c22e72382d969&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

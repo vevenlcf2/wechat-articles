@@ -1,0 +1,37 @@
+{
+  "date": "2026-08-11",
+  "articles": [
+    {
+      "account": "绿盟科技研究通讯",
+      "title": "论文解读：《Honeyquest for LLMs：重新思考面向AI攻击者的网络欺骗》",
+      "digest": "大规模蜜罐欺骗实验表明，LLM攻击者受欺骗概率为人类的2倍以上，且存在普遍的认知-行动鸿沟：即使模型在推理中识别出陷阱，行动上却仍然落入其中",
+      "published": 1786438800,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500170&idx=1&sn=ffc842c4bb2187def6ff7101d56d201a&chksm=e92899c3f62a0ecf62b08766a30a0fab78d8a5d0a6c7b99b3d9c052b4991f84188549a17d479&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服科技",
+      "title": "亚太唯一！深信服入围Gartner®SASE魔力象限",
+      "digest": "",
+      "published": 1786420324,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650611680&idx=1&sn=2e022767d4d01a05777327e6da5c2734&chksm=bfb0a7cc9b552a5ea8a4d0ad07cd98601e31a0f5d792e7a633f34ecab9a44dae620c5b963a37&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360漏洞云漏洞众包响应平台",
+      "title": "【北京教育SRC守卫者计划】第二期正式启动！万元奖金等你来战！",
+      "digest": "2026年8月11日-8月31日，邀您共同守护！",
+      "published": 1786413600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkzNjIyNjM1OA==&mid=2247485256&idx=1&sn=26b1ca9518888f038c773e70095ca69f&chksm=c36ff9eefa620e4d715449cf1acf1a2ae44b79dc1b421500048fe5fc8b0d6a7f29297544dc74&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "华顺信安威胁情报中心",
+      "title": "【热点安全风险】8月11日 | JetBrains TeamCity 未授权远程代码执行影响 CI/CD 控制平面，攻击者可通过网络访问绕过验证(CVE-2026-63077)",
+      "digest": "",
+      "published": 1786404600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247484571&idx=1&sn=bd557d52d5dc26dcdb40289a9b1727c5&chksm=f100b5b62ae15a760332cdfdcdb08bf4af202679aea3249ee2ca948677e8dca7a4d793afb88e&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

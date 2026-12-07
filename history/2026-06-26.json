@@ -1,0 +1,29 @@
+{
+  "date": "2026-06-26",
+  "articles": [
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Gogs 目录遍历漏洞(CVE-2026-52813)",
+      "digest": "2026年6月26日，深瞳漏洞实验室监测到一则Gogs组件存在目录遍历漏洞的信息，漏洞编号：CVE-2026-52813，漏洞威胁等级：严重。",
+      "published": 1782466908,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247525993&idx=1&sn=e0f64139cc1145ddb87559c952471a0a&chksm=cf7b145cb21dfafc63c5093ddd5e9f0107e444bfc72df073348d28e77c9399cab645183c4e24&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭科技",
+      "title": "AI安全运营缺的关键层，长亭开源了！",
+      "digest": "两个开源项目，把AI Agent带进真实的安全生产环境",
+      "published": 1782462292,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390510&idx=1&sn=a9d22388db93b26596cee8786d98788f&chksm=8ce18f7279db8fe564f28b6ab8c2d15226f60fdb1e9cffee4eebff4e4d8ac36571d807ea844d&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "绿盟科技研究通讯",
+      "title": "【公益译文】2026年AI指数报告（四）",
+      "digest": "往期推荐：2026年AI指数报告（三）2.5 特定领域的能力表现AI模型在通用推理和知识基准测试中的能力表现",
+      "published": 1782440534,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500008&idx=1&sn=c011b15b0e3e8eef07032912bb67c94f&chksm=e90289ccc5e609830be60d75981bf5979dc69f6686836d2fc656a354fb259cfee1deb42aba44&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

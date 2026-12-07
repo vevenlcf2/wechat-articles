@@ -1,0 +1,21 @@
+{
+  "date": "2026-07-23",
+  "articles": [
+    {
+      "account": "深信服科技",
+      "title": "WAIC 2026 | 数据慢，算力等待？深信服统一存储重构AI时代数据存储逻辑",
+      "digest": "",
+      "published": 1784777400,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650611205&idx=1&sn=3bd57f545c30488c59a8a5b8baf60e4c&chksm=bf3fbe545e7e415e6d7824fc1f6116eb39d1e7949963a210bb553988bb12950019f232c3c53a&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "华顺信安威胁情报中心",
+      "title": "【热点安全风险】7月23日 | PAN-OS GlobalProtect漏洞被用于勒索初始入口(CVE-2026-0257)",
+      "digest": "",
+      "published": 1784764800,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247484476&idx=1&sn=7adbf5de3d05ee72d7b90c5ad72f5384&chksm=f1a3225707d91a835475c17d60c46cdd3e68bce14ed89b5e834e952e596beeeed8217f7f106d&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

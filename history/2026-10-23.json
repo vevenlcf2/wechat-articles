@@ -10,12 +10,68 @@
       "archived_at": 1796616609
     },
     {
+      "account": "长亭安全应急响应中心",
+      "title": "【在野利用】PHP Core 远程代码执行漏洞（CVE-2026-109618/109619）",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1792751723,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493488&idx=1&sn=b73f0826551149f36dfe65369ec64281&chksm=9717d62a44451d7f4f2b3074ad13fd7adf673a6ae4f19343ec02f392412633e9400de9ae2ff0&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "多重风险或加剧PHP高危漏洞威胁，360图龙锋开放免费安全体检",
+      "digest": "PHP2Shell漏洞在野利用风险扩散，360图龙锋助力政企排查隐患",
+      "published": 1792750823,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587089&idx=1&sn=420e4f66aad00df23e4045fc76d47312&chksm=9ee637c8b5964b90a229400b5d3d13d1a68a83ef93e690e6a2b506839b3c53e3ba382edec78d&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "AIIA发布AI SOC能力评估规范，奇安信AISOC首家通过权威检验",
+      "digest": "",
+      "published": 1792749655,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633666&idx=1&sn=4f613e5e0115ef56b957571d78fafe9d&chksm=fa91f8441b7c04ff16c27f52f72ca3cfc0609f1a92b219e523916d9226d50805af3cf194a42d&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "警惕！！！别从软件官网下到病毒",
+      "digest": "",
+      "published": 1792749655,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633666&idx=2&sn=ecf29e5a5f18580ba3f93d36da45fcdd&chksm=faccc8eb39a994bfe7138465e330156cbf99177af6060572a0dac5fbe969c1254d4b5a324955&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Node.js 多个安全漏洞(CVE-2026-105482 / CVE-2026-111497)",
+      "digest": "2026年10月23日，深瞳漏洞实验室监测到Node.js组件存在防御绕过和代码执行漏洞的信息，漏洞编号：CVE-2026-105482、CVE-2026-111497，漏洞威胁等级：高危。",
+      "published": 1792748789,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526285&idx=1&sn=1a277192a85ab850df14484d6436587c&chksm=cffbb43b92d302fd4599935d4b04c7603220f458c61e41146945bb06f35dacafa9f175a65e78&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】GitLab未认证远程代码执行漏洞(CVE-2026-110264)",
+      "digest": "2026年10月23日，深瞳漏洞实验室监测到一则GitLab组件存在代码执行漏洞的信息，漏洞编号：CVE-2026-110264，漏洞威胁等级：严重。",
+      "published": 1792748789,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526285&idx=2&sn=cb7cf0a10ef1a0db0c12509407c364a0&chksm=cf9e2d65effb11309beaf68807a9adc9a01195c436d66425673cb038a4e049fcf09927d84cc3&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "启明星辰集团",
       "title": "PHP远程代码执行漏洞来袭，启明星辰提供解决方案",
       "digest": "",
       "published": 1792747852,
       "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740059&idx=1&sn=7789f50d2d7df9bdfdee328761ec9d9a&chksm=85b0cbabd8e4bc1276af397d37aaef953e92beade66e38d55b60a3588c9c12597101eff21e06&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "安全热点周报：黑客在 PHP2Shell 漏洞公开披露前4天就试图利用该漏洞",
+      "digest": "",
+      "published": 1792747667,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507917&idx=1&sn=c0266b07d6a78bf955e592bdfd4b1846&chksm=ffb4926e492b378434a77be18b8f5a68da6c9d744bae70fd2bfc8ec50f1f3d006dbabd7727c1&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "绿盟科技",
@@ -32,6 +88,46 @@
       "published": 1792746000,
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480730&idx=2&sn=cf33969a15c8c314b902d3386e76173f&chksm=bf173a611aa1e919ed49e60aa685331827e3c929b415713a62ea3f253e3c025dafa052e86cd6&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "深信服科技",
+      "title": "没有算法团队，怎么搭出30+智能体？年收百亿的制造企业的AI转型实践",
+      "digest": "",
+      "published": 1792745339,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650614594&idx=1&sn=d93cc093ef448fbba2a95b97ae258477&chksm=bf429b246cd72ff28be2e7f8bdf5c9922356cbcaa32487d995874898382f2b7bc48a7d624ee6&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "每周高级威胁情报解读(2026.10.16~10.22)",
+      "digest": "FlashHole 行动：Lazarus突破安全防线，规避管控；Swallowtail 团伙针对两个北约国家国防企业实施网络间谍活动；AI 赋能间谍活动：针对政府 Linux 基础设施的网络间谍行动；SideCopy组织向印度机构投递ReverseRAT远控木马",
+      "published": 1792737960,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521011&idx=1&sn=033a8d339775d9a200037a94fa2b43b9&chksm=eb25d6eba322a9d515f7c94c58bff6f316b786ffc437fa416b2c16da981360cc298dcbe9d7e0&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "江民科技",
+      "title": "数安聚力·宁启新程——安创会2026华东AI网络安全生态峰会圆满举办",
+      "digest": "共建良性生态，为护航数字经济高质量发展贡献网安力量。",
+      "published": 1792727038,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3Mzg3Nzk3NQ==&mid=2649579430&idx=1&sn=45f5ccfab6900751bb28b939d7178d6c&chksm=8633c46cf9fa2509421f0aaa1b0d7b1e70e14667534e5f4828b373277538a1139b25e5ae2ff3&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安天集团",
+      "title": "CVE-2026-109618、CVE-2026-109619（PHP2Shell）漏洞FAQ",
+      "digest": "梳理漏洞基础、资产识别、攻击原理、防护边界、自查应急、威胁态势",
+      "published": 1792722000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215632&idx=1&sn=58bb9d14311e8757f28334bddf6394be&chksm=bfe2b581ddc92c7af2890c571940cec091589cc52d4143cc3ee80837322d387142b2d041e5c0&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "企业AI转型五大短板、三大共识、三步落地路线图，一一拆解给你看",
+      "digest": "",
+      "published": 1792717829,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650653292&idx=1&sn=ef6fae05b94de31052ff9edf1c24c434&chksm=bf91515fdef707a080f04b88a6c78a3ebb6e67b47579d81254feba960631251c04c076e40a92&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "威努特安全网络",

@@ -10,6 +10,62 @@
       "archived_at": 1796616609
     },
     {
+      "account": "奇安信集团",
+      "title": "奇安信九大领域入选《中国AI赋能的网络安全软件技术发展路线图》",
+      "digest": "",
+      "published": 1793615407,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633742&idx=1&sn=e243edc70d50988a159af999ad53098e&chksm=fa6bcf9ad00e8f5a26d1ecfb8b3949fc814684cb0db2157e25455960e3aa0311a7a863d748b3&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "三所全A！奇安信洞鉴陕西所获诚信A级与年度考核优秀",
+      "digest": "",
+      "published": 1793615407,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633742&idx=2&sn=d4ffbdc120ae7b05e39019733339a6bf&chksm=fa3746af41bf1903446850c409afacac9de7e5093615a5c9477b1040e6fdab51b2df2332082f&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信集团",
+      "title": "奇安信联合发布《智能体技术金融领域安全应用联合倡议》",
+      "digest": "",
+      "published": 1793615407,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633742&idx=3&sn=824c1ec937a92dd417be9ee9a2ca38d7&chksm=faca99f7dbd1a967dd011b3f62a4a66ed2f760b63a689b2d5a9de3d20b3d5f77730771a7b811&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "中央网信办副主任王京涛一行莅临360乌镇展区 “AI+安全”成果亮相世界互联网大会",
+      "digest": "",
+      "published": 1793614544,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587162&idx=1&sn=9689e5d62a09fa06d78cd87c26943022&chksm=9e63a1decd1f026870f2ded670feb95aa574ff924b85fc6813ed4c327fe3e670b66087aa03af&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "赋能职场AI能力建设，“智汇北京CBD”智能体工程师（ADE）认证培训及技能竞赛成功举办",
+      "digest": "360ADE 认证培训走进北京 CBD，激活商务区职工 AI 实践成长潜能",
+      "published": 1793614544,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587162&idx=2&sn=94128fc351e09e2d7b00762170836c3f&chksm=9ef694972f7a2642313ae11849bbe2d44f0c211cd306f4fbce3cef48113e4ca5c645f9d9f6dc&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "共探AI时代安全新路径，中国保密协会一行莅临360调研交流",
+      "digest": "中国保密协会一行赴360参观调研，共商涉密场景安全能力建设",
+      "published": 1793614544,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587162&idx=3&sn=86e576eb29755e250f5b60504ac56686&chksm=9e4cd2e87914cb9b8ef41c0c4a9ec1eee3241c81a6e5a7e1ab63009be0d54f16ce41940ebeaf&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "供应链安全威胁档案周报——W44",
+      "digest": "本周 3 起事件分别落在 IDE 扩展、浏览器扩展和共享前端脚本。商店上架、扩展签名或统一业务脚本都不是安全终点，版本、发布者、文件完整性与异常外连仍需持续核查。",
+      "published": 1793612977,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521210&idx=1&sn=83f4ae1f12a139105f4fc43d2d3e8144&chksm=eb8eb0523a72e8de1eb52eeb23d601a661b789d3f7eed6c27f56d7e6d2a6f8caab53a88a7034&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "绿盟科技",
       "title": "商务部网络安全与信息对抗研修班参访绿盟科技，探寻数字安全前沿",
       "digest": "共享安全智慧 共促安全生态",
@@ -18,12 +74,36 @@
       "archived_at": 1796616609
     },
     {
+      "account": "奇安信 CERT",
+      "title": "【已复现】Windows Update Stack 本地权限提升漏洞(CVE-2026-81963)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1793609404,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507987&idx=1&sn=0725706555a43c3a36e4f766b32e7427&chksm=fff3f71b26e03a5a0ac7f65f25a7dad9ba8f8a510a5820b1e4e465854a2a4a04418fb671ebc8&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安恒信息",
+      "title": "安恒信息作为首批合伙人，助力安徽六安市首笔公共数据授权运营交易落地",
+      "digest": "",
+      "published": 1793581578,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650653530&idx=1&sn=0d269dfca221315959ff0d598ebf2025&chksm=bf00fcf3166064a5a29cdadfa8e5b133aec5b0a91387dc9eb8bf8007544b9114e9fcf986b796&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
       "account": "威努特安全网络",
       "title": "把你的电脑变成远程助理：手机发条消息，WinClaw来办",
       "digest": "人不在电脑前，AI照样干活。",
       "published": 1793577600,
       "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144919&idx=1&sn=b87b90d2c3c10a045f445df9d5366480&chksm=817447ce051531c296c9cf69d3ce39820c86d1851868b576e80a5529287526ed938139815ca2&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "安天集团",
+      "title": "凭证植入型供应链投毒成为攻击AI开发者的典型范式——Cursor恶意Claude Code扩展事件的关联研判",
+      "digest": "凭证植入型攻击警示：信任凭证管理亟待升级，严防授信配置遭恶意篡改。",
+      "published": 1793576400,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215701&idx=1&sn=cca86347b2e09fa112ce3da91070bb86&chksm=bf1fd8af5beb7be84b5b864e12d53011c44b4c1035078def54e2264fae3edd543fe9b0debc22&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     },
     {
       "account": "兰花豆说网络安全",

@@ -1,0 +1,45 @@
+{
+  "date": "2026-08-07",
+  "articles": [
+    {
+      "account": "绿盟科技研究通讯",
+      "title": "AI与云安全事件案例分析周报｜2026.08.03 - 2026.08.07",
+      "digest": "AI与云安全事件案例分析周报｜2026.08.03 - 2026.08.07",
+      "published": 1786106097,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500141&idx=1&sn=93cac38922f8ab0da9c2da0af5151907&chksm=e95eea2b1fd3c62610eb55a2156820305468deb81755d62cdccb28f981dbec237f03009e6630&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "\"中国版Mythos\"图龙锋接入山石网科，AI漏洞挖掘能力拓展至网安产品",
+      "digest": "山石网科联合360图龙锋完成产品安全检测",
+      "published": 1786102135,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586711&idx=1&sn=add050ca4f00455c37e305e6c4809253&chksm=9edf37f5328c11812d2882880e5ce6800db188d2f0fa6c224af79aee8dc481bb67ec97194a37&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "长亭科技",
+      "title": "长亭新品「AIMDR」发布！首款原生 AI 驱动的MDR，免费试用",
+      "digest": "聚合问题，看清风险",
+      "published": 1786091444,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390585&idx=1&sn=9c017d11a2b26fe434c56d666dd5ea4d&chksm=8c7b062fdabcbf26b36daff03c86a94cd98ba3b95096ca3cbeb3cbc1957293499755e329a1a1&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安天集团",
+      "title": "安天AShut隐私配置加固工具上线，覆盖92项隐私配置点",
+      "digest": "一键检测92项Windows隐私配置点开关状态，推荐项可一键批量加固，不联网，离线操作，可逆留痕。",
+      "published": 1786079100,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215259&idx=1&sn=eda44f6579bed1cf83940a5c4a9ca337&chksm=bf859484d2d406c7c15cc6cdcd83038a96f3a06e70254e1c206d41f58df5695f5c90557a7c45&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服科技",
+      "title": "全NVMe时代，企业级存储为什么选择 “双控节点+横向扩展”架构？",
+      "digest": "",
+      "published": 1786073400,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650611590&idx=1&sn=3ef5057918e89e2816fab5151e2b8ad1&chksm=bfe7f9b9c8a090b5e743ed635fa3f76e5a7d85d126c88d8c323aa36ac896bd8298d17f8c6925&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

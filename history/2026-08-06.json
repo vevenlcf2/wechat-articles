@@ -1,0 +1,53 @@
+{
+  "date": "2026-08-06",
+  "articles": [
+    {
+      "account": "360威胁情报中心",
+      "title": "TeamPCP 相关 Shai-Hulud npm 供应链蠕虫攻击活动分析报告",
+      "digest": "2026 年 8 月 4 日，一场代号为 Shai-Hulud（源自载荷中外传仓库描述 \"Shai-Hulud: Here We Go Again\"）的大规模 npm 供应链蠕虫攻击被发现。",
+      "published": 1786014900,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247508763&idx=1&sn=a6cc5d4497149cd645e4568e9de93878&chksm=f809dab2f30b35ada5a783d05e0babfe8af5d37eea8bd5664002ad8cb677fc29ce9a9271ebe0&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "“磐石之盾”拓展企业AI场景：金蝶灵基接入360图龙锋",
+      "digest": "360图龙锋提升企业AI操作系统安全能力",
+      "published": 1786010742,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586699&idx=1&sn=0b309f66bb66753a2e8a859c06659aff&chksm=9e3a141e9bbd5a0d0a8d7826165f628e59852fd25436e64dffc8fdce780acb7db37abb158760&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "统信软件联合360开展图龙锋安全测试 共筑国产操作系统安全防线",
+      "digest": "360图龙锋为统信操作系统开展安全加固",
+      "published": 1786010742,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586699&idx=2&sn=2a532e02142940992e29ce8836190b4e&chksm=9e37f7993f2f5f295e9fe59ddefff8db752e68d8be9c644a1f387b4f78741a2e03612c02fa9e&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "科来",
+      "title": "案例丨智能制造产线隐性时延？不靠停机复现找到根因",
+      "digest": "全链路透明化溯源，赋能主动式运维决策",
+      "published": 1786006934,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkyNzIwMjA5NQ==&mid=2247500169&idx=1&sn=d93e968dd3dda07dcd21643c2eba21ef&chksm=c34749f4e32332416d5d75f4994d46e6a261904c6a494d608073d58a0b84766af35bedf73ebb&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "众智维安",
+      "title": "安全运营2.0：不是加人加班，而是加AI——从知识图谱到智能体的实践之路",
+      "digest": "AI重定义安全运营",
+      "published": 1785999600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247495749&idx=1&sn=e8850e6027871b1a7cd11386ffb057e8&chksm=ff5f319fa4a50ab97fc72f07da2268e5685fa37d1d4bc16eb5abbfeef278440d7278842ef740&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服科技",
+      "title": "成本省下2/3，生产“零停机” | 格来纳内存扩容实录",
+      "digest": "",
+      "published": 1785987000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650611588&idx=1&sn=701bf003a25af7345500fb876b2fc322&chksm=bf1605354aa65e02a664a2d5cb16d511af5eacb50a66d608c0d5751cad438fb86aff6e84589d&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

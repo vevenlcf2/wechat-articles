@@ -1,0 +1,29 @@
+{
+  "date": "2026-08-10",
+  "articles": [
+    {
+      "account": "绿盟科技研究通讯",
+      "title": "安全运营中的 AI，为何总是看上去不太可信？",
+      "digest": "AI安全运营的不可信，本质源于告警研判长期依赖有限条件下的合理推断。真正的智能化不应止于告警解释，而应让AI在受控权限下持续调查资产、身份、终端、网络与业务链路，形成可验证的根因结论，并沉淀为可复用的运营能力。",
+      "published": 1786356000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500156&idx=1&sn=81ee4ab97b71fc60b01298016541d799&chksm=e9ae5ef1b2f3754ef23da4addc71d1e0c7ec252b26f7730b484c08a4673855497239a36c5ede&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "“中国版Mythos”图龙锋开放试用首月：近500家企业申请接入，累计发现近9000漏洞",
+      "digest": "AI漏洞挖掘进入重点行业真实场景：图龙锋近一月新发现漏洞3000余个",
+      "published": 1786355924,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586720&idx=1&sn=457cc957fec98fdf1b310cd955da0783&chksm=9e299a83a677e876b5bc5d20e91102638ea08148f696b9d728e7c0509ba78b1097c6067e93b4&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "科来",
+      "title": "科来与SmartX完成兼容认证 共筑可管、可诊断的云网运维",
+      "digest": "基础设施可管、网络流量可见、业务运行可控",
+      "published": 1786352497,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkyNzIwMjA5NQ==&mid=2247500180&idx=1&sn=6fba8e5523451ed5bdb539048089ba94&chksm=c3c371d81b4a192a7aa2b672764224bddffe28704a0b9ee8fbf1672ac4976644fbcd739bad0b&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

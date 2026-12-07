@@ -8,6 +8,30 @@
       "published": 1788621494,
       "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493857&idx=1&sn=5cf65a35600d607b5716ba0ccf1317b6&chksm=ea9df92192393b3fe791004e4d42fbce93a7038f28ac1cccfbf8511572c5e6c030e6077ed4cc&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "安天集团",
+      "title": "安天AVL SDK反病毒引擎升级通告（20260905）",
+      "digest": "新增可检测恶意代码家族41个，新增可检测恶意代码变种13,620个",
+      "published": 1788597000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215439&idx=1&sn=d8294c7ac498eeef62ac30d7da3bba20&chksm=bf03b8e833bfaaae055cef29e22b14516ebd817ac01dfda5d4e47f823638c019a6d487d767a4&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【已复现】JimuReport未授权远程代码执行(QVD-2026-61751)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1788583223,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507460&idx=1&sn=e53dc07f1555117353dde7e52a9ec64b&chksm=ff23d7edf483a575fed7c4cb7dc00c49326ec37a0c521ef3758bfca1345b779c9379fa4b9d7a&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服科技",
+      "title": "2026年国家网络安全宣传周 ，深信服与您不见不散！",
+      "digest": "9月13日-17日，诚邀您莅临展位交流！",
+      "published": 1788570000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650612268&idx=1&sn=88165b123bb07efd4f417e60d0001916&chksm=bf137f475578429d3aa0f6e940bb7acb5ca75f9689fce978e11203a08f47b419c3a0c5031d23&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
     }
   ]
 }

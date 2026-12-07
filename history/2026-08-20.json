@@ -1,0 +1,61 @@
+{
+  "date": "2026-08-20",
+  "articles": [
+    {
+      "account": "360数字安全",
+      "title": "赋能东盟数智人才建设，360参与中印尼人工智能通识课共建项目",
+      "digest": "以人才培养链接东盟，360助力落地中印尼人工智能教育合作项目",
+      "published": 1787221535,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586754&idx=1&sn=3316ade334356fc597f76eaef56dd867&chksm=9e8f656e618c7dd9ea18058f7756757cf3b5de0a30ee349b86cf5315fafd5a402aaab660900b&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "启明星辰集团",
+      "title": "BIRTV2026 | 启明星辰毕亲波：以超级智能体驱动网络安全运营迈向新阶段",
+      "digest": "",
+      "published": 1787221519,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739485&idx=1&sn=193a77102a8dfc045a8c38105da1c474&chksm=85382c37a8e46e6ea8e4d19312f3d636b255b2ac57a8bb49987f25f1ecd650a4cf76f4d87ddc&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【已复现】JeecgBoot 权限绕过与SQL注入组合漏洞(QVD-2026-56312)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1787221259,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507173&idx=1&sn=31742a3353f86d4f518ddb16f2f7956f&chksm=ffdb94bf3950b837a7fc74ced69d66ecba800c70c420f10482fd50a38ac1c599518194d10672&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服科技",
+      "title": "60+AI Agent跑进生产一线，全球新能源龙头的Agent规模化实践",
+      "digest": "",
+      "published": 1787219743,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650611797&idx=1&sn=f7e033123ec0ef796d4c2b89e732a333&chksm=bf072d9362944fe58444a2c7ffcdad9076bbfa8057c7a591bae4932359929057ba47042907f1&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "科来",
+      "title": "光大银行：金融运维数据包智能分析平台建设实践",
+      "digest": "升级金融核心科技基础能力，为运维数智化提供坚实支撑。",
+      "published": 1787219413,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkyNzIwMjA5NQ==&mid=2247500206&idx=1&sn=60030f2aab8adc272358c1607b37e1b4&chksm=c3de577f2e313c2a77e83681e9946b521af436a2a4a9eedbeed6e599bbe963d5647d1c739864&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安天集团",
+      "title": "网安智能体进课堂丨探索人机协同教学新模式",
+      "digest": "安天与哈工大网安学院联合培养实战人才。",
+      "published": 1787217300,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215383&idx=1&sn=d381b7738ebe3c68c040cff609f41a0c&chksm=bffce4341487857b02448c6fd0d1ae234a31bf2e78ef6aceef0b09898109e613bac149471102&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "安天集团",
+      "title": "安天深度参编｜全国首个 “双安认定” 网络安全团体标准发布",
+      "digest": "系统界定产业边界，十二大新兴赛道纳入标准化界定",
+      "published": 1787217300,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215383&idx=2&sn=171d79ea86152ac71b3f52b2058d24ae&chksm=bf9e4cf0116cc87a28382afac6ba62f8a4a367c2456085efebbd06584cdb61b5d1c8ff1ef524&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}

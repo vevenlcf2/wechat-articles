@@ -1,0 +1,85 @@
+{
+  "date": "2026-08-26",
+  "articles": [
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】JDBC URL 可控导致RCE——IBM Db2 JDBC/SQLJ 代码执行漏洞（CVE-2026-9762）",
+      "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",
+      "published": 1787738336,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493328&idx=1&sn=abff7a2585997a7bb92ac435c2dffc2f&chksm=97b00bb17390df8d85106c6f3489faa3743b29adb8a7b88dfa2876da6797ec6008aae4817dd7&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "360 AI安全专家独立发现全新僵尸网络，攻击目标遍及全球近20国",
+      "digest": "已对全球至少1311台服务器发起凭据喷射攻击，攻击目标遍及20多个国家和地区。",
+      "published": 1787737771,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586790&idx=1&sn=91a100edaf11a34a57d85f3a42982621&chksm=9e770fd801bb5c78dc6b578c5c5702d4a24dfaf2d9168cd4e7f1a2328161c0d4b0ad686dd839&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360数字安全",
+      "title": "多校联合研修！360 ADE师资能力提升培训班落地洛阳",
+      "digest": "360 ADE全国人才布局落地河南，开展高校教师专项培训",
+      "published": 1787737771,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247586790&idx=2&sn=9df24148d8041cbd2079975a1e0c16a7&chksm=9eff9dd9435a63fc8dcf7e24561c0c2393ca8eaaf1909f13479725e12049a38a29c26664c26f&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "360威胁情报中心",
+      "title": "UAC-0099利用新型多阶段恶意软件链开展攻击活动",
+      "digest": "UAC‑0099长期针对乌克兰实施网络攻击，常完成初始入侵后移交 APT‑C‑13 深度作战。2026 年该组织更新 TTP，构建多阶段攻击链。360高级威胁研究院近期捕获到UAC-0099组织的一次具体攻击活动，并结合其同类样本，分析还原其攻击链全貌。",
+      "published": 1787736600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247508827&idx=1&sn=0c211ab15c96ae62693c76c455d31f4e&chksm=f84c198b371dd2aabf85a560a560aa520a063234d9732e4871312e0ea7c8e8f3646894468b0a&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "启明星辰集团",
+      "title": "实战强基｜启明星辰护航首届“人工智能网络安全挑战赛”圆满举办",
+      "digest": "",
+      "published": 1787736000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739562&idx=1&sn=23b70e8225243c90b7677069b2111c7a&chksm=85e1f18a81f3b2aa1d6092189975eaf79c46f1aef65c9c996b3c66b8da109d4677a6523c726f&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "启明星辰集团",
+      "title": "启明星辰提供类“Sorry”勒索病毒网端解决方案",
+      "digest": "",
+      "published": 1787736000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739562&idx=2&sn=791b1e6e7882e14a489a63527b04a363&chksm=8585f2641373a2e724bdaa7a78e4bb3c011c1d8b1b066039030b134170cf1b210a8ff73c4d81&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "华顺信安威胁情报中心",
+      "title": "【已支持检测】Red Hat Build of Keycloak 重置凭据流程漏洞可导致未认证账户接管（CVE-2026-18963）",
+      "digest": "让风险可见，让攻击可控",
+      "published": 1787724424,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247484704&idx=1&sn=85d3cb0df69cf00e475016dfa26affc6&chksm=f15f542c23f163cda49a7a4ee7375a4fde1ec167bde4cb54232fe4b8a4bbe21d645e0c7eba5a&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【已复现】Redis TLS 待处理链表远程代码执行漏洞(QVD-2026-58458)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1787715501,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507214&idx=1&sn=b7e486a2572673582ca80909624b5183&chksm=ffce38357ca545675c849768e574962c1733d09d58e247cba512ff1d908b34374b8b01d794ea&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【已复现】Microsoft SharePoint BDC 子系统远程代码执行漏洞(CVE-2026-63520)安全风险通告",
+      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
+      "published": 1787715501,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507214&idx=2&sn=2db29a284a8291cf3c577bea6719a1d4&chksm=ff110bb8f64e3197cdb715fce74a68ddaf202d830d715f0ce09ee467d1285efa533569f6aa0d&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    },
+    {
+      "account": "深信服科技",
+      "title": "深信服桌面云：AI新体验&大规模能力新突破！",
+      "digest": "安全至上，体验新生",
+      "published": 1787715269,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650612031&idx=1&sn=24b5dddab83943ddcc8d0a78e029a48a&chksm=bf684251b0f8210d25af612939b19d9674a31f13036d1b2808a41d18978d07423553b12616e1&scene=0&xtrack=1#rd",
+      "archived_at": 1796619411
+    }
+  ]
+}
