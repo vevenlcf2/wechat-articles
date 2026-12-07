@@ -1,0 +1,37 @@
+{
+  "date": "2026-10-19",
+  "articles": [
+    {
+      "account": "绿盟科技",
+      "title": "倒计时2天 | 双轮并驱，AI创新成果集中亮相",
+      "digest": "10月21日，不见不散！",
+      "published": 1792405548,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480527&idx=1&sn=fd2af7350bf82de366622fcebde48d86&chksm=bf5076c3c997367cac89b5c52495548391f32a18f7e446621616207bdcaf8e9ab559428f20b2&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "启明星辰集团",
+      "title": "从“防住攻击”到“建立秩序”：启明星辰Agentic SOC开启自主安全运营新范式",
+      "digest": "",
+      "published": 1792401911,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739987&idx=1&sn=715ecdff4b419193c370ece5e397fe81&chksm=85fd89d54de7d91349e0149adbf4b2ef9270c0b7b968b53b63e41ed38d761bd444a49f1bb1a3&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "WinClaw新版本：你积累的知识，现在可以“变现”了！",
+      "digest": "知识付费问答服务重磅上线。",
+      "published": 1792368000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144672&idx=1&sn=c69ddc24d2d7db0fd3d3fa07fb75459c&chksm=81637eb8ec2720ddd00a32468f161912b3e01b8069fb2bc1f2ed8b0d97bc68231eb551741cdc&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "兰花豆说网络安全",
+      "title": "你刷的每条广告，可能都是一次零点击黑客攻击",
+      "digest": "一条卖耳机的广告，你没点、甚至没细看，手机或电脑就已经被装上了间谍软件。",
+      "published": 1792363336,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494076&idx=1&sn=583f8d237eee30778a0d625002c5753e&chksm=ea052ff5c80e9ea7aab246499c04978cda7875a140ab7d3a604cd2b1152cfb8492c3f045424b&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    }
+  ]
+}

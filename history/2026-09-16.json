@@ -1,0 +1,45 @@
+{
+  "date": "2026-09-16",
+  "articles": [
+    {
+      "account": "绿盟科技",
+      "title": "电信日 | 绿盟科技携手网络安全卓越验证示范中心，共筑AI安全产业新生态",
+      "digest": "筑牢安全新屏障 智领通信新格局",
+      "published": 1789558034,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479968&idx=1&sn=0858292d4e6a1b3d2ef73b0dc53c8772&chksm=bfb8f0a9fa195ac67d52ffaa47d650256be07182585704512137a12570f6e2a13738bbfe1a48&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "2026 网安周 | 绿盟科技CCS 2026再获CNNVD权威认可",
+      "digest": "维护网络安全是全社会共同责任",
+      "published": 1789558034,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479968&idx=2&sn=de49b67b103d26918c6cd163233d11ac&chksm=bfc1118b041011c23d0372d93ebd922212ee865cdbac46a710bca0ff8abe5429bad541a88c76&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "绿盟进行时｜2026国家网络安全宣传周第三日",
+      "digest": "守护网络安全，绿盟科技在行动",
+      "published": 1789558034,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479968&idx=3&sn=aa893c3c599a23bd8d1133c351925a32&chksm=bfe34b9a6d6f4b8b747efb97474a71c7dc015859d469e76135dcddc346cbcf99061a4c55dcde&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "启明星辰集团",
+      "title": "2026网安周 | 启明星辰以硬核实力斩获多项权威荣誉！",
+      "digest": "",
+      "published": 1789550400,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739788&idx=1&sn=c8bb7c8f28c3373ce05e45b38fe8fc2e&chksm=8553a36d86e34ec84a42789b343da8a8c3e4c9e6e868532429467ab4c2939c3dd64a5146c5b5&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "告警太多，研判太慢：如何快速锁定真正的风险？",
+      "digest": "AI让风险发现与处置更高效。",
+      "published": 1789516800,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144135&idx=1&sn=e504f3ec7b4523b42e9ba675d8ba81df&chksm=8174783ff2231c836e0f97f8e32da0e19369a461028acef9d8e87eea1ef276aa75ce7b0014ee&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    }
+  ]
+}

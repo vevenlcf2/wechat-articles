@@ -1,0 +1,29 @@
+{
+  "date": "2026-09-07",
+  "articles": [
+    {
+      "account": "绿盟科技",
+      "title": "绿盟科技正式加入中关村自主大模型产业联盟，共启AI安全新篇章",
+      "digest": "共筑“人工智能+网络安全”新生态",
+      "published": 1788771917,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479654&idx=1&sn=68942b53b56bf9eae0b09d5cb5631a98&chksm=bf601ba6f757917bccc4b97509ab81e5134de145bbf691c69f41b5f3a7c3e5cc109f77aa59c4&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "境外间谍盯上无人机！威努特UAG守护通信链路可信",
+      "digest": "比断网更危险的是链路失真。",
+      "published": 1788739200,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651143846&idx=1&sn=1483161474dfa6e71ad30ca62a80096a&chksm=815faeb492be37511de41d33deccd5c5236b3fbf61f45ba12133d713a2298bc9937268f2374c&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "兰花豆说网络安全",
+      "title": "从一块钱一条到国家安全：快递数据，正在成为间谍情报的\"富矿\"",
+      "digest": "快递行业的网络安全问题得重视！",
+      "published": 1788711512,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493881&idx=1&sn=eeddea24695a55934d8a98deca12dd36&chksm=ea574d0be07c6430f6572e591ec2746e53966aaa7faade3e4e7f1eb1b94da168fde3c82afdc4&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    }
+  ]
+}

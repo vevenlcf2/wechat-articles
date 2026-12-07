@@ -1,0 +1,53 @@
+{
+  "date": "2026-10-22",
+  "articles": [
+    {
+      "account": "启明星辰集团",
+      "title": "PHP严重远程代码执行漏洞来袭，启明星辰提供解决方案",
+      "digest": "",
+      "published": 1792669800,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740051&idx=1&sn=beb8339252da43779685e8245a63d584&chksm=85fea3141906c0dbde87e04018c9d3a7bbedefbcc6f2e49352f2360356dc13b260e4d4881e46&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "PHP「php2shell」高危漏洞复现验证与工控场景风险分析",
+      "digest": "PHP漏洞排查与处置建议。",
+      "published": 1792664929,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144743&idx=1&sn=23e63a1794b5a5856cd1000d3aee6431&chksm=81e93160865bf2e134cd23d7ce561b4e48bea85cbca5ef3667fcab6776b77ea0b266c03eb526&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "越对抗·越智能·越进化：绿盟科技\"智慧安全4.0\"如何重写 AI 时代的安全范式",
+      "digest": "智慧安全4.0深度解析",
+      "published": 1792660118,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480689&idx=1&sn=a9a79d114071db94f8f72a11be77c799&chksm=bfc61ea5f752e4035931bfc6e42e13782bcec52e1733285b2bc460235e5b141d07b8b39a5aa9&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "2026 TechWorld | 让安全更智能·AI赋能安全专题论坛精彩回顾",
+      "digest": "以AI构建更高效、可靠的安全防护体系",
+      "published": 1792660118,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480689&idx=2&sn=73646bec2067b93213ff21b421af339e&chksm=bf3675324778fc643c8a2531de55150f1bd3ffd92f83bab0c37519a20a17f246ad2c13057121&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "2026 TechWorld | 让智能更安全·AI自身安全专题论坛精彩回顾",
+      "digest": "一缕清风卫智能，共筑防线护安宁",
+      "published": 1792660118,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480689&idx=3&sn=6fd266157a7a7fd5d33c9dcfe803a6eb&chksm=bf77a6ee129b4bd43e08d4dad3f53475d37795fd8bbef7f46133f6ac640a115ba76244b2203c&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "兰花豆说网络安全",
+      "title": "驭智·HARNESS 以智慧安全重构攻防新秩序｜绿盟科技2026 TechWorld智慧安全大会在京召开",
+      "digest": "共论智能时代下发展与安全共生之道",
+      "published": 1792629000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494094&idx=1&sn=5392cbee9dc92a58c6735977c3ef1375&chksm=eaf1352765b99be0f2621608be302575a2b865aa742c3494b8b237f4891f19b87f5fd1d020a1&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    }
+  ]
+}

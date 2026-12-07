@@ -1,0 +1,37 @@
+{
+  "date": "2026-10-12",
+  "articles": [
+    {
+      "account": "绿盟科技",
+      "title": "如何防范“数字员工”越权风险？绿盟科技智能体安全秋季成果重磅发布",
+      "digest": "清风拂境·智御全域",
+      "published": 1791792347,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480365&idx=1&sn=a7f057b596922da3d4703d9c6db51c35&chksm=bfa4aee51032e201eec61a8ebaf823e50e9e15cb85866fd1164fc3ab5fc44c457ba2709bca9b&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "看得更广 查得更深 | AI资产风险发现与研判能力进阶",
+      "digest": "AI 资产风险精准研判",
+      "published": 1791792347,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480365&idx=2&sn=c09e5c866c6d14e080259bcd6b25c82c&chksm=bf36ba16b884fff3b9a30cf2566ae2f558de1fbb48e7a35e6b9962095b07469ba39c02e90865&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "井下防爆信号传输方案，破解“无视频不作业”数据回传难题",
+      "digest": "以可靠传输支撑矿山安全监管。",
+      "published": 1791763200,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144557&idx=1&sn=34da82488bd71b87fc4241c523d68226&chksm=81ce0d7a317c6c63f41e4822b07e6b415a288bc36013d46cbd8cce4c73899fa31a63377d391f&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "兰花豆说网络安全",
+      "title": "一文讲透 SCA 与 SBOM：软件供应链安全，为什么两者缺一不可？",
+      "digest": "软件供应链安全越来越受到重视，SCA 和 SBOM 也成为安全建设中的两个高频概念。",
+      "published": 1791761400,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494031&idx=1&sn=6eeaf68397e78efa5250f925ca23c698&chksm=eae41145c1abc9292c080ad30ea12e5587a6b6e5f1be567bcbb9e3fd7e87155f472abc811fbd&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    }
+  ]
+}

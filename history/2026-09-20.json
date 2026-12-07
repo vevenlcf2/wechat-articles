@@ -1,0 +1,61 @@
+{
+  "date": "2026-09-20",
+  "articles": [
+    {
+      "account": "启明星辰集团",
+      "title": "启明星辰集团多年蝉联IDS/IPS、UTM、数据安全市场排名第一",
+      "digest": "",
+      "published": 1789899542,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739838&idx=1&sn=ea70e29b520a4c99cf23b96cd86c63b0&chksm=85a324730641f524a25798e924e8ca464ee7908fa9a527fc44e0c618b43b91946a3193af98bf&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "国内唯一 | 绿盟科技入选Gartner® AI应用安全新兴市场象限",
+      "digest": "以实力 见锋芒",
+      "published": 1789896300,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480094&idx=1&sn=b0f5d81c49c01d44a75c9cee09d44ca1&chksm=bf4d6ab5366ddd998d42abb166d75da238228a0198be7666358851760221dc9de60d7aa8e1ca&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "人工智能赋能网络安全应用测试获奖能力揭秘：大小模型协同的智能网络流量安全威胁检测",
+      "digest": "智测流量，御网络风险",
+      "published": 1789896300,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480094&idx=2&sn=01bbfd4e5976ccda5bbeb9d71c2032f3&chksm=bf2ad7bf6e02efa36f23a385d8ffcb89cd0577894df700a62f556d2ab8f5bb051135ea03f28e&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "2026网安周｜绿盟科技受邀参加“智护未来 网安同行”网络安全进校园活动",
+      "digest": "网络安全为人民，网络安全靠人民",
+      "published": 1789896300,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480094&idx=3&sn=5394da59b3c4048951113676351462ba&chksm=bf234fedd0433f022d0c0e770b90a7ea946351899f3fd20eece5b508c0c0f815543e803693a7&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "2026网安周｜绿盟科技共同发布云南APT攻击监测联合创新倡议",
+      "digest": "网络安全为人民，网络安全靠人民",
+      "published": 1789896300,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480094&idx=4&sn=c860d6bc71e8b1a095a3e2120c9ded47&chksm=bf98042e98ecc1684ee8024d942222363c7cf438128c74da432bd090f15e9a50c09a0b57264a&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "兰花豆说网络安全",
+      "title": "当勒索软件用上AI：攻击者已经不需要人了",
+      "digest": "这两年，关于\"AI会不会取代人\"的讨论铺天盖地。但很少有人认真想过一个问题：当攻击者把AI用在了勒索攻击上，最先被取代的，可能是攻击者自己。",
+      "published": 1789866532,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493923&idx=1&sn=af2f693af32d9d04df2749b325bd50f9&chksm=eab94ea797f04560e8be6a33787a03043264b46b27a52a6c94b56ab5335df129764410fb1385&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "从虚拟化到超融合，一文看懂企业IT底座如何演进",
+      "digest": "干货分享。",
+      "published": 1789862400,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144275&idx=1&sn=230a01e20be4707cfdbc3776befb0bbe&chksm=81cda377f45ad1fed1306086b3a6bf96e2746273936b12e353a4bad17fe425096367595836f3&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    }
+  ]
+}

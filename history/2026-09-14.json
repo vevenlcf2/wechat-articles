@@ -1,0 +1,37 @@
+{
+  "date": "2026-09-14",
+  "articles": [
+    {
+      "account": "绿盟科技",
+      "title": "网安周开幕 | 绿盟科技话攻防，展实景，AI安全成果亮相主会场",
+      "digest": "以安全保发展，以发展促安全",
+      "published": 1789386246,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479886&idx=1&sn=eadd4fb2c51dd7d72d09595b64b045dc&chksm=bf40d9da51001d73792bbfe883882d0f0a100fd65631f6c725bb633c81a78c4d09cd778e0dad&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "绿盟进行时 | 2026国家网络安全周",
+      "digest": "守护网络安全，绿盟科技在行动",
+      "published": 1789386246,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479886&idx=2&sn=83619130d9464b07482d62170c4d4f20&chksm=bf1b6df402f1f01408e3befa6bf3dc3bd3a168ea9d087bd0f7bb1db638c4c4aa8cb825f1ac35&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "启明星辰集团",
+      "title": "从“防住攻击”到“建立秩序”：网络安全治理理念跃迁——天关·零信任+构建可信网络空间的实践探索",
+      "digest": "",
+      "published": 1789381900,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739722&idx=1&sn=d0c0036c072870140ad218cb6433c82b&chksm=854e27d4762df3777a05a4f3973b7dfaf8f883f79404a4c3e6933b461e9471134a87eeeddada&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "工信部划定智能体安全红线，WinClaw交出企业级落地答案",
+      "digest": "让企业AI既安全可控，也真正提质增效。",
+      "published": 1789344000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144080&idx=1&sn=535f4b5c707bcb011d5e0b0d5dd51a19&chksm=81c2f11fc8a8fee2f9c4c9cc898b2805f5443da24d2e7adef5b0f3f59409bac649cc3b34f92d&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    }
+  ]
+}

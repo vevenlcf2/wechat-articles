@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-01",
+  "articles": [
+    {
+      "account": "绿盟科技",
+      "title": "欢度国庆 | AI响应快一步 游玩安全两不误",
+      "digest": "",
+      "published": 1790812800,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480229&idx=1&sn=46fb645b599111ad783401ee27493e2e&chksm=bf399133fcea63caede878efa5debd81f53e8e97bdb0dcb548b01d63761529d5aa5fcd29621f&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "威努特国庆假期业务保障通知",
+      "digest": "假期安心相伴，服务时刻在线。",
+      "published": 1790812560,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144474&idx=1&sn=8a953e422566ea2d337e7c489ad65b09&chksm=8151ec480fd354c66ba2c948308da758a95f1011414c5d2c76a613e94ad5b506ec1a7f1b6954&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    }
+  ]
+}

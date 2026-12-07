@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-05",
+  "articles": [
+    {
+      "account": "启明星辰集团",
+      "title": "安星自主网络防御系统：构建前置式主动防御体系",
+      "digest": "",
+      "published": 1793891653,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740197&idx=1&sn=ab350bc85c13e36cb2f2ec1afb8644b9&chksm=85eedb95902a8fac124807e24dd8d9cd46b7f0fc9fef82b39460db700f86aaf1c96f7ccb4023&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "兰花豆说网络安全",
+      "title": "CyberGym国内参测企业最新成绩统计",
+      "digest": "CyberGym是加州大学伯克利分校研究人员于2025年6月提出的AI智能体网络安全能力评估框架，旨在大规模测试AI在真实漏洞挖掘与利用方面的能力。",
+      "published": 1793888111,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494170&idx=1&sn=3e1ec62d6f5f892dc3be52360a1e0ac2&chksm=ea48b6c6d9522ead1aeca568496f2292d01bc782c7fd182e2d2d88673e819c274db2004fb750&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "首张！人工智能渗透测试系统（增强级）检测证书揭秘",
+      "digest": "将专家能力工程化、规模化、持续化",
+      "published": 1793869200,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481050&idx=1&sn=d1b296809ef13b6f4b9a876d0b78702f&chksm=bfd105314a77299dc567cc4461f04cf955321023cf688fa8bafb38484f0fd7135b5fdf022f7a&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "这轮数据安全执法，罚的不是\"被黑\"，是\"没做\"",
+      "digest": "13起典型案例与一部地方条例，指向同一个变化",
+      "published": 1793869200,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481050&idx=2&sn=a7a31cd74a6284b359defa50ed3336e1&chksm=bf63f0089efe3ecb92c2523e4a1fdce4504e861cd49c9a829d791acf0ccc958bde1dec79beda&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "威努特自来水厂工业组网方案：筑牢通信底座，守护城市水脉",
+      "digest": "让数据跑得稳、设备管得住、安全守得牢。",
+      "published": 1793836800,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144963&idx=1&sn=5522b34d22d01affd6e071ace07eae55&chksm=812f142f7a682df0de206eb251721a76c69b096cf3f106f95112ccd4d33af51e30114f51facd&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    }
+  ]
+}

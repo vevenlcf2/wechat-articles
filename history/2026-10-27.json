@@ -1,0 +1,37 @@
+{
+  "date": "2026-10-27",
+  "articles": [
+    {
+      "account": "兰花豆说网络安全",
+      "title": "船舶和港口也有漏洞库了！海事网络安全，不能再靠“事后补洞”",
+      "digest": "近日，由多家海事与网络安全机构联合发起的 Blue Initiative正式亮相，推出面向海事行业的免费公开漏洞数据库，为船舶和港口系统的漏洞识别、风险评估与安全治理提供新的基础设施。",
+      "published": 1793104142,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494136&idx=1&sn=a7fad1fb8e3b865b80af47b313fb1eba&chksm=ea8499c6d85a143f80e7eb3b60760c58956e311461723790d8f8fbaeaf4587bebce9c342c7af&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "精彩回顾 | 绿盟科技2026 TechWorld智慧安全大会高光时刻",
+      "digest": "驭智前行，攻防立序，再启新局",
+      "published": 1793094376,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480852&idx=1&sn=fc43db223eec8e7c09f9c0f4d1715c53&chksm=bf9b431f8385cbe8a281d35ad560182bbf54879877fb3b93e4f24682305908622090dc6864ff&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "启明星辰集团",
+      "title": "启明星辰周涛获评“2026 IDC中国网络安全十大人物”",
+      "digest": "",
+      "published": 1793093126,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740079&idx=1&sn=7e0f3f6f4a9f2b08f1ee939960c993ff&chksm=8567efd3594d05c7787d864d269735de6c539bab0e9cef5b7dcefb5d234c90e62087a4228e19&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "一句话建日程、查企业、规划路线：WinClaw的MCP怎么用？",
+      "digest": "常用工具的连接与调用指南。",
+      "published": 1793059200,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144826&idx=1&sn=9736426fb67bb2658c50f3c19987bd7a&chksm=81a90b25fc44af2b9345134f0e4111ce94bf33d0fe227ce32337447415400f19cbd00e370024&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    }
+  ]
+}

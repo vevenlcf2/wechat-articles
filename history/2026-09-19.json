@@ -1,0 +1,13 @@
+{
+  "date": "2026-09-19",
+  "articles": [
+    {
+      "account": "兰花豆说网络安全",
+      "title": "JumpServer越权漏洞：URL里加个参数，管理员Access Key直接裸奔",
+      "digest": "JumpServer曝高危越权漏洞：普通用户加一个_rel=not参数即可读取管理员Access Key明文，v3.10.23/v4.10.19前版本全中招。",
+      "published": 1789778294,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493918&idx=1&sn=5467886e8faa5229b93229d1dfd4e5aa&chksm=ea4768dc872b5e03e8da7db48c5d48357bdfb344f4921c55c0df4d53d6e3de3ccdaa88f9a087&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    }
+  ]
+}

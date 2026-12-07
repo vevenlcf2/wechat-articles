@@ -1,0 +1,29 @@
+{
+  "date": "2026-10-14",
+  "articles": [
+    {
+      "account": "兰花豆说网络安全",
+      "title": "网络安全工程师必知：Function Calling 和 MCP，到底是什么？",
+      "digest": "AI 时代，安全的关键不只是让模型更聪明，而是让它在正确的权限下，执行正确的操作，并且始终处于可控、可审计的边界之内。",
+      "published": 1791992018,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494049&idx=1&sn=d47aeba36a0fc4c546855621066e818a&chksm=eaabe581a8877c9e8a43b3930e7e52e32d973f6600a79a21fc73f7d45bd4ee813ba0f2a9a2cd&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "超前剧透 | 驭智·HARNESS：以智慧安全重构攻防新秩序",
+      "digest": "10月21日，2026 TechWorld智慧安全大会，一同见证！",
+      "published": 1791968510,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480406&idx=1&sn=4c20aeaaad04e557949790ed2c47fd2e&chksm=bf2c989b8a3e4bb609daa4ba4eff22077137c8c5d3d7bbf45c25c3c1eb405150d479e48019b4&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "售后工程师亲测：我用WinClaw实现了AI自动巡检",
+      "digest": "手把手教你搭建运维skill。",
+      "published": 1791936000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144581&idx=1&sn=a0fd1dc12abbb79be62877be41485efc&chksm=8193580738cb4f4c89bac7c855bbf7b9bd0fe7c1d4ed90967acbf942dd360b31a79011279251&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    }
+  ]
+}

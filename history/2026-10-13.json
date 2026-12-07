@@ -1,0 +1,61 @@
+{
+  "date": "2026-10-13",
+  "articles": [
+    {
+      "account": "启明星辰集团",
+      "title": "综合评分第一！启明星辰领跑中国数据安全管理平台市场",
+      "digest": "",
+      "published": 1791883444,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739941&idx=1&sn=8ac46e937fa950382aff0c4060646a04&chksm=85d96ac7f50f3595c582c1eeb7f46b9a6ad627f4db5b8dab10f967c5c0f17825a6af03522cbd&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "绿盟科技登榜\"2026 IDC中国金融科技中坚力量50\"",
+      "digest": "数智金融，安全护航",
+      "published": 1791882000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480385&idx=1&sn=047aa6a4dd3bc537a8f66cab203144c0&chksm=bf0a61270a6af0453ec8d53eb4be7a15f75101702fe3976e9de644f51b097e0af1fdbc888d09&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "智启安全新局 共话学术前沿 | 绿盟科技与您相约第41次全国计算机安全学术交流会",
+      "digest": "10月15日，共襄学术盛举，共筑安全未来",
+      "published": 1791882000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480385&idx=2&sn=78b32d8d48c2de7b6e10e87992411d80&chksm=bfd141200a38b5bf182a3e3c65ebd9bf7b931f43eba656675442592bf04785bbe4b9e51c377d&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "解读《关于发展新质生产力的意见》：新质生产力中的网络安全逻辑",
+      "digest": "发展新质生产力，筑牢安全内生力",
+      "published": 1791882000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480385&idx=3&sn=e7bdc092bdc42cc6214f2f792ea36f58&chksm=bf31a8bd4741c4d246d39669dda406f9930166296b1a379bd0bbfb4d78147d727050368728de&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技研究通讯",
+      "title": "论文解读：《FragFuse: Bypassing Access Control of Large Language Model Agents via Memory-Based Query Fragmentation and Fusion》",
+      "digest": "1. 概述随着大语言模型能力的提升，智能体逐渐从对话生成工具发展为能够规划任务、调用外部工具并持续与环境交互的",
+      "published": 1791861192,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500359&idx=1&sn=d449f368cbafbdeef11d8dd70d684ec9&chksm=e9a7ed2da2fa7a116b0e0db170077c914e7ba6b3c3c74a05467988985b68af6efcd5ada0d770&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "坚守工控安全阵地，威努特为水利行业筑牢安全防线",
+      "digest": "一文看懂水利工控安全防护重点。",
+      "published": 1791849600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144571&idx=1&sn=d850aa1205f5abe8b69464e3074900e4&chksm=81e3c09be7abad66e4a554d8c9ace241847359d79cbb6ac0cc45f82ae7c90553af6d1786da6f&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "兰花豆说网络安全",
+      "title": "网络安全人士必知的AI Agent网络攻防能力基准测试框架BountyBench",
+      "digest": "BountyBench：斯坦福给 AI Agent 出了一套真实攻防考题，结果值得网络安全行业关注。",
+      "published": 1791820800,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494039&idx=1&sn=87bb44dc7cad9b7270a3aee5bb2f4c92&chksm=ea0d794540cc410125f6eb6c646106dc25e55c66bac54187997aa30e83e9bcfae308e8051616&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    }
+  ]
+}

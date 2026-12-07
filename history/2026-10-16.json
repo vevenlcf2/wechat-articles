@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-16",
+  "articles": [
+    {
+      "account": "威努特安全网络",
+      "title": "工控系统安全管理国标征求意见：五大变化，企业必看！",
+      "digest": "对照新旧条款，提前查漏补缺。",
+      "published": 1792109002,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144605&idx=1&sn=ea095c739c0fb8769f430f118316999e&chksm=81861e0001fc2318307ab27562bb70a9a3f6973adc3017fc100c33191c67b6127603d08acff3&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "兰花豆说网络安全",
+      "title": "某公司员工将等保备案测评模板材料和测评脚本上传至境外某平台被罚款6万",
+      "digest": "银川一公司被罚5万、员工罚1万，这不是黑客攻击，是\"自己人\"泄密。数据安全最脆弱的一环，往往不是墙，是人。安全同行都该看看。",
+      "published": 1792081647,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494054&idx=1&sn=b806ad5a4e55dd280de13962a5e03803&chksm=ea04f0f4387fa01bab30753f86430ee48948b4a10d2302f4e1cae00d95d4145fec59632f239a&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    }
+  ]
+}

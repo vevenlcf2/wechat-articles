@@ -1,0 +1,29 @@
+{
+  "date": "2026-09-28",
+  "articles": [
+    {
+      "account": "绿盟科技",
+      "title": "绿盟科技入选Gartner®《2026中国网络安全技术成熟度曲线》11项细分领域",
+      "digest": "以实力 见锋芒",
+      "published": 1790588454,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480228&idx=1&sn=d028295c22c99e79a258e6735d18c5f2&chksm=bf398c5cb211dea725e46d0df5a35b3c18e87880ab8174f73633f808ca947da75a1a9feac2d8&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "关于新型僵尸网络FlyLegit大范围传播的风险提示",
+      "digest": "本报告由国家互联网应急中心（CNCERT）与绿盟科技集团股份有限公司共同发布。一、概述近期，CNCERT与绿",
+      "published": 1790588454,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480228&idx=2&sn=c8152caa0abcd367f9f8db575059b2b2&chksm=bf8b2c5bdd2b173f7da1ce942ed8339f981a85d06b4c75251e898041cc2304cde005ba73b2ee&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "启明星辰集团",
+      "title": "移动云&启明星辰大模型应用防火墙筑牢金融AI安全底座",
+      "digest": "",
+      "published": 1790588419,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739904&idx=1&sn=0ebe803ddf25855e645b208040a735b6&chksm=8545b86bc70750ee2a3cc48a6dac687d36fba16350f2e0580a84cf1ffa55e4dfd37b5dfafcf9&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    }
+  ]
+}

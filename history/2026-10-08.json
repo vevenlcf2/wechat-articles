@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-08",
+  "articles": [
+    {
+      "account": "兰花豆说网络安全",
+      "title": "国庆假期，没出去旅游，没出去聚会，刷着大家的朋友圈，看着祖国的山山水水，世界的风土人情，算是大家带着我神游了一把。看着靓男俊女们的潇洒，属实让我有点羡慕，作为中登的我，也有老登一说，有点厌倦人从众，不爱凑热闹，只喜避开喧闹，独处清醒。 趁着国庆长假，清空思想，在家研究学习AI，有不少感悟，聊表几点。 第一，AI本质是放大器。我是在2023年初开始使用chatgpt，也算是最早一批用户，当时还没有r",
+      "digest": "",
+      "published": 1791421665,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494006&idx=1&sn=081d89855759f209a6dc586a31c989b5&chksm=ea1fcd500ce911d9b500448930779eedbd3951c437a57445cc15b15ead80cb392f3811368c7b&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "USB综合管控方案：管好每一支U盘，守护全生命周期安全",
+      "digest": "高频安全事件前十类中，25%由USB即插即用触发。",
+      "published": 1791417600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144475&idx=1&sn=fcec64301a40fda8e77f25df8c1e03e7&chksm=815250782170f022982bece1f0c03f92a958c4c11b5747c9e021915888b5cfa73fdeacc8b5e1&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    }
+  ]
+}

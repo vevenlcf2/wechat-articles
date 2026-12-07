@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-03",
+  "articles": [
+    {
+      "account": "启明星辰集团",
+      "title": "启明星辰亮相2026世界互联网大会“互联网之光”博览会",
+      "digest": "",
+      "published": 1793701845,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740150&idx=1&sn=2090e450e5558be7ecd579b3a6704ea0&chksm=8540421bb94cfb306a27143567d4ba98c6270edc5809acd262bd978db230f39f2a9bb9e8c600&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "绿盟科技登榜“中国AI赋能的网络安全软件技术发展路线图”，入围数量居安全厂商首位",
+      "digest": "以实力 见锋芒",
+      "published": 1793696753,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481010&idx=1&sn=9da1f59fb0f0dc7d2f99ca43d97fa6bc&chksm=bff1f0c8868c1c4980745489ced454b4ddd51b695ec4b7b9567dd931465cb8e21e6b393e7708&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "绿盟科技亮相埃塞俄比亚商业银行第3届网络安全月大会",
+      "digest": "智防未然，安全共筑",
+      "published": 1793696753,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481010&idx=2&sn=7098fa92af229cc9dd56aea9bd747152&chksm=bf94eba93907ddab9318f184d41bd2e183f3c4e2d8ef5d0f0a5b0aa9ff4edfc3f684b61f8a4a&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "关于新型僵尸网络VeilDHT大范围传播的风险提示",
+      "digest": "感谢绿盟科技伏影实验室在本报告的样本分析工作中做出的重要贡献。",
+      "published": 1793696753,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481010&idx=3&sn=4f71577a8c5eec0a5953ae9800bf98ad&chksm=bf4138b5044a493325faf8c82887c9045685eeae01c9f9ab911e9b6b119287485df6fd9b3f60&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "威努特上网行为审计系统：让医院上网行为查得清、管得住",
+      "digest": "从日常用网场景，拆解医院管理难点。",
+      "published": 1793664000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144934&idx=1&sn=77c1a3b318c3cca4a642ab315cb09f38&chksm=81e9081366182f96b5ebb1f7a45bb034d540030aa0b12e4339a7303567ca971faee9fd8705e4&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "兰花豆说网络安全",
+      "title": "AI时代，网络安全数据正在成为黑客的战略资源",
+      "digest": "未来，谁能积累高质量安全数据，谁能安全地使用这些数据，谁又能把数据转化为真正的安全能力，谁就更有可能在下一轮网络安全竞争中占据优势。",
+      "published": 1793635200,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494165&idx=1&sn=7a8bbcda247cd342d6f737fb82361f29&chksm=eaf7ff2f133748d76c3d1284f2826361379f3825e0cda6a0c31e751aa8181bd4c49670aa4203&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    }
+  ]
+}

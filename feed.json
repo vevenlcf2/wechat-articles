@@ -1,11 +1,95 @@
 {
   "articles": [
     {
+      "account": "长亭科技",
+      "title": "共建“AI＋安全”产学研创新高地，长亭科技与中关村两院达成战略合作",
+      "digest": "AI 安全，产学研合作标杆",
+      "published": 1796378775,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390910&idx=1&sn=2bb94bb91ae1c7c7af1a8e043c33b986&chksm=8c92ad199a54560285cf9cb312b7d04cf4ac8aed63809d7c8aa182a98b6af25cf1c41ec27965&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "长亭科技",
+      "title": "首批“人民信源”生态伙伴！长亭科技以AI安全能力守护时代可信",
+      "digest": "守护时代可信",
+      "published": 1796378775,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390910&idx=2&sn=ec6a40d7d2d75e7ab2b524071dbe3d15&chksm=8c94e96eb46dfee8a42977b375368a3946b39491a90ed9253d22960ae41e4da33dd2193e582e&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "长亭科技",
+      "title": "Real World CTF 战火重燃，带上你的智能体来「Cyber Arena」迎战真实世界！",
+      "digest": "智能体对战真实世界",
+      "published": 1795774339,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390897&idx=1&sn=4d8e0ee57be82701ab2a519d70470ffd&chksm=8c522d2351b996966dc5540db5e3897ff88058bcc6e77043537dafc9a7c8a589dd35595870ec&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "长亭科技",
+      "title": "AI攻击持续来袭，企业安全如何“无忧”",
+      "digest": "从现在开始，让安全无忧",
+      "published": 1795167486,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390887&idx=1&sn=4c7cd4e17e61dc3dcc9afc99f90956f6&chksm=8c35adda9f68ccfa4892b5e46f733b7a2fe24ace091f7ea7ea333cbb64f382d32ea6f1c4de47&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "长亭科技",
+      "title": "百智办公直播第四弹｜拿捏周一，看我这招！",
+      "digest": "AI办公用百智",
+      "published": 1795167486,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390887&idx=2&sn=c869bcacec765c248268f313495d8741&chksm=8ce017404c7d5028d6fcec7061239ce6478cbecafe33d3cc4574bcb380b9081a49cb4fa07c36&scene=0&xtrack=1#rd"
+    },
+    {
       "account": "绿盟云",
       "title": "绿盟科技风云卫基座模型斩获CyberGym Model榜单全球第一，91.31%！！！",
       "digest": "绿盟科技风云卫基座模型（SecLLM-3.6-27B） ，在CyberGym Model榜单（Model-Focused） 中以91.31%的任务成功率位列全球第一",
       "published": 1794967200,
       "url": "http://mp.weixin.qq.com/s?__biz=MzIxNzU1Mzg4NA==&mid=2247490900&idx=1&sn=08a9baaa161be8440c4304cf6fd7de6a&chksm=964a1e74aa288e269b72611c6526525ca3306638a33637161d30e2cfb92bacfd4e041698ed39&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "360漏洞云",
+      "title": "联合发布｜《SRC行业授权资产安全测试规范-Agent版》及配套使用手册",
+      "digest": "携手共建更规范、更安全、更可持续的授权测试环境。",
+      "published": 1794535200,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5MTc5Mzk2OA==&mid=2247505474&idx=1&sn=6e66544afb8ca1a4d68c92b779e992d5&chksm=ce9ae4af5006dc853105a7c488b7d60454cc02b43f9315fdeb3ebc9f4b4da8f1e9f1baeb2fb7&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "360漏洞云",
+      "title": "360首批签署《网络产品安全漏洞收集平台自律公约》，共筑漏洞治理良性生态",
+      "digest": "携手各方共建规范有序、充满活力的网络产品安全漏洞收集和发布渠道。",
+      "published": 1794476352,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5MTc5Mzk2OA==&mid=2247505473&idx=1&sn=d955642e46ede7ce64ff3d79e0260467&chksm=ce9cafff6dc41f16e52724004c05a9e4efb59da165d3e886dfc7c524df907177129b79557f7a&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "长亭科技",
+      "title": "选手写Agent，智能体自主攻防：中国移动网安竞赛有了新打法",
+      "digest": "AI 智能体实景开战",
+      "published": 1794474000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390870&idx=1&sn=b7503dc19165c2e5515da8ec5cde706f&chksm=8cb4631ab7fe0b47334b55bfd854e91834ee054eb8e3ca5a97018751f282ac8cbdf1df123890&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "360漏洞云",
+      "title": "2000元算力免费领 | 只招100名，用AI跑真实安全测试",
+      "digest": "首期开放4个方向、100个名额，每人2000元等值Token额度。",
+      "published": 1794392691,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5MTc5Mzk2OA==&mid=2247505463&idx=1&sn=ef55d30a86dc366a03bab0814b091e01&chksm=ce1f4b4b6c5720f087aeedaf049ecc2acbe25ccdf18bb05a5f1231da9d85e6ac2e36bb2daeb4&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "360漏洞云",
+      "title": "360漏洞云亮相 第九届西安四叶草SSC网络安全大会",
+      "digest": "",
+      "published": 1794392691,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5MTc5Mzk2OA==&mid=2247505463&idx=2&sn=8fba5bcc8c0d7128f6507675100c85f5&chksm=ce35d92bd26b6dcb700e9d42fdc8baa1d5a74d5e20bc05085d06d65c86bc8db772593941245c&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "安天集团",
+      "title": "安天AVL SDK反病毒引擎升级通告（20261107）",
+      "digest": "新增可检测恶意代码家族37个，新增可检测恶意代码变种8,860个",
+      "published": 1794020400,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215713&idx=1&sn=b0499b1799c6ddf6d0724289a31166e5&chksm=bfa7d5b983b447c23999e22214f15db1385868ca836c2567759c1a680a6ec5b5dbe2000bba60&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "一周安全事件回顾：银行资金、航司数据接连失守，第三方接入风险该如何管控？",
+      "digest": "",
+      "published": 1794015000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633798&idx=1&sn=e390ae674e552d1e1e2dbed01bb29fc9&chksm=fabeda4f46b5fbe7976e1a97a3f53c628b7665ba350a7ef222bc65c5774ca099f246e7374a5d&scene=0&xtrack=1#rd"
     },
     {
       "account": "启明星辰集团",
@@ -1315,90 +1399,6 @@
       "digest": "绿盟科技Agent安全治理系列（三）",
       "published": 1788512518,
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479626&idx=1&sn=92e74c6b283fed1135be7b47b5124f4f&chksm=bf7fb1f416858c54c6f696e560f4de56708e170e8277fd249346d2ceffd1a2806e037857c216&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技研究通讯",
-      "title": "AI与云安全事件案例分析周报｜2026.08.31 - 2026.09.04",
-      "digest": "AI与云安全事件案例分析周报｜2026.08.31 - 2026.09.04",
-      "published": 1788489948,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500260&idx=1&sn=153ecfd011d5dad999197f3d77da6c4c&chksm=e951529eee28dda0355681391dd6b6ba2ba250354903af6301bdbb43f9f1f9bf098294b07ff4&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "以数据流为核心，构建制造业MES全栈纵深防护体系",
-      "digest": "完善可靠的防护方案",
-      "published": 1788480000,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651143800&idx=1&sn=81b61776aa3bfbca4fbe9fa464c55938&chksm=81bb6c1bbb373f9f13d47422604bb64c03ca4c60bc31fed440f11ac27a5e977779527991a860&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "国安部点名了：你家的巡检无人机，可能正在给境外间谍\"直播\"",
-      "digest": "国安部8月27日发文预警，境外间谍情报机关持续渗透我国网联无人机巡检平台，某大型企业平台已被入侵，巡检记录和飞行日志等敏感数据遭窥探，涉及国家安全。",
-      "published": 1788451498,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493852&idx=1&sn=4cadb683ad942d9baf0bd1763b5dfbfa&chksm=ea71271f7272e12295f7e1d705272698a5840cab884ea1623eb1125b1774ef9590d688c96c2e&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "亏损收窄57%、研发砍掉17%：三未信安这份半年报，写满了密码行业的难",
-      "digest": "",
-      "published": 1788451498,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493852&idx=2&sn=0829d5ad78ed3ed6903fc37f5c5e09be&chksm=eacdef14644ba84396a265f059778793940b5a0d5e03097f3006923822ec9508f555753883e1&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "营收砍掉 27.89%，毛利率却涨了 9.6 个点：中孚信息这份半年报，藏着一场主动的\"断腕\"",
-      "digest": "",
-      "published": 1788451498,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493852&idx=3&sn=f1314f95c2cee12672d614d11cdbd56b&chksm=ead26dd8f9c1288e29cc0e382df54cf215002adebb7704fa259defe4c4fc8e38d908e4d4f449&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "启明星辰集团",
-      "title": "天关·零信任+业务连接器：以轻量化部署破解分布式业务接入难题",
-      "digest": "",
-      "published": 1788427971,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739660&idx=1&sn=e60f986f709a1151511e26c9e4049af4&chksm=8560ceb0d97255412bf26e6c3d3a4326e19a37510726a3a723ef9ba5377e66f0b57c361ccfbd&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "8819起勒索攻击背后：制造业正在成为黑客的\"提款机\"",
-      "digest": "最新报告显示，过去一年全球勒索攻击8819起，同比涨四成；针对我国的攻击涨了近八成，制造业受害最重。",
-      "published": 1788395662,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493840&idx=1&sn=2b07a575c8b91f73f88c1816e110fc32&chksm=eab74b5f540b0e7b2ab097fa6d72830b1441bf161f44d435bc301afc28bee581dfbdab16af71&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "打造从网络到终端的影子AI立体识别体系",
-      "digest": "新一代AI融合安全网关（ASG）",
-      "published": 1788393600,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651143777&idx=1&sn=be39833c515a7b3a4791e1a13d0baeae&chksm=81dd377066d1098f55c4ca555f0a833e166dd0d665783489e4a30d362ccbb3a9420a0701bbc1&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "启明星辰集团",
-      "title": "省级首批！入围四川省数据流通安全治理典型案例",
-      "digest": "",
-      "published": 1788343193,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739630&idx=1&sn=5735193c4f54758451f7e4f71c224276&chksm=85d6b40bdc4e98cf4fc32acd671fa76edb529d23799862562fcaa9ef0838fca48962f3c1191d&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "政策解读｜基层医疗提质行动的信息化保障要求",
-      "digest": "国家卫生健康委办公厅、国家中医药局综合司印发",
-      "published": 1788307200,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651143755&idx=1&sn=15f33b928f1d5a8134933ceb9e0e3ef9&chksm=81f6f3f5fa2a88da0ca61ec991233db49c62d901c55e6f109fec1ec4be5fc2748d8d5d0a1908&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "启明星辰集团",
-      "title": "权威认可！启明星辰入选工信部NVDB五大漏洞专业库技术支撑单位",
-      "digest": "",
-      "published": 1788255000,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739615&idx=1&sn=c650be82660636d693dc2694b053c8e7&chksm=85e14b39e773d8710bfeeab2dc80bea0054790bbab4f937a74d0f2c9ef666e10857d374aab27&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "从卖盒子到派工程师：AI时代的网络安全公司，也该有自己的FDE了",
-      "digest": "未来的网络安全，一定是AI对抗AI、模法对抗模法、智能体对抗智能体。而决定胜负的，不是谁家模型参数多，是谁更懂客户的业务，谁能把安全能力一厘米一厘米地嵌进客户的业务流程里。",
-      "published": 1788225062,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493833&idx=1&sn=e7d61f58f9602a0374440418e85468a4&chksm=ea39fe36c3bdd27722168753e9c89f2815c9ed5af67272a9264b7cac57c11d8733be2dee6717&scene=0&xtrack=1#rd"
     }
   ]
 }

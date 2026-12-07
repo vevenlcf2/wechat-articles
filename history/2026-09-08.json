@@ -1,0 +1,29 @@
+{
+  "date": "2026-09-08",
+  "articles": [
+    {
+      "account": "启明星辰集团",
+      "title": "启明星辰以最大份额入围中国移动入侵防御设备(IPS)集采",
+      "digest": "",
+      "published": 1788860717,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739676&idx=1&sn=8256930fe434bf7875cae9b76e62a6bb&chksm=854f0c7f1b6d3a48d22821bb624a79da9f0b0603f62a63919ca1b4c46f5448d9171b38c1d280&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "2026网安周 | 绿盟科技100㎡AI安全主题展区即将登陆主会场",
+      "digest": "9月13-17日，我们不见不散！",
+      "published": 1788858181,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650479671&idx=1&sn=cb9e764129911d9fd14e8d71307cff98&chksm=bf36c26acb31aef3ed02824e4a27fef5dc4a36443b925478b12a47fcbab2093ae50919853981&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "补丁无效、防火墙拦不住：AI正批量攻击工控PLC！",
+      "digest": "AI在改写工控攻防规则。",
+      "published": 1788825600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651143873&idx=1&sn=8595c5301930173cf4ad053cd3f2b977&chksm=81eacd0aa3d0868a590f0e5642156f55a85d910e603c88e725476dd5bda74bc5570ca12055c6&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    }
+  ]
+}

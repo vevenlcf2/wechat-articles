@@ -1,0 +1,37 @@
+{
+  "date": "2026-10-26",
+  "articles": [
+    {
+      "account": "兰花豆说网络安全",
+      "title": "一个监控摄像头被攻陷，企业视频监控系统到底有多危险？",
+      "digest": "近日，南昌市网信办通报了一起网络安全事件：南昌市某电缆有限公司所属 IP 向境外 IP 传输数据，存在跨境大流量传输异常行为。",
+      "published": 1793012400,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494129&idx=1&sn=f25f1bd06820dc8be404ebc591a7b648&chksm=ead92181d4fb4fc97a432f8e4c190cc16d2f3190010ce0cae7bc7ee21d136cbbfaa38af1e2b3&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "启明星辰集团",
+      "title": "共创智能经济新形态，2026移动网络大会即将开启！",
+      "digest": "",
+      "published": 1793011110,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740069&idx=1&sn=d54d5c2ed6549c3498c6ae066337cf71&chksm=854cf5f3d5f4a1ee4d567a0734c5e326959ee52eeb97d499bddf4281645d6fb3a73e03c06c88&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "“一底座两主线”助力水电工控系统安全联防联控——绿盟科技参与第七届水电、新能源工业控制系统安全技术交流会",
+      "digest": "智护水电，筑牢工控防线",
+      "published": 1793005200,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480744&idx=1&sn=6e3f291298ced57ddbbace4f8a7cc853&chksm=bfe0344624b4a21f4f6659964fec5fb481c420890c1748dfb6177b8be1de1b7ab4f66b701fee&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "数据中心怎么建？拆解某制造企业改造方案，找准建设重点",
+      "digest": "业务要升级，底座先打牢。",
+      "published": 1792972800,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144794&idx=1&sn=72d7bd16645e9467b941d13dfa31dbe8&chksm=810f8320104665b23f827c33893aeed7e96434890f6e4d744e2ef1d40e6a829bb0e6adfe7c54&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    }
+  ]
+}

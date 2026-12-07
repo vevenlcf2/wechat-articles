@@ -1,0 +1,53 @@
+{
+  "date": "2026-10-10",
+  "articles": [
+    {
+      "account": "兰花豆说网络安全",
+      "title": "网安人必看！REA 开源工具，让 AI 直接参与软件逆向分析",
+      "digest": "过去，想要搞清楚一个软件内部是怎么工作的，往往需要逆向工程师在反汇编器、反编译器、调试器之间反复切换。",
+      "published": 1791646535,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494018&idx=1&sn=32fd85c8956a1d070d22eb90b66171be&chksm=ea73bf96c5e18cabdd8250cab39f623409c927de0e6e37e529b4700b7219fac3cda89f319cfd&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "启明星辰集团",
+      "title": "六大维度全五星！启明星辰集团XDR稳居IDC技术评估头部阵营",
+      "digest": "",
+      "published": 1791624606,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739926&idx=1&sn=7c522565c6e9a18811d58df3c2720aa0&chksm=8549bbd011bd31b8549721ad686a5f3fc239f2ea63a168b2f80874b819e7cd655e676e13cb41&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "议程速递 | 绿盟科技集结群贤，邀您共赴驭智之约",
+      "digest": "10月21日，2026 TechWorld智慧安全大会见！",
+      "published": 1791619200,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480331&idx=1&sn=5e6f24731cb2395baca76c019eb32f97&chksm=bf87933bf62c2bec72655a7786480d2b3fb59fd0f39671e94cf3134b67618a7838a54338560d&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "传统BOT防护不够用？意图分析才是未来",
+      "digest": "读懂BOT，守护业务",
+      "published": 1791619200,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480331&idx=2&sn=157cb23163a24736f239bf7819711cdc&chksm=bf9a6d206d91511a19cf751c39de9db77841fbdf265d21ebc0239bc120ac2613610aa01beeb3&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技研究通讯",
+      "title": "AI与云安全事件案例分析周报｜2026.09.28 - 2026.10.09",
+      "digest": "",
+      "published": 1791600858,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500352&idx=1&sn=cd8b397b46f6b0b0225ec62597269f0c&chksm=e9d77193f24cae460df6cbe83e1bd310d2ec817c4e8b88e1fcd780fe6d9df61564ae7a625b7e&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "芯片产线如何御敌？解码半导体制造的工控安全防线",
+      "digest": "筑牢安全防线，守护芯片生产。",
+      "published": 1791590400,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144508&idx=1&sn=c393ec283b8709471cbf20770e5b650c&chksm=8173fdd9a9b7d123d488e0fb980d0c370356c8bb2eca2bb9e0e4621309c59c30f84c1f78989c&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    }
+  ]
+}

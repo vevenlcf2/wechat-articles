@@ -1,0 +1,29 @@
+{
+  "date": "2026-09-30",
+  "articles": [
+    {
+      "account": "启明星辰集团",
+      "title": "中移香港联合启明星辰将隐私盾纳入“通话安全包合约计划” ，提升用户安全感",
+      "digest": "",
+      "published": 1790755200,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651739919&idx=1&sn=30e059b341f0d7873f1e4fb955a3b518&chksm=8506fca3b320dc884eb1284fc13d2613ec67ed7e942b031dced2108592b2dc2bd9188c5e458d&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "兰花豆说网络安全",
+      "title": "斗象科技谢忱：AI大模型改写漏洞攻防，旧规则已经失效",
+      "digest": "9月22日，第十六届网络安全漏洞分析与风险评估大会（VARA）在重庆科学会堂举办。",
+      "published": 1790730900,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247493972&idx=1&sn=9f07d1cc86ebf683489b778fd502bc44&chksm=ea97b9f80bdaa09ae308be3d387f6127fe015660bd56f5ee45a6379f5b3ac27e2d1f89214f8a&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "当AI智能体“抱团”绕过安全限制，企业如何设防？",
+      "digest": "管住权限，看清行为。",
+      "published": 1790726400,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144448&idx=1&sn=455e97c5de992ddf458d64024c8eac88&chksm=814830b981cc921819b3b909bdb14bffc560de4f5f7e3a26a85d6f287b9a7984f4e21a26c341&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-09",
+  "articles": [
+    {
+      "account": "兰花豆说网络安全",
+      "title": "湖南网信办约谈4家大模型企业：安全不是上线后的补丁",
+      "digest": "你公司的大模型上线前，安全团队签字了吗？大概率没有。或者说，签了，那行字也轻飘飘的，没几个人真当回事。",
+      "published": 1791553439,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494013&idx=1&sn=34051aafe36f02b173ed5f1c317a7381&chksm=eac93c6cf679c134449824e4167ba20bf0fddee2413f4d1b8e1e5d10b51a194719ccf132c374&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "汽车工厂里，管理平台“够不着”的终端怎么管？",
+      "digest": "重塑隔离网络环境下的终端管理范式。",
+      "published": 1791504000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144491&idx=1&sn=2781cb42412b44154ced9547ef23a5c5&chksm=814fb2157beba748e412cb99b9e6e062df82525314667f569c57c5c0e64ce83686faf9179eac&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "date": "2026-10-21",
+  "articles": [
+    {
+      "account": "绿盟科技",
+      "title": "驭智·HARNESS 以智慧安全重构攻防新秩序｜绿盟科技2026 TechWorld智慧安全大会在京召开",
+      "digest": "共论智能时代下发展与安全共生之道",
+      "published": 1792576668,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480636&idx=1&sn=acc9ef0e2ed85246b5559191e8e2de0a&chksm=bff6c9b87bfa55b58284ead366b4c5398439023224a2f69c86c42ccf104620718c87bbcd73ab&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "兰花豆说网络安全",
+      "title": "一文讲透智能体安全的五要素：身份、权限、行为、数据、供应链",
+      "digest": "身份解决“是谁”，权限解决“能做什么”，行为解决“正在做什么、做过什么”，数据解决“获取了什么、产生了什么、流向哪里”，供应链解决“依赖什么、调用什么、是否可信”。",
+      "published": 1792545177,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494087&idx=1&sn=c69bc99dc1ad7950a0b815a3164d266a&chksm=ea0699d9c72084094eb4e41240def1a4cb27e401fb251a7dfc95db78195e277aa40f5e9c6d1a&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "GPU集群越扩越大，大模型训练提速为何却“打折”？",
+      "digest": "打通网络瓶颈，释放算力潜能。",
+      "published": 1792540800,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144711&idx=1&sn=317d6459a21b91c6b1cc1005fe6163b0&chksm=812c7d1fb142658a896573de03a9f38c9ac25de9e4f43578b931d9122bdebf91251a0be3895b&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    }
+  ]
+}

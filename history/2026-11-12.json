@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-12",
+  "articles": [
+    {
+      "account": "360漏洞云",
+      "title": "360首批签署《网络产品安全漏洞收集平台自律公约》，共筑漏洞治理良性生态",
+      "digest": "携手各方共建规范有序、充满活力的网络产品安全漏洞收集和发布渠道。",
+      "published": 1794476352,
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5MTc5Mzk2OA==&mid=2247505473&idx=1&sn=d955642e46ede7ce64ff3d79e0260467&chksm=ce9cafff6dc41f16e52724004c05a9e4efb59da165d3e886dfc7c524df907177129b79557f7a&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "长亭科技",
+      "title": "选手写Agent，智能体自主攻防：中国移动网安竞赛有了新打法",
+      "digest": "AI 智能体实景开战",
+      "published": 1794474000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390870&idx=1&sn=b7503dc19165c2e5515da8ec5cde706f&chksm=8cb4631ab7fe0b47334b55bfd854e91834ee054eb8e3ca5a97018751f282ac8cbdf1df123890&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    }
+  ]
+}

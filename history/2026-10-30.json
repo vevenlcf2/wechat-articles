@@ -1,0 +1,45 @@
+{
+  "date": "2026-10-30",
+  "articles": [
+    {
+      "account": "绿盟科技研究通讯",
+      "title": "AI与云安全事件案例分析周报｜2026.10.26 - 2026.10.30",
+      "digest": "",
+      "published": 1793356171,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500407&idx=1&sn=23020f43c7b5cecb266b7fe062cd2e88&chksm=e97e803415c922c496c96b1b2b1008ee7e34208ffa68a634727634e147039e56a5fd567f2694&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "启明星辰集团",
+      "title": "护航电力工控系统安全！启明星辰斩获江西省科学技术进步奖一等奖🥇",
+      "digest": "",
+      "published": 1793355423,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740132&idx=1&sn=0f6851c5050881e854199ed36a32656e&chksm=856783eec2108fe2c350716ba134c4b416a154c00016bff75c15812de69907932d77ac983edf&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "2026 TechWorld·上海站成功举办，绿盟科技上海研究院正式落地",
+      "digest": "从理念指引到上海落地，共话AI时代网络安全新未来",
+      "published": 1793350800,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480973&idx=1&sn=7b8cec04180c1c89ced18e31a39eabeb&chksm=bf524887809971ed64db823fbbaa1476c7d7381d8d088619a042e608ce796cc6bc285be098b6&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "绿盟科技联合电科金仓发布一体化信创方案，打造自主可控、智能高效的安全防护体系",
+      "digest": "为千行百业数智化转型注入安全动能",
+      "published": 1793350800,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480973&idx=2&sn=1a268b9d4a85527b4e734722c43c65a1&chksm=bf3ed043786926ee6306256a2fa1c06717afb9fb9b5eb1bb4a8a43885765d06ae4df94a887dd&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "AI都这么强了，为什么还找不到你电脑里的文件？",
+      "digest": "从找合同讲起，看AI如何让找资料更省力。",
+      "published": 1793318400,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144891&idx=1&sn=31e21609d1d30e73713f4b390658cb03&chksm=818640aa8cf48f61260b354c8a900e74c644355b5c82cd1b96eb8bf392c2a68e8cfe2930cc18&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "date": "2026-10-23",
+  "articles": [
+    {
+      "account": "兰花豆说网络安全",
+      "title": "每个企业都应该有一套AI自动化渗透测试系统",
+      "digest": "以攻促防，不是为了证明企业能够被攻破，而是为了在真正的攻击者发现问题之前，先把问题找出来。",
+      "published": 1792770368,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494101&idx=1&sn=52dc61c0da0f268c83362d00a1b3a3ea&chksm=eab071dab43f0401d8ed7abbeeb5dc6c5c686999119bc563bcccabf8b790e538d3237523193a&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "启明星辰集团",
+      "title": "PHP远程代码执行漏洞来袭，启明星辰提供解决方案",
+      "digest": "",
+      "published": 1792747852,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740059&idx=1&sn=7789f50d2d7df9bdfdee328761ec9d9a&chksm=85b0cbabd8e4bc1276af397d37aaef953e92beade66e38d55b60a3588c9c12597101eff21e06&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "针对PHP高危漏洞，绿盟科技更新8类安全产品规则，守护用户业务安全",
+      "digest": "附四步处置清单",
+      "published": 1792746000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480730&idx=1&sn=74087de26fd356496b52323e3e21147d&chksm=bfe3e981fd612757081499f493f3adb89dcf327bd2e6a1f8ecc7de47a12d1f91c557393ff9b6&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "绿盟科技",
+      "title": "绿盟科技入选“中国‘银狐’木马专项防护解决方案市场洞察”",
+      "digest": "以实力 见锋芒",
+      "published": 1792746000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480730&idx=2&sn=cf33969a15c8c314b902d3386e76173f&chksm=bf173a611aa1e919ed49e60aa685331827e3c929b415713a62ea3f253e3c025dafa052e86cd6&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "从泵站到调度，威努特四层防护筑牢城市排水工控安全防线",
+      "digest": "巩固排水安全防线，守护城市水动脉。",
+      "published": 1792713600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144745&idx=1&sn=feabd0ed4a1eb957bf1d14409d4cfb4e&chksm=81de9c684beea80f91f06fede5e16536b0be6fd2daa9c871701c870df7cccdf6ae1b2fec7f24&scene=0&xtrack=1#rd",
+      "archived_at": 1796616609
+    }
+  ]
+}
