@@ -2,6 +2,14 @@
   "date": "2026-07-20",
   "articles": [
     {
+      "account": "烽台科技",
+      "title": "WAIC 2026上海｜烽台科技×涛思数据战略签约，联合打造\"工业数据+AI\"整体解决方案",
+      "digest": "7月20日，世界人工智能大会（WAIC 2026）期间，烽台科技与涛思数据（TDengine）在 现场举行战略合作签约仪式暨授牌仪式。签约授牌后，双方围绕“工业数据+AI”展开了高峰对谈，深入探讨工业数据平台升级、工业AI落地等核心议题。",
+      "published": 1784550435,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMzM3Mzk3Ng==&mid=2247497804&idx=1&sn=08914120c0d4c786819fe543bfac9be9&chksm=fbe06f10f95a55516a703d11dbdd62e661c5945b2f1076c626b983026ef1563f9439c71087c4&scene=0&xtrack=1#rd",
+      "archived_at": 1796632375
+    },
+    {
       "account": "长亭安全应急响应中心",
       "title": "【已复现】无需 gadget、黑名单失效--Fastjson 1.2.83 远程代码执行漏洞",
       "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",

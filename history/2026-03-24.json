@@ -2,6 +2,14 @@
   "date": "2026-03-24",
   "articles": [
     {
+      "account": "烽台科技",
+      "title": "十年深耕，重磅首发｜《工业网络安全靶场》正式出版发行，给安全人才成长加buff！（内含赠书福利）",
+      "digest": "十年深耕，只为一册实战好书。初心如磐，愿以专业之力与行业共筑安全防线。",
+      "published": 1774346491,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMzM3Mzk3Ng==&mid=2247497466&idx=1&sn=bec8f17e83eaa5e78b14f212b178d0b7&chksm=fb51969097bd9a26cfe197cbe7af6cb4dbef50dbbfe98cf5610270f2b14bc325cb4834a5fa20&scene=0&xtrack=1#rd",
+      "archived_at": 1796632375
+    },
+    {
       "account": "360威胁情报中心",
       "title": "APT-C-13（沙虫）RDP后门攻击活动",
       "digest": "APT-C-13组织近期正利用其深度迭代的模块化渗透框架——Tambur/Sumbur/Kalambur系列，开展高强度的定向攻击",

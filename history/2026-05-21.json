@@ -2,6 +2,14 @@
   "date": "2026-05-21",
   "articles": [
     {
+      "account": "烽台科技",
+      "title": "【媒体声音】齐鲁晚报・赢在智造 | 走进烽台科技“烽燧”钢铁时序大模型",
+      "digest": "近日，烽台科技副总裁訾立强受邀参加《赢在智造》节目录制。",
+      "published": 1779357523,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMzM3Mzk3Ng==&mid=2247497675&idx=1&sn=4039d5ee1098e2bb3c96bc3525aa67ac&chksm=fbd97d22d567efb6ee8a840cb0b731e2b22cbc73e1e9263e490b5232ab825c7717faa40b1761&scene=0&xtrack=1#rd",
+      "archived_at": 1796632375
+    },
+    {
       "account": "深信服千里目安全技术中心",
       "title": "【漏洞通告】Linux Kernel PinTheft 权限提升漏洞",
       "digest": "2026年5月20日，深瞳漏洞实验室监测到一则Linux Kernel组件存在权限提升漏洞的信息，漏洞威胁等级：高危。",

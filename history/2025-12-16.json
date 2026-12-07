@@ -16,6 +16,14 @@
       "published": 1765878888,
       "url": "http://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493026&idx=1&sn=335ea08dbc624b131e892b228237a17a&chksm=973daa8956207599fce5920ca7a117fbf6ec5eb45470090722f9cb31a6aad9d651d9c43ae4af&scene=0&xtrack=1#rd",
       "archived_at": 1796619411
+    },
+    {
+      "account": "知道创宇404实验室",
+      "title": "原创 Paper | 现代软件开发-AI 编程安全",
+      "digest": "开发者往往在追求极致效率的同时，无意中将未经过严格审查的 AI 输出直接推入生产环境，后果可能从单点漏洞演变为系统性供应链灾难。",
+      "published": 1765854211,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAxNDY2MTQ2OQ==&mid=2650991059&idx=1&sn=fef282b4ffe6d9c807eeddf64eb1974d&chksm=815ca771c1bba034731c53d3791bb93342a501585672c76757ee2d127e3276112f8bddbc2995&scene=0&xtrack=1#rd",
+      "archived_at": 1796632375
     }
   ]
 }

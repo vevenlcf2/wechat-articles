@@ -1,0 +1,13 @@
+{
+  "date": "2025-12-31",
+  "articles": [
+    {
+      "account": "知道创宇404实验室",
+      "title": "原创 Paper | 使用 AI 辅助 fuzz 实战记录",
+      "digest": "在走通之前的fuzz方案后，开始对另一款IoT设备的goahead服务进行fuzz，步骤思路跟之前一样，唯一的区别是，全程尝试让AI作为主力，我们作为AI的辅助和操纵者。",
+      "published": 1767151528,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAxNDY2MTQ2OQ==&mid=2650991093&idx=1&sn=1249bbd73ea70dc8640eaaf94e0dd8e7&chksm=81ec8f9d55a864f775c3f8b51b0a337cdb56c62a436a2da2eee4a2659369e8dded71279562d8&scene=0&xtrack=1#rd",
+      "archived_at": 1796632375
+    }
+  ]
+}

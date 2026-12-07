@@ -24,6 +24,14 @@
       "published": 1772787600,
       "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390206&idx=2&sn=a47b74ff63dfcc66fe4e252bac989a5c&chksm=8cbefce28bdaf7c72fc8ab9b33a00640d2f84fe51a2158614f053ded8fd69334a3204baa2d76&scene=0&xtrack=1#rd",
       "archived_at": 1796619411
+    },
+    {
+      "account": "知道创宇404实验室",
+      "title": "当 AI Agent 拥有系统权限：OpenClaw 安全风险全景分析",
+      "digest": "在快速扩张的开源生态背景下，安全治理机制往往滞后于功能演进节奏，导致阶段性风险集中暴露。因此，有必要对 OpenClaw 当前的安全现状与公开安全事件进行系统性梳理与客观分析。",
+      "published": 1772784179,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAxNDY2MTQ2OQ==&mid=2650991117&idx=1&sn=d86257f592a4014e000f07f485d61d36&chksm=81e97ca68ec5c238461c0405f12276a6e89bc17eef222fc6f9eb2747fdcc74385bbf5996a8a7&scene=0&xtrack=1#rd",
+      "archived_at": 1796632375
     }
   ]
 }

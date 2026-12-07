@@ -2,6 +2,14 @@
   "date": "2026-04-28",
   "articles": [
     {
+      "account": "烽台科技",
+      "title": "烽台科技深度参与钢铁行业数字化安全盛会，以专业力量筑牢安全新防线",
+      "digest": "近日，由中国钢铁工业协会主办的2026年钢铁行业智能制造联盟年会暨极致能效AI技术对接会在江苏盐城隆重召开，烽台科技深度参与，以专业力量共筑网络与数据安全新防线。",
+      "published": 1777374231,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMzM3Mzk3Ng==&mid=2247497624&idx=1&sn=6e03e1a7689cc991f661bce7a41bf51a&chksm=fb45363f432b0d711c986b919f413757647745bfc1d224605e9d069d3c1f0c09202eeb3461b2&scene=0&xtrack=1#rd",
+      "archived_at": 1796632375
+    },
+    {
       "account": "长亭安全应急响应中心",
       "title": "【WAF集体沦陷】Java \"幽灵比特位\"（Ghost Bits）引发的新型 WAF 绕过与注入攻击",
       "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",

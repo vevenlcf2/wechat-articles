@@ -8,6 +8,14 @@
       "published": 1766057876,
       "url": "http://mp.weixin.qq.com/s?__biz=MzUzNjg1OTY3Mg==&mid=2247492490&idx=1&sn=e9d572a00803b7727f7d5e73592b2baf&chksm=fbe217069aea7faba0a877f00216d4a644b655b16f4b4bdbbe323d49beb36e0b5c5c537d5579&scene=0&xtrack=1#rd",
       "archived_at": 1796619411
+    },
+    {
+      "account": "知道创宇404实验室",
+      "title": "原创 Paper | AFL Fuzz QEMU 新版适配：深度解析 Patch 细节",
+      "digest": "本文将深度解析 AFL++ 对 QEMU 的 patch 细节。",
+      "published": 1766028600,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAxNDY2MTQ2OQ==&mid=2650991069&idx=1&sn=e384753ef05c44c1d83dacf553dc881f&chksm=81b7c6fbbab196fe210ea52b86c05bd424a1f63a4f0a255ae27ce1fce84cc942e3f615447a8a&scene=0&xtrack=1#rd",
+      "archived_at": 1796632375
     }
   ]
 }

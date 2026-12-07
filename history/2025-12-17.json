@@ -1,0 +1,13 @@
+{
+  "date": "2025-12-17",
+  "articles": [
+    {
+      "account": "知道创宇404实验室",
+      "title": "原创 Paper | IoT 固件 Fuzz：从 Harness 编写到 QEMU 适配",
+      "digest": "本文旨在探讨一种针对 IoT 设备的 AFL++ Fuzz 新方案。",
+      "published": 1765942151,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAxNDY2MTQ2OQ==&mid=2650991064&idx=1&sn=3b2e28478b0ae8309990eb8b2f2861fb&chksm=81853bc31ec446ed0134b4643602b4ae1129f3cef9a0e85fec5a8064a8947b4a45f14dd5ca19&scene=0&xtrack=1#rd",
+      "archived_at": 1796632375
+    }
+  ]
+}

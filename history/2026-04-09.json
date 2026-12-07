@@ -2,6 +2,14 @@
   "date": "2026-04-09",
   "articles": [
     {
+      "account": "烽台科技",
+      "title": "靶场护航冶金智造，以虚实结合赋能产线安全稳行！",
+      "digest": "烽台科技为某大型钢铁集团打造了工控安全实验室及运营体系，实现了“虚实结合、场景驱动、测试先行、人才为本”的安全能力闭环。",
+      "published": 1775735916,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMzM3Mzk3Ng==&mid=2247497569&idx=1&sn=bdedc6c5e7ca7c7af50fd6b147940c93&chksm=fb518a410940ed86c0f767e39ce2e1df2ba77c7a6b2516bf79d6d7da4b030272995f6e172a34&scene=0&xtrack=1#rd",
+      "archived_at": 1796632375
+    },
+    {
       "account": "360威胁情报中心",
       "title": "APT-C-49（OilRig）以伊朗最新社会热点事件为诱饵的多阶段钓鱼攻击活动分析",
       "digest": "360高级威胁研究院在APT威胁狩猎中发现该组织以伊朗全国热点性抗议事件为相关诱饵的多个攻击样本",

@@ -16,6 +16,14 @@
       "published": 1766115841,
       "url": "http://mp.weixin.qq.com/s?__biz=MzUzMDUxNTE1Mw==&mid=2247512779&idx=1&sn=4b615c35a961e7e4555adc8aa9ea167d&chksm=fb2aa0179ca3a060b194bda69309f807213807e5352706c70fb6a3f67fa91a2dc910bf663a59&scene=0&xtrack=1#rd",
       "archived_at": 1796619411
+    },
+    {
+      "account": "知道创宇404实验室",
+      "title": "原创 Paper | QEMU v10 适配 AFL：架构变更与 MIPS 延迟槽 Bug 分析",
+      "digest": "本文将探讨将 qemuafl 的补丁应用到 QEMU v10.x 版本时可能遇到的困难及解决方案。",
+      "published": 1766111072,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAxNDY2MTQ2OQ==&mid=2650991074&idx=1&sn=591be07cb351437773ef242cc22087a8&chksm=81f1dda9ba64818b2c2d0acf9f875ab7cb6f76779f6ae247e820a79fc9b305ce0252bd5f06a2&scene=0&xtrack=1#rd",
+      "archived_at": 1796632375
     }
   ]
 }

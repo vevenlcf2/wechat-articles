@@ -10,6 +10,14 @@
       "archived_at": 1796619411
     },
     {
+      "account": "烽台科技",
+      "title": "【工业网络安全靶场】解码工业安全！网络靶场的全球发展脉络与建设核心题",
+      "digest": "工业网络安全靶场的建设与应用，既是应对全球数字安全挑战的必然选择，也是我国工业数字化转型进程中筑牢安全底座、抢占产业竞争先机的关键支撑。",
+      "published": 1774954833,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMzM3Mzk3Ng==&mid=2247497493&idx=1&sn=2aa003c5d8cb5c4a76503ca0d20c4746&chksm=fb4eb744ad0868a0242688b91431d2bfe50e42cea70231e061753e64c243752825d6da9826e9&scene=0&xtrack=1#rd",
+      "archived_at": 1796632375
+    },
+    {
       "account": "长亭安全应急响应中心",
       "title": "一亿周下载量的HTTP客户端库遭供应链攻击，axios投毒事件深度分析",
       "digest": "检测业务是否受到此漏洞影响，请联系长亭应急服务团队！",

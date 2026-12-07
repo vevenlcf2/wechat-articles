@@ -18,6 +18,14 @@
       "archived_at": 1796619411
     },
     {
+      "account": "烽台科技",
+      "title": "从“被动防御”到“主动免疫”：智能工厂用户网络安全检测能力研究实战案例",
+      "digest": "当一枚携带勒索病毒的 U 盘插入工控主机，平台在数秒内捕获可疑自启动行为、自动绘制横向移动路径——这并非科幻场",
+      "published": 1788255000,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMzM3Mzk3Ng==&mid=2247497841&idx=1&sn=c3555e787dcc3989a00fe9d11cb4a7e0&chksm=fbab87382e347e9c33a0d319cafe0ed6670141ef8fbb35bd814bc8285067bd1433d33bac7e7c&scene=0&xtrack=1#rd",
+      "archived_at": 1796632375
+    },
+    {
       "account": "六方云",
       "title": "看不见威胁的防御，就是在\"盲防\"",
       "digest": "从波兰热电厂遭网络攻击看工业审计的不可替代性",

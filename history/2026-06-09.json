@@ -2,6 +2,14 @@
   "date": "2026-06-09",
   "articles": [
     {
+      "account": "烽台科技",
+      "title": "烽台科技入选新质·中国数字安全百强，领跑成长赛道",
+      "digest": "6月9日，烽台科技成功入选《新质·中国数字安全百强（2026）》榜单，并位列成长领域前列！",
+      "published": 1781000565,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMzM3Mzk3Ng==&mid=2247497697&idx=1&sn=96e000a304ca6af7570386075a661992&chksm=fbfffc5f74f5abecedda0b7879e28bdfb12c6e7d970e5cf09b3a98367238f56214d1a9e80660&scene=0&xtrack=1#rd",
+      "archived_at": 1796632375
+    },
+    {
       "account": "深信服千里目安全技术中心",
       "title": "【漏洞通告】Google Chrome V8 越界读写漏洞(CVE-2026-11645)",
       "digest": "2026年6月9日，深瞳漏洞实验室监测到一则谷歌-Chrome组件存在越界读写漏洞的信息，漏洞编号：CVE-2026-11645，漏洞威胁等级：高危。",

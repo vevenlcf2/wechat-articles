@@ -694,6 +694,13 @@
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480973&idx=2&sn=1a268b9d4a85527b4e734722c43c65a1&chksm=bf3ed043786926ee6306256a2fa1c06717afb9fb9b5eb1bb4a8a43885765d06ae4df94a887dd&scene=0&xtrack=1#rd"
     },
     {
+      "account": "知道创宇404实验室",
+      "title": "404星链计划 | 新项目收录&版本更新",
+      "digest": "知道创宇404实验室星链计划项目更新情况。",
+      "published": 1793348191,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzAxNDY2MTQ2OQ==&mid=2650991172&idx=1&sn=556aaa2cfa6422e52f0c91840ee0a06c&chksm=81a0b100399e9c213784c47b9c8f7afdee63384aa99d0485d4331b4c82dbf608c57c801769e6&scene=0&xtrack=1#rd"
+    },
+    {
       "account": "奇安信 CERT",
       "title": "Linux Kernel IPv4 TCP 释放后重用漏洞(CVE-2026-98432)安全风险通告",
       "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
@@ -720,6 +727,13 @@
       "digest": "从找合同讲起，看AI如何让找资料更省力。",
       "published": 1793318400,
       "url": "http://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651144891&idx=1&sn=31e21609d1d30e73713f4b390658cb03&chksm=818640aa8cf48f61260b354c8a900e74c644355b5c82cd1b96eb8bf392c2a68e8cfe2930cc18&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "烽台科技",
+      "title": "2026移动网络大会 · 烽台科技邀您见证工业物理AI现场闭环！",
+      "digest": "2026移动网络大会 · 烽台科技邀您见证工业物理AI现场闭环！",
+      "published": 1793278989,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMzM3Mzk3Ng==&mid=2247497925&idx=1&sn=bc4e9953dcdb6b5135b4f47093a22dbf&chksm=fbfb97db1d0f8daadbe3ee3186dd30f84589c4cb41b617f2bf61b92223060d24e6f3c22f8973&scene=0&xtrack=1#rd"
     },
     {
       "account": "启明星辰集团",
@@ -902,6 +916,20 @@
       "digest": "近期360监测发现，盲眼鹰组织在2026年8月实施了新一轮攻击活动，在本轮活动中，攻击者在攻击过程中混合使用了JavaScript、VB Script、PowerShell等脚本来隐蔽释放和加载载荷，最终使用一种新型远控木马Evolution RAT作为攻击工具，实现对受害者计算机的控制。",
       "published": 1793094300,
       "url": "http://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247509069&idx=1&sn=c25306b5d9c104dbd59ed121786e888e&chksm=f8502ac17f0b854b52c74b25b4c6c6bc060b5153950bec59e962cf91b62e5898e0cd93d18efe&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "烽台科技",
+      "title": "深度参与钢铁行业数据要素体系建设，烽台科技入选联盟数据要素工作组成员单位",
+      "digest": "烽台科技凭借在工业数据+AI闭环落地等领域的长期技术积累与行业实践，成为钢铁行业智能制造联盟数据要素工作组成员单位，公司副总裁訾立强受聘为工作组专家代表。",
+      "published": 1793094243,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMzM3Mzk3Ng==&mid=2247497916&idx=1&sn=c85891ac6758fc276cd368e6e8770ff2&chksm=fb7bf10c027c14ac9d694f0773b37fceb7a0c10dc7dd23a147a89109c301629f0cac412e9ac3&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "烽台科技",
+      "title": "共创智能经济新形态，2026移动网络大会即将开启！",
+      "digest": "2026移动网络大会即将于11月5-7日于广州·广州保利世贸博览馆召开，欢迎大家踊跃报名！",
+      "published": 1793094243,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMzM3Mzk3Ng==&mid=2247497916&idx=2&sn=62cb9f161a66b592e23bd77dfa3bd8aa&chksm=fbce4f135b18d9fa81b2df490c70e1fbeed6b96438ffef3db6857de14244742e13f6576772dd&scene=0&xtrack=1#rd"
     },
     {
       "account": "启明星辰集团",
@@ -1371,34 +1399,6 @@
       "digest": "一缕清风卫智能，共筑防线护安宁",
       "published": 1792660118,
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480689&idx=3&sn=6fd266157a7a7fd5d33c9dcfe803a6eb&chksm=bf77a6ee129b4bd43e08d4dad3f53475d37795fd8bbef7f46133f6ac640a115ba76244b2203c&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "奇安信威胁情报中心",
-      "title": "补丁未至，攻击先行：PHP2Shell 在野攻击全记录",
-      "digest": "两个潜伏约 14 年的 PHP 内核内存安全漏洞，在协调披露前夕被泄露——补丁落地前后数小时内，攻击尝试即进入规模化阶段",
-      "published": 1792657823,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521009&idx=1&sn=45841c97d342011631156787322a6e8d&chksm=ebfe545019c04a50fb7adf80d0cd52bd257fbfda2b4a3ae48ad685aa4498ef6bbd6ef2b052e9&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "深信服科技",
-      "title": "【直播报名】CAD联盟元老现身，深度对谈芯片设计的存储底座演进，10月28日见",
-      "digest": "",
-      "published": 1792657800,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650614572&idx=1&sn=57b65669c251a58d90b54d1235cd2d38&chksm=bf44ee4db34193c2d03030db976b0eb78250eee8861ecdf708d5c0522c2ab8ce1f767615869d&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "安天集团",
-      "title": "关于PHP核心远程代码执行漏洞的风险提示及研判思考",
-      "digest": "PHP2Shell漏洞背后的真正信号：补丁空窗期正在消失。",
-      "published": 1792648800,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215619&idx=1&sn=f05d1b820db4feca2afaa773b09fe016&chksm=bf6e8e7b7b16e5aa227f783b9d5df2a66cc515500e266bf2a3291e657fcb250b2f28620336ec&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "深信服千里目安全技术中心",
-      "title": "【已复现】远程代码执行漏洞(CVE-2026-109618/CVE-2026-109619)",
-      "digest": "2026年10月22日，深瞳漏洞实验室监测到一则PHP组件存在多个代码执行漏洞的信息，漏洞编号：CVE-2026-109618、CVE-2026-109619，漏洞威胁等级：严重。",
-      "published": 1792643766,
-      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526257&idx=1&sn=2d111f3c59ab931f6bfd16d1cec9083d&chksm=cf093bb21733083ba4475248e7bd672190c97d68f6e2b63fc905d50c33b1f33248103e79cec6&scene=0&xtrack=1#rd"
     }
   ]
 }
