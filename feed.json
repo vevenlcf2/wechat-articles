@@ -491,6 +491,13 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650615705&idx=1&sn=4da78610aae74379eb55cd73976a833b&chksm=bf955aa0629794d0ccfd37e770f119d63403b29b39ee13dde611d30b65f1eab5acb341dc0b6e#rd"
     },
     {
+      "account": "360威胁情报中心",
+      "title": "APT-C-08（蔓灵花）近期使用远程 RDP 攻击活动分析",
+      "digest": "",
+      "published": 1796203842,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247509139&idx=1&sn=63d5493241a02c8b1db293406ec3ae49&scene=58&subscene=0"
+    },
+    {
       "account": "安天集团",
       "title": "HuggingFace 平台恶意GGUF模型攻击活动分析报告",
       "digest": "",
@@ -853,6 +860,13 @@
       "digest": "",
       "published": 1795601109,
       "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587258&idx=1&sn=d768fdef7ae77eb504725867b9dea7c3&chksm=9ec8051e523425fd1df61d80459bb026936a980d0c4af83050846823490a66fffa5011289ed9#rd"
+    },
+    {
+      "account": "360威胁情报中心",
+      "title": "APT-C-09（摩诃草）近期使用 settingcontent-ms 攻击活动分析",
+      "digest": "",
+      "published": 1795599050,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247509102&idx=1&sn=72114e539b5aac5beba9078e16b02f36&scene=58&subscene=0"
     },
     {
       "account": "博智安全科技股份有限公司",
@@ -1385,20 +1399,6 @@
       "digest": "",
       "published": 1794392372,
       "url": "https://mp.weixin.qq.com/s?__biz=MzkzNTI5NTgyMw==&mid=2247513216&idx=1&sn=1bdccfb30dc5c610fa806f584979591a&chksm=c3ee03d998fe0968e99cb9fde26526a1ebc9fcdbb80d53293487e82493d6e8443ce7cf6744fe#rd"
-    },
-    {
-      "account": "奇安信威胁情报中心",
-      "title": "从构建逃逸到 AI 密钥窃取：Railway“10·21”攻击全链路复盘",
-      "digest": "",
-      "published": 1794387836,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521326&idx=1&sn=d7f96e14e7dd16cb73491a6e7680d4a5&chksm=ebe9684bbcd73c3131cd881345039aa581e209c793f3eb75303d7ec28ed0fb36295e68c35da1#rd"
-    },
-    {
-      "account": "博智安全科技股份有限公司",
-      "title": "惊蛰 AI，赋能网络对抗——以博智惊蛰大模型为底座，承载多类智能体业务应用",
-      "digest": "",
-      "published": 1794386927,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MDMwMjE2Mg==&mid=2247507300&idx=1&sn=bcfea78c3bafa198f34e223862b0f6d2&chksm=e890cc3174f27c5004d79c4816fc71ed0a7546bac34ae7ca9a53cbc7121eb84e53c39116aa80#rd"
     }
   ]
 }
