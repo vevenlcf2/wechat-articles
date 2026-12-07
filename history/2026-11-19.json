@@ -2,6 +2,14 @@
   "date": "2026-11-19",
   "articles": [
     {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Apache Axis SOAP Fault 反序列化远程代码执行漏洞(CVE-2026-90436)",
+      "digest": "",
+      "published": 1795081868,
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526508&idx=3&sn=c0e869b486af2228d4413ad825cada01&scene=58&subscene=0",
+      "archived_at": 1796672580
+    },
+    {
       "account": "华顺信安威胁情报中心",
       "title": "【漏洞预警】NGINX HTTP/2 流量控制整数下溢致远程代码执行漏洞（CVE-2026-123007）",
       "digest": "",
@@ -56,6 +64,14 @@
       "published": 1795046476,
       "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145165&idx=1&sn=2f0aad40aa28567d4a65f57e7a3cd3b3&chksm=81ec81f993f485752ddf3a10d940b24adf1afcf37637a9d6d03bccd306ed8546b72292753c9b#rd",
       "archived_at": 1796661237
+    },
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】Vite 开发服务器暴露至网络可致远程代码执行",
+      "digest": "",
+      "published": 1795026508,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493555&idx=2&sn=d2e674a5e53a0e1ea3a56b3181e5e031&chksm=9736ab72e408c365c1300e576176a219467706777b2ff1b86ec4803f5893c3a674a1fe5288ac#rd",
+      "archived_at": 1796672580
     }
   ]
 }

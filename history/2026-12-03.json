@@ -26,6 +26,14 @@
       "archived_at": 1796668833
     },
     {
+      "account": "绿盟科技",
+      "title": "绿盟科技出席2026电信和互联网行业网络安全年会，分享AI攻防视角下的网安能力建设思考",
+      "digest": "",
+      "published": 1796289399,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481361&idx=1&sn=7a874fca413e2013096c7a9a67db12f3&chksm=bf465b7c0badd282a52aa3408ef674f3a1bb67988f90dd376a9332ce78b48a2f1fbc561bc4a5#rd",
+      "archived_at": 1796672580
+    },
+    {
       "account": "深信服千里目安全技术中心",
       "title": "【漏洞通告】Django GeoDjango RasterField 任意文件写漏洞(CVE-2026-124827)",
       "digest": "",
@@ -80,6 +88,22 @@
       "published": 1796271363,
       "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521619&idx=1&sn=be057fb895c9ae269cfa811d689020bf&scene=58&subscene=0",
       "archived_at": 1796665061
+    },
+    {
+      "account": "深信服科技",
+      "title": "连续平滑扩容至3.8PB，深信服统一存储助力某头部智驾方案商加速算法迭代",
+      "digest": "",
+      "published": 1796269422,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTAzNjYyMA==&mid=2650615708&idx=1&sn=3f28b3094599fdbbf080319dd36a6ed8&chksm=bf340ecd824b9e60300e2636132893d4d1dd706af2cd1ea78e000d7da61e676c1acb2d6bdb8d#rd",
+      "archived_at": 1796672580
+    },
+    {
+      "account": "墨云安全",
+      "title": "提灯入林，循证探索｜Gatyusha开源版AI渗透Agent",
+      "digest": "",
+      "published": 1796267342,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU5ODE2NDA3NA==&mid=2247497500&idx=1&sn=e02edf4641c0c5663e4f1166b2307202&chksm=ff94ea561a4aee1f28a4d9474ba0955e36de57addd9abd3f965c83c9e2d198da47307b77c644#rd",
+      "archived_at": 1796672580
     },
     {
       "account": "安恒信息",

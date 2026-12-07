@@ -2,6 +2,30 @@
   "date": "2026-11-20",
   "articles": [
     {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Ruby 字符串大小写转换堆越界写入漏洞(CVE-2026-132825)",
+      "digest": "",
+      "published": 1795168142,
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526537&idx=3&sn=d3994fc9cd73ceb292a7ed2a9d6f65f6&scene=58&subscene=0",
+      "archived_at": 1796672580
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】VMware vCenter 认证绕过漏洞(CVE-2026-123890)",
+      "digest": "",
+      "published": 1795168142,
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526537&idx=2&sn=57ef0f46346644211dab70cf3c236d11&scene=58&subscene=0",
+      "archived_at": 1796672580
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】PHP 多个安全漏洞",
+      "digest": "",
+      "published": 1795168142,
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526537&idx=1&sn=c9538af4fae785647a200693d9a3f900&scene=58&subscene=0",
+      "archived_at": 1796672580
+    },
+    {
       "account": "长亭科技",
       "title": "百智办公直播第四弹｜拿捏周一，看我这招！",
       "digest": "AI办公用百智",

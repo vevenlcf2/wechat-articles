@@ -26,6 +26,22 @@
       "archived_at": 1796668833
     },
     {
+      "account": "绿盟科技",
+      "title": "绿盟科技亮相中国电信2026数智科技生态大会，共话数智新生态",
+      "digest": "",
+      "published": 1796641606,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481387&idx=2&sn=bc9d299dbd7709c17e958840d3e75394&chksm=bf98bd6af9cbdee06856f4ae8269029381a014a598db066d9c72380ca9c80d940729e759721d#rd",
+      "archived_at": 1796672580
+    },
+    {
+      "account": "绿盟科技",
+      "title": "绿盟科技出席2026中国通信学会学术年会，产学研用协同创新成果获行业权威认可",
+      "digest": "",
+      "published": 1796641606,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481387&idx=1&sn=25bc279f26490d76c52c0d764e9b3574&chksm=bf0fa81ff60aef6c61111d238cde16028a87cd7aa5617f14daa02020ad17377599e543d54ea0#rd",
+      "archived_at": 1796672580
+    },
+    {
       "account": "360数字安全",
       "title": "360发布11月勒索软件态势报告：攻击链走向AI化，供应链、OT 资产成新软肋",
       "digest": "",
@@ -90,12 +106,36 @@
       "archived_at": 1796668833
     },
     {
+      "account": "南京发布",
+      "title": "领补贴了，最高70%",
+      "digest": "",
+      "published": 1796617722,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2649999912&idx=1&sn=f41f788bc1a2fa262807242ed4f25e74&chksm=bf504d940ba3a296d4fd4966da4fb5dd6d094e0c57b422be4ba6908824701bce0b05ded16c67#rd",
+      "archived_at": 1796672580
+    },
+    {
       "account": "博智安全科技股份有限公司",
       "title": "博智安全深度参与新一代通信网韧性安全产业化及科普论坛",
       "digest": "",
       "published": 1796617458,
       "url": "https://mp.weixin.qq.com/s?__biz=MzI1MDMwMjE2Mg==&mid=2247507431&idx=1&sn=213e2c474c8e46754c6a3560d22126a3&scene=58&subscene=0",
       "archived_at": 1796661237
+    },
+    {
+      "account": "南京发布",
+      "title": "玄武湖不是+A，而是A+",
+      "digest": "",
+      "published": 1796617068,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2649999907&idx=1&sn=5a9aeaaa4a93383e06cf3284d3fda321&chksm=bf1ad52121dc73b5172574a92bf81094116d6656193dee793ab483a942e3e39d0adcfb134643#rd",
+      "archived_at": 1796672580
+    },
+    {
+      "account": "南京发布",
+      "title": "南京玄武湖官宣：AAAAA",
+      "digest": "",
+      "published": 1796610041,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2649999879&idx=1&sn=f9d5c639c28ca1b7e5abe61c71bb4fd0&chksm=bfe8d8dc8786f35df287b18a7d7b72c4f5696d45050be053f73dbadc4dc8dd7744b06e6e4430#rd",
+      "archived_at": 1796672580
     },
     {
       "account": "安恒信息",
@@ -114,6 +154,14 @@
       "archived_at": 1796661237
     },
     {
+      "account": "南京发布",
+      "title": "南京又一雪场来了",
+      "digest": "",
+      "published": 1796603125,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2649999868&idx=1&sn=d70bfc9c3c6e94ba11982c337289eb76&chksm=bf119822d519668d618270df2b70116a99405a6558925ba9188755e7a5cf168f2e502499d500#rd",
+      "archived_at": 1796672580
+    },
+    {
       "account": "兰花豆说网络安全",
       "title": "为什么网络安全资质证书上都有 CNAS？",
       "digest": "",
@@ -128,6 +176,14 @@
       "published": 1796601726,
       "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145450&idx=1&sn=bbfb158237d2da8df759c3fe7c3d16bb&scene=58&subscene=0",
       "archived_at": 1796661237
+    },
+    {
+      "account": "南京发布",
+      "title": "大 雪 来 了",
+      "digest": "",
+      "published": 1796598031,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2649999867&idx=1&sn=6dc6d9d1e85c7c53cf0aff0c660ddf06&chksm=bfa8635d099ba1f5252bac84d96cbc8ab25c245a5e0e9f58e8ff414dd37053908d9f57088210#rd",
+      "archived_at": 1796672580
     }
   ]
 }

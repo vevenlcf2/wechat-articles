@@ -2,6 +2,14 @@
   "date": "2026-11-24",
   "articles": [
     {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】GeoServer 未认证远程代码执行漏洞（CVE-2026-129242 等 5 个 CVE）",
+      "digest": "",
+      "published": 1795526733,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493592&idx=1&sn=460367a3b63201226c2e356541bc04f3&chksm=97a2a330ce97c559d2565d4ff73a83b09f2292e66ac5d5d23fe3fed8924224b881e46302167b#rd",
+      "archived_at": 1796672580
+    },
+    {
       "account": "安般科技",
       "title": "CRA漏洞报告义务已生效：你能做到合规应对吗？",
       "digest": "",

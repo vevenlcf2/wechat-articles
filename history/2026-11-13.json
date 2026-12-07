@@ -2,6 +2,22 @@
   "date": "2026-11-13",
   "articles": [
     {
+      "account": "奇安信威胁情报中心",
+      "title": "供应链安全威胁档案周报——W46",
+      "digest": "",
+      "published": 1794564613,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521370&idx=2&sn=3ff8802d5533bc48a7d5474def5ebd52&chksm=eb39ab24d38888a7a7e3bd9276bd9d26a36104d031b50cc132dcfa43f9be96964806b9f4868b#rd",
+      "archived_at": 1796672580
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "每周高级威胁情报解读(2026.11.06~11.12)",
+      "digest": "",
+      "published": 1794564613,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521370&idx=1&sn=66e07d88c53ade99d8c61488f6eaf8d9&chksm=ea66632ddd11ea3b562f237e06f350c301c8e6c338657f0d49de4c406acd63fb97d84830cbdd#rd",
+      "archived_at": 1796672580
+    },
+    {
       "account": "海云安",
       "title": "数智融安，链启湾区｜海云安深度参与广东省通信行业协会数据要素与安全专题会议，共绘AI安全与出海合规新蓝图",
       "digest": "",
@@ -16,6 +32,14 @@
       "published": 1794536096,
       "url": "https://mp.weixin.qq.com/s?__biz=MzI1MDMwMjE2Mg==&mid=2247507312&idx=1&sn=d0176b875048393cd599ea8a82cabe0c&scene=58&subscene=0",
       "archived_at": 1796665061
+    },
+    {
+      "account": "360漏洞云",
+      "title": "联合发布｜《SRC行业授权资产安全测试规范-Agent版》及配套使用手册",
+      "digest": "携手共建更规范、更安全、更可持续的授权测试环境。",
+      "published": 1794535263,
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MTc5Mzk2OA==&mid=2247505474&idx=1&sn=6e66544afb8ca1a4d68c92b779e992d5&chksm=ce8fcb34428e5a914a010a46fd4a4660ece5600a788560fd6bcb3fc9b9b4cc6d23f5c6908bc9#rd",
+      "archived_at": 1796672580
     },
     {
       "account": "360漏洞云",

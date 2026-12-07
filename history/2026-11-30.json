@@ -2,6 +2,14 @@
   "date": "2026-11-30",
   "articles": [
     {
+      "account": "360数字安全",
+      "title": "澜湄执法合作中心致信致谢！360为重大国际活动提供网络安全保障",
+      "digest": "",
+      "published": 1796032797,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587302&idx=1&sn=1033c20e69adeff544aa497b8ea8863b&chksm=9e36eda736446da835507c6c29a239d9fde680428cca8f90defa8af5f89e7ddc3da591fb65e0#rd",
+      "archived_at": 1796672580
+    },
+    {
       "account": "奇安信威胁情报中心",
       "title": "11分钟到root：Cairn智能体自主挖出MONAI Label零日",
       "digest": "",
@@ -16,6 +24,22 @@
       "published": 1796017448,
       "url": "https://mp.weixin.qq.com/s?__biz=MzI1MDMwMjE2Mg==&mid=2247507398&idx=1&sn=ed4abbdb40298e91035dc83a0faa1b48&scene=58&subscene=0",
       "archived_at": 1796661237
+    },
+    {
+      "account": "安恒信息",
+      "title": "安恒信息连续两年护航上海市青少年计算机创新应用竞赛",
+      "digest": "",
+      "published": 1796001184,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650654231&idx=2&sn=b8be8f0db37e9c332dab2577a3456c61&chksm=bfd4cbbf056acce515d0ea13fdec23c7016df24718aa2b6035d8202cc4f81097111b4f7914f8#rd",
+      "archived_at": 1796672580
+    },
+    {
+      "account": "安恒信息",
+      "title": "世界最大计算机博物馆开馆！安恒牵头承建“计算+安全”展区并入驻历史馆！",
+      "digest": "",
+      "published": 1796001184,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650654231&idx=1&sn=2bbde202ab17546476257ed94456cbd4&chksm=bf18ff6405b3ed56005275e25fce35773d650d90013263818d80456a724506db60edd4c3f749#rd",
+      "archived_at": 1796672580
     },
     {
       "account": "威努特安全网络",

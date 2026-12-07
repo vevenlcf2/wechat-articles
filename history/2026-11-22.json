@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-22",
+  "articles": [
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】无需凭据获取管理员会话——VMware vCenter 认证绕过漏洞（CVE-2026-123890）",
+      "digest": "",
+      "published": 1795349070,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493574&idx=2&sn=fa6556997dc76f69e9fe5503d753a9fe&chksm=97faf85082320803d3fd92015f41c49e00842c415892eab9d1caedbd0d7c28e0846be607aa65#rd",
+      "archived_at": 1796672580
+    },
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】帆软 FineReport FVS 插件复用资源导入未授权远程代码执行漏洞",
+      "digest": "",
+      "published": 1795349070,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493574&idx=1&sn=c30ca613b32361daac820495c188a69c&chksm=97cc0c14dd241d300e41e7a192b635fb3f3abd03f929ad30ec18e8c7df51f029e921ebb0b49b#rd",
+      "archived_at": 1796672580
+    }
+  ]
+}
