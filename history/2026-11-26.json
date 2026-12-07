@@ -2,12 +2,28 @@
   "date": "2026-11-26",
   "articles": [
     {
+      "account": "兰花豆说网络安全",
+      "title": "黑客利用公司 GitHub 账户攻击 1Password，导致客户数据泄露",
+      "digest": "",
+      "published": 1795699110,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494259&idx=1&sn=dcf8670e3218e26d22b3700c95790df9&chksm=eac158abf43279a8bd3380e42ab9664f620c74c29fb097d5e5edf9b09a6325c35aea1012092e#rd",
+      "archived_at": 1796665061
+    },
+    {
       "account": "博智安全科技股份有限公司",
       "title": "博智安全邀您共赴网络空间多域融合智能安全分论坛",
       "digest": "",
       "published": 1795676408,
       "url": "https://mp.weixin.qq.com/s?__biz=MzI1MDMwMjE2Mg==&mid=2247507368&idx=1&sn=e078de7f6e959bdabda5f1f4ecde63ca&scene=58&subscene=0",
       "archived_at": 1796661237
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "攻击停了，凭据风险没停：Azure APIM事件的真正“后半场”",
+      "digest": "",
+      "published": 1795669785,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521536&idx=1&sn=3f7e713fb6f97c70ae06aa6c23c6795f&chksm=eb32ad26206ff5463f3da3effd3e72812ea61278203e84a2328c6189de96e1e063633d5e9133#rd",
+      "archived_at": 1796665061
     },
     {
       "account": "六方云",

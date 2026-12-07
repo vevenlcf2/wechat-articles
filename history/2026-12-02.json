@@ -2,12 +2,28 @@
   "date": "2026-12-02",
   "articles": [
     {
+      "account": "兰花豆说网络安全",
+      "title": "耗时 5 个月搭建，最快 5 小时通关：英国最难 AI 网络靶场首测告破",
+      "digest": "",
+      "published": 1796218728,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494282&idx=1&sn=7b5970924ffacbe8de0e7b11462d8de7&chksm=ea01f3ee0cd2f48ec683f56f22ed6d11089fe7c468d032ed77f6e971d43236e9ebd7be474744#rd",
+      "archived_at": 1796665061
+    },
+    {
       "account": "360Quake空间测绘",
       "title": "假如RSA算法被破解......",
       "digest": "",
       "published": 1796206406,
       "url": "https://mp.weixin.qq.com/s?__biz=Mzk0NzE4MDE2NA==&mid=2247488221&idx=1&sn=94038f2a55418349d74f6fcd7926a2d9&chksm=c21db14f00c05b2f8d3102f0bee0d7295a6bc9c6307b23997f609e415845d28ba3db894e289b#rd",
       "archived_at": 1796661237
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】RabbitMQ OAuth2 令牌端点代理认证绕过漏洞应急响应通告(SF_2026_47191)",
+      "digest": "",
+      "published": 1796204887,
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526575&idx=1&sn=1832e28d0d4be50640b5553d1fcec412&chksm=cf9ecb8b85bacd9bc03e5c0b4965b03f2ea8d23347b6fb137a379cee4d34816774c6fe52379f#rd",
+      "archived_at": 1796665061
     },
     {
       "account": "博智安全科技股份有限公司",
@@ -18,12 +34,52 @@
       "archived_at": 1796661237
     },
     {
+      "account": "安天集团",
+      "title": "HuggingFace 平台恶意GGUF模型攻击活动分析报告",
+      "digest": "",
+      "published": 1796202663,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215812&idx=1&sn=9a568a3a4d01f5ef1c8de7d71abcbb1f&chksm=bfb126e733d469a4a2e21105eae14c9aae90be9263c7b369ccb524aab3963450d49107954fdb#rd",
+      "archived_at": 1796665061
+    },
+    {
       "account": "启明星辰集团",
       "title": "🥳卓越级认证！启明星辰集团E-AIDR通过中国信通院首批智能体行为安全护栏能力评估",
       "digest": "",
       "published": 1796202631,
       "url": "https://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740416&idx=1&sn=cf0955d748d659d748739991f80bd3cb&scene=58&subscene=0",
       "archived_at": 1796661237
+    },
+    {
+      "account": "众智维安",
+      "title": "欧洲困境、AI泡沫与美国内政 | APEC中美俄元首会晤对全球秩序重构深度分析 · 下篇",
+      "digest": "",
+      "published": 1796200057,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496328&idx=3&sn=42e49954e6de8c08709582d7f23ddf2b&chksm=ff85e0cd999a670dd9462094882f6d2a11363247ffc385864ae7134dd8abc86a58474170ad28#rd",
+      "archived_at": 1796665061
+    },
+    {
+      "account": "众智维安",
+      "title": "俄乌走向、台海棋局与日本豪赌 | APEC中美俄元首会晤对全球秩序重构深度分析 · 中篇",
+      "digest": "",
+      "published": 1796200057,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496328&idx=2&sn=8c3491e98d9353893a74d2263c566440&chksm=ffcec176b5afcedc158b1192d9b3286e258677ebfffe8cedf6aa19cb75580e9dd87ab3ec0fd6#rd",
+      "archived_at": 1796665061
+    },
+    {
+      "account": "众智维安",
+      "title": "深圳会晤如何重构全球秩序 | APEC中美俄元首会晤对全球秩序重构深度分析 · 上篇",
+      "digest": "",
+      "published": 1796200057,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496328&idx=1&sn=6216e72c25496dbd7b7e16a75b40f62d&chksm=ff2cee4fac87b398394a6e76d7eea6bc230372f2f5baf9360e4a55468cc5801683758357ec38#rd",
+      "archived_at": 1796665061
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "1Password 员工 GitHub 账号失陷：恶意代码进入后端，私有源码与 CI/CD 被触及",
+      "digest": "",
+      "published": 1796195089,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521608&idx=1&sn=52fd9295fa68f18ae2aa034ddc5b003d&scene=58&subscene=0",
+      "archived_at": 1796665061
     },
     {
       "account": "威努特安全网络",

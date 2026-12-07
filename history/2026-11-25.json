@@ -2,6 +2,30 @@
   "date": "2026-11-25",
   "articles": [
     {
+      "account": "博智安全科技股份有限公司",
+      "title": "当攻击进入“机器速度”：AI 时代的安全防线，为什么也要用 AI 来守",
+      "digest": "",
+      "published": 1795598441,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MDMwMjE2Mg==&mid=2247507367&idx=1&sn=a7c7ffa712a77cc832932d9955c90d0a&chksm=e8aea56fa441530f46e62d23d771cb97f863feac57d22df875187020b3a1897ca6137a04dd51#rd",
+      "archived_at": 1796665061
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Microsoft Windows 远程访问 API 自定义拨号器本地权限提升漏洞（CVE-2026-119853）",
+      "digest": "",
+      "published": 1795598290,
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526564&idx=2&sn=5a244b62d3003fe55601fe08be69ccaf&chksm=cf9ab79567d194e775a88151506489e43c15fe4b9824df20b2472cd163cfd9d06598b6141f6e#rd",
+      "archived_at": 1796665061
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "【原创】面向游戏玩家的供应链攻击：DLSS 5 Swapper 官网安装包被替换",
+      "digest": "",
+      "published": 1795579601,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521528&idx=1&sn=6633daf792ad9501abfb9865bf28cec1&chksm=eb531009e6caea949832cd9f515e361716cf8c826b8bb83b254ec0bc5a8bfabb0a8622c9e0a6#rd",
+      "archived_at": 1796665061
+    },
+    {
       "account": "威努特安全网络",
       "title": "从阿拉善到老挝：拆解威努特交换机在两大机场的组网实践",
       "digest": "",

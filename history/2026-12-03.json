@@ -10,6 +10,14 @@
       "archived_at": 1796661237
     },
     {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】Django GeoDjango RasterField 任意文件写漏洞(CVE-2026-124827)",
+      "digest": "",
+      "published": 1796286698,
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526594&idx=1&sn=e668dbabdba987955d447465b0c46b78&chksm=cf5cd75ccd3746e130df677a2b36b6381fa35e4e9c0a86db3e116bfdaee7462e50128b414ccc#rd",
+      "archived_at": 1796665061
+    },
+    {
       "account": "六方云",
       "title": "六方云 安全态势周刊丨第417期",
       "digest": "",
@@ -18,12 +26,36 @@
       "archived_at": 1796661237
     },
     {
+      "account": "江民科技",
+      "title": "银狐木马借仿冒DeepSeek官网传播 | 国家互联网应急中心僵尸网络新变种预警",
+      "digest": "",
+      "published": 1796282599,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3Mzg3Nzk3NQ==&mid=2649580059&idx=1&sn=128f4250d333e57f3564a1f1a2aebaab&scene=58&subscene=0",
+      "archived_at": 1796665061
+    },
+    {
+      "account": "众智维安",
+      "title": "从海外设备批量失效事件看供应链安全：关基单位如何摸清软硬件风险底数",
+      "digest": "",
+      "published": 1796281232,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496348&idx=1&sn=e49bf948284a19756a765a3fc9fc884f&chksm=ff0ce54f1581726f5223a4b5e79173038a9e594881d9ada669d1ce6e40380c90bf4448a6ada4#rd",
+      "archived_at": 1796665061
+    },
+    {
       "account": "兰花豆说网络安全",
       "title": "1 万元罚单，罚的不是木马",
       "digest": "",
       "published": 1796275039,
       "url": "https://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494292&idx=1&sn=77814d8b96c70ae17e4518d1c1943ea5&scene=58&subscene=0",
       "archived_at": 1796661237
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "Perplexity披露自主AI攻击：13分钟约4.8万次请求，目标是云端模型凭据",
+      "digest": "",
+      "published": 1796271363,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521619&idx=1&sn=be057fb895c9ae269cfa811d689020bf&scene=58&subscene=0",
+      "archived_at": 1796665061
     },
     {
       "account": "威努特安全网络",

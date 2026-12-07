@@ -2,6 +2,14 @@
   "date": "2026-11-27",
   "articles": [
     {
+      "account": "江民科技",
+      "title": "安全预警：警惕 “银狐” 木马仿冒腾讯电脑管家安装包传播",
+      "digest": "",
+      "published": 1795779830,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3Mzg3Nzk3NQ==&mid=2649580014&idx=1&sn=1ea4be7a468dfdb4ecd8dee574b3a353&scene=58&subscene=0",
+      "archived_at": 1796665061
+    },
+    {
       "account": "长亭科技",
       "title": "Real World CTF 战火重燃，带上你的智能体来「Cyber Arena」迎战真实世界！",
       "digest": "智能体对战真实世界",
@@ -16,6 +24,22 @@
       "published": 1795774339,
       "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390897&idx=1&sn=4d8e0ee57be82701ab2a519d70470ffd&chksm=8c522d2351b996966dc5540db5e3897ff88058bcc6e77043537dafc9a7c8a589dd35595870ec&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "众智维安",
+      "title": "这场风波的真正答案 | 美国“国家安全”叙事陷阱分析系列八",
+      "digest": "",
+      "published": 1795766085,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496321&idx=4&sn=a7da89f8ccc3113ec6b6a2ace5716e62&chksm=ffb9012dc0e0cca875158fbbd35f21821d10004b8e2523a4ba50e5e8b8905d98e77d27ec84b7#rd",
+      "archived_at": 1796665061
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "从会话泄露到ARP投毒：DIVD入侵事件Agentic攻击链复盘",
+      "digest": "",
+      "published": 1795751039,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521585&idx=1&sn=2b7d214b61b5d5ec69078ae282f81bf1&chksm=eb732a9345beedc02749f3575e0f3497319ba036f59072b3089db3371f5ed50d712a1763be7b#rd",
+      "archived_at": 1796665061
     },
     {
       "account": "威努特安全网络",

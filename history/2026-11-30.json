@@ -2,6 +2,14 @@
   "date": "2026-11-30",
   "articles": [
     {
+      "account": "奇安信威胁情报中心",
+      "title": "11分钟到root：Cairn智能体自主挖出MONAI Label零日",
+      "digest": "",
+      "published": 1796020718,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521589&idx=1&sn=512955a83ded1e0e58cce7f07cbdd9bc&chksm=ebf4de21777aefe1e446c2b9af755839c49719d3bacbef292edc79f725404509a4e74c22affc#rd",
+      "archived_at": 1796665061
+    },
+    {
       "account": "博智安全科技股份有限公司",
       "title": "博智安全深度参与AI+网络安全实战人才发展专题分论坛",
       "digest": "",
@@ -16,6 +24,14 @@
       "published": 1795996864,
       "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145335&idx=1&sn=2025f1a753a946b2cd04133c36ada48b&scene=58&subscene=0",
       "archived_at": 1796661237
+    },
+    {
+      "account": "兰花豆说网络安全",
+      "title": "网络安全行业的寒冬，究竟有多冷？",
+      "digest": "",
+      "published": 1795968790,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494272&idx=1&sn=469d7ec7f940a42fb5c6a73fdfe428da&chksm=ea3492d31e46328a59fd19dba9706e24415a7d11f760a3a1cebdc04509a0c4f5d857fdb83949#rd",
+      "archived_at": 1796665061
     }
   ]
 }

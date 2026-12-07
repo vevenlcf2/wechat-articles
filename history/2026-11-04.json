@@ -2,6 +2,14 @@
   "date": "2026-11-04",
   "articles": [
     {
+      "account": "江民科技",
+      "title": "抗勒索・稳工控｜赤豹终端安全助力500强钢铁集团安全升级",
+      "digest": "",
+      "published": 1793784500,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3Mzg3Nzk3NQ==&mid=2649579778&idx=1&sn=658c4893f46bcbcf9ed8f2e306aa1b23&chksm=8606d35d128c0d519d9a08c8a64cb9c1cd311b709deab6b307ec56913927aef482e1ac9baa19#rd",
+      "archived_at": 1796665061
+    },
+    {
       "account": "华顺信安威胁情报中心",
       "title": "【漏洞预警】WordPress 核心更新流程条件竞争远程代码执行漏洞（CVE-2026-119977）",
       "digest": "让风险可见，让攻击可控",
@@ -40,6 +48,14 @@
       "published": 1793775600,
       "url": "http://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496112&idx=4&sn=6e22dde8cb0400780498d1b2cccfd894&chksm=ffbfe41c12edbbb0a86e1f201568275ae9a5a1e8cdcfabc30e0099591638fa950642b45a1fd8&scene=0&xtrack=1#rd",
       "archived_at": 1796619411
+    },
+    {
+      "account": "百度安全",
+      "title": "百度世界 2026 赠票福利！看安全如何为「智能组织进化」保驾护航",
+      "digest": "",
+      "published": 1793757344,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTAwNzUzNQ==&mid=2650512537&idx=1&sn=6a1746b1d1e11bdac654128362620870&chksm=bf535c902eb1ee6367bef1302242a0bbec3a5c7b7b1ea6831561defdf9c804540ac18423dd29#rd",
+      "archived_at": 1796665061
     },
     {
       "account": "安恒信息",

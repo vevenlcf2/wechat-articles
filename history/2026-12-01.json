@@ -10,6 +10,22 @@
       "archived_at": 1796661237
     },
     {
+      "account": "安天集团",
+      "title": "安天移动安全披露新型 Android 双包远控木马，可无图标驻留并实现屏幕接管",
+      "digest": "",
+      "published": 1796115322,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215810&idx=1&sn=55ed06777cae0e6d9cd915a10037875a&chksm=bf9aec4de9ff4bf3773fcf9af44ac38709330940b0b861c4bd73e381c74fe6bc71fed626e61c#rd",
+      "archived_at": 1796665061
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "AI 攻击进入“机器节奏”：从 BabidiGhost、Rhysida 到 ARTEX 的真实证据",
+      "digest": "",
+      "published": 1796108395,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521601&idx=1&sn=6d60fbaac991a7ac08c28e1d6213af46&chksm=eb0c651c3fb0c562f589c5d4952fb69ec5e7bbfb34f1a7c1a9e58ef736acd48db76092786e70#rd",
+      "archived_at": 1796665061
+    },
+    {
       "account": "六方云",
       "title": "六方云入选全国两化融合标委会WG7首批成员单位，深度参与工业网络与数据安全标准体系建设",
       "digest": "",
@@ -24,6 +40,14 @@
       "published": 1796083295,
       "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145349&idx=1&sn=202ba2304aa77d3ae647acb39efb6874&chksm=8132b35bb1168d482289e2d911a98c7901eb2a3c49fa1f0f428fd1682c294c5a7e8854f7ab86#rd",
       "archived_at": 1796661237
+    },
+    {
+      "account": "兰花豆说网络安全",
+      "title": "后AI时代，网络安全如何转型？",
+      "digest": "",
+      "published": 1796055675,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494277&idx=1&sn=0667df15b12121f377a3e4a96f950f80&chksm=ea6eff1aa14ce8c61771ee2a6878edc560a8a1f6578d93b05b595201107290693cdfe3758026#rd",
+      "archived_at": 1796665061
     }
   ]
 }

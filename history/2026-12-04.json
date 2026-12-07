@@ -42,12 +42,44 @@
       "archived_at": 1796661237
     },
     {
+      "account": "深信服千里目安全技术中心",
+      "title": "网络安全信息与动态周报2026年第48期（11月23日-11月29日）",
+      "digest": "",
+      "published": 1796375149,
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526607&idx=2&sn=47d17bf73253792c755b916da5d688dd&scene=58&subscene=0",
+      "archived_at": 1796665061
+    },
+    {
+      "account": "深信服千里目安全技术中心",
+      "title": "【漏洞通告】vBulletin contententry_editor 接口 PHP 对象注入远程代码执行漏洞（CVE-2026-137330）",
+      "digest": "",
+      "published": 1796375149,
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526607&idx=1&sn=2b3fcb56240627a2b437af829bbd806b&chksm=cffc3f9208a6305f0a062e2b34c873e2bb6045c4a317b221dab0a26cb0c309baf30e566b923a#rd",
+      "archived_at": 1796665061
+    },
+    {
       "account": "博智安全科技股份有限公司",
       "title": "AI赋能下的智能攻防：博智孪生仿真靶场平台的技术实践",
       "digest": "",
       "published": 1796375012,
       "url": "https://mp.weixin.qq.com/s?__biz=MzI1MDMwMjE2Mg==&mid=2247507417&idx=1&sn=cbe72a7768d0b5e886a32f589ec870a8&chksm=e8126f35fc8a9068471d8e99ce055cdd310112e53249ff9c4ae05305000a25b0460e14b77cee#rd",
       "archived_at": 1796661237
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "供应链安全威胁档案周报——W49",
+      "digest": "",
+      "published": 1796373101,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521671&idx=2&sn=a293b42513a6ab1702135549cf9261df&scene=58&subscene=0",
+      "archived_at": 1796665061
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "每周高级威胁情报解读(2026.11.27~12.03)",
+      "digest": "",
+      "published": 1796373101,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521671&idx=1&sn=0d8072e147e7105e7db1d821d8744156&scene=58&subscene=0",
+      "archived_at": 1796665061
     },
     {
       "account": "兰花豆说网络安全",
