@@ -2,6 +2,38 @@
   "date": "2026-11-19",
   "articles": [
     {
+      "account": "华顺信安威胁情报中心",
+      "title": "【漏洞预警】NGINX HTTP/2 流量控制整数下溢致远程代码执行漏洞（CVE-2026-123007）",
+      "digest": "",
+      "published": 1795075403,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247485160&idx=2&sn=408613769cb079c958604834f2c3bc5e&chksm=f161d34ec6b7601e994bd51382832822278a34721c98630867803734cc1b557b0520af6af89e#rd",
+      "archived_at": 1796668833
+    },
+    {
+      "account": "华顺信安威胁情报中心",
+      "title": "【已支持检测】速修！Vite 开发服务器 __vite-browser-external 虚拟模块注入致远程代码执行漏洞",
+      "digest": "",
+      "published": 1795075403,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247485160&idx=1&sn=9027b001eed763c738bc6532742b600f&chksm=f11aaca029447243b345d63d54a78f022e6eb8e88de90d63c23d92896571d354933e5d2888f7#rd",
+      "archived_at": 1796668833
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "一次受控接管，撕开 AI 模型供应链的信任缺口：Kokoro 事件复盘",
+      "digest": "",
+      "published": 1795060696,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521438&idx=2&sn=53f9ad80331e7fdcf02f27f63fb5ebe8&chksm=ebddc525699073ebb023f923149b742391172e2be6a95323e9f442f44d929777f828577701ee#rd",
+      "archived_at": 1796668833
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "36,411 次蜜罐 API 调用：AI 安全测试为何打到真实网站？",
+      "digest": "",
+      "published": 1795060696,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521438&idx=1&sn=98af9520c1b6ac0521333092818857b7&chksm=ebb3663bdcaa50d2cba199bd0355acf9e71b0f5e078bafeb86343d72f4db5d182d9ed4758b5b#rd",
+      "archived_at": 1796668833
+    },
+    {
       "account": "博智安全科技股份有限公司",
       "title": "博智安全邀您共赴AI+网络安全实战人才发展专题分论坛",
       "digest": "",

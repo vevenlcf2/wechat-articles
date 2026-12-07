@@ -2,12 +2,28 @@
   "date": "2026-12-03",
   "articles": [
     {
+      "account": "360数字安全",
+      "title": "不到4小时跑完958个系统！360“破阵子”天津攻防演习诠释“极限实战”",
+      "digest": "",
+      "published": 1796292328,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587350&idx=1&sn=7871747ca6a5b46ebf802a763ca6a602&chksm=9e4f456be860b521363b720bd3094d76461ad30845bcbef9266551b845df26b2d015c2bd79d9#rd",
+      "archived_at": 1796668833
+    },
+    {
       "account": "启明星辰集团",
       "title": "技冠群雄！“漏洞挖掘挑战赛”团队赛一等奖🥇",
       "digest": "",
       "published": 1796290364,
       "url": "https://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740431&idx=1&sn=8b393a7efab6cf2bad9b54f07b2ce66b&scene=58&subscene=0",
       "archived_at": 1796661237
+    },
+    {
+      "account": "海云安",
+      "title": "Vibe Coding 时代：海云安软件供应链安全方案为企业AI数字化转型保驾护航",
+      "digest": "",
+      "published": 1796290263,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MjY2NTM0MA==&mid=2247494127&idx=1&sn=3b5de8280e19d21b3be2bcde8bd76ab4&chksm=eb461491692429677e283ab7ed14b8a5f7debe8a5a6bbeee8753a11fcc56bc6a15dfce3bcced#rd",
+      "archived_at": 1796668833
     },
     {
       "account": "深信服千里目安全技术中心",
@@ -34,6 +50,14 @@
       "archived_at": 1796665061
     },
     {
+      "account": "安恒信息",
+      "title": "安恒低空参与课题入选浙江省“尖兵”拟立项",
+      "digest": "",
+      "published": 1796281879,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650654322&idx=1&sn=518cb8c28eab5232d4489da157acdd1d&chksm=bffdc93ab3f2cb55788ac37d0a00a506672884b13e2ddc307096f7a5af823d6f03dd84b957c9#rd",
+      "archived_at": 1796668833
+    },
+    {
       "account": "众智维安",
       "title": "从海外设备批量失效事件看供应链安全：关基单位如何摸清软硬件风险底数",
       "digest": "",
@@ -58,12 +82,36 @@
       "archived_at": 1796665061
     },
     {
+      "account": "安恒信息",
+      "title": "答题最高可抽30元现金红包，一起来做反诈“答”人",
+      "digest": "",
+      "published": 1796260003,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650654305&idx=2&sn=d22d10b6b552c9c0e43eae0f30835754&chksm=bfe31326b7e34db51e2371c718d91669d6375e4069ba6f01c2919e03b282143394743e1be79c#rd",
+      "archived_at": 1796668833
+    },
+    {
+      "account": "安恒信息",
+      "title": "AI黑客 ARTEX 现形：潜伏14.6小时，超7000次攻击，被安恒猎影AI蜜罐捕获",
+      "digest": "",
+      "published": 1796260003,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650654305&idx=1&sn=31194bbe419fc59f415cc7bf380c8571&chksm=bff482ea1638c6bf1ab8dad41e4055bdad9f29160b0a75da8b5bb035b14be97e57c7065c8668#rd",
+      "archived_at": 1796668833
+    },
+    {
       "account": "威努特安全网络",
       "title": "守住数据、稳住产线、保障交付：威努特筑牢半导体安全防线",
       "digest": "",
       "published": 1796256101,
       "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145396&idx=1&sn=7433910ff8d1fb0925fd4a58ca832393&chksm=814b315e01f3c86f345a87258341940d964ae7330f6025d99a48c3395e3da1b81708ab6c0b1f#rd",
       "archived_at": 1796661237
+    },
+    {
+      "account": "华顺信安威胁情报中心",
+      "title": "【热点安全风险】12月3日｜Puppet 报告反序列化缺陷遭在野利用，持证书客户端可执行代码（CVE-2026-115731）",
+      "digest": "",
+      "published": 1796256058,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247485233&idx=1&sn=c2d4c87bcee605f1ed639b5da6c6d894&chksm=f17c039c06ec87eba77dd6a1073be4ea4f813bbfd30df952e0bcc484353f2e5af59b96672bfe#rd",
+      "archived_at": 1796668833
     }
   ]
 }

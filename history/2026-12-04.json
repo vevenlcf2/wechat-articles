@@ -2,6 +2,14 @@
   "date": "2026-12-04",
   "articles": [
     {
+      "account": "360数字安全",
+      "title": "智能体安全迎来“新标尺” 360率先通过中国信通院评估",
+      "digest": "",
+      "published": 1796378883,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587355&idx=1&sn=72c5b15c5e95d335727c1eb2d47474f9&chksm=9e9eed075286afaac6f9b49f977ffac9c2a5dc6613d24d4e5d41ede498e3f31340c4add5b3c6#rd",
+      "archived_at": 1796668833
+    },
+    {
       "account": "长亭科技",
       "title": "首批“人民信源”生态伙伴！长亭科技以AI安全能力守护时代可信",
       "digest": "守护时代可信",
@@ -42,6 +50,14 @@
       "archived_at": 1796661237
     },
     {
+      "account": "科来",
+      "title": "入选中国信通院首届智能体创新应用实践，科来AI再获认可",
+      "digest": "",
+      "published": 1796375225,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNzIwMjA5NQ==&mid=2247500511&idx=1&sn=3f8510e1f099641da7c2c036d14dedd2&chksm=c3aa4ac2f1b914b3c54d900a62d7e0577e322555cd9008d8b6e1a7a6d7bbe3516cc043ad55f6#rd",
+      "archived_at": 1796668833
+    },
+    {
       "account": "深信服千里目安全技术中心",
       "title": "网络安全信息与动态周报2026年第48期（11月23日-11月29日）",
       "digest": "",
@@ -80,6 +96,14 @@
       "published": 1796373101,
       "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521671&idx=1&sn=0d8072e147e7105e7db1d821d8744156&scene=58&subscene=0",
       "archived_at": 1796665061
+    },
+    {
+      "account": "安恒信息",
+      "title": "客户问：政务云上这么多系统，渗透测试怎么查得过来？",
+      "digest": "",
+      "published": 1796345857,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650654343&idx=1&sn=5b55bed22bbfeb9058e814d1cf62a737&chksm=bf30b243d103f5a60e21373a29262b15a850d81bca9b945f7336b60bfad967e9b0341335c188#rd",
+      "archived_at": 1796668833
     },
     {
       "account": "兰花豆说网络安全",

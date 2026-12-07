@@ -10,6 +10,30 @@
       "archived_at": 1796661237
     },
     {
+      "account": "奇安信威胁情报中心",
+      "title": "OPTIMJACK事件：178家组织的受信任脚本，如何变成窃密入口",
+      "digest": "",
+      "published": 1794978029,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521414&idx=2&sn=52f8eabd719231015b8c3f32d759b021&chksm=eb44a6de8b31305de9f877e6496d720d6215eeab4839d1321fe37c333d3313a7707a1cba6e4e#rd",
+      "archived_at": 1796668833
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "GTIG首次观测无人在环的漏洞发现与利用：拆解 exploit_agent 自动化漏洞利用链",
+      "digest": "",
+      "published": 1794978029,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521414&idx=1&sn=7b5cca3655051388b0ed7f1343fa8cb8&chksm=eb3a4f81a056835e1d609af29ebbe9965d7f033f22a06a01493f31b48bc078b83dd2d45c2b8e#rd",
+      "archived_at": 1796668833
+    },
+    {
+      "account": "绿盟云",
+      "title": "绿盟科技风云卫基座模型斩获CyberGym Model榜单全球第一，91.31%！！！",
+      "digest": "绿盟科技风云卫基座模型（SecLLM-3.6-27B） ，在CyberGym Model榜单（Model-Focused） 中以91.31%的任务成功率位列全球第一",
+      "published": 1794967241,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIxNzU1Mzg4NA==&mid=2247490900&idx=1&sn=08a9baaa161be8440c4304cf6fd7de6a&chksm=96092b3d3e8c5d28ac0534708df24e7b5dc723d26f4afe2c305679b6ef86189dab8336f36c82#rd",
+      "archived_at": 1796668833
+    },
+    {
       "account": "绿盟云",
       "title": "绿盟科技风云卫基座模型斩获CyberGym Model榜单全球第一，91.31%！！！",
       "digest": "绿盟科技风云卫基座模型（SecLLM-3.6-27B） ，在CyberGym Model榜单（Model-Focused） 中以91.31%的任务成功率位列全球第一",

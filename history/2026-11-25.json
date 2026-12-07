@@ -18,6 +18,14 @@
       "archived_at": 1796665061
     },
     {
+      "account": "众智维安",
+      "title": "“数字盐铁”只会换个管理员 | 美国“国家安全”叙事陷阱分析系列四",
+      "digest": "",
+      "published": 1795596219,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496297&idx=4&sn=c42841991742f83ecbbad574464e3700&chksm=ff1ed2f14cbe84c9e78aa074e09cca8fbacd19a10f6a7827a564a1d9d93697350d949a3dd6c8#rd",
+      "archived_at": 1796668833
+    },
+    {
       "account": "奇安信威胁情报中心",
       "title": "【原创】面向游戏玩家的供应链攻击：DLSS 5 Swapper 官网安装包被替换",
       "digest": "",
@@ -32,6 +40,14 @@
       "published": 1795564841,
       "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145264&idx=1&sn=877b98dd8f6fa4ae78d076640f910b0f&chksm=81a7cd97f55bd5e77fe572f5fc9b762b6b1c0a5185102fa7bce8617e59365dd916b601a0e81a#rd",
       "archived_at": 1796661237
+    },
+    {
+      "account": "华顺信安威胁情报中心",
+      "title": "【热点安全风险】11月25日｜Xen Orchestra 认证绕过，未认证攻击者可接管宿主机（CVE-2026-133469）",
+      "digest": "",
+      "published": 1795564815,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247485185&idx=1&sn=e9c31b35d7d982d6046582dfc03945d3&chksm=f1cae3469e8255f096f2f07bdf7c4378f12d7a004a8918c78192c34e83f9e112fa2e1eddc3ba#rd",
+      "archived_at": 1796668833
     }
   ]
 }

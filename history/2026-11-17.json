@@ -2,6 +2,30 @@
   "date": "2026-11-17",
   "articles": [
     {
+      "account": "奇安信威胁情报中心",
+      "title": "微软服务中断遭“二次利用”：大规模钓鱼邮件以“恢复邮件”为饵",
+      "digest": "",
+      "published": 1794908094,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521402&idx=2&sn=7922444ea20dccf00b2e6fc94d82c2b6&chksm=eb5100bfd4810f04d64caef1a24ebdccd1f624df05470794f04f443ba96241224347ff17604d#rd",
+      "archived_at": 1796668833
+    },
+    {
+      "account": "奇安信威胁情报中心",
+      "title": "当“面试作业”成为入侵入口：AccuraSoftHire 虚假招聘活动分析",
+      "digest": "",
+      "published": 1794908094,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521402&idx=1&sn=04366c3249b6d20f738c045e83a0ee46&chksm=eb7282f0d88461b46add784ed553cf1a40227a1f7c6d1c962c3fa05d29f07caeae1e3c330af2#rd",
+      "archived_at": 1796668833
+    },
+    {
+      "account": "海云安",
+      "title": "双领域上榜！海云安入选CCIA《2026年中国网络安全企业AI能力应用图谱》",
+      "digest": "",
+      "published": 1794907817,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MjY2NTM0MA==&mid=2247494115&idx=1&sn=aa4f4c350bc53e09bc833be9fcd50f66&chksm=ebd530870c146011fbdaf390f3d307d59933cb77ffb675146f00241680fcb94acef0e30f0b15#rd",
+      "archived_at": 1796668833
+    },
+    {
       "account": "威努特安全网络",
       "title": "威努特亮相山西大学，分享智能体六环威胁模型与防护路径",
       "digest": "",
