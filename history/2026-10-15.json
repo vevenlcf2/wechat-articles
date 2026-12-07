@@ -58,6 +58,14 @@
       "archived_at": 1796619411
     },
     {
+      "account": "六方云",
+      "title": "以AI筑盾丨六方云上榜《2026年中国网络安全市场全景图》",
+      "digest": "共同应对网络安全挑战，共同分享发展机遇",
+      "published": 1792050736,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU3ODUzMTI5OQ==&mid=2247538830&idx=1&sn=9583f70c3b1d449f74ac041e376b26c3&chksm=fcc58a6572c551354ff446ac5e0d3f5e290ee105e7292df2d229e47a4d4e700dbef61ef65c27&scene=0&xtrack=1#rd",
+      "archived_at": 1796624557
+    },
+    {
       "account": "奇安信威胁情报中心",
       "title": "一把普通账号钥匙，打开AI网关的大门：LiteLLM两大高危漏洞深度解析",
       "digest": "Check Point Research 披露最流行的开源 LLM 网关 LiteLLM 两枚高危漏洞（CVE-2026-35029 / CVE-2026-59823）：一个低权限账号即可任意读文件、接管管理员乃至远程代码执行；SSRF 还能窃走网关托管的全部上游 API Key。",

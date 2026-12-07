@@ -26,6 +26,14 @@
       "archived_at": 1796619411
     },
     {
+      "account": "六方云",
+      "title": "六方云 安全态势周刊丨第411期",
+      "digest": "业界动态尽收眼底，安全事件一览无遗",
+      "published": 1792135124,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU3ODUzMTI5OQ==&mid=2247538831&idx=1&sn=ef3716375b613f2e2cecf67bc92f5a6c&chksm=fcea07679050c65ac312830e609f4968f44bfde8a640080bcd4d388ebfac2846c3d04a8dd296&scene=0&xtrack=1#rd",
+      "archived_at": 1796624557
+    },
+    {
       "account": "奇安信威胁情报中心",
       "title": "每周高级威胁情报解读(2026.10.09~10.15)",
       "digest": "Kimsuky 的 GitPower 间谍行动针对乌克兰；疑似 TraderTraitor 利用植入木马的 Terraform Provider 投放跨平台恶意软件；与 UAC-0099 有关的 MATCHBOIL 窃密木马推出新变种；UAT-6275团伙针对独联体多国政府与关键基础设施开展间谍活动",

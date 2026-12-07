@@ -66,6 +66,14 @@
       "archived_at": 1796619411
     },
     {
+      "account": "六方云",
+      "title": "一图读懂 | 国家标准GB/T 41400-2026《网络安全技术 工业控制系统网络安全防护能力成熟度模型》",
+      "digest": "来源：全国网安标委",
+      "published": 1788943006,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU3ODUzMTI5OQ==&mid=2247538784&idx=1&sn=e11b8a41ed23d36521d82b92461e6c4c&chksm=fc8e48144ca9bd1e4634e8005b12de8505e294c8e31004dfd5763d7e484f0b546bd90289d59f&scene=0&xtrack=1#rd",
+      "archived_at": 1796624557
+    },
+    {
       "account": "奇安信威胁情报中心",
       "title": "沙箱里的“共享剪贴板”：ChatGPT跨账号数据泄露通道深度复盘",
       "digest": "一段恶意指令、一次普通对话，你的Gmail邮件就可能在不知不觉中流向攻击者账号——而这一切发生时，你看到的只有一个完全正常的回答。",

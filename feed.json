@@ -302,6 +302,13 @@
       "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481050&idx=2&sn=a7a31cd74a6284b359defa50ed3336e1&chksm=bf63f0089efe3ecb92c2523e4a1fdce4504e861cd49c9a829d791acf0ccc958bde1dec79beda&scene=0&xtrack=1#rd"
     },
     {
+      "account": "六方云",
+      "title": "六方云 安全态势周刊丨第414期",
+      "digest": "业界动态尽收眼底，安全事件一览无遗",
+      "published": 1793868087,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU3ODUzMTI5OQ==&mid=2247538875&idx=1&sn=a3b74e88685f6b5bc4be7771047065f8&chksm=fc67e3d5ca0a1f737481ec13b4a3e4e54d129350f714ba2262c7927cf90cf18c75921508730a&scene=0&xtrack=1#rd"
+    },
+    {
       "account": "安恒信息",
       "title": "上市七载，邀您共读“恒”的深意",
       "digest": "恒者行远，远者恒新",
@@ -433,6 +440,13 @@
       "digest": "一家以先进 AI 模型闻名的公司，被 AI 智能体辅助的安全研究人员从日常业务软件一侧进入内部系统。被利用的不是 Claude，也不是 Anthropic 自研代码，而是未具名的第三方行政与销售软件。",
       "published": 1793691564,
       "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521216&idx=1&sn=2ef126b26e8ef91f178654694d91e947&chksm=eba55372432949034a01c5b54f9f6964e500948e32113307bccb0e186e4c7cc39967d092cfbf&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "六方云",
+      "title": "SafePay勒索软件组织针对全球关键基础设施分析",
+      "digest": "本文针对 SafePay 勒索软件组织针对全球关键基础设施的群体性攻击事件展开深入剖析",
+      "published": 1793677767,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU3ODUzMTI5OQ==&mid=2247538873&idx=1&sn=600ff5d328d3f881f4c83e87d509b717&chksm=fc1f3891071432a45a23a84763e93884f6bbcc682b5e8ce5dffa6b92ac6738440af75223c725&scene=0&xtrack=1#rd"
     },
     {
       "account": "安恒信息",
@@ -743,6 +757,13 @@
       "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633709&idx=2&sn=e69537753165f6978db5650ae5afa0af&chksm=fab9a10609f7dc2db5b673d60ad58a6416fbdb1fecf519811e9253c398b7f517b86bd6d80452&scene=0&xtrack=1#rd"
     },
     {
+      "account": "六方云",
+      "title": "六方云 安全态势周刊丨第413期",
+      "digest": "业界动态尽收眼底，安全事件一览无遗",
+      "published": 1793264782,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU3ODUzMTI5OQ==&mid=2247538863&idx=1&sn=f6340ff6b6b55f460694e743a780cd7f&chksm=fc7b0163c6cff5ad693c3718fb655e2c5e4b9506980b89636fdfd85537d2c7a0f2688f614899&scene=0&xtrack=1#rd"
+    },
+    {
       "account": "绿盟科技",
       "title": "乘风破浪，已然启程 | 绿盟科技2026应届生入职培训圆满收官",
       "digest": "一场关于热爱与成长的旅程",
@@ -888,6 +909,13 @@
       "digest": "",
       "published": 1793093126,
       "url": "http://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740079&idx=1&sn=7e0f3f6f4a9f2b08f1ee939960c993ff&chksm=8567efd3594d05c7787d864d269735de6c539bab0e9cef5b7dcefb5d234c90e62087a4228e19&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "六方云",
+      "title": "攻击者用一周摸清了你的家底，你自己呢？",
+      "digest": "资产是在攻击发生前扼杀资产风险，让攻击者根本找不到攻击目标。将风险前置，提前发现并收敛资产暴露面。",
+      "published": 1793088805,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU3ODUzMTI5OQ==&mid=2247538861&idx=1&sn=2027e92d44113e47106f276ead4eb663&chksm=fcd03cdeb41959e7445e82f715bb26201b8b61ae9c0fa0a7aa22dcc00bf12717696029471cf5&scene=0&xtrack=1#rd"
     },
     {
       "account": "奇安信 CERT",
@@ -1198,6 +1226,13 @@
       "url": "http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521011&idx=1&sn=033a8d339775d9a200037a94fa2b43b9&chksm=eb25d6eba322a9d515f7c94c58bff6f316b786ffc437fa416b2c16da981360cc298dcbe9d7e0&scene=0&xtrack=1#rd"
     },
     {
+      "account": "六方云",
+      "title": "PHP2Shell漏洞对工控环境的风险评估与处置分析",
+      "digest": "2026年10月21日，PHP 项目发布更新",
+      "published": 1792727570,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU3ODUzMTI5OQ==&mid=2247538860&idx=1&sn=8095c66c107d1d1e571cb1a54fc2a2da&chksm=fc99a8c0349342bebff5a01456e1b45a3093bfa50d0724d01502f4d0a79fde91c6e4ec2acf6a&scene=0&xtrack=1#rd"
+    },
+    {
       "account": "江民科技",
       "title": "数安聚力·宁启新程——安创会2026华东AI网络安全生态峰会圆满举办",
       "digest": "共建良性生态，为护航数字经济高质量发展贡献网安力量。",
@@ -1364,41 +1399,6 @@
       "digest": "2026年10月22日，深瞳漏洞实验室监测到一则PHP组件存在多个代码执行漏洞的信息，漏洞编号：CVE-2026-109618、CVE-2026-109619，漏洞威胁等级：严重。",
       "published": 1792643766,
       "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526257&idx=1&sn=2d111f3c59ab931f6bfd16d1cec9083d&chksm=cf093bb21733083ba4475248e7bd672190c97d68f6e2b63fc905d50c33b1f33248103e79cec6&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "驭智·HARNESS 以智慧安全重构攻防新秩序｜绿盟科技2026 TechWorld智慧安全大会在京召开",
-      "digest": "共论智能时代下发展与安全共生之道",
-      "published": 1792629000,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494094&idx=1&sn=5392cbee9dc92a58c6735977c3ef1375&chksm=eaf1352765b99be0f2621608be302575a2b865aa742c3494b8b237f4891f19b87f5fd1d020a1&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "奇安信 CERT",
-      "title": "【已复现可RCE】PHP 远程代码执行漏洞(CVE-2026-109618、CVE-2026-109619)安全风险通告",
-      "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
-      "published": 1792599791,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247507882&idx=1&sn=55fdfe59d564f4ff9df5069d0254761e&chksm=ffef7320ffc1c286f3ecf0c3ddbb4350a09423a98b2b95b7e6dfb8dc73ca03cfd40af529bec1&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "驭智·HARNESS 以智慧安全重构攻防新秩序｜绿盟科技2026 TechWorld智慧安全大会在京召开",
-      "digest": "共论智能时代下发展与安全共生之道",
-      "published": 1792576668,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650480636&idx=1&sn=acc9ef0e2ed85246b5559191e8e2de0a&chksm=bff6c9b87bfa55b58284ead366b4c5398439023224a2f69c86c42ccf104620718c87bbcd73ab&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "奇安信集团",
-      "title": "海光信息董事长历军一行到访奇安信 深化国产AI安全协同合作",
-      "digest": "",
-      "published": 1792576500,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633633&idx=1&sn=dc5d307d0cbd58e91fa994afab2e238d&chksm=fa162a76b56b44e27f1528c542490499ca636b289e30ed5a934887a0b324cd18f9b59ed74842&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "奇安信集团",
-      "title": "PHP提醒注意两个未修复的严重0day漏洞",
-      "digest": "速修复",
-      "published": 1792576500,
-      "url": "http://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633633&idx=2&sn=7abda38b1621617e9d10776ca1f5e2d9&chksm=fa36340c4259fa07b91deca8547e220b3f7a9a27863c28a3921650979635d6197896937da271&scene=0&xtrack=1#rd"
     }
   ]
 }

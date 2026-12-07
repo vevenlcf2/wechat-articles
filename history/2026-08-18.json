@@ -18,6 +18,14 @@
       "archived_at": 1796619411
     },
     {
+      "account": "六方云",
+      "title": "AI基因驱动：六方云再入中国网络安全行业全景图",
+      "digest": "筑牢工业智能安全防线",
+      "published": 1787040259,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU3ODUzMTI5OQ==&mid=2247538737&idx=1&sn=1f3f5fe6384683d5c2f6e31bec581413&chksm=fc5f80d21fd94c9faa60fd60d295c476fca7860a1950e087a7cd246561b0d07395f51e0794e0&scene=0&xtrack=1#rd",
+      "archived_at": 1796624557
+    },
+    {
       "account": "华顺信安威胁情报中心",
       "title": "【漏洞预警】PostgreSQL to_char 堆缓冲区溢出漏洞可导致远程代码执行 (CVE-2026-14669)",
       "digest": "让风险可见，让攻击可控",

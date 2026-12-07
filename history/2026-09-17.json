@@ -90,6 +90,14 @@
       "archived_at": 1796619411
     },
     {
+      "account": "六方云",
+      "title": "六方云 安全态势周刊丨第409期",
+      "digest": "业界动态尽收眼底，安全事件一览无遗",
+      "published": 1789633424,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU3ODUzMTI5OQ==&mid=2247538793&idx=1&sn=3a47934efc1886f7d7b60142312db4b4&chksm=fc34aeb5c4495db9f222ae2b7a4e73bd3a3b0e1f64f3fae0394e7bf28ffeefec2f3960686742&scene=0&xtrack=1#rd",
+      "archived_at": 1796624557
+    },
+    {
       "account": "奇安信威胁情报中心",
       "title": "夜鹰转向：APT-Q-95组织被曝攻击俄罗斯企业，Exchange后门GhostContainer再度现身",
       "digest": "长期针对高科技、芯片半导体、量子技术、人工智能与军工领域的 APT 组织夜鹰，已将攻击目标扩展至俄罗斯企业——失陷 VPN 凭证初始接入、GitHub 伪装仓库托管工具、BlueKeep 利用、DCSync 攻击域控，最新攻击链全复盘。",

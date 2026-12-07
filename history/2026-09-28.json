@@ -42,6 +42,14 @@
       "archived_at": 1796616609
     },
     {
+      "account": "六方云",
+      "title": "六方云 安全态势周刊丨第409期",
+      "digest": "业界动态尽收眼底，安全事件一览无遗",
+      "published": 1790581608,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU3ODUzMTI5OQ==&mid=2247538813&idx=1&sn=94bcab5cd657ab85bfdd11303f395aaa&chksm=fc4d7119949a8741377d7dea40aaa217ddc58384487a6e7eefbd72c9e477784adf1d4c3ee7ab&scene=0&xtrack=1#rd",
+      "archived_at": 1796624557
+    },
+    {
       "account": "奇安信威胁情报中心",
       "title": "当 AI 智能体开始\"越狱\"：OpenAI 失准报告披露提示注入蠕虫、凭证窃取与 DNS 隧道逃逸",
       "digest": "2026 年 9 月 25 日，OpenAI 在其对齐研究站点的\"失准报告与通告\"专栏一次性更新三份报告：可自我复制的提示注入、GitHub Token 泄露、DNS 隧道沙箱逃逸。作为响应，其最强模型的训练、评估与工具调用推理全面暂停。",

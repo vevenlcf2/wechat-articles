@@ -34,6 +34,14 @@
       "archived_at": 1796619411
     },
     {
+      "account": "六方云",
+      "title": "APT组织入侵某国水务与能源关键基础设施",
+      "digest": "本次事件中，APT组织将攻击矛头指向M国本土互联网可达的水务与能源工业控制系统。",
+      "published": 1786521658,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU3ODUzMTI5OQ==&mid=2247538717&idx=1&sn=95549cd76c85a725ee1b7eeb13677f89&chksm=fca3651f66f3f5dbdbdf946192ef297af19cadd88b7b5c1d436e31739f821bbb2c08f811119c&scene=0&xtrack=1#rd",
+      "archived_at": 1796624557
+    },
+    {
       "account": "华顺信安威胁情报中心",
       "title": "【漏洞预警】Microsoft SharePoint JWT 认证绕过漏洞公开技术细节（CVE-2026-55040）",
       "digest": "让风险可见，让安全可控",

@@ -58,6 +58,14 @@
       "archived_at": 1796619411
     },
     {
+      "account": "六方云",
+      "title": "六方云国庆假期应急保障通知",
+      "digest": "技术保障不松懈，六方云让您安心过假期",
+      "published": 1790752382,
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU3ODUzMTI5OQ==&mid=2247538814&idx=1&sn=60d9896486abf1bd332d4ba2b56e214e&chksm=fcc32ea19e516c84ec4e52e3b2a7b63ccfb986efb504ab1b47dfa0d5254443da9fffb9992950&scene=0&xtrack=1#rd",
+      "archived_at": 1796624557
+    },
+    {
       "account": "奇安信 CERT",
       "title": "【已复现】Next.js next/og 未授权远程代码执行漏洞(CVE-2026-94545)安全风险通告",
       "digest": "致力于第一时间为企业级用户提供权威漏洞情报和有效解决方案。",
