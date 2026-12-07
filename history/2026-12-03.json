@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-03",
+  "articles": [
+    {
+      "account": "启明星辰集团",
+      "title": "技冠群雄！“漏洞挖掘挑战赛”团队赛一等奖🥇",
+      "digest": "",
+      "published": 1796290364,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740431&idx=1&sn=8b393a7efab6cf2bad9b54f07b2ce66b&scene=58&subscene=0",
+      "archived_at": 1796661237
+    },
+    {
+      "account": "六方云",
+      "title": "六方云 安全态势周刊丨第417期",
+      "digest": "",
+      "published": 1796285995,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU3ODUzMTI5OQ==&mid=2247538901&idx=1&sn=8772a2240a90b5adc7df91cf7f621a89&scene=58&subscene=0",
+      "archived_at": 1796661237
+    },
+    {
+      "account": "兰花豆说网络安全",
+      "title": "1 万元罚单，罚的不是木马",
+      "digest": "",
+      "published": 1796275039,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494292&idx=1&sn=77814d8b96c70ae17e4518d1c1943ea5&scene=58&subscene=0",
+      "archived_at": 1796661237
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "守住数据、稳住产线、保障交付：威努特筑牢半导体安全防线",
+      "digest": "",
+      "published": 1796256101,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145396&idx=1&sn=7433910ff8d1fb0925fd4a58ca832393&chksm=814b315e01f3c86f345a87258341940d964ae7330f6025d99a48c3395e3da1b81708ab6c0b1f#rd",
+      "archived_at": 1796661237
+    }
+  ]
+}

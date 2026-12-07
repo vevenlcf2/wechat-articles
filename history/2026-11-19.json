@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-19",
+  "articles": [
+    {
+      "account": "六方云",
+      "title": "六方云 安全态势周刊丨第416期",
+      "digest": "",
+      "published": 1795052734,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU3ODUzMTI5OQ==&mid=2247538889&idx=1&sn=46f7ae76d3bfc864babe9dd30a797997&chksm=fc306f0c89c4bdfb0ec395c2877f6c803a4a187ac4fe6e8af037602dd41784722717ff6e987b#rd",
+      "archived_at": 1796661237
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "AI加速漏洞发现与利用，关基安全防护面临更高要求，如何破局?",
+      "digest": "",
+      "published": 1795046476,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145165&idx=1&sn=2f0aad40aa28567d4a65f57e7a3cd3b3&chksm=81ec81f993f485752ddf3a10d940b24adf1afcf37637a9d6d03bccd306ed8546b72292753c9b#rd",
+      "archived_at": 1796661237
+    }
+  ]
+}

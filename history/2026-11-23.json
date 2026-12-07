@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-23",
+  "articles": [
+    {
+      "account": "六方云",
+      "title": "从公网暴露到物理失控：法国等欧洲多国冷链遭远程篡改事件分析",
+      "digest": "",
+      "published": 1795422449,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU3ODUzMTI5OQ==&mid=2247538890&idx=1&sn=4e68bd81863121135e4099d0759a49ea&chksm=fc5a55fc4bef88c341ec6baed867a34c19bd35cf650691228def4ce49ce076d47a1b780c031a#rd",
+      "archived_at": 1796661237
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "私有云超融合平台从0到1建设指南：实施要点与避坑清单",
+      "digest": "",
+      "published": 1795392071,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145212&idx=1&sn=3f8418bd85e494032acfb9f2056e5026&chksm=8143d0f9d8de535815cf7d2f462abfdf930c049818e0ddc0219b80fd0e5c70d7c6d0b010068a#rd",
+      "archived_at": 1796661237
+    }
+  ]
+}

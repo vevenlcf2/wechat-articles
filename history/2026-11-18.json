@@ -2,12 +2,28 @@
   "date": "2026-11-18",
   "articles": [
     {
+      "account": "知其安科技",
+      "title": "知其安智能体辅助攻击流量验证场景包上线",
+      "digest": "",
+      "published": 1794998606,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkzNTI5NTgyMw==&mid=2247513238&idx=1&sn=ed0dc2719a6f6bbb52afa408df96f820&chksm=c3ef69eca47b1ba92ea8062853b8aa4ae1a0517b7b6bb1e2a78e5573e78c59de0be1f622ea56#rd",
+      "archived_at": 1796661237
+    },
+    {
       "account": "绿盟云",
       "title": "绿盟科技风云卫基座模型斩获CyberGym Model榜单全球第一，91.31%！！！",
       "digest": "绿盟科技风云卫基座模型（SecLLM-3.6-27B） ，在CyberGym Model榜单（Model-Focused） 中以91.31%的任务成功率位列全球第一",
       "published": 1794967200,
       "url": "http://mp.weixin.qq.com/s?__biz=MzIxNzU1Mzg4NA==&mid=2247490900&idx=1&sn=08a9baaa161be8440c4304cf6fd7de6a&chksm=964a1e74aa288e269b72611c6526525ca3306638a33637161d30e2cfb92bacfd4e041698ed39&scene=0&xtrack=1#rd",
       "archived_at": 1796616609
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "WinClaw荣获一等奖！",
+      "digest": "",
+      "published": 1794960075,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145133&idx=1&sn=0aa1e2b134e940ad8988b0353de3a6fc&chksm=816eb9ddfad43ec225b11fe501a4436219a9dde707508f4bff789fd75b6ba32359739464f578#rd",
+      "archived_at": 1796661237
     }
   ]
 }

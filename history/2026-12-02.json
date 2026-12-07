@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-02",
+  "articles": [
+    {
+      "account": "360Quake空间测绘",
+      "title": "假如RSA算法被破解......",
+      "digest": "",
+      "published": 1796206406,
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzk0NzE4MDE2NA==&mid=2247488221&idx=1&sn=94038f2a55418349d74f6fcd7926a2d9&chksm=c21db14f00c05b2f8d3102f0bee0d7295a6bc9c6307b23997f609e415845d28ba3db894e289b#rd",
+      "archived_at": 1796661237
+    },
+    {
+      "account": "博智安全科技股份有限公司",
+      "title": "AI 赋能工控安全｜博智安全联合项目获评省人工智能学会一等奖",
+      "digest": "",
+      "published": 1796204673,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MDMwMjE2Mg==&mid=2247507406&idx=1&sn=b68ae853911a1cd8dadfbab574eadcd5&chksm=e884f2dc4407dda83bee7eebc41c40097427db68924ea1be96be9f55f48e5fa6dd4c1e40d05c#rd",
+      "archived_at": 1796661237
+    },
+    {
+      "account": "启明星辰集团",
+      "title": "🥳卓越级认证！启明星辰集团E-AIDR通过中国信通院首批智能体行为安全护栏能力评估",
+      "digest": "",
+      "published": 1796202631,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740416&idx=1&sn=cf0955d748d659d748739991f80bd3cb&scene=58&subscene=0",
+      "archived_at": 1796661237
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "少跑一趟现场：威努特把远控做进了主机卫士",
+      "digest": "",
+      "published": 1796169676,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145372&idx=1&sn=c69b1cdeb7f5afe65c94c1c129ee493c&chksm=814f1b41a903d987acee2a3402fd76162701ec3979e42af0aac7a62b4dc1185837d071b7aa5b#rd",
+      "archived_at": 1796661237
+    }
+  ]
+}

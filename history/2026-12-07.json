@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-07",
+  "articles": [
+    {
+      "account": "南京发布",
+      "title": "又有全国首店南京开业",
+      "digest": "",
+      "published": 1796653963,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2649994830&idx=1&sn=2f6768e18ca76378ebd00c81c0b37fde&chksm=bfa9b0f792ffe1a922c741914f7008e4b52aa190f19974451cef4b8708ded8c2113b818a2a5f&scene=0&xtrack=1#rd",
+      "archived_at": 1796661237
+    },
+    {
+      "account": "启明星辰集团",
+      "title": "启明星辰发布天镜AI漏洞挖掘与验证系统！",
+      "digest": "",
+      "published": 1796639260,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740455&idx=1&sn=a27772cb261ce5383d0f5137d103d34b&scene=58&subscene=0",
+      "archived_at": 1796661237
+    },
+    {
+      "account": "博智安全科技股份有限公司",
+      "title": "博智安全深度参与新一代通信网韧性安全产业化及科普论坛",
+      "digest": "",
+      "published": 1796617458,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MDMwMjE2Mg==&mid=2247507431&idx=1&sn=213e2c474c8e46754c6a3560d22126a3&scene=58&subscene=0",
+      "archived_at": 1796661237
+    },
+    {
+      "account": "南京发布",
+      "title": "南京又一雪场来了",
+      "digest": "",
+      "published": 1796603125,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2649953736&idx=1&sn=b98a37300c76d323d4768c897f651ef3&chksm=bfa1fab972db6d21b7752a358dba0bb8772a1e70731d33aff546029b73d721be9cbb2ed50d95&scene=0&xtrack=1#rd",
+      "archived_at": 1796661237
+    },
+    {
+      "account": "兰花豆说网络安全",
+      "title": "为什么网络安全资质证书上都有 CNAS？",
+      "digest": "",
+      "published": 1796602024,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494315&idx=1&sn=7eb7598dd422ead98e0d3357ebe260ea&scene=58&subscene=0",
+      "archived_at": 1796661237
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "黑客攻击冲击全球冷链防线：拆解制冷系统攻击链与OT防护重点",
+      "digest": "",
+      "published": 1796601726,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145450&idx=1&sn=bbfb158237d2da8df759c3fe7c3d16bb&scene=58&subscene=0",
+      "archived_at": 1796661237
+    }
+  ]
+}

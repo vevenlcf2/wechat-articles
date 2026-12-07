@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-30",
+  "articles": [
+    {
+      "account": "博智安全科技股份有限公司",
+      "title": "博智安全深度参与AI+网络安全实战人才发展专题分论坛",
+      "digest": "",
+      "published": 1796017448,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MDMwMjE2Mg==&mid=2247507398&idx=1&sn=ed4abbdb40298e91035dc83a0faa1b48&scene=58&subscene=0",
+      "archived_at": 1796661237
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "生产不能停、防护不能等：老旧工控机如何实现低扰动防勒索？",
+      "digest": "",
+      "published": 1795996864,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145335&idx=1&sn=2025f1a753a946b2cd04133c36ada48b&scene=58&subscene=0",
+      "archived_at": 1796661237
+    }
+  ]
+}
