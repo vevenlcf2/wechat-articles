@@ -1079,6 +1079,41 @@
       "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390897&idx=1&sn=4d8e0ee57be82701ab2a519d70470ffd&chksm=8c522d2351b996966dc5540db5e3897ff88058bcc6e77043537dafc9a7c8a589dd35595870ec&scene=0&xtrack=1#rd"
     },
     {
+      "account": "奇安信集团",
+      "title": "AI攻击火力太猛！美国中情局系统也被入侵了",
+      "digest": "",
+      "published": 1795773899,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633959&idx=3&sn=4039b1fb0d6b5edade6feb6e4db49822&chksm=fa93cb4e5ba986aa054bbfb74982fabffeafad7ed8955839558ec4928afb8f961b19b23034ca#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "439亿美元刷新网络安全行业并购纪录：一体化安全时代已经到来",
+      "digest": "",
+      "published": 1795773899,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633959&idx=2&sn=db2927fcb2645d47ab771ed991c66252&chksm=fae907ed904720f13272596806ac5c6c5d5b11d03792eae5e5475c5428f32d78c3c02ff2331c#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "奇安信两项成果获钱伟长中文信息处理科学技术奖一等奖",
+      "digest": "",
+      "published": 1795773899,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633959&idx=1&sn=288f896989ce7f0dc630f24609d68cf5&chksm=fa1990e816137c26efd731c61bfc411a0255d5a5f3cd1165f6377a1ad69d286a8606a95a4bab#rd"
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "安全热点周报：Drupal Fail2Install 漏洞利用详情曝光，严重 RCE 漏洞面临活跃利用",
+      "digest": "",
+      "published": 1795771445,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508295&idx=2&sn=7868eaa494d2eb316101811623bd784f&chksm=ff4f64ba1b5c4ddaa2f51195546c5de4a14fe0f68a4c5abc9679dff0fe6c3b76c5a0f7181f31#rd"
+    },
+    {
+      "account": "奇安信 CERT",
+      "title": "【已复现】Cacti 未授权远程代码执行漏洞(QVD-2026-117631)安全风险通告",
+      "digest": "",
+      "published": 1795771445,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508295&idx=1&sn=7dd007931f4c6a435e8cec4ddc731116&scene=58&subscene=0"
+    },
+    {
       "account": "安天集团",
       "title": "开源并不能与隐私承诺画等号——AVL Code 如何处理隐私数据",
       "digest": "",
@@ -1107,11 +1142,32 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496321&idx=1&sn=3c9fe9f3ad202b153a45d1ddfa9ee271&chksm=ff215f83dad92d740db7b2b834699da50559260fef9c2f910e4533f7f9373c5f1e5fdf8ba499#rd"
     },
     {
+      "account": "安恒信息",
+      "title": "安小虎入选2026浙江省人工智能+应用场景",
+      "digest": "",
+      "published": 1795765375,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650654182&idx=1&sn=0cf6534bda3b409b7d017ea10d930c23&chksm=bfbdf529c06a43cc5846f8362c44fb2de3565c86a17edd947ddd19b4066de0c1126ca40def24#rd"
+    },
+    {
       "account": "奇安信威胁情报中心",
       "title": "从会话泄露到ARP投毒：DIVD入侵事件Agentic攻击链复盘",
       "digest": "",
       "published": 1795751039,
       "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521585&idx=1&sn=2b7d214b61b5d5ec69078ae282f81bf1&chksm=eb732a9345beedc02749f3575e0f3497319ba036f59072b3089db3371f5ed50d712a1763be7b#rd"
+    },
+    {
+      "account": "安恒信息",
+      "title": "安恒信息圆满护航长春大冬会三场测试赛",
+      "digest": "",
+      "published": 1795741816,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650654145&idx=2&sn=b9882010868ee38666f31109a6347dcb&scene=58&subscene=0"
+    },
+    {
+      "account": "安恒信息",
+      "title": "中国青年科技创新“揭榜挂帅”擂台赛举行，安恒信息榜题擂主揭晓",
+      "digest": "",
+      "published": 1795741816,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650654145&idx=1&sn=249a0c8a4803c0fe5739944c8ab3999a&chksm=bfd11672a2fb60b4cc9f46d55524b8a4a41272b7e6b05dd7ee109ba7e3468a16e776230a7312#rd"
     },
     {
       "account": "灰度科技",
@@ -1147,6 +1203,20 @@
       "digest": "",
       "published": 1795689982,
       "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587268&idx=1&sn=31e64ee4e600824a550f93c6f60df569&chksm=9e19de69702926e4c88ead1d0b540c13f3b0228cbe77338b280827530e6dd491c1f19c0aa30a#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "奇安信与恒舟驭远达成战略合作，共筑商业航天安全防线",
+      "digest": "",
+      "published": 1795688855,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633948&idx=3&sn=a2b9e510c7f63ab7f02fa912fd381fa5&chksm=fa9f8c3421d13033e0dea1b82e44a99cdc090c84c31dea6a59e4e5704e4be389481f49bd85c3#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "六天连发大面积故障，问题都出在\"改动\"上",
+      "digest": "",
+      "published": 1795688855,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247633948&idx=2&sn=23f615c47ec612ae9989ae166c21b361&scene=58&subscene=0"
     },
     {
       "account": "启明星辰集团",
@@ -1329,76 +1399,6 @@
       "digest": "",
       "published": 1795564815,
       "url": "https://mp.weixin.qq.com/s?__biz=MzYzNDgwMTE0NQ==&mid=2247485185&idx=1&sn=e9c31b35d7d982d6046582dfc03945d3&chksm=f1cae3469e8255f096f2f07bdf7c4378f12d7a004a8918c78192c34e83f9e112fa2e1eddc3ba#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "黑客发来一封\"通知邮件\"，韩国电力巨头才知道：150万人的银行卡，已经被打包",
-      "digest": "",
-      "published": 1795532919,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494248&idx=1&sn=9adc34a90d74133f38dd2d8bdf8ec289&chksm=ea22620d4ca195cd49df1c33c40aad04665ecd6647835928f077b35afb94328bccba9b8e8bc9#rd"
-    },
-    {
-      "account": "长亭安全应急响应中心",
-      "title": "【已复现】GeoServer 未认证远程代码执行漏洞（CVE-2026-129242 等 5 个 CVE）",
-      "digest": "",
-      "published": 1795526733,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493592&idx=1&sn=460367a3b63201226c2e356541bc04f3&chksm=97a2a330ce97c559d2565d4ff73a83b09f2292e66ac5d5d23fe3fed8924224b881e46302167b#rd"
-    },
-    {
-      "account": "启明星辰集团",
-      "title": "网络安全软件市场8项技术领域推荐厂商！",
-      "digest": "",
-      "published": 1795520224,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740361&idx=1&sn=87a6414992287dca719d91df2f42212f&scene=58&subscene=0"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "关于远控类僵尸网络家族Cling新变种大范围传播的风险提示",
-      "digest": "",
-      "published": 1795515106,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481278&idx=3&sn=392e949f6ee2784651eb0270428833e0&chksm=bf1d6de4b4a4483e60185922e3609e51307ff5fe55f4e71e297d5533bd8425caf23304d4b457#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "当数据安全进入“AI对抗AI”时代，AI是最强盾，也是最锋利的矛",
-      "digest": "",
-      "published": 1795515106,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481278&idx=2&sn=18f2c63fbf6be2759667ead20f31f6f8&chksm=bfff6c11baf06d382269ea89aa08638dc4ca21d390486659d73295e960f58a72fa2732cffdbf#rd"
-    },
-    {
-      "account": "安般科技",
-      "title": "CRA漏洞报告义务已生效：你能做到合规应对吗？",
-      "digest": "",
-      "published": 1795511077,
-      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MDI1MDk1NA==&mid=2247490553&idx=1&sn=ddcebcdf1ec27e839c3581b84c00a4b7&chksm=cf06fb323ffe60433ad03bf42356775eaf9d1e05c94c5ba9ae48a547429364d4f061a66c7fb1#rd"
-    },
-    {
-      "account": "奇安信威胁情报中心",
-      "title": "不是零日，也不是高手：一个低技能操作者的AI代理入侵实录",
-      "digest": "",
-      "published": 1795492612,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521526&idx=1&sn=986171417d0876bc4d962ece888af8d7&chksm=ebadeba5b5752ca63f10090c54d5bbc56cafde518bf90d2bd4d12b0c2bf7b8ff421382210532#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "喜报！威努特荣获2025年度广东省科技进步奖",
-      "digest": "",
-      "published": 1795478472,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145260&idx=1&sn=4320564277a7dd0aa9cd97827d0efca8&chksm=81a8dfefe202d6448936da94f514f5b20ac190c03e1cc9dca8f8af09d61fb1b8697bbb9ba830#rd"
-    },
-    {
-      "account": "360数字安全",
-      "title": "案例分享 | 交互审计准确率95%，某省级电力公司的AI“体检”不只走过场",
-      "digest": "",
-      "published": 1795429699,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587244&idx=1&sn=4fc836a48cc1e328fe9efe9eae060f20&chksm=9eea1ddd853d124cb2c36742471e66deae93f9cbbd62f0ad19e85cf9f9c32ce6ae3ed85f8f54#rd"
-    },
-    {
-      "account": "启明星辰集团",
-      "title": "启明星辰荣获AI+民生服务智能体技术案例奖",
-      "digest": "",
-      "published": 1795426057,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740345&idx=1&sn=4895027cf6c5cc86acd641da72741679&chksm=850f64da749199d8101352096645c38ba0a0281a18d039604e8b1a2fc38b3bf800078aba944e#rd"
     }
   ]
 }
