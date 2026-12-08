@@ -757,6 +757,13 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494264&idx=1&sn=c709b0235913055bc0f184f56aec39db&chksm=ea47e2edd5fc7bc79cb321d870f32ff71223850178079fdcdd4fb6c7110bd89386a88fd7716a#rd"
     },
     {
+      "account": "安天集团",
+      "title": "安天AVL SDK反病毒引擎升级通告（20261128）",
+      "digest": "",
+      "published": 1795834887,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215769&idx=1&sn=897f3c3eb804ede59fbc8f18fdd8a2e7&chksm=bfaf329b3489b2766c5afb245ddf1b1120af3212d1710dd783b42e02c712813779ad4d71f412#rd"
+    },
+    {
       "account": "江民科技",
       "title": "安全预警：警惕 “银狐” 木马仿冒腾讯电脑管家安装包传播",
       "digest": "",
@@ -797,6 +804,13 @@
       "digest": "智能体对战真实世界",
       "published": 1795774339,
       "url": "http://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390897&idx=1&sn=4d8e0ee57be82701ab2a519d70470ffd&chksm=8c522d2351b996966dc5540db5e3897ff88058bcc6e77043537dafc9a7c8a589dd35595870ec&scene=0&xtrack=1#rd"
+    },
+    {
+      "account": "安天集团",
+      "title": "开源并不能与隐私承诺画等号——AVL Code 如何处理隐私数据",
+      "digest": "",
+      "published": 1795768272,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215768&idx=1&sn=7cef6d540187e46f1bea757744cb50fb&scene=58&subscene=0"
     },
     {
       "account": "众智维安",
@@ -1135,6 +1149,27 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493574&idx=1&sn=c30ca613b32361daac820495c188a69c&chksm=97cc0c14dd241d300e41e7a192b635fb3f3abd03f929ad30ec18e8c7df51f029e921ebb0b49b#rd"
     },
     {
+      "account": "安天集团",
+      "title": "安天网络行为检测能力升级通告（20261122）",
+      "digest": "",
+      "published": 1795309269,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215760&idx=2&sn=2ddc7c72ef4e9c95bc3c499f817a2658&chksm=bf05ead999da1317ee5344b91b20a9ebd3ab45b6859f248309b8654f68867b978ad4fa4c0930#rd"
+    },
+    {
+      "account": "安天集团",
+      "title": "安天PHP安全配置工具 · 知识库更新说明-20261119",
+      "digest": "",
+      "published": 1795309269,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215760&idx=1&sn=9cdf88596c700c5ab4c85a2afdda443a&chksm=bfc59b789e48a2bd3ed410a3ff8cdbbe87c18b6cc0006c7f9aae06fc5a1ef3acbba0fe531a9b#rd"
+    },
+    {
+      "account": "安天集团",
+      "title": "安天AVL SDK反病毒引擎升级通告（20261121）",
+      "digest": "",
+      "published": 1795228551,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215747&idx=2&sn=67b21c551b250715a7e47eb344f8a8b2&chksm=bf49f5f1d1e4b675aa18e1ad1dadad655837f3fef8498122221315ae84be5e399a199bf914a4#rd"
+    },
+    {
       "account": "深信服千里目安全技术中心",
       "title": "【漏洞通告】Ruby 字符串大小写转换堆越界写入漏洞(CVE-2026-132825)",
       "digest": "",
@@ -1364,41 +1399,6 @@
       "digest": "",
       "published": 1794906260,
       "url": "https://mp.weixin.qq.com/s?__biz=MzU5ODE2NDA3NA==&mid=2247497434&idx=1&sn=c85a24a87f4269aa53072f3dffa7ee4e&scene=58&subscene=0"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "威努特亮相山西大学，分享智能体六环威胁模型与防护路径",
-      "digest": "",
-      "published": 1794873691,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145094&idx=1&sn=7c76722baec14af0470510e4753148c3&scene=58&subscene=0"
-    },
-    {
-      "account": "墨云安全",
-      "title": "145 个项目，582 个确认漏洞：一周白盒审计的五种共性失效",
-      "digest": "",
-      "published": 1794824617,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzU5ODE2NDA3NA==&mid=2247497426&idx=1&sn=cb6bf48f35bf0e8e386f1758368cd74a&scene=58&subscene=0"
-    },
-    {
-      "account": "知其安科技",
-      "title": "蓄势启鉴，智安新程",
-      "digest": "",
-      "published": 1794822620,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkzNTI5NTgyMw==&mid=2247513228&idx=1&sn=d90ee9e2b5e43457b943fda9956005a2&chksm=c3df85bb0c5934c26af4c4f4dd3cbf01ae56b5b7af0aac38b91e09daf6ddd328e7022f4fe95b#rd"
-    },
-    {
-      "account": "启明星辰集团",
-      "title": "启明星辰位居中国安全运营智能体领导者类别",
-      "digest": "",
-      "published": 1794821475,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740294&idx=1&sn=9b5e4ec3f57b91e33a7f19f47b706602&chksm=85f8cb3555feb927217f32e2b2547a4e3fe320e5e9bc01b7f2b073cee87e9b3530bee92dab2e#rd"
-    },
-    {
-      "account": "奇安信威胁情报中心",
-      "title": "运维通道里的“回马枪”：SCKit 如何滥用 ScreenConnect",
-      "digest": "",
-      "published": 1794819508,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521382&idx=1&sn=cfaa2d062081b12bf5df8006bfc516f8&chksm=eb7d504a2c782f871c16822173b6ecad5b705482579f3f2989ab2adf771616b4781016be9c12#rd"
     }
   ]
 }
