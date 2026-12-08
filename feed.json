@@ -1170,6 +1170,13 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215747&idx=2&sn=67b21c551b250715a7e47eb344f8a8b2&chksm=bf49f5f1d1e4b675aa18e1ad1dadad655837f3fef8498122221315ae84be5e399a199bf914a4#rd"
     },
     {
+      "account": "安天集团",
+      "title": "应对PHP多个漏洞曝光，安天发布PHP安全配置免费工具新版本",
+      "digest": "",
+      "published": 1795228551,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215747&idx=1&sn=ba6f56b8538c4510c60a9fe09659c98c&chksm=bff2ed7aeb868d7d9a6f6066194c01daf193cd26c000aa78c347bbd100c2e0c1fee8c5818af8#rd"
+    },
+    {
       "account": "深信服千里目安全技术中心",
       "title": "【漏洞通告】Ruby 字符串大小写转换堆越界写入漏洞(CVE-2026-132825)",
       "digest": "",
@@ -1331,6 +1338,13 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MzkzNTI5NTgyMw==&mid=2247513238&idx=1&sn=ed0dc2719a6f6bbb52afa408df96f820&chksm=c3ef69eca47b1ba92ea8062853b8aa4ae1a0517b7b6bb1e2a78e5573e78c59de0be1f622ea56#rd"
     },
     {
+      "account": "安天集团",
+      "title": "OpenJDK Base64 解码器远程代码执行漏洞（CVE-2026-114938）风险提示",
+      "digest": "",
+      "published": 1794994733,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTA3Nzk4MQ==&mid=2650215729&idx=1&sn=75ba42091dca70d064b2b5fabb6741c8&scene=58&subscene=0"
+    },
+    {
       "account": "奇安信威胁情报中心",
       "title": "OPTIMJACK事件：178家组织的受信任脚本，如何变成窃密入口",
       "digest": "",
@@ -1385,20 +1399,6 @@
       "digest": "",
       "published": 1794907937,
       "url": "https://mp.weixin.qq.com/s?__biz=MzA3ODE4OTIwOA==&mid=2651990327&idx=1&sn=61c7264fd8c13339c3c3ba5c639a39ff&chksm=85896c018ffa02bff4c80d4d6c726a8cdf5ed01570a0e6766bcbecffd2dc696edb7df044c07b#rd"
-    },
-    {
-      "account": "海云安",
-      "title": "双领域上榜！海云安入选CCIA《2026年中国网络安全企业AI能力应用图谱》",
-      "digest": "",
-      "published": 1794907817,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MjY2NTM0MA==&mid=2247494115&idx=1&sn=aa4f4c350bc53e09bc833be9fcd50f66&chksm=ebd530870c146011fbdaf390f3d307d59933cb77ffb675146f00241680fcb94acef0e30f0b15#rd"
-    },
-    {
-      "account": "墨云安全",
-      "title": "1024 个目标一键开测，这条自动化攻击链我先跑为敬",
-      "digest": "",
-      "published": 1794906260,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzU5ODE2NDA3NA==&mid=2247497434&idx=1&sn=c85a24a87f4269aa53072f3dffa7ee4e&scene=58&subscene=0"
     }
   ]
 }
