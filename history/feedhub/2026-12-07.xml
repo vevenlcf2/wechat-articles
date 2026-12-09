@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文 · GitHub 仓库</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedhub.xml</link>
+<description>@vevenlcf3 转发的 X 推文中出现的 GitHub 仓库</description>
+<item>
+<title>stablyai/orca：两条 Orca 转发的正文没有 GitHub 直链</title>
+<link>https://github.com/stablyai/orca</link>
+<guid isPermaLink="true">https://github.com/stablyai/orca</guid>
+<pubDate>Mon, 07 Dec 2026 12:41:33 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是两条 Orca 转发的正文没有 GitHub 直链。来源是 12-07 日报按项目名核对到的仓库，不是正文 github.com 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>andrewyng/openworker：本地桌面 AI 同事，外加可嵌入自有桌面/Web 应用的 Harness SDK</title>
+<link>https://github.com/andrewyng/openworker</link>
+<guid isPermaLink="true">https://github.com/andrewyng/openworker</guid>
+<pubDate>Mon, 07 Dec 2026 01:01:23 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是本地桌面 AI 同事，外加可嵌入自有桌面/Web 应用的 Harness SDK。来源是 12-07 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+</channel>
+</rss>

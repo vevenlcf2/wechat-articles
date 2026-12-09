@@ -1,0 +1,457 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedx.xml</link>
+<description>@vevenlcf3 每日转发的 X 推文</description>
+<item>
+<title>推荐一个看 IPTV 很省心的组合方案，一个是订阅源索引，一个是极简播放器，搭起来就能直接用。
+
+ 订阅地址：https://profile.aptv.app/
+
+一个专门用来罗列和管理 IPTV 订阅源的页面，适合已经在用 APTV / IPTV 播放器的人。
+
+GitHub：https://github.com/aiyakuaile/easy_tv_live
+
+搭配 Easy TV Live 这个开源项目使用体验更好，它是一款极简风格的 IPTV 播放器，体积小、启动快，支持全平台，尤其适合安卓电视和大屏设备，装好后导入订阅就能直接看。</title>
+<link>https://x.com/grgerwcwetwet/status/2020114168511361519</link>
+<guid isPermaLink="true">https://x.com/grgerwcwetwet/status/2020114168511361519</guid>
+<pubDate>Sun, 22 Nov 2026 18:55:02 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文主要内容是：推荐一个看 IPTV 很省心的组合方案，一个是订阅源索引，一个是极简播放器，搭起来就能直接用。我的判断：结合日报核对，aiyakuaile/easy_tv_live 轻量 IPTV 播放器，支持多平台和安卓电视。约 1,165 stars。2022 年创建，仍在更新。 Dart。</description>
+</item>
+<item>
+<title>AI 做的网页，现在一眼就能认出来。
+
+紫色渐变、毛玻璃卡片、emoji 当图标，十个站有九个长一个样。
+下面这 10 个 Skill 专门治这个毛病，装进 Claude Code 或 Cursor 就能用：
+
+1. Anti UI Slop
+   http://uizze.com
+2. Impeccable：一整套设计命令，审查、打磨、加动效都包了
+   http://impeccable.style
+3. Taste Skill
+   http://github.com/Leonxlnx/taste-skill
+4. Emil Kowalski：Sonner 的作者，教 AI 抠交互和动效细节
+   http://github.com/emilkowalski/skills
+5. Vercel 官方的网页设计规范：一份界面检查清单
+   http://github.com/vercel-labs/agent-skills
+6. Anthropic 官方的 frontend-design
+   http://github.com/anthropics/skills
+7. Hallmark
+   http://github.com/Nutlope/hallmark
+8. Make Interfaces Feel Better：专抠让界面用着顺手的小地方
+   http://github.com/jakubkrehel/make-interfaces-feel-better
+9. UI UX Pro Max：现成的风格、配色、字体组合一大堆
+   http://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+10. Stageshow（Benji Taylor）
+    http://github.com/benjitaylor/skills
+
+别全装，挑 2 到 3 个就够了。装多了规则会互相打架，AI 反而不知道该听谁的。
+
+我自己用的是 Impeccable 和 frontend-design。
+
+先收藏，下次让 AI 做页面之前翻出来。</title>
+<link>https://x.com/bozhou_ai/status/2123807528777863217</link>
+<guid isPermaLink="true">https://x.com/bozhou_ai/status/2123807528777863217</guid>
+<pubDate>Sun, 22 Nov 2026 17:56:04 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文主要内容是：AI 做的网页，现在一眼就能认出来。我的判断：结合日报核对，@bozhou_ai 列了 10 个专门治「AI 网页长一个样」的 Skill，并明确建议只装 2 到 3 个 你于 17:56 转发。原帖指出紫色渐变、毛玻璃、emoji 图标已经成了套模板，并给出 Anti UI Slop（uizze.com）、Impeccable（impeccable.style）以及 Taste Skill、emilkowalski。</description>
+</item>
+<item>
+<title>Esto es oro.
+
+Un tipo que ha asesorado a miles de founders explica dónde está el dinero con IA en 2027.
+
+9 minutos. Sin relleno.
+
+Lo acaba de regalar completamente gratis.</title>
+<link>https://x.com/aresotik/status/2124157077035892761</link>
+<guid isPermaLink="true">https://x.com/aresotik/status/2124157077035892761</guid>
+<pubDate>Sun, 22 Nov 2026 16:58:50 +0800</pubDate>
+<category>行业观察</category>
+<description>这条推文主要内容是：Esto es oro.。我的判断：按日报口径，先看它讲的事实能否打开核对；作者的夸张表述先当主张，不先当结论。</description>
+</item>
+<item>
+<title>SpaceX 三代猛禽发动机，到底进化有多夸张？🚀
+
+从 Raptor 1 到 Raptor 3，推力越来越大，重量越来越轻，结构也越来越简单。
+
+Raptor 1：海平面推力约 185 吨，重量约 2,080 公斤，燃烧室压力约 250 bar
+
+Raptor 2：海平面推力约 230 吨，重量约 1,630 公斤，燃烧室压力约 300 bar
+
+Raptor 3：公布推力指标约 280 吨，重量约 1,525 公斤，燃烧室压力约 350 bar。
+短短三代，推力提升约 51%，重量减少约 27%
+
+从减少管线到简化结构，SpaceX 不只是在提升发动机性能，更是在不断降低制造和使用成本。</title>
+<link>https://x.com/XPulsel/status/2124138511309697176</link>
+<guid isPermaLink="true">https://x.com/XPulsel/status/2124138511309697176</guid>
+<pubDate>Sun, 22 Nov 2026 16:05:35 +0800</pubDate>
+<category>行业观察</category>
+<description>这条推文主要内容是：SpaceX 三代猛禽发动机，到底进化有多夸张？🚀。我的判断：按日报口径，先看它讲的事实能否打开核对；作者的夸张表述先当主张，不先当结论。</description>
+</item>
+<item>
+<title>今天居然有黑产主动找上门来，向我兜售 GPT 和 Claude 的真实用户蒸馏数据集，里面全是多轮代码编写和日常对话的聊天记录。看完真的后背发凉，大家千万别再用各种来路不明的 API 中转站了。
+
+很多人图便宜或者嫌自己绑卡麻烦去用第三方中转，总觉得自己在客户端里没传什么机密就没事。但中转站本质上就是个完全透明的中间人网关，所有流经它的请求体和返回结果都是明文落盘的。你在 Claude Code 或者 Codex 这类工具里跑任务，工具会自动读取本地工作区的文件树、粘贴核心业务代码、带上报错堆栈，甚至连环境变量和配置文件里的密钥都可能顺手发出去。
+
+这些极其完整的多轮真实开发上下文，在模型训练市场里是最抢手的蒸馏语料。很多低价甚至倒贴钱的野鸡中转站，根本不是靠赚你那点差价活着的，人家直接把你的私有仓库代码、未公开的项目架构和私人对话洗一洗，打包卖给下游炼丹或者直接拿去黑市变现。你以为自己在白嫖低价额度，其实连底裤带项目源码都在帮别人免费打工。
+
+真要写代码或者处理日常工作，老老实实走官方直连，或者用 OpenRouter 这种有明确零数据留存策略的正规网关，实在不行自己在海外服务器上搭个纯转发反代，千万别为了省那点钱把自己的代码和隐私全卖了。</title>
+<link>https://x.com/ScarletKc/status/2124084968737399170</link>
+<guid isPermaLink="true">https://x.com/ScarletKc/status/2124084968737399170</guid>
+<pubDate>Sun, 22 Nov 2026 14:24:49 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这条推文主要内容是：今天居然有黑产主动找上门来，向我兜售 GPT 和 Claude 的真实用户蒸馏数据集，里面全是多轮代码编写和日常对话的聊天记录。看完真的后背发凉，大家千万别再用各种来路不明的 API 中转站了。我的判断：结合日报核对，昨天最实际的一条风险：有人向 @ScarletKc 兜售 GPT / Claude 真实用户蒸馏数据，劝你不要再走来路不明的 API 中转 你于 14:24 转发该帖；但「不要把源码和对话交给不明中转」这条建议本身站得住。</description>
+</item>
+<item>
+<title>太离谱了，真的难以置信。
+
+Anthropic 的 CEO Dario Amodei 被问到，一个刚高中毕业的年轻人现在该做什么。
+
+他的回答是：
+
+“AI 现在已经能干初级律师的活，也能干初级金融分析师的活，还有初级咨询顾问的活。
+我们不能否认，它也会消灭工作岗位，可能是大量岗位。”
+
+几分钟里，他点出了最先消失的职业，也点出了能让你保持竞争力的那项技能。
+
+他的建议就一句话：
+
+“显然，要学会用 AI。”
+
+今年开始学的人，不是在跟 AI 竞争，而是在指挥它。
+
+下面这些全免费，今天就能开始：
+
+1. Anthropic——交互式提示词工程课：学怎么指挥模型，这个最快。
+http://github.com/anthropics/pro…
+
+2. Anthropic 课程：从第一次写提示词，到管理 AI 智能体。
+http://github.com/anthropics/cou…
+
+3. Anthropic cookbook：能直接抄来用的实战方案。
+http://github.com/anthropics/ant…
+
+4. 微软——生成式 AI 入门：21 节课，不需要大学学历。
+http://github.com/microsoft/gene…
+
+5. 微软——AI 智能体入门：搭出能替你干入门级工作的智能体。
+http://github.com/microsoft/ai-a…
+
+6. Hugging Face——AI 智能体课程：免费且有认证，从零到一套完整系统。
+http://github.com/huggingface/ag…
+
+7. Google Cloud——生成式 AI：谷歌出的动手 notebook。
+http://github.com/GoogleCloudPla…
+
+8. OpenAI cookbook：常见任务的代码都在里面。
+http://github.com/openai/openai-…
+
+9. http://DAIR.AI——提示词工程指南：大家都在转的那份。
+http://github.com/dair-ai/Prompt…
+
+10. Andrej Karpathy——神经网络从零到精通：把基础吃透。
+http://github.com/karpathy/nn-ze…
+
+11. CrewAI：跑起你自己的 AI 员工团队。
+http://github.com/crewAIInc/crew…
+
+12. 微软——AutoGen：让多个智能体一起完成同一个任务。
+http://github.com/microsoft/auto…
+
+13. Awesome LLM Apps：几百个能拿来学的实战项目。
+http://github.com/Shubhamsaboo/a…
+
+14. http://DeepLearning.AI——短课：业内专家讲的一小时免费课。
+http://deeplearning.ai/short-courses
+
+15. Anthropic：用 Claude 学 AI 基础
+http://imp.i384100.net/9Vyr33
+
+16. Anthropic：用 Claude 做 AI 自动化
+http://imp.i384100.net/E0RWXK
+
+17. Anthropic：用 Claude 做 AI 协作
+http://imp.i384100.net/JkRaN2
+
+18. Anthropic：用 Claude API 做开发
+http://imp.i384100.net/n4WzQV
+
+19. Anthropic 的 Model Context Protocol：进阶内容
+http://imp.i384100.net/3km3Nr
+
+20. Anthropic 教你 AI 素养
+http://imp.i384100.net/R02X9X
+
+21. Anthropic：面向所有人的 AI 实战专项课
+http://imp.i384100.net/AgBqn1
+
+22. 用 Claude 做营销
+http://imp.i384100.net/enkbGz
+
+23. 从零学 Claude
+http://imp.i384100.net/AgRGD7
+
+24. Claude Code：用生成式 AI 智能体做软件工程
+http://imp.i384100.net/OeGoDn
+
+总花费：0 元。
+
+学完这些，不用再花一年读书，你要做的是开始告诉 AI 该干什么。
+
+95% 的人会读完书，然后跟 AI 抢同一个入门岗位。
+
+今年学会指挥 AI 的那 5%，才是管着干这些活的智能体的人。
+
+收藏这条，转给今年毕业的人。</title>
+<link>https://x.com/CoderDaMing/status/2124310952380407991</link>
+<guid isPermaLink="true">https://x.com/CoderDaMing/status/2124310952380407991</guid>
+<pubDate>Sun, 22 Nov 2026 14:23:18 +0800</pubDate>
+<category>学习教育</category>
+<description>这条推文主要内容是：太离谱了，真的难以置信。我的判断：结合日报核对，星标、语言和描述取自本次 GitHub 查询，不是原帖数字。</description>
+</item>
+<item>
+<title>张一鸣和梁汝波重访字节跳动的诞生地“锦秋家园”，只能说一句：顶级互联网公司的起点，往往简朴的超乎想象。😂
+
+2012年那会儿，一帮人挤在知春路的民宅里，摆三排桌子，会议室只有5平米。中午自己开火做饭，端着碗在工位上或者阳台上站着吃顿红烧肉、排骨，就已经是顶配快乐了。
+
+因为环境太简陋，甚至有新员工来两天嫌“不规范”直接跑路，还有候选人嫌装修差没入职。但张一鸣和梁汝波完全没在乎这些，眼里全是产品和算法。
+
+他俩从南开大学凑钱共用一台电脑的室友，到九九房，再到锦秋家园写出今日头条，事实证明，真正能成事的团队，在还没钱装修的时候，脑子里就已经在构建下一个时代了。</title>
+<link>https://x.com/laomunova/status/2123774263475736959</link>
+<guid isPermaLink="true">https://x.com/laomunova/status/2123774263475736959</guid>
+<pubDate>Sun, 22 Nov 2026 14:22:27 +0800</pubDate>
+<category>行业观察</category>
+<description>这条推文主要内容是：张一鸣和梁汝波重访字节跳动的诞生地“锦秋家园”，只能说一句：顶级互联网公司的起点，往往简朴的超乎想象。😂。我的判断：按日报口径，先看它讲的事实能否打开核对；作者的夸张表述先当主张，不先当结论。</description>
+</item>
+<item>
+<title>微软总算做了件人事儿😂
+
+在github上开源了一个实用的 AI 神器！
+
+把几乎所有常见文件，一键转换成 Markdown，让 AI 大模型直接读取！
+
+支持的格式相当离谱：
+
+PDF、Word、Excel、PowerPoint
+图片、OCR 图像识别
+Audio 音频及语音转录
+YouTube 视频链接
+HTML、CSV、JSON、XML
+EPUB、ZIP 等等
+
+为什么这个工具值得收藏？
+
+因为 Markdown 是 LLM 非常友好的输入格式。
+
+平时把 PDF 丢给 ChatGPT、Claude、Gemini、kimi、DeepSeek、Qwen，或者搭建 RAG 知识库、AI Agent、文档检索系统，经常要处理各种格式转换问题。
+
+MarkItDown 就是来解决这个麻烦的。
+
+保留标题、列表、表格、链接等重要结构，直接输出结构化 Markdown。
+
+不用自己写一堆解析器，不用为每种文件格式单独折腾。
+
+支持 Python API、命令行 CLI，还支持第三方插件扩展。
+
+安装也很简单：
+
+pip install &apos;markitdown[all]&apos;
+
+做 AI 开发、知识库搭建、RAG、LLM 工作流的，建议直接收藏！
+
+GitHub 开源地址：
+
+https://github.com/microsoft/markitdown
+
+#AI #LLM #Markdown #RAG #AIAgent #Python #OpenSource #GitHub</title>
+<link>https://x.com/yxl44/status/2124128958744838180</link>
+<guid isPermaLink="true">https://x.com/yxl44/status/2124128958744838180</guid>
+<pubDate>Sun, 22 Nov 2026 11:04:23 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文在讲：@yxl44 把 microsoft/markitdown 写成「微软总算开源」，仓库实际创建于 2024-11-13，不是新项目。我的判断：结合日报核对，@yxl44 把 microsoft/markitdown 写成「微软总算开源」，仓库实际创建于 2024-11-13，不是新项目 你于 11:04 转发；原帖事实：该工具可以把 PDF、Office、图片 OCR、音视频、HTML、压缩包等转成 Markdown，支持 pip 安装和 CLI。</description>
+</item>
+<item>
+<title>中国最容易闷声发财的20门生意，很多人看不上，真正干的人却赚得盆满钵满。
+
+别天天盯着互联网、AI、新能源了。
+
+有些生意根本不需要高学历，也不用融资几千万，靠的就是人性、信息差和重复消费。
+
+尤其第17个，很多人嘴上骂，背地里却舍得花钱。
+
+1、宠物经济
+
+一只猫洗个澡80元，寄养一天150元，生病去趟医院，几千块就没了。年轻人舍不得给自己花钱，给猫买罐头从不手软。
+
+2、茶叶生意
+
+批发市场几十块一斤的茶，换个礼盒，讲讲产地和大师故事，卖到几百上千。卖的不是茶叶，是送礼人的面子。
+
+3、自媒体生意
+
+一部手机，一个账号，几千粉丝就能卖课、接广告、搞社群。最赚钱的不一定是百万粉大V，而是手里握着几千个精准客户的小博主。
+
+4、大健康生意
+
+年轻人熬夜，老人怕生病，中年人怕猝死。体检、康复、营养管理，客户只要开始焦虑，就愿意掏钱。
+
+5、玄学咨询
+
+年轻人不信老板画饼，却愿意花299元算事业，花999元看姻缘。工作不顺问运势，感情不顺问八字，情绪价值卖得比知识还贵。
+
+6、塔罗占卜
+
+一副牌几十块，线上咨询半小时收费99到299元。客户买的不是预测未来，而是有人替自己做决定。
+
+7、校园经济
+
+打印资料、考研辅导、校园跑腿、二手教材。一个大学几万人，学生每人每月花几十块，就是一块不小的市场。
+
+8、医美经济
+
+一支水光针、一次皮肤管理、一套抗衰项目，动不动几千块。客户最怕的不是贵，而是自己比同龄人老得快。
+
+9、银发经济
+
+老人舍不得买新衣服，却愿意花钱买助听器、康复服务、适老化改造。子女没时间陪，专业服务就有机会。
+
+10、单身经济
+
+一人食、小户型收纳、宠物陪伴、单人旅行。一个人生活不代表消费低，反而很多东西没人分摊，样样都得自己买。
+
+11、懒人经济
+
+上门洗鞋、收纳整理、代排队、跑腿代办。以前自己动手的事，现在花几十到几百块就有人干。越是大城市，越有人愿意花钱买时间。
+
+12、睡眠经济
+
+几千块的床垫、上百块的助眠香薰、几百块的睡眠监测设备。白天拼命赚钱，晚上花钱买睡眠，听着荒唐，市场却一直有人买单。
+
+13、孤独经济
+
+陪诊、陪玩、陪聊、兴趣社群。很多人缺的不是朋友，而是一个随叫随到、愿意听自己说话的人。
+
+14、移民中介
+
+客户愿意为身份规划、材料办理、海外安家支付几万甚至几十万元。真正值钱的是政策理解、渠道资源和专业交付。
+
+15、留学中介
+
+选学校、改文书、申请签证、规划背景，一套服务收费几万块。家长愿意花钱，买的是孩子少走弯路的机会。
+
+16、出海服务
+
+帮工厂做海外网站、翻译产品视频、开发外国客户、运营海外社媒。国内老板不缺产品，缺的是能把产品卖出去的人。
+
+17、成人情趣行业
+
+很多人不好意思公开讨论，私下消费却一点不含糊。产品体积小、隐私需求强，部分细分品类有较高溢价，品牌和复购能力才是真门槛。
+
+18、金融服务
+
+保险经纪、财税规划、企业融资咨询。客户手里有1000万资产，愿意花几万块请专业人士帮忙规划。越有钱的人，越舍得为风险管理付费。
+
+19、二奢回收
+
+一个包买的时候3万，急用钱的时候可能2万就卖。懂鉴定、懂行情、有销售渠道的人，赚的就是买卖双方的信息差，但库存和真假风险也不小。
+
+20、废品回收
+
+别人眼里的破铜烂铁，在行家眼里全是钱。旧空调、废电缆、工厂边角料，收购、分拣、转卖，每个环节都可能产生利润。看着脏，做大了却是实打实的现金流生意。
+
+发现没有？
+
+有的赚面子钱，有的赚焦虑钱，有的赚懒人钱，有的赚信息差。
+
+普通人总喜欢找体面、热门、听起来高大上的项目。
+
+可很多老板一年赚几十万、上百万，干的生意说出来，你甚至都不好意思往朋友圈发。
+
+你还知道哪些看着不起眼，实际上特别赚钱的行业？</title>
+<link>https://x.com/Stanleysobest/status/2124191952770134462</link>
+<guid isPermaLink="true">https://x.com/Stanleysobest/status/2124191952770134462</guid>
+<pubDate>Sun, 22 Nov 2026 10:57:51 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这条推文主要内容是：中国最容易闷声发财的20门生意，很多人看不上，真正干的人却赚得盆满钵满。我的判断：这类帖常见宣传口径，日报里通常没有成交证据，先当信息差话术看，别按数字规划。</description>
+</item>
+<item>
+<title>天呐！！！大肥鱼DSH现在也可以逆向一切了？！
+
+最让我高兴的，以后逆向研究项目，再也不用天天担心 Codex 和 Claude 封号影响干活了！
+
+大肥鱼 rea v6.10 正式上线！
+
+124 名贡献者，累计合并 1380 多个 PR，这次更新真有点东西！
+
+以前搞 AI 编程，最头疼的就是太依赖某个平台
+
+Claude 一封号，项目直接卡住
+
+Codex 一限额，开发进度又得往后拖
+
+现在有了 rea + DeepSeek Harness，就可以多一条路，不用把所有希望都押在一个账号上！
+
+而且 rea 主打的就是 Reverse Engineer Anything，逆向工程一切！
+
+不仅能辅助分析代码、理解项目架构，还能研究二进制程序和软件运行逻辑
+
+这次 v6.10 还修复了大量 Bug，让 DeepSeek Harness 重新可用，同时提升文件类型和固件处理的可靠性！
+
+兄弟们，这可是天大的进步啊！！
+
+GitHub：https://github.com/morluto/rea
+
+安装命令：
+
+npx rea-agents setup
+
+大肥鱼这波，属实又给 AI 开发者送了一份大礼！</title>
+<link>https://x.com/goan999999/status/2123919900905553932</link>
+<guid isPermaLink="true">https://x.com/goan999999/status/2123919900905553932</guid>
+<pubDate>Sun, 22 Nov 2026 10:56:11 +0800</pubDate>
+<category>安全逆向</category>
+<description>这条推文在宣传 morluto/rea v6.10，称可「逆向一切」，并让 DeepSeek Harness 重新可用，以减少对 Claude / Codex 封号的依赖。我的判断：结合日报核对，morluto/rea 宣传语是 Reverse Engineer Anything，用 Agent 分析应用行为到二进制。</description>
+</item>
+<item>
+<title>我看大家想润的需求非常强烈
+
+我干脆烧了50亿token，给大家搓出来一个DIY签证网站
+
+400多个项目可供DIY，全部对接官网，关键是还免费
+
+平台还设有AI评估板块，根据你的个人条件和意愿
+
+推荐适合你的国家和签证
+
+https://estrella-intrenational.onrender.com</title>
+<link>https://x.com/JPKING110/status/2123999499584778448</link>
+<guid isPermaLink="true">https://x.com/JPKING110/status/2123999499584778448</guid>
+<pubDate>Sun, 22 Nov 2026 10:09:31 +0800</pubDate>
+<category>日常生活</category>
+<description>这条推文在讲：「DIY 签证站」域名拼写有误、架在 Render 上，「烧了 50 亿 token」无法核实——不要上传证件或个人条件。我的判断：结合日报核对，「DIY 签证站」域名拼写有误、架在 Render 上，「烧了 50 亿 token」无法核实——不要上传证件或个人条件；这是作者宣传，不是已核实的官方签证渠道。</description>
+</item>
+<item>
+<title>亚马逊版 WorkBuddy ，免费用Claude Opus 5.5！
+
+AWS-Quick是亚马逊旗下的办公AI，类似于中国的WordBuddy
+
+背后的模型是 Claude Opus 5.5满血版
+
+根据AI输出的时间来计算的，不是按Token，10小时输出，实际可以用挺久
+
+客户端只有windows 和 mac，免费版每月 10 小时，每月1号重置
+
+重点：有亚马逊账户的授权登录就能用，多个亚马逊账户可以切换用
+
+URL：https://aws.amazon.com/cn/quick</title>
+<link>https://x.com/yedabinbinah/status/2124122239008399781</link>
+<guid isPermaLink="true">https://x.com/yedabinbinah/status/2124122239008399781</guid>
+<pubDate>Sun, 22 Nov 2026 10:09:06 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文在讲：Amazon Quick 官方确认有免费套餐和桌面端，但「Claude Opus 5.5 满血版 / 免费每月 10 小时」在官网上没有对上。我的判断：结合日报核对，Amazon Quick 官方确认有免费套餐和桌面端，但「Claude Opus 5.5 满血版 / 免费每月 10 小时」在官网上没有对上 。原帖事实：指向 https://aws.amazon.com/cn/quick 。作者主张：这是亚马逊办公 AI、背后是 Claude Opus 5.5 满血版、按输出时间而非 Token 计费、免费版每月 10 小。</description>
+</item>
+</channel>
+</rss>

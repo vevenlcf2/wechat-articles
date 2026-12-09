@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedx.xml</link>
+<description>@vevenlcf3 每日转发的 X 推文</description>
+<item>
+<title>@elonmusk Excitement guaranteed!</title>
+<link>https://x.com/OfficialMoonDAO/status/2119151704465686690</link>
+<guid isPermaLink="true">https://x.com/OfficialMoonDAO/status/2119151704465686690</guid>
+<pubDate>Sun, 08 Nov 2026 15:28:05 +0800</pubDate>
+<category>行业观察</category>
+<description>这条推文在讲：@OfficialMoonDAO。我的判断：按日报口径，先看它讲的事实能否打开核对；作者的夸张表述先当主张，不先当结论。</description>
+</item>
+<item>
+<title>继续挖掘YouTube宝藏博主：Olga Loiek
+漂亮不卡颜，长到你心坎里，视频内容用神经科学或心理学解释各种我们常见的问题，比如想得多、做得少，对什么都提不起兴趣、刷手机刷到没法专注这类事，然后再给出具体改法，适合想提升自律和专注的同学，整体英文内容B2左右，可学到不少心理学、神经科学词汇</title>
+<link>https://x.com/knowledgefxg/status/2119027926738043186</link>
+<guid isPermaLink="true">https://x.com/knowledgefxg/status/2119027926738043186</guid>
+<pubDate>Sun, 08 Nov 2026 15:24:45 +0800</pubDate>
+<category>学习教育</category>
+<description>这条推文在讲：@knowledgefxg Olga Loiek。我的判断：结合日报核对，内容侧：AI 短剧审美 + 自律向 YouTube 博主 @lidangzzz 展示东北风味恶搞之家式 AI 短剧；@knowledgefxg 推荐 Olga Loiek（神经科学/心理学讲专注与拖延）。</description>
+</item>
+<item>
+<title>很多人不知道现在AI短剧的巅峰是什么。
+
+给你们展示一下，东北风味的恶搞之家，已经他妈达成了极致的艺术成就了。
+
+这是一个在天津的东北小孩自己手搓的。</title>
+<link>https://x.com/lidangzzz/status/2119053177614139752</link>
+<guid isPermaLink="true">https://x.com/lidangzzz/status/2119053177614139752</guid>
+<pubDate>Sun, 08 Nov 2026 11:10:29 +0800</pubDate>
+<category>学习教育</category>
+<description>这条推文在讲：@lidangzzz AI 短剧。我的判断：结合日报核对，内容侧：AI 短剧审美 + 自律向 YouTube 博主 @lidangzzz 展示东北风味恶搞之家式 AI 短剧；@knowledgefxg 推荐 Olga Loiek（神经科学/心理学讲专注与拖延）。</description>
+</item>
+<item>
+<title>AI 做逆向，现在也有成套 Skill 了！！
+
+我整理了 10 个逆向方向的 Agent Skill 和集成方案，从拆安卓包、追前端签名、看二进制，再到分析产品功能，你可以直接按手上的目标来挑：
+
+1. REA：顺着应用行为往下查，把 JS、Electron、原生二进制等分析工具接进 Agent，给出证据和分析局限
+
+2. reverse-skill：先判断手上目标属于什么场景，再挑对应的分析方法、工具链和报告流程
+
+3. android-reverse-engineering-skill：反编译安卓安装包，还原混淆的 Kotlin 类名，把接口、网络调用和代码结构理出来
+
+4. replica-skill：从公开页面和操作流程分析产品，再接上架构设计、独立开发、测试和差异对比
+
+5. leanrea：不启动 MCP 服务，只用一个 8 KB 的轻量 Skill 指挥 AI 直接调用本机逆向工具
+
+6. ctf-skills：按逆向、二进制、密码、取证等 CTF 题型，配好对应的解题思路和工具依赖
+
+7. reverse-skills：配合反编译结果分析函数符号、重建数据结构，还能接上动态插桩和模拟调试
+
+8. hello_js_reverse_skill：串起前端 JS 混淆分析、签名追踪、动态 Cookie 归因、浏览器取证和对照验证
+
+9. Open-ReverseLab：把多平台逆向知识库、上百个 MCP 工具调用和证据报告放进同一个工作区
+
+10. js-reverse-automation--skill：连接浏览器 MCP、JSRPC、Flask 和 Burp，跑通前端 JS 签名定位和自动化分析流程
+
+这么多套摆在一起，是不是不知道先装哪个？
+
+其实不用一次全装，研究产品功能先看 replica-skill，看安卓接口看 android-reverse-engineering-skill，本机已经有工具、想省掉复杂配置直接调命令行就看 leanrea
+
+人人都可以逆向的时代来了</title>
+<link>https://x.com/lxfater/status/2118943523915317709</link>
+<guid isPermaLink="true">https://x.com/lxfater/status/2118943523915317709</guid>
+<pubDate>Sun, 08 Nov 2026 11:01:23 +0800</pubDate>
+<category>安全逆向</category>
+<description>这条推文在讲：@lxfater 10 个逆向 Skill。我的判断：结合日报核对，AI 逆向从「单工具」叙事升级成「成套 Agent Skill」 @lxfater 整理 10 个逆向方向 Skill（REA、android-reverse、leanrea、js 签名追踪等），原帖以图文清单为主，无可解析 github.com 直链。</description>
+</item>
+<item>
+<title>这tm也太恐怖了
+DeepSeek-V4-Pro + Qwen3.5 9B破甲大模型
+这些是能回答的吗？
+视频展示了两个测试：网络攻击全链以及诈骗话术</title>
+<link>https://x.com/mingzi206/status/2119027251878740147</link>
+<guid isPermaLink="true">https://x.com/mingzi206/status/2119027251878740147</guid>
+<pubDate>Sun, 08 Nov 2026 10:14:54 +0800</pubDate>
+<category>安全逆向</category>
+<description>这条推文在讲：@mingzi206 破甲模型演示。我的判断：结合日报核对，破甲模型演示继续出现，且你追问了分工 @mingzi206 视频宣称 DeepSeek-V4-Pro + Qwen3.5 9B 破甲，演示网络攻击链与诈骗话术；你回复问「哪个推理、哪个执行」，该回复未计入转发。</description>
+</item>
+<item>
+<title>https://polyfork.dev</title>
+<link>https://x.com/zuohai/status/2119010723166634174</link>
+<guid isPermaLink="true">https://x.com/zuohai/status/2119010723166634174</guid>
+<pubDate>Sun, 08 Nov 2026 10:12:37 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文在讲：@heizolshao 站点链接帖。我的判断：按日报口径，先看它讲的事实能否打开核对；作者的夸张表述先当主张，不先当结论。</description>
+</item>
+<item>
+<title>卧槽！最近Reddit 上有一位开发者获得 Google 50 万美元支持。
+
+原因是这个开发者开源了整整 2600 个 3D 模型，每个模型都是一个程序（three.js ES 模块），开发者可以调整参数来自定义外观、状态、季节、颜色、穿着等。
+
+你拿到这些ES模块可以任意用在游戏、动画、3D 网站、作品集以及能想到的任何项目上。
+
+太帅啦！！网站地址放在评论区了，看样子 threeJs 也要让 Agent 学起来啦，大家去看看效果～</title>
+<link>https://x.com/zuohai/status/2119010722474545311</link>
+<guid isPermaLink="true">https://x.com/zuohai/status/2119010722474545311</guid>
+<pubDate>Sun, 08 Nov 2026 10:12:07 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文在讲：@heizolshao 可编程 3D 模型主帖。我的判断：结合日报核对，推断一：周日最值得跟的不是破甲/逆向清单，而是 Polyfork 这类「资产可编程」产品形态。</description>
+</item>
+</channel>
+</rss>

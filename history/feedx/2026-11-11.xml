@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedx.xml</link>
+<description>@vevenlcf3 每日转发的 X 推文</description>
+<item>
+<title>别再用一个模型干所有活了！🙅‍♂️
+整理了一份最新 《AI 各领域 Top 1 模型速查表》，从写代码、做设计到搞视频，直接按场景抄作业（建议先 🔖 收藏防走失）：
+
+🔥 核心底座：谁在统治智力？
+▸ 综合全能王：Gemini 4 Carbon
+▸ 写代码唯一真神：Claude Opus 5.5
+▸ 硬核理科推理：GPT-6 Astra
+▸ 最强开源底座：Kimi K3.1 Pro
+▸ 极致性价比/穷鬼福音：DeepSeek V4.1 Flash 1017
+
+🎬 视频与视觉：AIGC 创作者主力
+▸ 文生视频：Wan 3.0 | 图生视频：Seedance 2.5
+▸ 参考视频控制：Kling 4.0 Omni | 开源视频：MiniMax H3
+▸ 视频内容理解：Gemini 4 Argon
+▸ 顶级审美出图：Midjourney V8.2 | 综合画功：GPT Image 2.6 Sunburst
+▸ 精准指令控图：Nano Banana 2.1
+▸ 开源生图/修图：Qwen-Image-2.1 / Fibo 2.0
+
+🎙️ 语音、音乐与 3D 管线
+▸ 真人级 TTS：Eleven v4 | 中文配音天花板：Qwen-Audio-3.1-TTS-Plus
+▸ 开源配音：Fish Audio Drama 3 | 语音识别：Fun-Realtime-ASR Preview
+▸ AI 音乐生成：Suno v6
+▸ 3D 资产生成：Meshy 6（文生） / Tripo AI v3.1（图生） / Tripo P1.0（低模） / HY-Motion 1.0（骨骼动作）
+
+💼 办公效率专精
+▸ PDF 解析：MiniCPM-OCR 1.0 | 超长文档：Kimi K3
+▸ 文案撰写：Gemini 4 Argon | 精准翻译：Lara 3 Think
+
+🎭 彩蛋：各大模型的真实性格
+• 哄你开心找 豆包，想找人吵架找 Grok 4.7
+• 想听彩虹屁找 GPT-4o，看 AI 精神内耗找 DeepSeek V4.1 Flash
+• 想找个爹管着你？打开 Claude Fable 5.1 😂</title>
+<link>https://x.com/esrhengwu/status/2118773118722544079</link>
+<guid isPermaLink="true">https://x.com/esrhengwu/status/2118773118722544079</guid>
+<pubDate>Wed, 11 Nov 2026 10:31:48 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文在讲：@esrhengwu AI 各领域 Top 1 速查表。我的判断：结合日报核对，整日只有 1 条转发：@esrhengwu 的《AI 各领域 Top 1 模型速查表》 按编码、视频、出图、语音/3D、办公等场景编了一份作者认为的当前首选模型清单。这是昨天唯一的新内容。</description>
+</item>
+</channel>
+</rss>

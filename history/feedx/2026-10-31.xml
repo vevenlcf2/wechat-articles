@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedx.xml</link>
+<description>@vevenlcf3 每日转发的 X 推文</description>
+<item>
+<title>最近爆火的“线上寺庙”！！
+一个韩国开发者vibe了一个好玩的网站！
+
+可以进去拜佛、磕头、打坐......
+感觉比“敲木鱼+功德”有诚意的多！！
+有意思的是，进去之后可以看到其他人，有人正陆陆续续进来，有人已经在打坐。
+
+搞笑的是，服务器经常被挤爆！！
+果然，韩国人的压力是真大啊！
+
+体验地址放下面了，可以选择不同的服务器进入。</title>
+<link>https://x.com/yyyole/status/2116169894689697923</link>
+<guid isPermaLink="true">https://x.com/yyyole/status/2116169894689697923</guid>
+<pubDate>Sat, 31 Oct 2026 17:58:24 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文在讲：韩国开发者 vibe 的「线上寺庙」：可拜佛/磕头/打坐并看见他人，服务器常挤爆。我的判断：结合日报核对，「线上寺庙」@yyyole 社交压力主题 vibe 产品信号，非硬核技术，可作产品灵感。</description>
+</item>
+<item>
+<title>最近看的 AI 教育开源项目实在太多了，看得我眼花缭乱！
+
+整理了 10 个最近关注比较多的项目，分享给大家。
+
+我越来越觉得，教育一定会因为 AI 被重新做一遍！
+
+🇨🇳 一、中国中小学教育
+
+01｜WeduLab · 六大学科交互式实验室
+
+提供 37 个交互式虚拟实验室，覆盖物理、化学、生物、数学、地理和历史。浮力、电路、牛顿定律、化学制氧气等知识点，都可以通过交互式实验来理解。
+
+在线体验：https://wedulab.com/?lang=en
+
+注：免费使用，暂未确认开源。
+
+02｜Tongjiang Lab · 3D 物理化学实验室
+
+把中学物理、化学里的抽象概念做成可以操作的 3D 实验。学生能够观察实验现象、调整条件，不再只是看着课本上的插图想象。
+
+在线体验：http://lab.tongjiang.app
+
+GitHub：https://github.com/smithjohn78390/tongjiang-lab
+
+03｜Wrong Notebook · AI 智能错题本
+
+支持 AI 拍照识题、自动解答、知识点分类、举一反三，还能组卷打印、跟踪知识掌握情况。对于辅导孩子写作业的家长来说，这类工具真的很实用。
+
+GitHub：https://github.com/margrop/wrong-notebook
+
+04｜中小学知识图谱 · 数学、英语、物理
+
+覆盖小学到高中的知识体系，包含数学 828 个知识点、1366 条先修关系，以及多学科诊断题库。可以追踪孩子到底在哪个基础知识点上出现了问题，并帮助规划补习路径。
+
+在线体验：https://math.pansgo.com
+
+GitHub：https://github.com/xiaoyang111222/cn-math-taxonomy
+
+🌍 二、国外中学科学课程
+
+05｜Dinosaurs to Birds · 从恐龙到鸟类
+
+一套关于鸟类演化的 3D 生物课程，通过六节交互式课程展示化石证据和演化过程。学生可以观察、预测、动手尝试，理解鸟类与恐龙之间的演化关系。
+
+在线体验：https://iamtechartist.com/dinosaurs-to-birds/
+
+06｜Breathing and Respiration · 人体呼吸系统
+
+面向英国 GCSE 和初中生物课程，展示氧气如何进入人体并到达细胞。涵盖呼吸、气体交换、血液循环和细胞呼吸，配有交互演示、练习与检测题。
+
+在线体验：https://iamtechartist.com/breathing-and-respiration/
+
+07｜Every Joule · 3D 能量物理教材
+
+围绕 GCSE 能量主题制作的交互式物理教材，覆盖动能、重力势能、弹性势能、功率、效率和能量守恒。通过操作实验理解能量变化，而不是单纯背诵公式。
+
+在线体验：https://iamtechartist.com/every-joule/
+
+🧠 三、AI 与通用可视化学习
+
+08｜Teachable Figures · AI 生成 2D/3D 交互课件
+
+一个开源 AI Agent Skill，可以生成精美的交互式教学内容。从 Transformer、人体解剖，到火箭结构、机械齿轮，都可以通过预测、操作和观察来学习。
+
+在线体验：https://ywedai.github.io/teachable-figures
+
+GitHub：https://github.com/ywEdAi/teachable-figures
+
+09｜Sael · AI 工作原理可视化
+
+把向 AI 发送消息后发生的事情做成直观的交互动画：数据传输、Token 化、GPU 计算、模型推理，以及逐个 Token 生成回答。
+
+让普通人也能看见大语言模型背后的计算过程。
+
+演示地址：待补充。
+
+10｜Word Atlas（词光）· 可视化雅思词汇学习
+
+收录 7298 个雅思核心词，每个词配有插画、例句和英美发音。利用 FSRS 间隔重复算法安排复习，免费开源，无需注册，手机浏览器也能学习。
+
+GitHub：https://github.com/designfuchen/word-atlas</title>
+<link>https://x.com/slashui/status/2116383058735554610</link>
+<guid isPermaLink="true">https://x.com/slashui/status/2116383058735554610</guid>
+<pubDate>Sat, 31 Oct 2026 17:57:48 +0800</pubDate>
+<category>学习教育</category>
+<description>这条推文在整理 10 个近期 AI 教育开源/交互项目（中小学实验室、错题本、知识图谱、雅思词汇等）。我的判断：结合日报核对，知识图谱与雅思词库星标最高。</description>
+</item>
+<item>
+<title>这位女生讲的《易经》堪称教科书级别的解读</title>
+<link>https://x.com/SoulSloop99/status/2116343755062272237</link>
+<guid isPermaLink="true">https://x.com/SoulSloop99/status/2116343755062272237</guid>
+<pubDate>Sat, 31 Oct 2026 17:49:55 +0800</pubDate>
+<category>行业观察</category>
+<description>这条推文在讲：女生教科书级《易经》解读长视频。我的判断：信息主要在视频或图片里，文字能核对的有限，感兴趣再点开原帖。</description>
+</item>
+<item>
+<title>12 部电影，看懂生意怎么运转 🎬
+
+看电影不只看剧情，也能看懂产品、顾客和经营选择。</title>
+<link>https://x.com/dcp164/status/2116182981375361305</link>
+<guid isPermaLink="true">https://x.com/dcp164/status/2116182981375361305</guid>
+<pubDate>Sat, 31 Oct 2026 17:41:07 +0800</pubDate>
+<category>行业观察</category>
+<description>这条推文在讲：用 12 部电影看懂产品、顾客与经营选择。我的判断：按日报口径，先看它讲的事实能否打开核对；作者的夸张表述先当主张，不先当结论。</description>
+</item>
+<item>
+<title>王思聰揭露演唱會潛規則，太敢說了</title>
+<link>https://x.com/wangjianghuiCN/status/2115873217210364355</link>
+<guid isPermaLink="true">https://x.com/wangjianghuiCN/status/2115873217210364355</guid>
+<pubDate>Sat, 31 Oct 2026 17:39:36 +0800</pubDate>
+<category>行业观察</category>
+<description>这条推文在讲：王思聪揭露演唱会潜规则（敢说向视频）。我的判断：信息主要在视频或图片里，文字能核对的有限，感兴趣再点开原帖。</description>
+</item>
+<item>
+<title>喜鹊Magpie反代所有免费羊毛Token🐦
+
+把平时我们撸的免费羊毛Token，全挂上去
+
+链接直达：https://usemagpie.ai/zh/
+
+脚本已经准备好了，发给任意AI就能跑
+
+CC Switch 真可以卸载了</title>
+<link>https://x.com/yedabinbinah/status/2116164276612460961</link>
+<guid isPermaLink="true">https://x.com/yedabinbinah/status/2116164276612460961</guid>
+<pubDate>Sat, 31 Oct 2026 09:11:25 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文在讲：喜鹊 Magpie 反代聚合免费羊毛 Token（usemagpie.ai），称可卸载 CC Switch。我的判断：按日报口径，先看它讲的事实能否打开核对；作者的夸张表述先当主张，不先当结论。</description>
+</item>
+<item>
+<title>卧槽！！我真的把这个超大工程的项目搞定了！！！
+
+我花了10亿+的token，把全球现存的11064种鸟，全部变成了风格统一，设计出色的贴纸！！！主要目的是为了做我那个观鸟记录和了解鸟类的app。
+
+但是what the hell，既然都做完了！！我就干脆把这全部素材都开源好了：https://github.com/alchaincyf/huashu-bird-sticker
+
+我有一种预感，这个仓库会对全世界的鸟类爱好者和鸟类学习者产生长期有价值的影响，可能会是鸟类资源最有价值的资源库之一。</title>
+<link>https://x.com/AlchainHust/status/2116089387046052097</link>
+<guid isPermaLink="true">https://x.com/AlchainHust/status/2116089387046052097</guid>
+<pubDate>Sat, 31 Oct 2026 09:09:45 +0800</pubDate>
+<category>学习教育</category>
+<description>这条推文在讲：花叔开源全球 11064 种鸟统一风格贴纸库（耗 10 亿+ token，附结构化数据）。我的判断：结合日报核对，alchaincyf/huashu-bird-sticker · 382★ · 全球 11064 种鸟贴纸库。</description>
+</item>
+</channel>
+</rss>

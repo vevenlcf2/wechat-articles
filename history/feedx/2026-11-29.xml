@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedx.xml</link>
+<description>@vevenlcf3 每日转发的 X 推文</description>
+<item>
+<title>Meso 太棒了，连 Type-C 接口管脚都能查看，充分满足了我的好奇心 @Linmiv</title>
+<link>https://x.com/sunmrcln0l/status/2126877159998587008</link>
+<guid isPermaLink="true">https://x.com/sunmrcln0l/status/2126877159998587008</guid>
+<pubDate>Sun, 29 Nov 2026 23:28:11 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文在讲：Meso 桌面设备管理与工具箱，官方确认目前仅 macOS 14+，Windows 尚未推出。我的判断：结合日报核对，飞书画板： 的旧帖（原帖 2026-05-27），作者主张飞书开源 CLI 已 10000+ 星，并新开放画板写入，可把 SVG / Mermaid / PlantUML 写入飞书文档；按项目名核到官方仓库 larksuite/cli：约 18,248 星，Go，MIT，创建于 2026-03-25，描述确认含 Docs/画板等能力，高于原帖「10000+」的旧数字。</description>
+</item>
+<item>
+<title>家里有娃念书的，这个 GitHub 项目，建议先收进收藏夹：ChinaTextbook
+
+国内从小学一路到大学的教材，都让人整成了 PDF，开源、白拿，伸手就能下；课本上哪儿找、预习复习怎么弄、给孩子补点资料，都省事得很。
+
+铺得相当全：
+
+1️⃣ 小学：1-6 年级全科教材，含五四学制版本
+2️⃣ 初中：7-9 年级教材
+3️⃣ 高中：各科教材
+4️⃣ 大学：高等数学、线性代数、离散数学、概率论等基础课程
+
+🔗：https://github.com/TapXWorld/ChinaTextbook</title>
+<link>https://x.com/0xGky/status/2126838552084598839</link>
+<guid isPermaLink="true">https://x.com/0xGky/status/2126838552084598839</guid>
+<pubDate>Sun, 29 Nov 2026 23:27:05 +0800</pubDate>
+<category>安全逆向</category>
+<description>这条推文在讲：ChinaTextbook：把国内教材做成 PDF 的 GitHub 仓库，版权风险高。我的判断：结合日报核对，三条不要跟：假学生证过 Google 验证、教材 PDF「开源白拿」、PerPay「免签约商户」 假学生证：；无论截图是否属实，都不要做。</description>
+</item>
+<item>
+<title>卧槽！GPT 生成的假学生证竟然通过了 Google 的学生身份验证！😂 这两天 L 站上已经有不少人晒出实测成功的截图了。</title>
+<link>https://x.com/Vincent_AINotes/status/2126605254871683230</link>
+<guid isPermaLink="true">https://x.com/Vincent_AINotes/status/2126605254871683230</guid>
+<pubDate>Sun, 29 Nov 2026 23:26:05 +0800</pubDate>
+<category>安全逆向</category>
+<description>这条推文在讲：用 GPT 生成假学生证通过 Google 学生验证：不要做。我的判断：结合日报核对，三条不要跟：假学生证过 Google 验证、教材 PDF「开源白拿」、PerPay「免签约商户」 假学生证：；无论截图是否属实，都不要做。</description>
+</item>
+<item>
+<title>卧槽，全是大神级的一键复制提示词！！！
+
+https://copybook.page/
+
+啥都有了，太牛逼了😭</title>
+<link>https://x.com/laopai1990/status/2126668461237842254</link>
+<guid isPermaLink="true">https://x.com/laopai1990/status/2126668461237842254</guid>
+<pubDate>Sun, 29 Nov 2026 23:18:22 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文在讲：第三方站点 copybook.page，作者称为「大神级一键复制提示词」。我的判断：按日报口径，先看它讲的事实能否打开核对；作者的夸张表述先当主张，不先当结论。</description>
+</item>
+<item>
+<title>这简直是一个金库！！
+
+正在用 Gemini 4 Neon 的朋友，先把这篇帖子丢给你的 Antigravity！
+
+想让你的 Swarm 真正变成一支工程团队，建议先研究这 20 个仓库。⬇️
+
+一、Gemini 基础工具
+
+1、gemini-cli（109.2K Star🌟）
+
+将 Gemini 带入终端的开源 AI 编程智能体，现主要面向企业 Code Assist 用户，个人用户建议使用 Antigravity CLI。
+
+https://github.com/google-gemini/gemini-cli
+
+2、gemini-api-cli（4.2K Star🌟）
+
+谷歌推出的实验性 API 命令行工具，让 Agent 直接调用 Gemini 的多模态能力。
+
+https://github.com/google-gemini/gemini-api-cli
+
+3、cookbook（18K Star🌟）
+
+Gemini API 官方实战教程和代码示例合集，不知道怎么调用 API，直接来这里抄作业。
+
+https://github.com/google-gemini/cookbook
+
+4、gemini-skills（4.8K Star🌟）
+
+专门针对 Gemini API、SDK 和智能体交互设计的 Skills，让 AI 更准确地使用谷歌模型和相关接口。
+
+https://github.com/google-gemini/gemini-skills
+
+二、构建 AI Agent
+
+5、adk-python（22.4K Star🌟）
+
+谷歌官方智能体开发框架，覆盖 Agent 构建、工具调用、任务编排、评估和部署。
+
+https://github.com/google/adk-python
+
+6、adk-recipes（10.7K Star🌟）
+
+基于 ADK 的智能体实战案例库，收录现成的设计模式、工作流和垂直场景插件。
+
+https://github.com/google/adk-recipes
+
+7、agents-cli（6.4K Star🌟）
+
+让 Antigravity、Claude Code、Codex 等编程智能体掌握 Agent 开发、评估及云端部署的完整流程。
+
+https://github.com/google/agents-cli
+
+8、agent-starter-pack（6.6K Star🌟）
+
+面向生产环境的智能体开发模板，内置 CI/CD、性能评估和可观测性方案。
+
+目前已整合进 agents-cli，新项目建议使用新版工具。
+
+https://github.com/GoogleCloudPlatform/agent-starter-pack
+
+三、给 Agent 装上专业技能
+
+9、agent-skills（120.7K Star🌟）
+
+谷歌工程师 Addy Osmani 打造的生产级工程 Skills，覆盖需求分析、架构设计、代码开发、测试、审查和交付。
+
+整个清单里，我最推荐优先研究这个。
+
+https://github.com/addyosmani/agent-skills
+
+10、google/skills（24.7K Star🌟）
+
+谷歌官方 Skills 集合，让智能体掌握 Google Cloud、Firebase 等谷歌产品及技术的正确使用方法。
+
+https://github.com/google/skills
+
+11、stitch-skills（13.5K Star🌟）
+
+配合 Google Stitch MCP 使用的设计技能库，专门增强 AI Agent 的 UI 设计和前端开发能力。
+
+https://github.com/google-labs-code/stitch-skills
+
+12、elephant-goldfish-model（23.3K Star🌟）
+
+一个非常有意思的工程协作模式：
+
+→ 大象 Agent 保留完整上下文，负责设计方案。 → 金鱼 Agent 不受之前对话影响，独立审查设计。
+
+通过不同视角发现设计漏洞和潜在问题。
+
+https://github.com/google/elephant-goldfish-model
+
+四、多 Agent 编排与协作
+
+13、ax（14.9K Star🌟）
+
+谷歌开源的 Agent Executor 运行框架，用于智能体的任务编排和执行管理。
+
+https://github.com/google/ax
+
+14、A2A（26.7K Star🌟）
+
+由谷歌发起的开放智能体通信协议，让不同框架、不同平台构建的 Agent 能够相互通信和协作。
+
+https://github.com/a2aproject/A2A
+
+15、agentmesh（1.5K Star🌟）
+
+为 AI Agent 打造的私有通信网络，支持工具共享、智能体发现、身份验证及跨设备连接。
+
+https://github.com/google/agentmesh
+
+16、genkit（6.6K Star🌟）
+
+谷歌开发并应用于生产环境的开源 AI 应用框架，支持 JavaScript、Python、Go 和 Dart。
+
+https://github.com/genkit-ai/genkit
+
+五、给 Agent 配备实用工具
+
+17、chrome-devtools-mcp（59.6K Star🌟）
+
+让 AI Agent 直接操作 Chrome 浏览器开发者工具，完成网页调试、性能分析和自动化测试。
+
+https://github.com/ChromeDevTools/chrome-devtools-mcp
+
+18、mcp-toolbox（17K Star🌟）
+
+面向数据库的开源 MCP 服务器，让智能体能够通过配置好的工具查询和操作数据库。
+
+https://github.com/googleapis/mcp-toolbox
+
+19、langextract（39.4K Star🌟）
+
+利用大模型从杂乱的非结构化文本中提取结构化数据，并将结果关联到原始文本，方便追溯和验证。
+
+https://github.com/google/langextract
+
+20、mantis（2.8K Star🌟）
+
+面向 AI 编程智能体的安全工具包，用于在授权环境中发现、验证和修复代码安全漏洞。
+
+https://github.com/google/mantis
+
+别一上来就把 20 个项目全部装进去。
+
+建议优先从这三个方向入手：
+
+・Antigravity CLI：作为智能体交互入口。
+・adk-python：负责构建智能体。
+・agent-skills：补齐智能体的专业工程能力。
+
+直接把这篇帖子丢给 Antigravity，让它分析你的项目需要哪些工具和 Skills，再按需安装。</title>
+<link>https://x.com/HeLi8866/status/2126521014733648244</link>
+<guid isPermaLink="true">https://x.com/HeLi8866/status/2126521014733648244</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这条推文在讲：20 个多为 Google 生态的仓库清单，建议当索引而不是安装清单。我的判断：结合日报核对，何笠同学给出的 20 个仓库大多真实，星数大体接近现场核对；不要一次全装，且 agent-starter-pack 已归档。</description>
+</item>
+<item>
+<title>谁说 用AI 做的视频没有灵魂，这首李清照的 MV 把我都看感动了。备注：后半段是正片。原创：喆FILM</title>
+<link>https://x.com/FuSheng_0306/status/2126924637489725674</link>
+<guid isPermaLink="true">https://x.com/FuSheng_0306/status/2126924637489725674</guid>
+<pubDate>Sun, 29 Nov 2026 23:16:00 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文在讲：作者转发一首据称 AI 制作的李清照 MV，称「后半段是正片」，署名原创喆FILM。我的判断：信息主要在视频或图片里，文字能核对的有限，感兴趣再点开原帖。</description>
+</item>
+<item>
+<title>我刚入行的时候，就被老板们教育过一句话：“一图胜千言。”
+
+当时我还挺信这句话的，后来也确实变成了Visio、ProcessOn的重度用户。流程图、架构图、XML结构、甘特图、系统调用链，能画尽画。毕竟很多东西你用文字讲半天，别人还是一脸懵，也没人愿意看2000字以上的长篇大论；但你把图往那一放，哪怕画得丑一点，大家也能瞬间理解你想表达的事情，沟通就容易很多。
+
+但问题也在这里：所有人都喜欢看图，没人喜欢画图。
+
+尤其是复杂图表这件事，在我看来本质上就是反人性的。你得先把业务或者代码理解一遍，然后抽象出模块关系，再考虑层级、布局、配色、箭头、泳道、备注、异常分支。好不容易画完了，会议上有人提出质疑，又要涂涂改改，麻烦的要死！
+
+性价比太低，所以这些年我画图的频率是越来越低了。直到最近，飞书CLI的画板能力把画图这件事变得非常简单，所有人都可以无痛画图。
+
+再说下背景（其实已经说了很多次了），飞书的开源CLI项目在GitHub上已经10000+Stars了，今年3月底发布首日就破千，一个多月翻了十倍。这次更新的内容是：新开放了画板（Whiteboard）的写入能力，可以直接让Agent生成画板图表并写入飞书文档。
+
+并且关键是飞书画板可以把SVG、Mermaid、PlantUML，甚至更底层的OpenAPIJSON都写进文档画板里，而且SVG还会被解析成飞书原生的可编辑节点。也就是说，图里的矩形、圆形、文字、连线，进到飞书之后还能单独选中、移动、改字、改颜色。
+
+这就很不一样了。
+
+它更像是把画图这件事拆成两段：让Agent负责生成初稿，让人负责最后判断和微调。这才是符合人性的工作流。人类不应该从0开始拖框拉线，而且需要借助Agent本身的能力完成图画构建的这个任务！
+
+我最近拓展出来的第一个场景，是代码库架构分析。
+
+现在DeepSeek这类模型已经有超长上下文，1M上下文一上来，很多中大型代码库已经可以被Agent相当完整地理解。以前的问题是，Agent看懂之后，给你吐一篇Markdown文档。文档当然有用，但对于复杂项目来说，模块和模块之间的依赖、数据流、调用链、层级关系，用文字表达总是难以理解和总结之间的关系
+
+这次飞书画板基本补上了输出的“最后一公里”。
+
+我拿之前ClaudeCode泄漏的源码做了个实验。直接把整个代码库喂给Agent做架构分析，然后让它输出为SVG，通过飞书CLI写入画板。出来的效果就是你们看到的这张图：ClaudeCode代码架构全景图，从入口层、UI层、核心引擎层、工具层、服务层到支撑层，六层架构一览无余，每一层里的核心文件、职责说明全部标注清楚。
+
+这要是让人手画？我保守估计，一个熟练的架构师也得画小半天。Agent+飞书画板，几分钟。
+
+更厉害的是，如果你需要更细粒度的拆解，比如你想知道ClaudeCode到底是怎么做上下文管理的，系统提示词怎么组装、压缩策略有哪几种、Token预算怎么决策，同样的方式，直接输出一张完整的流程图。八步上下文组装流水线、六种压缩策略、记忆系统加载顺序、Hook注入点……全部可视化地铺在一张图上。这种信息密度，你用纯文本文档写，读者大概率看三段就走神了，但一张结构图扫一眼就能建立全局认知。
+
+照这个思路推演下去，我们日常工作中所有的业务流程、接口数据流转，都可以用同样的方式生产。
+
+举个例子，微信支付的JSAPI合单支付业务流程，这个东西微信官方文档里也有图，但说句得罪人的话：手画的就是不好看，信息层次也不够清晰。而你看通过飞书画板输出的版本，商户前端、商户后端、微信支付系统、用户四个角色分列清楚，六个步骤从下单到退款完整串联，连合单支付订单状态流转图都附在下面，整个流程模块清晰完整了不止一个档次。
+
+这类图的价值，其实不只在研发内部。对外接口文档、售前方案、客户培训、业务SOP，都可以这么干。以前这些东西要么靠产品经理手搓，要么靠设计同学友情支持，要么干脆直接截图凑合。现在至少有了一个更轻的路径：先让Agent生成，再让人审核和修。
+
+而且因为本质上是SVG生成，飞书画板的应用场景远不止开发领域。
+
+比如教育场景，我做了一张水循环的卡通示意图，蒸发、凝结、降水、径流、地下水流，全是SVG路径画出来的，带卡通风格的山、云、太阳，写入飞书画板后每个元素都可以编辑。给小朋友做科普、给学生做课件，这个效率和效果都是PPT手搓没法比的。
+
+再延伸一下，文档的前置总结图、产品功能脑图、甚至简单的海报设计，只要是SVG能表达的视觉内容，理论上都能走这条路。
+
+这点我反而觉得更重要。
+
+过去图表是文档里的静态附件，谁画的、怎么画的、后来改了什么，基本不可追踪。以后图表可能会变成一种代码资产：由脚本生成，由Agent更新，由CLI检查，再写入文档。架构图可以随着代码库变化重新生成，业务流程图可以随着接口定义自动更新，学习路线图可以根据课程内容自动重排。
+
+飞书画板CLI做的事情，本质上是把&quot;画图&quot;这个反人性的工作，变成了&quot;描述图&quot;这个顺人性的工作。你不再需要关心框多宽、线怎么连、对齐差几个像素。你只需要告诉Agent你要表达什么，剩下的生成、渲染、质量检查、写入文档，全链路自动化。
+
+我很喜欢这样：代码即图表，图表即文档，文档即交付，Over！</title>
+<link>https://x.com/aicookie_tech/status/2059629677283823656</link>
+<guid isPermaLink="true">https://x.com/aicookie_tech/status/2059629677283823656</guid>
+<pubDate>Sun, 29 Nov 2026 22:08:25 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文在讲：飞书 CLI 画板写入：5 月旧帖，原帖未给直链；按项目名核到 larksuite/cli 约 18,248 星。我的判断：结合日报核对，飞书画板： 的旧帖（原帖 2026-05-27），作者主张飞书开源 CLI 已 10000+ 星，并新开放画板写入，可把 SVG / Mermaid / PlantUML 写入飞书文档；按项目名核到官方仓库 larksuite/cli：约 18,248 星，Go，MIT，创建于 2026-03-25，描述确认含 Docs/画板等能力，高于原帖「10000+」的旧数字。</description>
+</item>
+<item>
+<title>画网络架构图、给技术文档配图，很多人会用 Visio、http://draw.io，但对技术小白来说，上手门槛总要花点时间。
+
+在 GitHub 上发现一款更省心的选择：FossFLOW。专业等距（isometric）图表工具，完全开源，支持离线使用，上手很快。
+
+它内置丰富的等距组件库，支持导入自定义图标，还配齐了自动保存、快捷键、多种存储方式等常用功能，做 3D 风格架构图很顺手。
+
+GitHub： http://github.com/stan-smith/FossFLOW
+
+主要功能：
+- 等距图表绘制：快速产出 3D 风格技术架构图
+- 自定义图标导入：支持 PNG/JPG/SVG，自动缩放适配
+- PWA 离线支持：可安装为本地应用，随时打开就能用
+- 隐私优先：数据默认本地存储，不出本机
+- Docker 一键部署：支持服务器存储，多设备访问
+- 自动保存：每 5 秒一次，尽量避免丢图丢进度
+
+想用更直观的 3D 风格画架构图，可以直接跑 Docker 部署，或先体验在线 demo 再决定。</title>
+<link>https://x.com/wsl8297/status/2052675893521465638</link>
+<guid isPermaLink="true">https://x.com/wsl8297/status/2052675893521465638</guid>
+<pubDate>Sun, 29 Nov 2026 22:06:32 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文在讲：FossFLOW：开源等距（isometric）架构图工具，原帖称可离线、可 Docker。我的判断：结合日报核对，stan-smith/FossFLOW · 本次未能打开仓库，星数未现场核对 等距架构图开源工具；第三方统计页数字不统一，故不采用某一星数。</description>
+</item>
+<item>
+<title>专为程序员打造的画图神器,斩获 25k Star! 这个开源画图神器太好用了！🤩🔥
+
+Visio里拖节点，版本对不上？Mermaid写复杂架构，布局又经常挤成一团？😓
+
+代码极简的 D2 绘图思路核心就狠在这：
+
+✅ 文本即图形：`x -&gt; y -&gt; z` 写完就能渲成图
+
+✅ 自动排版：多种布局引擎，主题和字体都能换
+
+✅ 导出够用：SVG/PNG/PDF，watch模式改一行浏览器跟着刷新
+
+✅ 工程师友好：能进Git，有LSP和编辑器插件，装完可离线跑
+
+⏬ Github: https://github.com/terrastruct/d2
+
+开发程序员这个要收好，图和代码，终于能放在同一套工作流里！  👍
+
+#开源工具 #架构图 #效率神器</title>
+<link>https://x.com/denziideng/status/2095347690351821283</link>
+<guid isPermaLink="true">https://x.com/denziideng/status/2095347690351821283</guid>
+<pubDate>Sun, 29 Nov 2026 22:05:47 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文在讲：D2：文本即图形的开源绘图语言，原帖称约 25k 星，现场核对约 25,995 星。我的判断：结合日报核对，d2lang/d2（原帖链接 terrastruct/d2）· 约 25,995 星 · Go · MPL-2.0 · 2022-09 把文本描述渲成图的绘图语言，可导出 SVG/PNG/PDF，适合进 Git。</description>
+</item>
+<item>
+<title>卧槽！Anthropic居然还专门开发了一个让AI制作PPT的Skill！
+
+而且它不只是让AI生成几张幻灯片，而是提供了一套从制作、排版到检查纠错的完整工作流程。
+
+直接装进Codex，就可以尝试让AI帮你：
+
+· 从零制作完整的PPT
+· 根据已有资料生成汇报演示文稿
+· 沿用公司或学校的PPT模板
+· 批量修改已有PPT的内容
+· 自动制作图表及排版
+· 检查文字溢出和元素重叠
+· 导出可编辑的PPTX文件
+
+最有意思的是它的验收机制。
+
+AI制作完PPT之后，还会将幻灯片渲染成图片，检查排版、文字遮挡、颜色对比度等问题，发现问题后再进行修改。
+
+不是画完就完事了，而是让AI自己检查做出来的东西是否合理。
+
+这一点和我开发OmniCAD-Skill时采用的设计理念还挺像的🤣
+
+以后遇到课程汇报、毕业答辩、工作总结、商业路演，完全可以先把资料和要求交给Codex，让它制作初稿，再进行人工调整。
+
+感觉现在的Codex搭配各种Skill，已经越来越像一个全能的电脑办公助手了。
+
+项目由Anthropic官方公开，安装方式非常简单
+👇</title>
+<link>https://x.com/CommunismHaruh1/status/2126980336039190739</link>
+<guid isPermaLink="true">https://x.com/CommunismHaruh1/status/2126980336039190739</guid>
+<pubDate>Sun, 29 Nov 2026 22:04:49 +0800</pubDate>
+<category>学习教育</category>
+<description>这条推文在讲：Anthropic 官方 PPTX Skill：生成后把幻灯片渲染成图再检查排版。我的判断：结合日报核对，这是本期最值得动手试的办公向工具；现场核对：anthropics/skills 仓库存在，约 202,315 星，Python，创建于 2025-09-22，路径 skills/pptx 与安装命令一致。</description>
+</item>
+<item>
+<title>刚刚看流量后台监控
+发现最近最火的 Skill 竟然是做 AI 短剧
+
+《AI短剧制作全流程技能集合》
+面向AI编码Agent的短剧制作技能集合，从小说改编到分镜投产，覆盖拆角色、排大纲、做设定、写剧本、切分镜全流程，兼容Claude Code与codex。
+
+https://colaskill.com/zh/shuohao-skills/</title>
+<link>https://x.com/oran_ge/status/2126622590118801542</link>
+<guid isPermaLink="true">https://x.com/oran_ge/status/2126622590118801542</guid>
+<pubDate>Sun, 29 Nov 2026 22:04:34 +0800</pubDate>
+<category>日常生活</category>
+<description>这条推文称最近最火的 Skill 是「AI 短剧制作全流程」，指向 Cola Skill 产品页。我的判断：按日报口径，先看它讲的事实能否打开核对；作者的夸张表述先当主张，不先当结论。</description>
+</item>
+<item>
+<title>Gemini团队专门为 Gemini 4 Neon 打造的前端skill，注意不要安装其他前端技能限制模型的发挥，生成的网页真的有种惊艳的感觉
+
+这个skill做了什么：
+
+1. 首屏：全幅展示大标题，彻底干掉 50/50 模板
+2. 字体：最多 2 套字体，3 种正文字号，最小 13px
+3. 配色：与主题匹配的配色方案，去掉AI配置（米色或紫色）
+4. Nano Banana：制作对比清晰的定制视觉素材
+5. 反模板化：不用胶囊徽章、小标题引导语或嵌套卡片
+
+一句话Prompt：创作一篇配有插图的长篇网页随笔，介绍多洛米蒂山脉的高山野花，并附上不同海拔带的说明
+
+👇效果见下方视频，skill放到评论区</title>
+<link>https://x.com/xueyu1125/status/2126688791985533215</link>
+<guid isPermaLink="true">https://x.com/xueyu1125/status/2126688791985533215</guid>
+<pubDate>Sun, 29 Nov 2026 21:11:46 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文在讲：官方 demolab 里的前端 Skill，作者提醒不要与其他前端技能叠装。我的判断：结合日报核对，Gemini 前端 Skill 来自官方 demolab，但不要叠多个前端技能；原帖事实：作者称这是 Gemini 团队为 Gemini 4 Neon 打造的前端 Skill，规则包括全幅大标题、限制字体与字号、去掉米色/紫色「AI 配色」、不用胶囊徽章和嵌套卡片，并写「skill 放到评论区」「注意不要安装其他前端技能限制模型的发挥」。</description>
+</item>
+<item>
+<title>个人开发者收款终于有个开源方案了，不用挂机监听，也不用签约商户！
+
+GitHub 上发现一个项目 PerPay，专门为个人开发者打造的支付宝自动收款系统。
+
+做个人网站、独立开发项目的朋友，值得研究！
+
+https://github.com/Mashiro0619/PerPay</title>
+<link>https://x.com/fhwofjow51260/status/2126649234875371568</link>
+<guid isPermaLink="true">https://x.com/fhwofjow51260/status/2126649234875371568</guid>
+<pubDate>Sun, 29 Nov 2026 20:16:25 +0800</pubDate>
+<category>安全逆向</category>
+<description>这条推文在讲：PerPay 被写成「免签约商户」的个人支付宝收款方案，原帖话术与 README 不符。我的判断：结合日报核对，三条不要跟：假学生证过 Google 验证、教材 PDF「开源白拿」、PerPay「免签约商户」 假学生证：；无论截图是否属实，都不要做。</description>
+</item>
+</channel>
+</rss>

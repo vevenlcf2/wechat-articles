@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedx.xml</link>
+<description>@vevenlcf3 每日转发的 X 推文</description>
+<item>
+<title>卧槽，OpenAI 联合创始人 Andrej Karpathy 刚刚直接把屏幕分享出来，毫无保留地演示了自己每天是怎么跟大模型打交道的。
+
+整整 70 分钟，没有花里胡哨的 PPT，也没有空洞的理论吹水，全是最顶级的 1% 玩家在真实工作流里和大模型死磕的实操现场。
+
+他拆解出来的核心链路极其克制，就四步：提示词（Prompts）→ 上下文（Context）→ 工具（Tools）→ 工作流（Workflows）——这就是头部玩家每天的真实样子。
+
+说实话，绝大多数人用 AI 之所以卡壳，根本不是模型不够强，而是自己把事情想得太复杂了。Karpathy 的做法其实特别干净利落：挑对模型、喂准上下文、剩下的交给工具去跑。
+
+谁都能打开 ChatGPT 敲几行字聊天，但真正能像这位 OpenAI 联合创始人那样把大模型拧出生产力的，在全网都凤毛麟角。
+
+这一套实操的含金量，恐怕比市面上那些卖两千美金的所谓“AI 进阶课”还要实在得多。
+
+这就好比同样是一把削铁如泥的宝刀，普通人拿在手里只会比划着削铅笔，还嫌刀刃太重；真正的高手却只挑最顺手的角度、递上最对路的材料，借着刀锋的惯性一气呵成。
+
+今天先赶紧把这条视频码住看完，再顺着下面的指南去搞明白，怎么用 Harness、Loops 和 Graphs 把这套日常打法，进一步升级成能自己跑起来的智能体系统。</title>
+<link>https://x.com/tyay2015/status/2123969962117394901</link>
+<guid isPermaLink="true">https://x.com/tyay2015/status/2123969962117394901</guid>
+<pubDate>Sat, 21 Nov 2026 19:12:44 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这条推文主要内容是：卧槽，OpenAI 联合创始人 Andrej Karpathy 刚刚直接把屏幕分享出来，毫无保留地演示了自己每天是怎么跟大模型打交道的。我的判断：结合日报核对，「Karpathy 刚刚分享 70 分钟屏幕」不是本周新片：附件是约 67 分钟的剪辑，完整版仍是他 2025-02-27 公布的《How I Use LLMs》（2 小时 11 分） 。原帖称 OpenAI 联合创始人 Andrej Karpathy「刚刚」把屏幕分享出来、整整 70 分钟、没有 PPT，并把流程概括成「提示词 → 上下文 → 工具 → 工。</description>
+</item>
+<item>
+<title>kyc具体焚决，可过Claude
+步骤和图片在下面
+1. 打开https://kyc-helper.org/en/
+2. 根据你们自身选择合适的 我是选择日本驾照过的
+3. 接着填入可以上传你们的美照
+4. 选择个合适的背景
+5. 然后随机生成个信息
+6. 信息填好后 先打开F12 然后点击生成 【我用的是谷歌浏览器】
+7. 生成完毕后 右边找到这个信息 复制粘贴
+8. 最后打开个新的标签 在https://kyc-helper.org/static/downloads/ 的后面填上你复制的就可以无水印的去下载了
+
+接着你就可以拿着生成好的图片 进行验证了 屏幕好的可以直接对着屏幕去拍 也可以去打印下来
+
+本教程仅供参考 风险自行承担</title>
+<link>https://x.com/zhuxufng154415/status/2123808801837256964</link>
+<guid isPermaLink="true">https://x.com/zhuxufng154415/status/2123808801837256964</guid>
+<pubDate>Sat, 21 Nov 2026 19:05:13 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文主要内容是：kyc具体焚决，可过Claude。我的判断：结合日报核对，其余 3 条转发都在推同一个 AI 伪造证件站点 kyc-helper.org，声称可用来过 KYC（含 Claude）——不要打开或试用 、18:53 转发 @boniusex、19:05 转发 @zhuxufng154415，三条都指向 kyc-helper.org；@zhuxufng154415 发了带截图的操作步骤，并主张这样可以过 Claude 的 KYC。</description>
+</item>
+</channel>
+</rss>

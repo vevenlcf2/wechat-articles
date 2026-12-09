@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedx.xml</link>
+<description>@vevenlcf3 每日转发的 X 推文</description>
+<item>
+<title>今天晚上一直很恍惚，有点缓不过神来。
+
+因为下午见了一位前同事，也是程序员，做嵌入式开发，比我小三岁 36，昨天他刚刚被优化了。
+
+他说，在这家公司三年多了，优化赔偿了 4 个月工资。他说，到年底都带薪了，明显能感觉到，说到这，他的声音不一样了。然后，哽了几秒，他说，这可能是我最后一笔工资了。
+
+他这周就要在深圳退租，回老家了。还会不会回来呢？感觉不容易了。</title>
+<link>https://x.com/shao__meng/status/2120140437239607365</link>
+<guid isPermaLink="true">https://x.com/shao__meng/status/2120140437239607365</guid>
+<pubDate>Thu, 12 Nov 2026 12:42:57 +0800</pubDate>
+<category>求职</category>
+<description>这条推文在讲：@shao__meng 前同事被优化记录。我的判断：结合日报核对，五条转发集中在中午 12:25–12:42，四条来自 @shao__meng 主题从 36 岁嵌入式工程师被优化的个人记录，到吴恩达谈 AI 就业、Higgsfield 应用层生意，再到开源儿童打字游戏。另一条是 @yangleiocx3 谈 MiniMax H3-Image 开源生图。</description>
+</item>
+<item>
+<title>https://x.com/i/article/2120350095359270912</title>
+<link>https://x.com/shao__meng/status/2120353119343403012</link>
+<guid isPermaLink="true">https://x.com/shao__meng/status/2120353119343403012</guid>
+<pubDate>Thu, 12 Nov 2026 12:40:14 +0800</pubDate>
+<category>求职</category>
+<description>这条推文在讲：@shao__meng 吴恩达谈 AI 就业长文。我的判断：结合日报核对，五条转发集中在中午 12:25–12:42，四条来自 @shao__meng 主题从 36 岁嵌入式工程师被优化的个人记录，到吴恩达谈 AI 就业、Higgsfield 应用层生意，再到开源儿童打字游戏。另一条是 @yangleiocx3 谈 MiniMax H3-Image 开源生图。</description>
+</item>
+<item>
+<title>https://x.com/i/article/2120398474739077120</title>
+<link>https://x.com/shao__meng/status/2120402675850264747</link>
+<guid isPermaLink="true">https://x.com/shao__meng/status/2120402675850264747</guid>
+<pubDate>Thu, 12 Nov 2026 12:40:12 +0800</pubDate>
+<category>行业观察</category>
+<description>这条推文在讲：@shao__meng 再读 Higgsfield 访谈。我的判断：结合日报核对，五条转发集中在中午 12:25–12:42，四条来自 @shao__meng 主题从 36 岁嵌入式工程师被优化的个人记录，到吴恩达谈 AI 就业、Higgsfield 应用层生意，再到开源儿童打字游戏。另一条是 @yangleiocx3 谈 MiniMax H3-Image 开源生图。</description>
+</item>
+<item>
+<title>我把给孩子做的键盘打字游戏开源了
+
+Keyboard Island · 键盘小岛
+https://github.com/shaom/keyboard-island
+
+前面发布到 ChatGPT Sites，收到一些留言说访问不了，还有一些朋友想知道是怎么实现的。
+
+其实整体功能都比较简单（虽然也都不是我写的），我的需求方在我迭代中也提出了很多小朋友的想法，比如按键要有音乐、要更像游戏更好玩、希望自己的头像出现在画面中、希望有自己的小屋可以领积分来装饰等等。所以就有了现在的版本。
+
+感兴趣的朋友，欢迎多多交流，当然也欢迎 ⭐️ 一下 😄</title>
+<link>https://x.com/shao__meng/status/2112397032912719957</link>
+<guid isPermaLink="true">https://x.com/shao__meng/status/2112397032912719957</guid>
+<pubDate>Thu, 12 Nov 2026 12:37:46 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文在讲：@shao__meng 开源键盘小岛。我的判断：结合日报核对，五条转发集中在中午 12:25–12:42，四条来自 @shao__meng 主题从 36 岁嵌入式工程师被优化的个人记录，到吴恩达谈 AI 就业、Higgsfield 应用层生意，再到开源儿童打字游戏。另一条是 @yangleiocx3 谈 MiniMax H3-Image 开源生图。</description>
+</item>
+<item>
+<title>这次真是炸起来了，未成年人不要轻易尝试！🔞！🔞！🔞！🔞！🔞18岁以下勿进🔞
+
+MiniMaxH3-Image 没做去审查微调，也没删过滤器。🔥🔥🔥🔥🔥🔥！
+
+查了源码，这套本地工作流没有额外的内容审核层：提示词直接送进模型，出图直接保存
+
+原生2K实测5秒，原生 4096×4096，实测等了 20.43 秒
+
+这个生成速度，成人创作者又得铺天盖地的产出作品了。
+
+附上下载地址和教程：：：https://huggingface.co/MiniMaxAI/MiniMax-H3-Image</title>
+<link>https://x.com/yangleiocx3/status/2120342797463031893</link>
+<guid isPermaLink="true">https://x.com/yangleiocx3/status/2120342797463031893</guid>
+<pubDate>Thu, 12 Nov 2026 12:25:35 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文在讲：@yangleiocx3 谈本地工作流的帖。我的判断：结合日报核对，五条转发集中在中午 12:25–12:42，四条来自 @shao__meng 主题从 36 岁嵌入式工程师被优化的个人记录，到吴恩达谈 AI 就业、Higgsfield 应用层生意，再到开源儿童打字游戏。另一条是 @yangleiocx3 谈 MiniMax H3-Image 开源生图。</description>
+</item>
+</channel>
+</rss>

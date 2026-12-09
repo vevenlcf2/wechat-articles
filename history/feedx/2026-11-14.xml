@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedx.xml</link>
+<description>@vevenlcf3 每日转发的 X 推文</description>
+<item>
+<title>Claude 最严封号新规生效。。
+给大家盘点了Claude Code 之外用 Opus 5.5 的 10 条路，都是我被封号后探索过的！
+希望我们都能拥有那个顶级的程序员！💪 https://x.com/i/article/2120837664941506560</title>
+<link>https://x.com/leaf_sanren/status/2120858922533654530</link>
+<guid isPermaLink="true">https://x.com/leaf_sanren/status/2120858922533654530</guid>
+<pubDate>Sat, 14 Nov 2026 20:06:51 +0800</pubDate>
+<category>安全逆向</category>
+<description>这条推文在讲：@leaf_sanren Opus 5.5 十条渠道实测。我的判断：结合日报核对，把昨天已出现过的 Devin + Magpie 写成更完整的账单与风险说明，并明确警告 Magpie 可能触碰订阅转接禁令。</description>
+</item>
+<item>
+<title>यह टेबल नहीं है, ये बादल है!😯
+
+ऊपर बादल, नीचे बारिश, बीच में समंदर!
+
+Epoxy से ऐसे बनता है, यकीन नहीं होगा!
+
+आखिर में जो टेबल बनी, उसे देखकर आंखें फटी रह
+
+ जाएंगी!</title>
+<link>https://x.com/Arunk750/status/2121202638197014967</link>
+<guid isPermaLink="true">https://x.com/Arunk750/status/2121202638197014967</guid>
+<pubDate>Sat, 14 Nov 2026 19:54:12 +0800</pubDate>
+<category>行业观察</category>
+<description>这条推文在讲：@Arunk750 环氧树脂桌子。我的判断：信息主要在视频或图片里，文字能核对的有限，感兴趣再点开原帖。</description>
+</item>
+<item>
+<title>समुन्द्र में इस तरह से द्वीप बनते हैं 🙏</title>
+<link>https://x.com/VIDITGAUR11/status/2121216641136767218</link>
+<guid isPermaLink="true">https://x.com/VIDITGAUR11/status/2121216641136767218</guid>
+<pubDate>Sat, 14 Nov 2026 19:28:19 +0800</pubDate>
+<category>行业观察</category>
+<description>这条推文在讲：@VIDITGAUR11 海洋造岛。我的判断：信息主要在视频或图片里，文字能核对的有限，感兴趣再点开原帖。</description>
+</item>
+<item>
+<title>This is so cool</title>
+<link>https://x.com/sciencegirl/status/2121204982179311877</link>
+<guid isPermaLink="true">https://x.com/sciencegirl/status/2121204982179311877</guid>
+<pubDate>Sat, 14 Nov 2026 08:18:45 +0800</pubDate>
+<category>行业观察</category>
+<description>这条推文在讲：@sciencegirl This is so cool。我的判断：结合日报核对，其余多为高互动视频，正文信息少，不要把标题当成已核实的内容 三角形棋、海洋造岛、环氧树脂桌子、@sciencegirl 一句 This is so cool、@_pebit_ 的「二十个海的碎片」，以及 @holdonyourrope 标题为「老黄给所有年轻人的建议」的约 4 分 45 秒视频。</description>
+</item>
+<item>
+<title>黄果新的仓库
+之前的，作者迫于压力删库了。现在整个是fork的。
+且用且珍惜。
+https://github.com/zxsos/HGhubX
+⚠️ 本项目仅供 学习与技术交流，不提供、不存储、不分发任何音视频内容。</title>
+<link>https://x.com/justloveabit/status/2120911393365151905</link>
+<guid isPermaLink="true">https://x.com/justloveabit/status/2120911393365151905</guid>
+<pubDate>Sat, 14 Nov 2026 00:21:27 +0800</pubDate>
+<category>日常生活</category>
+<description>这条推文在讲：@justloveabit 黄果仓库 fork。我的判断：结合日报核对，两个 GitHub 直链：Craft Anything 实读 ☆32719，黄果客户端 fork ☆3278 @Chenfacai0 称 GitHub 上 2.2 万星的 Craft Anything 能把软件复刻成流水线。</description>
+</item>
+<item>
+<title>卧槽，逆向圈这下是真炸了！！
+
+GitHub 上那个坐拥 2.2 万星的 Craft Anything，只要丢给它一款软件，它立马就能给你复刻出另一个来。
+
+站在 REA 的肩膀上，它把逆向整成了一条流水线：取证、写代码、验收，整个流程自动闭环。
+
+Study：内置 320 个工具，看页面、扒代码、拆文件、跑程序，先把目标软件摸个透，每个结论都附带证据。
+
+Build：调度 Claude Code 这类编程智能体，按你指定的语言和框架，从零起一个新项目。
+
+Check：把成品和原版逐项比对，网页按三种屏幕宽度比相似度，游戏跑自检，不达标就自动迭代修补。
+
+和 REA 比：REA 偏向调 IDA、Ghidra 做深度逆向调查，Craft 则把逆向、复刻、验收打包成了端到端的产品。
+
+默认是净室模式，不读原版的代码和文件，只看它的表现来复刻；深度模式才会全量动用工具，仅限自己用。
+
+320 个工具每个都是命令行加 MCP，任何智能体都能直接调。Apache 2.0 开源，纯 Rust 写的。
+
+以后想要什么工具，可以直接照着做一个自己用了。
+
+🔗https://github.com/storytold/craft-anything</title>
+<link>https://x.com/Chenfacai0/status/2120978941590544826</link>
+<guid isPermaLink="true">https://x.com/Chenfacai0/status/2120978941590544826</guid>
+<pubDate>Sat, 14 Nov 2026 00:19:48 +0800</pubDate>
+<category>安全逆向</category>
+<description>这条推文在讲：@Chenfacai0 谈 Craft Anything。我的判断：结合日报核对，两个 GitHub 直链：Craft Anything 实读 ☆32719，黄果客户端 fork ☆3278 @Chenfacai0 称 GitHub 上 2.2 万星的 Craft Anything 能把软件复刻成流水线。</description>
+</item>
+<item>
+<title>谁他妈做的 https://watched.earth，这站也太上头了。🤯</title>
+<link>https://x.com/kano955/status/2120955254707794143</link>
+<guid isPermaLink="true">https://x.com/kano955/status/2120955254707794143</guid>
+<pubDate>Sat, 14 Nov 2026 00:17:45 +0800</pubDate>
+<category>行业观察</category>
+<description>这条推文在讲：@kano955 watched.earth。我的判断：结合日报核对，本次打开站点可确认：输入地球上一个地点，看过去 7 天飞越该地的卫星及实拍照片。</description>
+</item>
+<item>
+<title>스무개의 바다조각</title>
+<link>https://x.com/_pebit_/status/2121174301319831916</link>
+<guid isPermaLink="true">https://x.com/_pebit_/status/2121174301319831916</guid>
+<pubDate>Sat, 14 Nov 2026 00:17:12 +0800</pubDate>
+<category>行业观察</category>
+<description>这条推文在讲：@_pebit_ 二十个海的碎片。我的判断：结合日报核对，其余多为高互动视频，正文信息少，不要把标题当成已核实的内容 三角形棋、海洋造岛、环氧树脂桌子、@sciencegirl 一句 This is so cool、@_pebit_ 的「二十个海的碎片」，以及 @holdonyourrope 标题为「老黄给所有年轻人的建议」的约 4 分 45 秒视频。</description>
+</item>
+<item>
+<title>看完泪崩了，老黄给所有年轻人的建议</title>
+<link>https://x.com/holdonyourrope/status/2121107722871751064</link>
+<guid isPermaLink="true">https://x.com/holdonyourrope/status/2121107722871751064</guid>
+<pubDate>Sat, 14 Nov 2026 00:16:34 +0800</pubDate>
+<category>行业观察</category>
+<description>这条推文在讲：@holdonyourrope 老黄建议视频。我的判断：结合日报核对，其余多为高互动视频，正文信息少，不要把标题当成已核实的内容 三角形棋、海洋造岛、环氧树脂桌子、@sciencegirl 一句 This is so cool、@_pebit_ 的「二十个海的碎片」，以及 @holdonyourrope 标题为「老黄给所有年轻人的建议」的约 4 分 45 秒视频。</description>
+</item>
+<item>
+<title>我等了三年，而 Fable 5.2只用了一个晚上，就做出了网页版的类王者荣耀（由于版权问题 Fable 坚决不肯做成原版的样子），发布在了 http://www.sanwan.ai 上：
+1.我只用了一句提示词：你能帮我写个网页版的知道王者荣耀吗，只需要5个不同英雄，一个人类玩家，剩下的都是 npc。
+2.fable5.2 大约工作了 20 小时，200 美金包月用户，没有额外充值，但免费重置了两次
+3.整个网页包压缩后 600 多 k，人物是 3d 的，动作和光影效果是即时生成的.
+4.可玩性相当可以，横屏竖屏都支持</title>
+<link>https://x.com/FuSheng_0306/status/2121184697405624350</link>
+<guid isPermaLink="true">https://x.com/FuSheng_0306/status/2121184697405624350</guid>
+<pubDate>Sat, 14 Nov 2026 00:07:45 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文在讲：@FuSheng_0306 Fable 5.2 网页游戏 demo。我的判断：结合日报核对，@FuSheng_0306 称 Fable 5.2 一晚上做出网页版类王者荣耀 demo，发布在 sanwan.ai 你于 00:07 转发。作者自述：一句提示词、约 20 小时、200 美元包月且免费重置两次，压缩包 600 多 k，3D 人物与即时光影，横竖屏都支持；因版权问题 Fable 不肯做成原版样子。这是作者口径与自述工时，本次未独立验证可玩性。</description>
+</item>
+</channel>
+</rss>

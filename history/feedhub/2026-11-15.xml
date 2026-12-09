@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文 · GitHub 仓库</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedhub.xml</link>
+<description>@vevenlcf3 转发的 X 推文中出现的 GitHub 仓库</description>
+<item>
+<title>duwqijlk/muse-protocol：仓库自述：muse.ai 注册与邀请码兑换协议研究（纯 HTTP Python 实现）</title>
+<link>https://github.com/duwqijlk/muse-protocol</link>
+<guid isPermaLink="true">https://github.com/duwqijlk/muse-protocol</guid>
+<pubDate>Sun, 15 Nov 2026 22:55:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是仓库自述：muse.ai 注册与邀请码兑换协议研究（纯 HTTP Python 实现）。来源是 11-15 转发推文正文里的 GitHub 直链。我的判断：不建议安装或运行。</description>
+</item>
+<item>
+<title>obsidianmd/obsidian-releases：Obsidian 社区插件目录、主题目录与公开版本信息</title>
+<link>https://github.com/obsidianmd/obsidian-releases</link>
+<guid isPermaLink="true">https://github.com/obsidianmd/obsidian-releases</guid>
+<pubDate>Sun, 15 Nov 2026 01:29:46 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是Obsidian 社区插件目录、主题目录与公开版本信息；仓库不包含 Obsidian 源代码。来源是 11-15 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>kepano/flexoki：面向写作与代码的配色方案</title>
+<link>https://github.com/kepano/flexoki</link>
+<guid isPermaLink="true">https://github.com/kepano/flexoki</guid>
+<pubDate>Sun, 15 Nov 2026 01:29:46 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是面向写作与代码的配色方案。来源是 11-15 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>kepano/40-questions：kepano 用于年底与年代末复盘的问题清单</title>
+<link>https://github.com/kepano/40-questions</link>
+<guid isPermaLink="true">https://github.com/kepano/40-questions</guid>
+<pubDate>Sun, 15 Nov 2026 01:29:46 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是kepano 用于年底与年代末复盘的问题清单。来源是 11-15 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+</channel>
+</rss>

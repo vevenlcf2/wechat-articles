@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文 · GitHub 仓库</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedhub.xml</link>
+<description>@vevenlcf3 转发的 X 推文中出现的 GitHub 仓库</description>
+<item>
+<title>banbanzhige/zeqi：择栖 ZeQi，面向普通人的本地 AI 求职决策工作台</title>
+<link>https://github.com/banbanzhige/zeqi</link>
+<guid isPermaLink="true">https://github.com/banbanzhige/zeqi</guid>
+<pubDate>Tue, 08 Dec 2026 23:50:35 +0800</pubDate>
+<category>求职</category>
+<description>这个仓库是求职工具择栖 ZeQi：用 AI 给岗位打分，并聚合 Boss直聘、智联、猎聘、51job 等招聘站的岗位来筛选。来源是 12-08 你转发的 @JizaeYu 推文，正文里有这个仓库的直链。我的判断：适合当整理岗位的参考，但仓库 11 月 30 日才建、当时约 105 星，偏新，不要让它自动投递。</description>
+</item>
+<item>
+<title>mofan6/Moect：Moect，Windows 微信聊天记录导出与离线归档</title>
+<link>https://github.com/mofan6/Moect</link>
+<guid isPermaLink="true">https://github.com/mofan6/Moect</guid>
+<pubDate>Tue, 08 Dec 2026 23:50:35 +0800</pubDate>
+<category>日常生活</category>
+<description>这个仓库用来导出 Windows 微信 4.x 的聊天记录，并离线保存。推文正文给的是项目主页 mofan6.github.io/moect，日报按项目名对上了这个仓库。当时约 1,568 星，Python，GPL-3.0。我的判断：它本质是读取微信本地数据库，非官方，不建议装在存有真实聊天记录的环境里。</description>
+</item>
+<item>
+<title>langbot-app/LangBot：NFTCPS 帖内链接是需登录的 BlueV 页，没有 github.com 直链</title>
+<link>https://github.com/langbot-app/LangBot</link>
+<guid isPermaLink="true">https://github.com/langbot-app/LangBot</guid>
+<pubDate>Tue, 08 Dec 2026 23:50:35 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是NFTCPS 帖内链接是需登录的 BlueV 页，没有 github.com 直链。来源是 12-08 日报在评论区核对到的仓库，不是正文直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>lukasz-madon/awesome-remote-job：远程工作与资源的精选清单</title>
+<link>https://github.com/lukasz-madon/awesome-remote-job</link>
+<guid isPermaLink="true">https://github.com/lukasz-madon/awesome-remote-job</guid>
+<pubDate>Tue, 08 Dec 2026 23:23:06 +0800</pubDate>
+<category>求职</category>
+<description>这个仓库是远程工作与资源的精选清单。来源是 12-08 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>larashero3-dotcom/lieflat-less-ai-tone：Lieflat Less AI Tone，去 AI 味 Skill</title>
+<link>https://github.com/larashero3-dotcom/lieflat-less-ai-tone</link>
+<guid isPermaLink="true">https://github.com/larashero3-dotcom/lieflat-less-ai-tone</guid>
+<pubDate>Tue, 08 Dec 2026 23:21:57 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是去 AI 味的开源 Skill：先标出「不是A，而是B」、空话和生硬转折，出一份检测报告，你确认后再改。来源是 12-08 你转发的 @wfg8888 推文，正文里有这个仓库的直链。当时约 10,284 星，Python。我的判断：值得先只跑检测。评论区提醒可能把口语也修平；许可字段是 NOASSERTION，商用前要自己看许可文件。</description>
+</item>
+</channel>
+</rss>

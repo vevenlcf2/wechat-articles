@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedx.xml</link>
+<description>@vevenlcf3 每日转发的 X 推文</description>
+<item>
+<title>清华大学心理学教授聊《肖申克的救赎》成年人听了泪流满面😭</title>
+<link>https://x.com/NextScopeHQ/status/2126143520855769485</link>
+<guid isPermaLink="true">https://x.com/NextScopeHQ/status/2126143520855769485</guid>
+<pubDate>Fri, 27 Nov 2026 21:20:33 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文在讲：转发清华大学心理学教授聊《肖申克的救赎》的视频帖（片长约 545 秒）；本报告未观看视频，作文化向内容记录。我的判断：结合日报核对，但用它批量下载视频号内容有版权和平台条款风险，评论里已有人提醒，不要当采集工具追；评论区 tokensafe 是新仓库、约 48 星的自荐，证据不足。</description>
+</item>
+<item>
+<title>GITHUB ACABA DE SOLUCIONAR EL MAYOR PROBLEMA DEL VIBE CODING
+
+acaban de lanzar Spec Kit y en poco tiempo ya tiene +126K estrellas.
+
+¿la idea?
+
+en vez de tirar prompts vagos y rezar para que el agente no rompa tu proyecto...
+
+Spec Kit obliga a la ia a crear una especificación estructurada antes de tocar código.
+
+la ia primero entiende lo que quieres construir, pregunta lo que falta, organiza el proyecto y después empieza a programar.
+
+eso significa menos tiempo arreglando errores absurdos, menos código inconsistente y resultados mucho más predecibles cuando trabajas con agentes.
+
+el flujo es simple:
+
+/constitution → reglas y estándares
+/specify → qué quieres construir
+/clarify → dudas antes de empezar
+/plan → arquitectura y stack
+/tasks → tareas ordenadas
+/implement → ejecución
+
+compatible con Claude Code, Cursor, Copilot, Codex, Gemini CLI y +25 agentes.
+
+95K estrellas. 8K forks. open source. publicado por GitHub.
+
+os dejo el repo abajo.</title>
+<link>https://x.com/liambraus/status/2125976477795541088</link>
+<guid isPermaLink="true">https://x.com/liambraus/status/2125976477795541088</guid>
+<pubDate>Fri, 27 Nov 2026 21:14:16 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文在介绍 GitHub Spec Kit：先写规格再让 Agent 写代码；仓库在作者评论里，官方集成表含 Cursor。短文与长文的星数不一致，且「刚发布」与 2025-08 的创建时间不符。我的判断：结合日报核对，Spec Kit 是 GitHub 官方真实仓库，约 15.2 万星且官方写明支持 Cursor，但不是「刚发布」；作者主张里有两处需要对齐：短文写「刚发布、已有 +126K 星」，长文又写「95K 星、8K forks」——同一帖数字自相矛盾，且都低于今天读到的约 15.2 万。</description>
+</item>
+<item>
+<title>太牛逼了！新东方那一套，已经被一份免费的 GitHub 仓库写完了。46k stars，作者本人是高考英语省状元。这事儿挺多英语培训机构现在不太想让你知道。
+
+而且不光英语，他高考江苏卷英语加语文是双科省第一，大四一学期过了 26 门考试，里面还有 19 门是重修。这种经历写英语学习方法，就算不拉同行出来对比，本身也站得住。
+
+我自己翻完，觉得它能帮到的人挺具体的。工作多年想重启英语的人，先别急着花钱报课，直接翻开第一章基础认知，你以前学不进去的原因里面都拆出来了。
+
+备考雅思托福的人，听说读写这几章各自独立，哪块弱就补哪块，比市面上很多教材更好上手。
+
+大学生和准备留学的人，跟着顶级学习者的路子走，少走很多弯路。平时想用 AI 练英语的人，新版直接给了把大模型当陪练的具体做法，有现成的提示词，也有配套的工作流。
+
+好，那它具体是怎么搭起来的？整份指南分成七层，而且每一层都是独立的。
+
+第一层讲基础认知，先搞懂学习的原理。
+第二层到第六层，分别是词汇、听力、阅读、口语和写作，各成一章。第七层是 2026 年刚加上去的 AI 工具，专门讲怎么拿提示词和工作流来练。
+
+全文中英对照，看方法的时候还能跟着练阅读。
+
+这份指南看着在教英语，同时还演示了一个难题，一份单领域的内容怎么才能活九年还在涨。
+
+说白了，做法没那么复杂，就是每隔几年往里加一层新维度。很多人更新老内容，总想着改改大纲、补几个常见问题、调一下结构，老实说，光折腾这些，能带来的增长很有限。
+
+你看它怎么做，2017 年第一版收的是基础认知和听说读写四项，到了 2026 年第二版，直接把一整层 AI 工具加了进来。
+
+它每次大改都在补新东西进来，没有把精力耗在反复堆文章数量上。这就是为什么有人写了 100 篇，最后还是零散的 100 篇，有人只写了 50 篇，早就搭出一套体系了。
+
+去试试吧～</title>
+<link>https://x.com/laowangbabababa/status/2126163335473434659</link>
+<guid isPermaLink="true">https://x.com/laowangbabababa/status/2126163335473434659</guid>
+<pubDate>Fri, 27 Nov 2026 21:07:48 +0800</pubDate>
+<category>学习教育</category>
+<description>这条推文称一份免费 GitHub 仓库写完了「新东方那一套」；评论区实际指向已改名为《人生进阶指南》的 byoungd/up，原英语章节仍在 docs/threads/part-1。引用的旧 X Article 打不开（404）。我的判断：结合日报核对，「新东方被免费仓库写完了」对应的仓库已改名为《人生进阶指南》，星数也不是帖里的 4.6 万；原帖事实：称一份 46k 星的 GitHub 仓库写完了「新东方那一套」，并介绍七层指南（认知、听说读写、2026 年新增 AI 工具）。</description>
+</item>
+<item>
+<title>Qué fuerte: el CEO de Obsidian ha dejado todo su sistema mental en GitHub, y muy pocos se han dado cuenta
+
+su kit personal + las herramientas oficiales, 8 repos y más de 80K estrellas ↓
+
+1.Clona su bóveda
+kepano-obsidian (6.3K estrellas)
+la estructura de carpetas y reglas que usa él de verdad, te salta años de ensayo y error
+https://github.com/kepano/kepano-obsidian
+
+2.Conecta a Claude
+obsidian-skills (53.4K estrellas)
+skills para que Claude Code escriba, enlace y ordene notas en tu bóveda
+https://github.com/obsidianmd/obsidian-skills
+
+3.Dale un aspecto limpio
+Minimal (5.4K estrellas)
+el tema que diseñó él mismo, lo más limpio que vas a ver en Obsidian
+https://github.com/kepano/obsidian-minimal
+
+4.Traete todo lo antiguo
+Importer (1.7K estrellas)
+migra tus notas desde Notion, Evernote y más de 10 apps
+https://github.com/obsidianmd/obsidian-importer
+
+5.Guarda la web en tu bóveda
+Web Clipper (5.5K estrellas)
+cualquier artículo pasa a ser una nota con un clic
+https://github.com/obsidianmd/obsidian-clipper
+
+6.Organiza tus ideas
+JSON Canvas (3.9K estrellas)
+lienzos infinitos en un formato abierto, sin que ninguna app te tenga atrapado
+https://github.com/obsidianmd/jsoncanvas
+
+7.Domina cada función
+Obsidian Help (1.9K estrellas)
+la documentación oficial dentro de tu bóveda, cualquier función a mano en segundos
+https://github.com/obsidianmd/obsidian-help
+
+8.Programa lo que te falte
+Sample Plugin (4.6K estrellas)
+la plantilla oficial para crear tus propios plugins
+https://github.com/obsidianmd/obsidian-sample-plugin
+
+guárdalo, se uno de los listos🔖</title>
+<link>https://x.com/kevindatas/status/2125957509772890306</link>
+<guid isPermaLink="true">https://x.com/kevindatas/status/2125957509772890306</guid>
+<pubDate>Fri, 27 Nov 2026 21:01:15 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文在列出 Obsidian CEO 个人库模板加 7 个相关仓库（6 个为官方工具），合计今天约 8.5 万星；其中 obsidian-skills 约占 5.4 万星，官方写明支持 Cursor。我的判断：结合日报核对，原帖事实：列出 8 个仓库并附 GitHub 直链，声称合计超过 8 万星；我逐个打开后均存在，今天读到的星数合计约 85,256，与「超过 80K」相符。</description>
+</item>
+<item>
+<title>你敢信？这条飞越北京的视频，是用 Opus 5.5 + Three.js做出来的
+
+镜头从故宫的金瓦上掠过，一头扎进老胡同。穿过什刹海的柳影，再抬头，国贸已经亮灯了
+
+但我最想做的，是让你能“走进这段视频”并且参与进来
+
+我准备以北京为原型，做一款可以自由探索的 《3D北京游戏》。你可以从景山下来，钻进一条没走过的胡同，在路口吃口早点，再骑车去看国贸的夜景。想逛地标就逛地标，想拐进小巷看看里面有什么，也随你
+
+我想把北京的每个角落，都做成你能亲自走到的地方
+
+如果现在就能进游戏，你想在哪儿出生？ 留个地名，我想看看第一张地图该从哪儿做起</title>
+<link>https://x.com/goan999999/status/2125957880239309181</link>
+<guid isPermaLink="true">https://x.com/goan999999/status/2125957880239309181</guid>
+<pubDate>Fri, 27 Nov 2026 12:56:55 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文称用 Opus 5.5 + Three.js 做了飞越北京的视频，并计划做可自由探索的「3D 北京游戏」；属作者计划与主张，本报告未观看视频，未见可玩成品或仓库。我的判断：结合日报核对，但用它批量下载视频号内容有版权和平台条款风险，评论里已有人提醒，不要当采集工具追；评论区 tokensafe 是新仓库、约 48 星的自荐，证据不足。</description>
+</item>
+<item>
+<title>兄弟们！
+
+千万不要离职啊！
+
+外面不下雨，但是下刀子！
+
+工作真不好找啊，而且薪资还低！！！</title>
+<link>https://x.com/GlobalLinkTrade/status/2125859146402861414</link>
+<guid isPermaLink="true">https://x.com/GlobalLinkTrade/status/2125859146402861414</guid>
+<pubDate>Fri, 27 Nov 2026 00:54:14 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这条推文在讲：短帖劝「千万不要离职」，称外面不好找工作且薪资低；无数据，属感受型分享。我的判断：结合日报核对，PaddleOCR 是 2020 年起的成熟开源项目，约 9.3 万星；原帖事实：正文点名 PaddleOCR，称约 9.3 万星、Apache 2.0，能从图片/PDF/表格提取结构化信息，并给出。</description>
+</item>
+<item>
+<title>有朋友问怎么下载视频号内容，其实有一个好工具。
+
+录屏演示下怎么用，安装地址见评论区</title>
+<link>https://x.com/vista8/status/2125919480593494334</link>
+<guid isPermaLink="true">https://x.com/vista8/status/2125919480593494334</guid>
+<pubDate>Fri, 27 Nov 2026 00:53:48 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文在介绍下载视频号内容的工具，评论区安装地址指向 Chrome 商店「乔木剪藏 · Obsidian + RSS」；作者称主要用于低分辨率转写，下载视频号内容有版权与平台条款风险。我的判断：结合日报核对，视频号工具指向的是「乔木剪藏」Chrome 插件，下载视频号内容有版权风险；下载视频号内容可能违反平台条款与著作权，本报告只记录链接与作者说明，不建议把它当采集盘。</description>
+</item>
+<item>
+<title>为了去AI味，研究520万字做成开源Skill，这劲头服不服？
+
+项目叫 Lieflat Less AI Tone，作者拆了 1169 篇文章、100 多项指标，专门揪那些一眼就能看穿的 AI 腔。
+
+满篇「不是 A，而是 B」、段落工整得过分、套话一堆、过渡生硬，这些它都能给你挑出来。
+
+最舒服的是它不瞎改！先出检测报告，指出哪儿有问题，你确认了再动，原本的表达风格尽量留着。
+
+经常用 ChatGPT、Claude 写公众号、推文、自媒体文案的，建议收藏！
+
+GitHub：https://github.com/larashero3-dotcom/lieflat-less-ai-tone</title>
+<link>https://x.com/Huahuazo/status/2125718421350334496</link>
+<guid isPermaLink="true">https://x.com/Huahuazo/status/2125718421350334496</guid>
+<pubDate>Fri, 27 Nov 2026 00:52:40 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文在介绍开源 skill「Lieflat Less AI Tone」，称用 520 万字语料做去 AI 腔检测后再改写；正文有 GitHub 直链，README 写了两轮实验设计。我的判断：结合日报核对，视频号工具指向的是「乔木剪藏」Chrome 插件，下载视频号内容有版权风险；下载视频号内容可能违反平台条款与著作权，本报告只记录链接与作者说明，不建议把它当采集盘。</description>
+</item>
+<item>
+<title>卧槽！一套可以向企业报价9999元的AI票据自动录入系统，核心技术居然是免费开源的！
+
+尤其是想做AI实体变现的，这个项目比很多花里胡哨的AI应用更值得研究。
+
+GitHub项目叫 PaddleOCR，约9.3万Stars，采用Apache 2.0协议。
+
+它能够识别图片、PDF、表格和复杂文档，并提取结构化信息。
+
+但普通人真正应该研究的是怎么用它替代企业的重复录入工作。
+
+第一步：找到愿意付费的客户。
+
+代理记账公司：发票、费用单据录入。
+物流公司：快递面单、运输单识别。
+仓储公司：出入库单据录入。
+外贸公司：采购单、商业发票处理。
+制造工厂：生产报表数字化。
+物业公司：纸质档案整理。
+
+这些企业每天都有大量单据需要人工录入，既浪费时间，又容易出错。
+
+第二步：把开源项目改造成行业工具。
+
+① 部署PaddleOCR。
+② 针对不同行业设置单据识别模板。
+③ 自动提取金额、日期、编号、商品名称等字段。
+④ 加入人工校对和异常信息提醒。
+⑤ 自动生成Excel表格或对接企业管理系统。
+
+先针对一个行业把识别流程跑通，再复制给同行。
+
+第三步：设计收费模式。
+
+基础订阅：199～599元/月。
+专属单据模板：999～1999元/套。
+企业私有化部署：6999～29999元。
+年度维护及系统升级：单独收费。
+
+第四步：怎么获取客户？
+
+直接展示一摞纸质单据，如何通过AI变成一张结构化Excel表格。
+
+《财务每天录入几百张单据，这活AI能不能干？》
+《给物流公司做了一套AI自动录单系统》
+
+发到抖音、小红书、视频号，再联系当地代理记账公司、物流公司和工厂。
+
+企业不一定愿意为AI这个概念付费，但愿意为减少重复人工付费。
+
+GitHub开源地址：
+https://github.com/PaddlePaddle/PaddleOCR</title>
+<link>https://x.com/RachidSettas/status/2125540172871737579</link>
+<guid isPermaLink="true">https://x.com/RachidSettas/status/2125540172871737579</guid>
+<pubDate>Fri, 27 Nov 2026 00:52:07 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这条推文把开源 PaddleOCR 说成可向企业报价 9999 元的票据录入系统；仓库真实、协议与星数相符，报价和收费档是作者主张。我的判断：结合日报核对，PaddleOCR 是 2020 年起的成熟开源项目，约 9.3 万星；原帖事实：正文点名 PaddleOCR，称约 9.3 万星、Apache 2.0，能从图片/PDF/表格提取结构化信息，并给出。</description>
+</item>
+<item>
+<title>国内的IT业要天塌了！
+
+今天传出消息，中软、中科软 , 东软 , 神州数码 , 联想 , 广联达 , 软通动力、 用友 、 金蝶 、博思这些软件外包公司，
+
+都在大裁员，年底大风暴将至！
+
+各位在岗的，拉稳扶好了~~~</title>
+<link>https://x.com/niumoney/status/2125584287395451107</link>
+<guid isPermaLink="true">https://x.com/niumoney/status/2125584287395451107</guid>
+<pubDate>Fri, 27 Nov 2026 00:48:37 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这条推文称中软、东软、用友、金蝶等软件公司「都在大裁员、年底大风暴将至」；正文无来源链接，本报告无法核实。我的判断：结合日报核对，PaddleOCR 是 2020 年起的成熟开源项目，约 9.3 万星；原帖事实：正文点名 PaddleOCR，称约 9.3 万星、Apache 2.0，能从图片/PDF/表格提取结构化信息，并给出。</description>
+</item>
+<item>
+<title>全球最大的 Prompt 库，已经拿下 18 万颗星了
+
+https://prompts.chat</title>
+<link>https://x.com/3three_AI/status/2125870940492091892</link>
+<guid isPermaLink="true">https://x.com/3three_AI/status/2125870940492091892</guid>
+<pubDate>Fri, 27 Nov 2026 00:46:23 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文称「全球最大 Prompt 库」已有 18 万星，正文只给官网 prompts.chat；评论里 Grok 补了仓库 f/prompts.chat（今天约 178,700 星，前身 Awesome ChatGPT Prompts）。我的判断：按日报口径，先看它讲的事实能否打开核对；作者的夸张表述先当主张，不先当结论。</description>
+</item>
+<item>
+<title>建议大家都去YouTube学 AI Agent，真的能打破信息差！</title>
+<link>https://x.com/sdf302030/status/2125893595207205270</link>
+<guid isPermaLink="true">https://x.com/sdf302030/status/2125893595207205270</guid>
+<pubDate>Fri, 27 Nov 2026 00:45:50 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这条推文在讲：建议去 YouTube 学 AI Agent「打破信息差」；正文无具体课程或频道链接，只配了图片，本报告未识别配图文字。我的判断：结合日报核对，但用它批量下载视频号内容有版权和平台条款风险，评论里已有人提醒，不要当采集工具追；评论区 tokensafe 是新仓库、约 48 星的自荐，证据不足。</description>
+</item>
+</channel>
+</rss>

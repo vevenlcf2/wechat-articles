@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedx.xml</link>
+<description>@vevenlcf3 每日转发的 X 推文</description>
+<item>
+<title>💥 终于来了！抖音终于向 AI Agent 开放官方 CLI 了！！
+
+作品投稿、数据分析、评论互动、内容搜索、AI 分身，都可以交给 Agent 操作
+
+😡 再次点名小红书，看看人家！
+
+不过抖音也留了一手，扫码授权仅一天有效，基本堵住了长期无人值守托管账号的路子
+
+但换个思路，如果提前攒好 200 条视频，在一天内集中完成定时投稿呢？
+
+只要支持批量定时发布，不追热点、专做长尾内容的账号，依然有非常大的想象空间！</title>
+<link>https://x.com/cgnot996/status/2128671308808651052</link>
+<guid isPermaLink="true">https://x.com/cgnot996/status/2128671308808651052</guid>
+<pubDate>Fri, 04 Dec 2026 12:55:48 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文在讲：抖音向 AI Agent 开放官方 CLI；作者称可投稿/分析/评论/搜索/AI 分身，但扫码授权仅一天。我的判断：结合日报核对，抖音官方开放 CLI（douyin-open-cli）属实，面向 AI Agent 连账号做分析/互动等；安装走官方 CDN，不是 GitHub 原帖（原帖约 10:02）。原帖事实与主张：称抖音向 AI Agent 开放官方 CLI，可做作品投稿、数据分析、评论互动、内容搜索、AI 分身；并称扫码授权仅一天有效，堵住长期无人值守；作者主张可攒 200 条视。</description>
+</item>
+</channel>
+</rss>

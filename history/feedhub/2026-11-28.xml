@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文 · GitHub 仓库</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedhub.xml</link>
+<description>@vevenlcf3 转发的 X 推文中出现的 GitHub 仓库</description>
+<item>
+<title>CrommaAI/crommacode：CrommaCode 的公开主页仓库，README 写明不含源代码</title>
+<link>https://github.com/CrommaAI/crommacode</link>
+<guid isPermaLink="true">https://github.com/CrommaAI/crommacode</guid>
+<pubDate>Sat, 28 Nov 2026 14:02:09 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是CrommaCode 的公开主页仓库，README 写明不含源代码。来源是 11-28 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>asgeirtj/system_prompts_leaks：收录多种聊天与编码工具系统提示词的合集（Python，CC0-1.0）</title>
+<link>https://github.com/asgeirtj/system_prompts_leaks</link>
+<guid isPermaLink="true">https://github.com/asgeirtj/system_prompts_leaks</guid>
+<pubDate>Sat, 28 Nov 2026 12:43:38 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是收录多种聊天与编码工具系统提示词的合集（Python，CC0-1.0）。来源是 11-28 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+</channel>
+</rss>

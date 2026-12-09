@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文 · GitHub 仓库</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedhub.xml</link>
+<description>@vevenlcf3 转发的 X 推文中出现的 GitHub 仓库</description>
+<item>
+<title>pdfme/pdfme：开源 PDF 模板设计、预览与批量生成库，可在浏览器和 Node.js 中使用</title>
+<link>https://github.com/pdfme/pdfme</link>
+<guid isPermaLink="true">https://github.com/pdfme/pdfme</guid>
+<pubDate>Thu, 03 Dec 2026 22:13:39 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这个仓库是。来源是 12-03 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>heygen-com/hyperframes：HeyGen 开源 AI 视频编辑器，可用 Claude Code / Codex 或 Studio 写 HTML 并渲染 MP4</title>
+<link>https://github.com/heygen-com/hyperframes</link>
+<guid isPermaLink="true">https://github.com/heygen-com/hyperframes</guid>
+<pubDate>Thu, 03 Dec 2026 22:13:39 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是。来源是 12-03 日报按项目名核对到的仓库，不是正文 github.com 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>QwenLM/Qwen3-TTS：通义千问团队开源的语音合成模型，支持流式生成、音色设计和声音克隆</title>
+<link>https://github.com/QwenLM/Qwen3-TTS</link>
+<guid isPermaLink="true">https://github.com/QwenLM/Qwen3-TTS</guid>
+<pubDate>Thu, 03 Dec 2026 22:13:39 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是。来源是 12-03 日报按项目名核对到的仓库，不是正文 github.com 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+</channel>
+</rss>

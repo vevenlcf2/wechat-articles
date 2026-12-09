@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedx.xml</link>
+<description>@vevenlcf3 每日转发的 X 推文</description>
+<item>
+<title>如何像天才一样思考</title>
+<link>https://x.com/mismakers/status/2121090523465392624</link>
+<guid isPermaLink="true">https://x.com/mismakers/status/2121090523465392624</guid>
+<pubDate>Fri, 13 Nov 2026 23:19:14 +0800</pubDate>
+<category>行业观察</category>
+<description>这条推文在讲：@mismakers 如何像天才一样思考。我的判断：结合日报核对，另两条偏轻：2016 年 DGX-1 送到 OpenAI，以及一张思维信息图 @_FORAB 引用 NVIDIA 2016-08-15 官方帖，并配黄仁勋与马斯克在 DGX-1 旁、以及签名机箱展示照。@mismakers 的「如何像天才一样思考」是四步心法海报，正文无外链。无可确认的新收藏。</description>
+</item>
+<item>
+<title>2016 年 8 月，英伟达创始人黄仁勋，亲自把全球第一台超级电脑 DGX-1，送到旧金山 OpenAI 办公室，用于加速训练 AI 模型。
+
+他在机器外壳上签名留言，意思是献给马斯克和 OpenAI 团队！为了计算和人类的未来。  https://twitter.com/nvidia/status/765203652868911104</title>
+<link>https://x.com/_FORAB/status/2121151532611813886</link>
+<guid isPermaLink="true">https://x.com/_FORAB/status/2121151532611813886</guid>
+<pubDate>Fri, 13 Nov 2026 22:51:35 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文在讲：@_FORAB DGX-1 送到 OpenAI。我的判断：结合日报核对，另两条偏轻：2016 年 DGX-1 送到 OpenAI，以及一张思维信息图 @_FORAB 引用 NVIDIA 2016-08-15 官方帖，并配黄仁勋与马斯克在 DGX-1 旁、以及签名机箱展示照。@mismakers 的「如何像天才一样思考」是四步心法海报，正文无外链。无可确认的新收藏。</description>
+</item>
+<item>
+<title>简直牛逼克拉斯！
+
+SpaceXAI 刚刚直接放出了 146 个 Grok Bot 模板，一分钱不要。而这批东西，原本官方标价高达 29,200 美元。
+
+要知道平时这种现成的机器人，随便拿一个都得 50 到 200 美元，这还只是官方那套基础配置。
+
+离谱的是，现在 GitHub 上已经跑出 700 多个了。里面不只是单兵作战的机器人，甚至有整套配置好专业分工的团队模式。交接流程直接是现成的，连单独的审核角色都给安排了。
+
+一、搭团队骨架
+
+· Agent Org Chart：工程、市场、客服、销售的组织结构现成，新手最省事的起点
+http://github.com/serenakeyitan/agent-org-chart
+
+· Grok Bot Architecture：总管+专家+结构化交接+人工审批，全部放在一台电脑上，适合想看完整蓝图的人
+http://github.com/tiagovilasboas/grok-bot-architecture
+
+· Root Agent：协调者先判断要哪些专家再分活，思路和上面接近，二选一即可
+http://github.com/MrBekoX/root-agent-skill-framework
+
+· Grok Bot Templates：49 个模板，职责、产出、技能、例行任务和边界都写好，可以直接改成自己的
+http://github.com/cobusgreyling/grok-bot-templates
+
+· Grok Bot Second Brain：Conductor、Capture、Memory、Ops、Research 五个角色共用一个知识库，适合做个人知识管理
+http://github.com/mKay00/grok-bot-second-brain
+
+二、写代码/派活
+
+· Grok Factory：Firstmate 统一分派软件、研究、日常任务，回收报告或审过的 PR
+http://github.com/jaredtrichard/grok-factory
+
+· multiBot、Thin Grok Bot：思路一样，机器人只管协调，重活交给编码 CLI 或云端代理
+http://github.com/simo255/multiBot
+http://github.com/Luca-Blight/thin-grok-bot-deep-work-on-cli
+
+· Grok Bot Profiles：写规格、复现 bug、出 PR、审 PR 四个角色，实现和验证分开对话，能减少自己给自己打分
+http://github.com/HAEGONG/grok-bot-profiles
+
+· Foreman：盯托管中的机器人班组，揪出卡住的活，完成要留证据，通过与否由另一个角色判
+http://github.com/Archive228/foreman
+
+· Grok Bot Gateway：脚本和编码代理通过网关机器人列机器人、读对话、发任务，走 webhook
+http://github.com/dimpurr/grok-bot-gateway
+
+· grokbot-queue：多个 Bot 间排队派活，注意它收结果用的是 SSH 加非官方桌面自动化，稳定性自己掂量
+http://github.com/ShuhangGe/grokbot-queue
+
+· BOTROSTER：自托管的另一条路，固定名字的队友、共享文件、浏览器、定时任务、审批都有
+http://github.com/mandarwagh9/botroster
+
+三、具体场景
+
+· grokbot-x：找帖、写草稿、通过 Typefully 发布，再按记录结果调整写作技能，做内容的可以重点看
+http://github.com/YannisKiefer/grokbot-x
+
+· grokbot-skills：调试、头脑风暴、写作、观察任务的通用技能，上游来源和许可证都留着
+http://github.com/jeremybrasher/grokbot-skills
+
+· Restaurant Scout：找餐饮品牌和创作者、写带货脚本、整理成目录
+http://github.com/mykemueller1-ctrl/grok-bot-restaurant-scout
+
+· Grok Bot Shopping：搜商品、结账、测 Shopify 折扣码、跑订单，可加一个 Buyer 机器人。涉及付款，权限别放太开
+http://github.com/steve228uk/grok-bot-shopping
+
+· PhoneZero：打电话订餐厅这类事，先出通话方案，你批准才拨，结束后汇报
+http://github.com/function1st/PhoneZero
+
+· Unlist：处理人肉搜索网站的信息下架，记录站点、生成信函、登记提交、跟进结果
+http://github.com/shawnyeager/unlist
+
+四、交易
+
+· HyperGrok Trading Desk：行情、研究、策略、风控、执行、复盘七个机器人，默认只做研究，实盘要你确认。建议一直留着这道确认，不构成投资建议
+http://github.com/galleonlabs/hypergrok-trading-desk
+
+用之前想清楚一件事：配置免费，跑起来的额度不免费。第一次先给一个能明确交付的小活，比如一份研究简报、一个审过的 PR、一批草稿，跑完看产出和消耗。几个机器人重复查同一件事，人多反而亏。
+
+收藏一下，下次想自己从零搭之前先翻翻。</title>
+<link>https://x.com/HeLi8866/status/2117986080452698298</link>
+<guid isPermaLink="true">https://x.com/HeLi8866/status/2117986080452698298</guid>
+<pubDate>Fri, 13 Nov 2026 18:01:54 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文在讲：@HeLi8866 Grok Bot 模板盘点。我的判断：结合日报核对，五条都是转发，信息密度最高的是 @HeLi8866 的 Grok Bot 模板盘点 原帖发于 11 月 4 日，你于 18:01 转发。长文按「团队骨架 / 写代码派活 / 具体场景 / 交易」列出 20 个 github.com 仓库，本次全部可读。作者主张还包括：SpaceXAI 免费放出 146 个官方模板、原标价 29,200 美元、GitHub 上。</description>
+</item>
+<item>
+<title>Obsidian 创始人亲自做的 skill，有点东西
+
+直接把整个笔记库变成 AI agent 的操作对象。
+
+GitHub 已经 50k+ 的点赞
+
+核心就一件事：让 AI 真正读懂 Obsidian。</title>
+<link>https://x.com/0xluffy_eth/status/2120807825056366729</link>
+<guid isPermaLink="true">https://x.com/0xluffy_eth/status/2120807825056366729</guid>
+<pubDate>Fri, 13 Nov 2026 12:55:28 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文在讲：@0xluffy_eth 谈 Obsidian skill。我的判断：结合日报核对，配图写「51.7万星」与实读不符，更接近把 51.7k 误写成万。</description>
+</item>
+<item>
+<title>被A÷封累了，花 20 刀订了 Devin，里面能用 Claude Opus 5.5。
+
+我又用 Magpie 把它接进了 Claude Desktop，用起来跟原生几乎没区别。
+
+普通对话的 token 消耗还能接受。
+不确定的是：Magpie 中间路由一下会不会多烧 token？跑长任务的时候会不会爆？
+
+这两天拿执行任务测一下，有数据再来更新。有人试过的说说？</title>
+<link>https://x.com/gbroai/status/2120752019820740962</link>
+<guid isPermaLink="true">https://x.com/gbroai/status/2120752019820740962</guid>
+<pubDate>Fri, 13 Nov 2026 12:47:20 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文在讲：@gbroai Devin + Magpie 体验。我的判断：结合日报核对，配图是 2026-10-30 抖音「阿星不是程序员」的九渠道对比，不是作者本次实测。</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedx.xml</link>
+<description>@vevenlcf3 每日转发的 X 推文</description>
+<item>
+<title>更新了下我的AI搭子配置：
+
+1. magpie: 接各种订阅，统一管理
+
+2. orca:  接cc、codex、pi agent，主打一个省心，原客户端基本不咋开了。
+
+3. claude code: 日常编码，接ds最多，找了个claude中转，复杂任务就用它。
+
+4. codex:  技术调研、方案评审、写代码，最近写代码用的多了。
+
+5. gemini 反重力: 写文档、写文档、写文档。
+
+6. Grok Bot: 重度使用，X运营。
+
+7. Pi Agent、Hermes:  依然是业务套壳，pi是重点研究对象。
+
+8. DSH: 专门提供情绪价值。
+
+真的，我真用了这么多。</title>
+<link>https://x.com/Suercha007/status/2127247635228791269</link>
+<guid isPermaLink="true">https://x.com/Suercha007/status/2127247635228791269</guid>
+<pubDate>Mon, 30 Nov 2026 20:12:07 +0800</pubDate>
+<category>安全逆向</category>
+<description>这条推文在讲：@Suercha007 更新了自己的 8 件套 AI 配置，分工清楚，但是个人用量和订阅结构，不宜直接照搬。我的判断：结合日报核对，@Suercha007 的 8 件套是个人配置分享，不是新品发布。</description>
+</item>
+<item>
+<title>基于 pi agent 的企业级应用 版本正式发布
+
+目前是 web 端的，在服务器上部署
+
+底层基于 Pi Agent，重点解决企业级权限、Skill 复用和安全可控
+
+当前 pi agent 版本是 最新的 1.7.0
+
+地址和详细介绍见评论区⬇️</title>
+<link>https://x.com/robotbird01/status/2127273392332304895</link>
+<guid isPermaLink="true">https://x.com/robotbird01/status/2127273392332304895</guid>
+<pubDate>Mon, 30 Nov 2026 16:54:55 +0800</pubDate>
+<category>安全逆向</category>
+<description>这条推文在讲：@robotbird01 发布基于 Pi Agent 1.7.0 的企业 Web 应用 piwork，评论区给出仓库，并说明内网部署、权限校验与可选沙箱。我的判断：结合日报核对，许可证表述当天有过修正；现场核对：仓库公开存在，TypeScript，Apache 2.0，约 87 星、16 个 fork，创建于 2026-10-28，当天 20:21（Asia/Shanghai）仍有推送。</description>
+</item>
+<item>
+<title>英语是怎么成为全球“硬通货”的？
+
+这个视频太好了，简直给我打开了一个新的视角，原来英语底层逻辑是这样的，学的时候，不能再用中文逻辑学了</title>
+<link>https://x.com/nangongyuan/status/2127017234669146506</link>
+<guid isPermaLink="true">https://x.com/nangongyuan/status/2127017234669146506</guid>
+<pubDate>Mon, 30 Nov 2026 16:53:37 +0800</pubDate>
+<category>学习教育</category>
+<description>这条推文在讲：@nangongyuan 推荐一条关于英语为何成为全球「硬通货」的视频，并主张不要用中文逻辑学习。我的判断：结合日报核对，一条约 19 分钟的英语学习视频，作者主张不要用中文逻辑学英语。</description>
+</item>
+<item>
+<title>果然一代人有一代人的符水要喝！</title>
+<link>https://x.com/weiyux2021/status/2126672157908623847</link>
+<guid isPermaLink="true">https://x.com/weiyux2021/status/2126672157908623847</guid>
+<pubDate>Mon, 30 Nov 2026 10:21:18 +0800</pubDate>
+<category>学习教育</category>
+<description>这条推文在讲：@weiyux2021 用「一代人有一代人的符水要喝」配短视频，评论区当作创意店或玩梗。我的判断：结合日报核对，一条约 15 秒的「符水」视频是娱乐向内容，不是工具或产品帖 。原帖全文是「果然一代人有一代人的符水要喝！」，所附视频约 15 秒。本报告未观看视频。评论区把画面理解成道士风咖啡店烧符入饮，有人问地址、有人怀疑是 AI 生成（「黄纸烧完没有灰烬」），也有人提到清远；这些都是评论区说法，不是原帖给出的地点或制作说明。依据： 。</description>
+</item>
+</channel>
+</rss>

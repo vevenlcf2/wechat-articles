@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文 · GitHub 仓库</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedhub.xml</link>
+<description>@vevenlcf3 转发的 X 推文中出现的 GitHub 仓库</description>
+<item>
+<title>baidu/Unlimited-OCR：@Bitturing 点名 Unlimited-OCR（称百度开源）但无 github.com URL</title>
+<link>https://github.com/baidu/Unlimited-OCR</link>
+<guid isPermaLink="true">https://github.com/baidu/Unlimited-OCR</guid>
+<pubDate>Tue, 10 Nov 2026 23:28:16 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是@Bitturing 点名 Unlimited-OCR（称百度开源）但无 github.com URL；@openmys 声称有 Poki 的 GitHub 安装链接但正文未给 URL；@Khazix0918 文中称 AIHOT 引擎已开源、近万 Star，亦无直链。来源是 11-10 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>JosssphZhou/poki：@Bitturing 点名 Unlimited-OCR（称百度开源）但无 github.com URL</title>
+<link>https://github.com/JosssphZhou/poki</link>
+<guid isPermaLink="true">https://github.com/JosssphZhou/poki</guid>
+<pubDate>Tue, 10 Nov 2026 23:28:16 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是@Bitturing 点名 Unlimited-OCR（称百度开源）但无 github.com URL；@openmys 声称有 Poki 的 GitHub 安装链接但正文未给 URL；@Khazix0918 文中称 AIHOT 引擎已开源、近万 Star，亦无直链。来源是 11-10 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>facebookresearch/sam-audio：Meta SAM-Audio（Segment Anything Audio）推理代码与检查点</title>
+<link>https://github.com/facebookresearch/sam-audio</link>
+<guid isPermaLink="true">https://github.com/facebookresearch/sam-audio</guid>
+<pubDate>Tue, 10 Nov 2026 22:00:51 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是Meta SAM-Audio（Segment Anything Audio）推理代码与检查点；原帖用来从 Seedance 成片里分离 BGM。来源是 11-10 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>joeseesun/xnews：抓取海外创始人与 AI 视频等 X 长文，改写成中文并发布为站点</title>
+<link>https://github.com/joeseesun/xnews</link>
+<guid isPermaLink="true">https://github.com/joeseesun/xnews</guid>
+<pubDate>Tue, 10 Nov 2026 21:46:36 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是抓取海外创始人与 AI 视频等 X 长文，改写成中文并发布为站点；官方介绍与原帖一致。来源是 11-10 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>anefzaoui/misterdownloadmanager：用 Rust 重写的跨平台开源下载器，界面仿 IDM</title>
+<link>https://github.com/anefzaoui/misterdownloadmanager</link>
+<guid isPermaLink="true">https://github.com/anefzaoui/misterdownloadmanager</guid>
+<pubDate>Tue, 10 Nov 2026 12:48:55 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是用 Rust 重写的跨平台开源下载器，界面仿 IDM；支持断点续传、磁力/种子、页面视频。来源是 11-10 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+</channel>
+</rss>

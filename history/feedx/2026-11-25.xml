@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedx.xml</link>
+<description>@vevenlcf3 每日转发的 X 推文</description>
+<item>
+<title>卧槽，太写实了！</title>
+<link>https://x.com/xi_fen6510tui/status/2125592601495736729</link>
+<guid isPermaLink="true">https://x.com/xi_fen6510tui/status/2125592601495736729</guid>
+<pubDate>Wed, 25 Nov 2026 22:38:12 +0800</pubDate>
+<category>行业观察</category>
+<description>这条推文主要内容是：卧槽，太写实了！。我的判断：结合日报核对，两条视频帖的信息几乎都在片子里；可确认收藏仍为 0 @weiyux2021 配了一段约 13 秒的视频，正文是「AI 短剧原来是这样制作的，这又得有多少人失业」。本报告未观看该视频；封面可见带 AUTO CUT / auto_edit.py 的时间线界面（场景检测、字幕、对白、配乐轨道）。互动数据是原帖公开指标：约 3,539 赞、573 转发、53 万次展。</description>
+</item>
+<item>
+<title>面对前人留下的几千行屎山代码两眼一抹黑？这个 9.4 万 Star 的神器直接把看代码门槛给干碎了！
+
+GitHub 屠榜的开源核弹 Understand-Anything，能把任何复杂的烂项目直接生吞嚼烂，秒变成一张能搜索、能点着逛、能指着随时提问的动态活地图！
+
+爽到头皮发麻的解脱感：
+· 屎山代码像逛街一样点：告别密密麻麻瞎连线的破图，业务链路、认证流程按模块全拆透，顺着关系一路点进函数，像玩 RPG 地图一样轻松！
+· 哪里不会直接指着骂：看到看不懂的怪逻辑，当场在图上提问，AI 顺着上下游立刻给你讲成人话！
+· 全家桶通吃：Claude Code、Cursor、Copilot、Gemini CLI 统统支持，一套配置走到哪用哪！
+
+空降接盘、接外包改代码、或者开会听不懂架构的产品经理，不装这个真的天天当牛马！
+
+👉 开源仓库与各 AI 接入命令放一楼
+
+#开源项目 #编程 #GitHub #Cursor #ClaudeCode #独立开发</title>
+<link>https://x.com/mingzi206/status/2125461579269636419</link>
+<guid isPermaLink="true">https://x.com/mingzi206/status/2125461579269636419</guid>
+<pubDate>Wed, 25 Nov 2026 22:35:38 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文在讲：昨天和 Agent/读代码最相关的是 Understand-Anything：9.4 万星与仓库相符，但不是新项目。我的判断：结合日报核对，昨天和 Agent/读代码最相关的是 Understand-Anything：9.4 万星与仓库相符，但不是新项目；作者主张包括「屠榜」「秒变成活地图」等，属于宣传，我没有用它跑过一个真实仓库。</description>
+</item>
+<item>
+<title>兄弟们，直接开始搬家好吧。
+
+All in Gemini ！！
+
+ChatGPT你啥时候争气了我再回来🤓🤓</title>
+<link>https://x.com/gshota666/status/2125569188060156233</link>
+<guid isPermaLink="true">https://x.com/gshota666/status/2125569188060156233</guid>
+<pubDate>Wed, 25 Nov 2026 22:35:01 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文在讲：「All in Gemini」配图其实是一次 Codex Skill 迁移，不是纯情绪贴。我的判断：结合日报核对，「All in Gemini」配图其实是一次 Codex Skill 迁移，不是纯情绪贴 。原帖正文只有「兄弟们，直接开始搬家好吧。All in Gemini」和一张截图，没有仓库或教程链接。截图可见一个对话「Copy And Setup Codex Skills」：称已把本机 Codex（~/.codex/skills/）里个人安装的 34 个 Skill。</description>
+</item>
+<item>
+<title>我的天呐！AI 短剧原来是这样制作的，这又得有多少人失业！</title>
+<link>https://x.com/weiyux2021/status/2125434960832286955</link>
+<guid isPermaLink="true">https://x.com/weiyux2021/status/2125434960832286955</guid>
+<pubDate>Wed, 25 Nov 2026 15:43:14 +0800</pubDate>
+<category>日常生活</category>
+<description>这条推文主要内容是：我的天呐！AI 短剧原来是这样制作的，这又得有多少人失业！。我的判断：结合日报核对，两条视频帖的信息几乎都在片子里；可确认收藏仍为 0 @weiyux2021 配了一段约 13 秒的视频，正文是「AI 短剧原来是这样制作的，这又得有多少人失业」。本报告未观看该视频；封面可见带 AUTO CUT / auto_edit.py 的时间线界面（场景检测、字幕、对白、配乐轨道）。互动数据是原帖公开指标：约 3,539 赞、573 转发、53 万次展。</description>
+</item>
+<item>
+<title>让你的Agent变得更聪明其实很简单，只需要装上Memmy，你电脑上所有文件、操作记录、Agent 聊天记录就能长期复利！
+
+Memmy是一个开源的个人记忆中枢+ AI Agent，我已经用了好久了，记忆这块一骑绝尘，可以说AI时代必装工具之一：
+
+⓵记忆跟着人走，打通所有Agent，换一个Agent所有记忆无缝衔接
+一般人换一个Agent都要复制一份背景和记忆，但是Memmy打通了Codex、Claude Code、Cursor和DSH这些主流Agent，每一个Agent的记忆都会自动总结沉淀到Memmy，统一管理，就不会再出现换个Agent就失忆的情况～
+
+⓶Computer History保存电脑操作记录
+有点类似Codex的Computer History，但统一集成在Memmy里面，更加方便！就比如我现在写这篇推文的所有操作，全部被记录存档在Memmy里面了。
+
+⓷支持接入自定义模型，还能打通微信聊天记录
+Memmy 如果是收集隐私数据，我确实不敢用…但是它支持接入自己的 api，我就放心多了，直接接入一手 Deepseek 的 api，爽用！
+
+而且还支持打通微信，可以读取微信聊天记录，原理是拿密钥解析本地数据库，相对安全，和我的 skill 是一个原理。
+
+上述所有的聊天记录和电脑操作历史，还会被沉淀为用户偏好、经验和可复用技能，在 App 内部一目了然，非常方便管理。
+
+最棒的还是 Memmy 还能主动识别电脑上正在执行哪些任务！对于我这种 ADHD 非常友好，多线并行工作，也不会忘掉之前在干啥。</title>
+<link>https://x.com/gengdaJ/status/2125394036269969813</link>
+<guid isPermaLink="true">https://x.com/gengdaJ/status/2125394036269969813</guid>
+<pubDate>Wed, 25 Nov 2026 13:45:41 +0800</pubDate>
+<category>安全逆向</category>
+<description>这条推文在讲：Memmy 是可打开的个人记忆中枢，但电脑操作记录和解析微信本地库需要先看清数据边界。我的判断：结合日报核对，Memmy 是可打开的个人记忆中枢，但电脑操作记录和解析微信本地库需要先看清数据边界 。原帖事实：作者称 Memmy 是开源的个人记忆中枢 + AI Agent，已用较久，可打通 Codex、Claude Code、Cursor 和 DSH，并记录电脑操作；支持接入自定义模型 API（作者说自己接了 Deepseek）；还称可用密钥解析本地数据库来读取微信聊。</description>
+</item>
+<item>
+<title>卧槽！Gemini 4 Neon 封神还不够，Google 居然偷偷把全套多模态物理外挂给开源了！
+
+官方刚刚上线核弹级终端神器：gemini-api-cli。
+简单粗暴到离谱：你在终端敲一行命令，就能直接把 Gemini 逆天的视频理解、OCR 和音视频生成全部白嫖光！
+
+玩法极其野蛮：
+· 视听生图全家桶：敲 `image` 瞬间出图，`tts` 秒出播音级配音，连视频、音乐都能直接原地生成落盘！
+· 视频与 OCR 降维打击：扔进去几百页烂 PDF、一段长录屏甚至 YouTube 链接，敲 `analyze` 一秒吸干所有核心信息！
+· 给 Agent 当最强挂件：Claude Code、Codex 缺素材？不用写一行 SDK 废话，直接调它当免费全能军火库！
+· 纯 Go 打造零折腾：单个二进制文件，不搞恶心的 Python 环境冲突，Win/Mac 一行直接跑！
+
+还在手动搬砖搞多模态的，这波生产力直接被甩出银河系。做项目和玩 Agent 的赶紧马住！
+
+👉 官方开源地址见评论区
+
+#AI #Gemini #Google #开源 #大模型 #ClaudeCode</title>
+<link>https://x.com/mingzi206/status/2124772967938916443</link>
+<guid isPermaLink="true">https://x.com/mingzi206/status/2124772967938916443</guid>
+<pubDate>Wed, 25 Nov 2026 01:38:26 +0800</pubDate>
+<category>安全逆向</category>
+<description>这条推文在讲：gemini-api-cli 确是 Google 官方实验性仓库，但「刚刚上线」和「白嫖」都是宣传。我的判断：结合日报核对，昨天和 Agent/读代码最相关的是 Understand-Anything：9.4 万星与仓库相符，但不是新项目；作者主张包括「屠榜」「秒变成活地图」等，属于宣传，我没有用它跑过一个真实仓库。</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,481 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedx.xml</link>
+<description>@vevenlcf3 每日转发的 X 推文</description>
+<item>
+<title>卧槽！GitHub 上有人把微信小程序直接搬进 Chrome 浏览器了！
+
+推荐一个开源项目 wxa-runner，不用每次都打开微信开发者工具，就能在浏览器里运行和调试小程序！
+
+1、支持原生微信小程序、uni-app、Taro。
+2、直接用 Chrome DevTools 调试，支持热更新。
+3、支持 Playwright 自动化测试，Linux 服务器也能跑。
+4、可模拟登录、拦截请求，甚至导出静态网页供别人预览。
+
+最适合微信小程序开发者，调试和自动化测试终于不用来回折腾了！
+
+一行命令启动：npx wxa-runner dev ./dist/dev/mp-weixin
+
+GitHub：https://github.com/open-wxa/wxa-runner</title>
+<link>https://x.com/grgerwcwetwet/status/2117588092622369225</link>
+<guid isPermaLink="true">https://x.com/grgerwcwetwet/status/2117588092622369225</guid>
+<pubDate>Tue, 03 Nov 2026 23:25:00 +0800</pubDate>
+<category>安全逆向</category>
+<description>这条推文在讲：wxa-runner：浏览器跑微信小程序。我的判断：结合日报核对，open-wxa/wxa-runner 浏览器跑微信小程序 · ★731 · TypeScript。</description>
+</item>
+<item>
+<title>周末不务正业，vibe 了个磁盘清理小工具 Kanso，虽然直接 prompt agent 也能清理，但还是想要一点好看且方便的可视化 + 点击就能用</title>
+<link>https://x.com/istdrc/status/2117296157005332832</link>
+<guid isPermaLink="true">https://x.com/istdrc/status/2117296157005332832</guid>
+<pubDate>Tue, 03 Nov 2026 12:19:22 +0800</pubDate>
+<category>安全逆向</category>
+<description>这条推文在讲：磁盘清理小工具 Kanso（可视化 vibe）。我的判断：涉及灰区或账号风险，最多当风险提示，不要照做或去来路不明的渠道。</description>
+</item>
+<item>
+<title>卧槽！不入创造者计划也能发帖赚钱！
+
+提现秒到支付宝！发个帖子就润了76美刀！
+
+在 𝕏 发帖也能赚到真金白银：https://tutti.so/join?ref=45Z9HV  https://twitter.com/youtiao99/status/2111280510995734725</title>
+<link>https://x.com/youtiao99/status/2117284420013166898</link>
+<guid isPermaLink="true">https://x.com/youtiao99/status/2117284420013166898</guid>
+<pubDate>Tue, 03 Nov 2026 12:18:38 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这条推文在讲：tutti.so 发帖赚钱：晒单提现 76 刀到支付宝。我的判断：这类帖常见宣传口径，日报里通常没有成交证据，先当信息差话术看，别按数字规划。</description>
+</item>
+<item>
+<title>田曦薇车展粉丝互动，疑似走光</title>
+<link>https://x.com/ymm779/status/2117421668499161578</link>
+<guid isPermaLink="true">https://x.com/ymm779/status/2117421668499161578</guid>
+<pubDate>Tue, 03 Nov 2026 12:13:12 +0800</pubDate>
+<category>行业观察</category>
+<description>这条推文在讲：田曦薇车展粉丝互动视频。我的判断：信息主要在视频或图片里，文字能核对的有限，感兴趣再点开原帖。</description>
+</item>
+<item>
+<title>Grok Bot 能自动运营小红书了，我又找到 5 个不错的 MCP 和 Skill
+
+前面我分享过 Grok Bot 接入美团、瑞幸、滴滴这些国内服务，没想到继续找了一圈，又发现不少有意思的项目
+
+以前一直觉得 Grok Bot 对国内生态的支持不够完善，现在发现很多事情已经有现成的 MCP、Skill 和 CLI 可以使用了
+
+这次我整理了另外 5 个，尤其是前面几个，对经常做内容运营的朋友很有帮助
+
+1、小红书｜社区 MCP
+
+这个我觉得非常值得折腾，GitHub 上已经有 1.6 万多个 Star 了
+
+支持搜索小红书笔记、查看评论、获取内容详情，还能发布图文和视频
+
+如果你和我一样，经常在 X 上收集 AI 内容，完全可以考虑让 Grok Bot 帮你整理素材，再同步到小红书
+
+https://github.com/xpzouying/xiaohongshu-mcp
+
+2、抖音｜官方 MCP 服务广场
+
+没想到抖音自己也已经开放了 MCP 服务广场
+
+包括视频搜索、图文搜索、获取跳转链接等能力，开发者可以申请接入
+
+以后想让 Grok Bot 帮你收集抖音热点、查找相关视频，就多了一种官方接入方式
+
+不过部分能力还需要申请审核，并不是装上就能直接使用
+
+https://developer.open-douyin.com/docs/resource/zh-CN/dop/ability/mcp-service/mcp-service-desc
+
+3、B 站｜社区 MCP
+
+这个也挺有意思，社区已经有人把 B 站封装成了 MCP
+
+支持视频搜索、读取字幕和弹幕、分析评论，还能管理动态和视频投稿
+
+我比较感兴趣的是字幕和评论，直接让 Grok Bot 整理一个视频的重点，再看看评论区都在讨论什么
+
+https://github.com/adoresever/bilibili-mcp
+
+4、飞猪｜官方 Skill
+
+这个是阿里官方开放的，支持查询酒店、机票和景点
+
+直接告诉 Agent 想去哪里，就可以帮你搜索航班、推荐酒店和整理旅行计划
+
+而且还有一个比较有意思的推广计划，开发者符合条件的话，可以通过推荐酒店等商品获得佣金
+
+https://flyai.open.fliggy.com/
+
+5、企业微信｜官方 CLI + Skill
+
+飞书我之前已经分享过了，没想到企业微信也有自己的官方 CLI
+
+支持文档、智能表格、日历、会议、待办和微盘等功能，还能通过扫码完成授权
+
+如果你平时主要使用企业微信办公，也可以考虑交给 Grok Bot 来管理
+
+https://github.com/WecomTeam/wecom-cli
+
+我觉得这几个项目都挺有代表性的
+
+以前想让 Grok Bot 接国内平台，很多时候还得自己研究接口，现在有不少现成的项目可以直接拿来配置了
+
+不过要注意，官方接口和社区 MCP 不是一回事，部分需要申请权限，本地运行的 MCP 也可能需要额外配置才能让 Grok Bot 调用
+
+这 5 个里面，我个人最想折腾的还是小红书和 B 站
+
+毕竟我现在主要在 X 上写内容，如果能直接让 Grok Bot 帮我打通几个国内内容平台，那就方便太多了
+
+Grok Bot 的玩法真的是越来越多了，国内生态这块也开始慢慢补上来了</title>
+<link>https://x.com/xiaomovps/status/2117268289038770660</link>
+<guid isPermaLink="true">https://x.com/xiaomovps/status/2117268289038770660</guid>
+<pubDate>Tue, 03 Nov 2026 12:13:00 +0800</pubDate>
+<category>日常生活</category>
+<description>这条推文在讲：小红书/抖音/B站 MCP + 飞猪 Skill + 企微 CLI 清单。我的判断：结合日报核对，xpzouying/xiaohongshu-mcp 小红书社区 MCP · ★16859 · Go。</description>
+</item>
+<item>
+<title>这绝对是 Claude Code 最危险、也是最暴力的玩法之一
+
+海外开发者用开源的machine-skill，仅一行提示词，让 Claude Code手搓了一个包含 3,597 个零件的航空涡扇发动机！
+
+最终交付给你一个单页高清HTML
+不仅支持油门推拉、整机爆炸图拆解、剖面透视，还是一个直接代码生成带物理载荷计算的精密机械，当大模型开始掌握参数化工业结构的时候，传统昂贵的 CAD 软件估计要开始冒冷汗了。</title>
+<link>https://x.com/cfenghub/status/2117404388041835005</link>
+<guid isPermaLink="true">https://x.com/cfenghub/status/2117404388041835005</guid>
+<pubDate>Tue, 03 Nov 2026 12:11:39 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文在讲：machine-skill + Claude Code 手搓涡扇发动机 HTML。我的判断：按日报口径，先看它讲的事实能否打开核对；作者的夸张表述先当主张，不先当结论。</description>
+</item>
+<item>
+<title>我做了一个白嫖号池，各平台的会员账号免费共享！包括：爱奇艺、腾讯视频、优酷、芒果TV、哔哩哔哩、百度网盘、阿里云盘、夸克网盘、UC网盘、迅雷、QQ音乐、网易云音乐、酷我音乐、酷狗音乐、喜马拉雅、樊登读书、WPS。
+① 优先用官方电脑客户端登录，网页端风控最严（实测爱奇艺会强制扫码）；② 挑发布时间最新的号，发布 10 分钟内最稳；③ 别改密码、别绑自己手机号、一号只登一台设备。
+连接https://fuzhang.net/vip/</title>
+<link>https://x.com/HackGHT/status/2117202372955103669</link>
+<guid isPermaLink="true">https://x.com/HackGHT/status/2117202372955103669</guid>
+<pubDate>Tue, 03 Nov 2026 01:47:44 +0800</pubDate>
+<category>安全逆向</category>
+<description>这条推文主要内容是：我做了一个白嫖号池，各平台的会员账号免费共享！包括：爱奇艺、腾讯视频、优酷、芒果TV、哔哩哔哩、百度网盘、阿里云盘、夸克网盘、UC网盘、迅雷、QQ音乐、网易云音乐、酷我音乐、酷狗音乐、喜马拉雅、樊登读。我的判断：涉及灰区或账号风险，最多当风险提示，不要照做或去来路不明的渠道。</description>
+</item>
+<item>
+<title>这网站居然是免费的
+https://usevitrum.com
+
+可以把任意 SVG/PNG 等 logo 转成 3D 图标，并导出 PNG/GLB /STL 还有好几种材质 并且完全本地化 做的太精致了吧</title>
+<link>https://x.com/vikingmute/status/2116875975426560446</link>
+<guid isPermaLink="true">https://x.com/vikingmute/status/2116875975426560446</guid>
+<pubDate>Tue, 03 Nov 2026 01:45:58 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文在讲：Vitrum：本地 logo→3D（免费）。我的判断：按日报口径，先看它讲的事实能否打开核对；作者的夸张表述先当主张，不先当结论。</description>
+</item>
+<item>
+<title>抖音一个新账号
+
+把小学英语课本内容做成短剧了
+
+精准锁定了宝爸宝妈这个群体，后期变现能力不可估量
+
+俩月涨了50w粉丝
+
+ai真是帮了好多创作者 致富👀</title>
+<link>https://x.com/yonex_liu/status/2117267472860750096</link>
+<guid isPermaLink="true">https://x.com/yonex_liu/status/2117267472860750096</guid>
+<pubDate>Tue, 03 Nov 2026 01:45:57 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这条推文在讲：小学英语课本短剧号两月涨粉约 50 万。我的判断：这类帖常见宣传口径，日报里通常没有成交证据，先当信息差话术看，别按数字规划。</description>
+</item>
+<item>
+<title>商机：AI 婚纱照修图，这个市场应该挺大的。</title>
+<link>https://x.com/wym668/status/2116858629618094110</link>
+<guid isPermaLink="true">https://x.com/wym668/status/2116858629618094110</guid>
+<pubDate>Tue, 03 Nov 2026 01:45:57 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这条推文在讲：商机：AI 婚纱照修图。我的判断：这类帖常见宣传口径，日报里通常没有成交证据，先当信息差话术看，别按数字规划。</description>
+</item>
+<item>
+<title>Si estás construyendo con IA, guarda esto.
+
+GitHub → control de versiones (gratis) 
+Claude → coding ($20/mes) 
+Namecheap → dominio ($12/año) 
+Cloudflare → DNS (gratis) 
+Vercel → deploy (gratis)
+
+Clerk → autenticación (gratis) 
+Supabase → backend + base de datos (gratis) 
+Upstash → Redis (gratis) 
+Pinecone → vector DB (gratis)
+
+Resend → emails (gratis) 
+Stripe → pagos (2.9% por transacción) 
+PostHog → analytics (gratis) 
+Sentry → error tracking (gratis)
+
+Costo total para correr tu startup: ~$20 al mes.
+
+Sin servidores. 
+Sin equipo de DevOps. 
+Sin necesidad de funding.
+
+Solo una idea y conexión a internet.
+
+Nunca había sido tan barato construir con IA.
+
+Guarda este post.
+
+Te va a servir cuando quieras lanzar tu próximo proyecto.</title>
+<link>https://x.com/0xSixtos/status/2117017322455961819</link>
+<guid isPermaLink="true">https://x.com/0xSixtos/status/2117017322455961819</guid>
+<pubDate>Tue, 03 Nov 2026 01:43:35 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这条推文在讲：AI 创业栈约 $20/月清单（西语）。我的判断：这类帖常见宣传口径，日报里通常没有成交证据，先当信息差话术看，别按数字规划。</description>
+</item>
+<item>
+<title>ESTO ES RELAMENTE P*TAMENTE PELIGROSO...
+
+el creador de REA acaba de soltar 20 repos de GitHub para montarte un p*to estudio de ingeniería inversa:
+
+[01] núcleo de análisis
+&gt; REA: un único MCP que se conecta a todo http://github.com/morluto/rea
+&gt; Ghidra: decompilador, gratis http://github.com/NationalSecuri…
+&gt; GhidraMCP: deja que tu agente maneje Ghidra http://github.com/LaurieWired/Gh…
+&gt; ida-pro-mcp: conecta tu agente a IDA Pro http://github.com/mrexodia/ida-p…
+
+[02] móvil y apps
+&gt; jadx: convierte APKs de Android de vuelta a Java http://github.com/skylot/jadx
+&gt; Apktool: desmonta APKs y vuelve a montarlas http://github.com/iBotPeaches/Ap…
+&gt; Frida: engánchate a las apps mientras se ejecutan http://github.com/frida/frida
+&gt; ILSpy: decompila .NET http://github.com/icsharpcode/IL…
+
+[03] binarios y bajo nivel
+&gt; radare2: framework de RE que vive en tu terminal http://github.com/radareorg/rada…
+&gt; x64dbg: depurador para Windows http://github.com/x64dbg/x64dbg
+&gt; ImHex: editor hexadecimal con su propio lenguaje de patrones http://github.com/WerWolv/ImHex
+&gt; angr: motor de ejecución simbólica http://github.com/angr/angr
+
+[04] red y ejecución
+&gt; mitmproxy: se pone en medio y lee el tráfico http://github.com/mitmproxy/mitm…
+&gt; dnSpy: depura y edita apps .NET http://github.com/dnSpyEx/dnSpy
+&gt; rizin: el fork de radare2 http://github.com/rizinorg/rizin
+&gt; raddebugger: el depurador de Epic Games http://github.com/EpicGames/radd…
+
+[05] reconstruir y verificar
+&gt; awesome-ai-reverse-engineering: 122 repos, todos puntuados http://github.com/zhuyansen/awes…
+&gt; awesome-reverse-engineering: seleccionado por el creador de REA http://github.com/morluto/awesom…
+&gt; flujos de REA: prompts de investigación listos para usar, vienen con REA
+&gt; bucle clean-room: SPEC.md, oráculos y comprobaciones hasta que coincida
+
+cómo funciona: binario -&gt; REA -&gt; SPEC.md -&gt; reconstruir -&gt; oráculo -&gt; reintentar
+
+guárdate esto, apúntalo a cualquier app y mira cómo se explica sola.</title>
+<link>https://x.com/robiartec/status/2116945895015231669</link>
+<guid isPermaLink="true">https://x.com/robiartec/status/2116945895015231669</guid>
+<pubDate>Tue, 03 Nov 2026 01:42:23 +0800</pubDate>
+<category>安全逆向</category>
+<description>这条推文在讲：REA 作者放出约 20 个逆向相关仓库。我的判断：结合日报核对，星数极高请自核 · ★426901 · TypeScript。</description>
+</item>
+<item>
+<title>周一大厂同学上班了呀，Mika 还能好吗？🥺  https://twitter.com/wangzan101/status/2115957353648664966</title>
+<link>https://x.com/wangzan101/status/2117055234233245984</link>
+<guid isPermaLink="true">https://x.com/wangzan101/status/2117055234233245984</guid>
+<pubDate>Tue, 03 Nov 2026 01:39:13 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文在讲：Mika 周一续帖（指向此前 Phone Agent）。我的判断：按日报口径，先看它讲的事实能否打开核对；作者的夸张表述先当主张，不先当结论。</description>
+</item>
+<item>
+<title>在杭州做 AI 的朋友越来越多了。我整理了一份 base 杭州的 AI 从业者和博主名单，想认识杭州 AI 圈的朋友可以关注一下 👇
+
+🏘️【社区和线下活动】
+1. @tualatrix 图拉鼎：住在良渚的资深开发者，每周四在良渚办「疯狂星期四」Builder 聚会，是杭州 AI 线下圈子很好的入口。
+2. @ArtistZhou：和光 AI 空间的发起人，在杭州办东站共居和 AI 夜校，长期组织线下交流。
+3. @Jiayi_aijia 佳一：从深圳搬到杭州，是哥飞社群杭州活动的发起人，经常组织出海和 AI 产品人的聚会。
+4. @0xClareYang：Midnight 杭州 Builder Lab 的组织者，在杭州做 OPC 一人公司，连接 AI 和 Web3 的 builder。
+5. @SkyBitShy：同样参与组织 Midnight Hangzhou，关注 AI 和 Web3 方向。
+6. @KOSX_ai：在杭州持续办 AI Meetup 和 Workshop 的创作者社区，适合想上手实操的朋友。
+7. @GodlyAlphaM：Omarchy 杭州 Meetup 的组织者，聚集喜欢折腾开发环境和工具的技术人。
+8. @useless_liu：和杭州松果 OPC 开源空间关系密切，关注一人公司和开源社区。
+9. @sweeetmonkee 沈老板：在良渚生活了 17 年，现在是一家 AI 孵化器的合伙人，往返杭州和大阪。
+10. 即刻 王按捺 Ana：做 OPC 一人公司孵化，经常在杭州办 Demo 沙龙。
+11. 即刻 自由良渚 AI 实验室：在良渚办「AI 造浪者」等线下活动。
+
+👨‍💻【创业者和实战派】
+12. @chunxiangai 赵纯想：laper .ai 等产品的创始人，团队在拱墅 loft49，分享 AI 产品和创业的一线经验。
+13. @bozhou_ai 泊舟：长期做 AI Coding 和 Agent 实战教程，也帮老板们搭 AI 工具和工作流，干货很多。
+14. @xmmxovo 西门聪明蛋：做产品和自媒体，专注软件出海，分享从做产品到获客的实战经验。
+15. @stark_nico99 Nicolechan：YouMind 社区增长负责人，分享 AI 产品的增长和社区运营方法。
+16. @Aoyi21 奥一：杭州本地的创业者，实践用 AI 撑起一家公司，记录一路上的方法和思考。
+17. @czzzzzzJ_ 麦当：前大厂测试，现在是 AI 一人公司主理人，在杭州注册了一人公司，分享独立创业的全过程。
+18. @hezhiqianye 江辰：NeonBit（杭州映构智能）的创始人，做 AI 产品创业。
+19. @cnzhihao 智昊：带团队做 FDE，帮企业把 AI 接进真实的业务流程，关心 AI 落地的朋友值得关注。
+20. @zengge1984 浙大曾哥：前阿里 AI，现在做企业 AI 培训、获客和 FDE，聊 AI 怎么在商业上真正用起来。
+21. @LyuVincent Vincent：医疗 AI 评测平台 PangolinLab 的创始人，关注 AI 在医疗场景的落地。
+22. @elysejingqi elyse：杭州时空智汇的创始人，账号刚起步。
+23. @banwenpeace 李半文：在杭州和深圳两地跑，做 AI 营销和出海。
+
+🧑‍🔬【工程、产品和设计】
+24. @Mantou_Studio_ 馒头：自称不是程序员，却靠 AI 一个人做出了剪辑软件，是 AI 编程能力的真实案例。
+25. @sunnyygao Sunny Gao：开源 builder，做 MindFly Lab，参与 Apache Answer 社区，关注开源和 AI 工具。
+26. @maoxunxing 毛毛星：在网易和阿里做过十多年前端，现在接 FDE 和 AI 咨询，技术功底扎实。
+27. @JiangK82705 蒋云何：芯片软件公司的 AI 负责人，分享 AI 在企业里落地的真实需求和经验。
+28. @jiusanzhou 周筱鲁：做 LLM 推理和 GPU 方向的 AI Infra 工程师，技术硬核。
+29. @BruceDu521 Bruce Du：全栈和平台工程背景，专注 AI Agent 基础设施。
+30. @spikez edward：既做设计又写代码的独立开发者，作品完成度很高。
+31. @suyuchen520463：产品经理兼独立开发，记录用 AI 做产品的过程。
+32. @Tensor1992 Tensor：大模型方向的研究者，关注 Agent 开发。
+33. @MaxMa_27 Max Ma：大厂 AI 赛道的 HRBP，想了解 AI 岗位和人才行情可以关注。
+
+💮【内容、营销和设计】
+34. @Astronaut_1216 阿杭：连续创业者，做 AI 工具测评和社群，内容更新很勤。
+35. @bbkirstry 小晚不在：做品牌营销和 AI 自媒体，分享 AI 时代的内容和营销玩法。
+36. @Nutllwhy 栗噔噔：前腾讯产品经理，RATATA 的创始人，做 AI 产品和内容。
+37. @hellosky567 四丐：前阿里设计师，现在做 AI 设计和个人事业，分享设计师怎么用好 AI。
+38. @tanglele0318 木渡川：独立设计师，经常分享 Agent 工作流和 AI 设计实践。
+39. @helin021798 河林：在萧山，前 MCN 项目负责人，做电商场景的 AI 落地和培训。
+40. @binbinpm 彬彬：前 AI 产品经理，现在做一人公司和 AI 自媒体。
+41. @momentafloat：关注医药和 AI 结合的新账号。
+42. 唐卡 Tangka（tangka .online）：AI 独立开发者，也在做公众号内容。
+
+💻【大厂和模型圈】
+43. @JustinLin610 Junyang Lin：通义千问团队的核心成员，关注开源大模型一定要关注。
+44. @huybery Binyuan Hui：参与 Qwen 系列模型研发，聊代码模型和大模型进展。
+45. @ModelScope2022：阿里魔搭社区的官方账号，第一时间发布开源模型和社区动态。
+
+名单会持续更新，漏了谁欢迎补充。也在杭州的朋友，欢迎找我线下喝咖啡聊聊 ☕</title>
+<link>https://x.com/JamesX_ai/status/2117074877496914246</link>
+<guid isPermaLink="true">https://x.com/JamesX_ai/status/2117074877496914246</guid>
+<pubDate>Tue, 03 Nov 2026 01:38:41 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文在讲：杭州 AI 从业者 / 线下活动名单。我的判断：按日报口径，先看它讲的事实能否打开核对；作者的夸张表述先当主张，不先当结论。</description>
+</item>
+<item>
+<title>AI图片生成大屏✨
+最近开始尝试把一些生物元素融进大屏设计，这次是🦋，采用了3个skill还原大屏，主视觉是我开源的3DMap Skill，后续会把最近调整的新样式传到Github，敬请期待。
+https://github.com/songsummer920-dazzle/three-scope-map-skill/tree/main
+Built with Three.js + Vue.
+#ThreeJS #WebGL #DataViz #Vue #FUI  #Codex #UIUXDesign</title>
+<link>https://x.com/songsummer920/status/2117098099298754708</link>
+<guid isPermaLink="true">https://x.com/songsummer920/status/2117098099298754708</guid>
+<pubDate>Tue, 03 Nov 2026 01:38:04 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文在讲：AI 大屏 + 开源 3DMap Skill。我的判断：结合日报核对，songsummer920-dazzle/three-scope-map-skill 3D Map Skill · ★614 · Vue。</description>
+</item>
+<item>
+<title>逆向工程界这两天杀出一个核弹级 Rust 新项目：craft-anything。
+
+它的定位极其暴力：
+不只是看懂封闭软件的代码，而是彻底观测它的底层工作原理，并在理解的基础上，直接帮你克隆重构出一套属于自己的原生软件！
+
+传统 IDA Pro 或 Ghidra 只是把汇编翻译成死板的伪代码，而 craft-anything 走的是系统级全景观测：
+
+· 沙箱内自动抓包与 Hook：丢进一个未知的应用或前端包，它自动记录所有系统调用、内存状态机迁移与网络私有协议
+· 拓扑重构架构图：内置符号执行引擎，把乱成一团的 API 请求和事件流，自动还原成清晰的业务架构交互图
+· 直接生成骨架代码：结合 Coding Agent，直接输出结构清晰的模块化规范与原生复刻代码
+
+不管是想扒大厂闭源软件的底层私有协议，还是想搞 Clean-Room 净室逆向手搓原生替代品，原本需要几天的人工逆向分析，现在几分钟内搞定。
+
+纯 Rust 打造，内存占用极低。搞安全、逆向和底层架构的兄弟建议直接马住！
+👉 开源地址：https://github.com/storytold/craft-anything #Rust #AI #开源</title>
+<link>https://x.com/mingzi206/status/2117093182441972165</link>
+<guid isPermaLink="true">https://x.com/mingzi206/status/2117093182441972165</guid>
+<pubDate>Tue, 03 Nov 2026 01:36:57 +0800</pubDate>
+<category>安全逆向</category>
+<description>这条推文在讲：craft-anything：Rust 观测闭源并辅助复刻。我的判断：结合日报核对，storytold/craft-anything Rust 观测/复刻软件 · ★8193 · Rust。</description>
+</item>
+<item>
+<title>啊，我说andrej karpathy从哪获取的HackerNews数据开发的HackerTube。
+
+原来 Huggingface 上能直接可以下载 12G 的数据。
+
+刚看到有人做了HackerBooks 网站。
+
+有了这个数据集，可以玩的东西很多啊！
+
+数据下载地址见评论区</title>
+<link>https://x.com/vista8/status/2117144714516517148</link>
+<guid isPermaLink="true">https://x.com/vista8/status/2117144714516517148</guid>
+<pubDate>Tue, 03 Nov 2026 00:48:52 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文在讲：HF 可下 12G HN 数据；另有 HackerBooks。我的判断：按日报口径，先看它讲的事实能否打开核对；作者的夸张表述先当主张，不先当结论。</description>
+</item>
+<item>
+<title>一定要往死里培养自己这些方面内容：
+
+1、练沉稳
+控制自己炫耀的欲望，低调做人。
+
+​2、练胆量
+胆量不是天生的气质，而是反复训练出来的底气。先动手，再完美。想做一件事，别等“准备好”。你永远等不到完美的时机，只会等到别人把机会拿走。
+
+​3、练口才
+口才不是嘴皮子功夫，而是思维的外显。厉害的人不是一直在说，而是知道什么时候不说。
+
+​别人情绪激动时不接茬，对方语焉不详时不追问，自己没想清楚时不硬撑。沉默不是冷场，是你在掌控节奏。
+
+​4、练身体
+身体不是革命的本钱，是革命本身。熬夜不叫努力，叫透支。
+
+​①.给自己定死规矩：晚上11点后不做任何重要决定，不刷任何刺激情绪的内容。睡够7小时的人，比睡5小时的人，决策效率高30%以上。这不是玄学，是科学。
+
+​​②每天坚持20分钟的中高强度运动，足以让大脑分泌足够的多巴胺和BDNF（脑源性神经营养因子）。你以为是意志力撑着你，其实是好身体在托着你。
+
+​5、练专注
+①．做事时把手机调成静音，一次只盯一件事，不被弹窗消息勾走注意力；
+​②．被打断后，花10秒记下思路再处理别的，回头能快速接上文脉。
+
+​​​6、练狠心
+①．该拒绝时别含糊，别人的期待不是你的责任，学会把“我没空”说出口；
+​②．对拖延症下狠手，定好的计划哪怕熬夜也要做完，别给借口留缝隙。
+
+​7、练复盘
+①. 睡前花五分钟想：今天哪些事做得好，哪些可以改进，不用写长篇大论，记在手机备忘录里就行；
+​②. 别总揪着失误不放，重点是“下次怎么能更好”，复盘是为了轻装上阵，不是跟自己过不去。
+
+​8、练格局
+①．多读书，提升认知范围；
+②．明确目标，不玻璃心，允许一切发生；
+③．知世故而不世故，保持内心的纯粹
+
+人生最靠谱的投资，从来都是修炼自己。把每一次挑战都当成打磨的机会，把每一次困境都化作成长的养分，终会在时光里，活成自己最坚实的依靠。
+
+.</title>
+<link>https://x.com/SoulSloop99/status/2117114729474732219</link>
+<guid isPermaLink="true">https://x.com/SoulSloop99/status/2117114729474732219</guid>
+<pubDate>Tue, 03 Nov 2026 00:48:22 +0800</pubDate>
+<category>行业观察</category>
+<description>这条推文在讲：励志长文：练沉稳/胆量/口才等。我的判断：按日报口径，先看它讲的事实能否打开核对；作者的夸张表述先当主张，不先当结论。</description>
+</item>
+<item>
+<title>https://twitter.com/0x_meden/status/2115413280969646195</title>
+<link>https://x.com/hongseyanqiu/status/2117085344424473080</link>
+<guid isPermaLink="true">https://x.com/hongseyanqiu/status/2117085344424473080</guid>
+<pubDate>Tue, 03 Nov 2026 00:47:13 +0800</pubDate>
+<category>行业观察</category>
+<description>这条推文在讲：几乎无正文、主要为媒体。我的判断：按日报口径，先看它讲的事实能否打开核对；作者的夸张表述先当主张，不先当结论。</description>
+</item>
+<item>
+<title>我特喵的笑死了，今天用 Claude 调 Blender/写代码 建模，这个效果，绷不住了🤣
+
+AI建模这块，还是得交给专业 3D 模型，推荐一些平台、开源模型、开源工具：
+
+专业平台：
+1、Hi3D：羽毛、刻字这种微细节特别强，8K 贴图，有官方 MCP
+2、Tripo：几何和拓扑好，做游戏资产很顺手
+3、Meshy：贴图、3D 打印、自动绑骨一条龙，插件最全
+4、Rodin：写实贴图和精细细节
+5、混元 3D：最多吃 8 张多视图，写实向
+
+开源模型：
+1、Hi3D V1.0：刚开源，给参考图和粗模，吐出高精度几何（不带贴图，要 N 卡）
+2、Hunyuan3D 2.1：腾讯开源，Mac 也能跑
+3、TRELLIS.2：微软开源，MIT 能商用，社区已经有 Mac 版
+
+开源 Skills / MCP：
+1、MCP for Blender：3 万多 star，让 Claude 直接操作 Blender，还能调 Meshy、Tripo、Rodin、混元
+2、blender-skills：针对 Blender 5.2，验收、烘焙、绑骨、导出都有
+3、threejs-skills：做网页 3D 必装，跟着最新版 three.js 走
+4、PINOC MCP：生成带骨骼的角色，动作库免费，动作还能套到自己的模型上</title>
+<link>https://x.com/gkxspace/status/2116842188399325364</link>
+<guid isPermaLink="true">https://x.com/gkxspace/status/2116842188399325364</guid>
+<pubDate>Tue, 03 Nov 2026 00:46:49 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文在讲：Claude×Blender 翻车；推荐 Hi3D/Tripo/Meshy。我的判断：按日报口径，先看它讲的事实能否打开核对；作者的夸张表述先当主张，不先当结论。</description>
+</item>
+</channel>
+</rss>

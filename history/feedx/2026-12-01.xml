@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedx.xml</link>
+<description>@vevenlcf3 每日转发的 X 推文</description>
+<item>
+<title>Son 30 günde açılmış olmasına rağmen en çok para kazanan YouTube kanalları.
+
+Burası bir ilham hazinesi.</title>
+<link>https://x.com/kolcunet/status/2127422572245729606</link>
+<guid isPermaLink="true">https://x.com/kolcunet/status/2127422572245729606</guid>
+<pubDate>Tue, 01 Dec 2026 23:03:43 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这条推文在讲：@kolcunet 用一张图展示「近 30 天新开却最赚钱的 YouTube 频道」，称为灵感来源。我的判断：结合日报核对，「卖 Skill 比卖软件快」和「近 30 天新开 YouTube 频道最赚钱」是宣传与截图，不是已核实的副业路径 作者号召去卖 Skill，并给出支付宝 SkillPay 商品页和接入站。</description>
+</item>
+<item>
+<title>百度文心 Unlimited SVG 发布，实现像人类画师临摹作品的方式，一笔一画复刻原始图像，最终输出高度可编辑、可修改 SVG 矢量图。
+
+最更令人吃惊的是，这是个只有0.5B 激活参数的小模型，岂不是普通笔记本电脑就能部署了？！
+
+要知道，把复杂图像转换为结构化的 SVG 格式的强视觉感知能力，以前都是Fable 5.2 和 GPT-6.2 Astra这种模型才有的。小模型能实现这种能力，功德无量啊！
+
+模型能实时生成超 1万 Token 的复杂 SVG 内容，生成速度也超快。
+
+效果演示如下，最后有开源地址，今天抽空部署实测。
+
+#文心 #UnlimitedSVG #无限SVG #百度</title>
+<link>https://x.com/vista8/status/2127607056085688816</link>
+<guid isPermaLink="true">https://x.com/vista8/status/2127607056085688816</guid>
+<pubDate>Tue, 01 Dec 2026 12:55:44 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文在讲：@vista8 介绍文心 Unlimited SVG，称 0.5B 激活参数即可生成复杂可编辑矢量图；开源地址在同一线程下一条。我的判断：结合日报核对，现场核对： 公开存在，Python，MIT，约 1,233 星、85 个 fork，创建于 2026-11-25。</description>
+</item>
+<item>
+<title>卧槽！AI做设计最大的短板——审美，正在被这6个GitHub Skill补齐！
+
+不管是设计师、UI前端开发，还是外贸跨境、独立站创业者，真得研究一下！
+
+为什么别人用AI做出来的网站像苹果官网，你做出来的却满屏紫色渐变、圆角卡片，一眼就是廉价AI味？
+
+给你的Codex、Claude Code装上这6个设计Skill试试！
+
+1. Canvas Design｜平面设计神器
+
+Anthropic官方推出的设计Skill。
+
+专门提升AI的平面设计能力，适用于商业海报、创意广告、品牌视觉、产品宣传图等场景。
+
+无论是包豪斯、国潮、杂志排版、极简主义、手绘插画，还是创意拼贴，都能让AI按照明确的设计理念完成创作。
+
+GitHub：
+https://github.com/anthropics/skills/tree/main/skills/canvas-design
+
+2. Unslop｜专治廉价AI审美
+
+这个Skill简直就是来给AI治丑的！
+
+千篇一律的卡片布局、毫无层次的排版、滥用渐变、缺乏设计感的配色……
+
+它专门针对这些常见问题进行优化。
+
+无论是品牌官网、产品落地页、登录页面、数据看板，还是移动端APP，都可以让AI重新审视设计细节，减少模板感。
+
+GitHub：
+https://github.com/heydamir/unslop
+
+3. Hallmark｜50多种专业设计风格
+
+相当于给AI装了一套专业设计风格库！
+
+极简主义、瑞士平面设计、复古风、杂志风、粗野主义、现代商业风格……
+
+每种风格都有独立的视觉语言、字体搭配、排版逻辑和色彩体系。
+
+不用再反复跟AI说「帮我设计得高级一点」，直接指定设计风格就行。
+
+GitHub：
+https://github.com/nutlope/hallmark
+
+4. Awesome Design MD｜大厂设计规范库
+
+做独立站、品牌官网、SaaS产品的，重点研究这个！
+
+它把众多知名品牌的设计语言整理成了AI能够理解的DESIGN.md文件。
+
+包括品牌配色、字体体系、页面布局、组件规范和视觉风格。
+
+比如你喜欢苹果的极简设计、Stripe的科技感、Linear的高级质感，就可以让AI参考对应的设计规范，结合自己的产品重新设计。
+
+GitHub：
+https://github.com/VoltAgent/awesome-design-md
+
+5. UI/UX Pro Max｜AI产品设计总监
+
+专门针对网页、APP、独立站等产品的UI/UX设计。
+
+根据原口播介绍，内置：
+
+- 80多种UI设计风格。
+- 近200种专业配色方案。
+- 70多种字体搭配。
+- 不同行业的设计规范及交互方案。
+
+它可以根据你的行业、产品定位和目标用户，匹配合适的设计体系。
+
+做奢侈品独立站和做金融数据看板，显然不能用同一套设计逻辑！
+
+GitHub：
+https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+
+6. Emil Kowalski Skills｜高级交互动效
+
+前面几个解决静态审美，这个专门解决动态审美！
+
+页面切换、按钮反馈、弹窗动画、卡片交互、菜单展开、微交互设计……
+
+重点打磨动画时长、缓动曲线、过渡效果等容易被忽视的细节。
+
+让AI做出来的网站不仅看着高级，用起来也更加丝滑自然！
+
+GitHub：
+https://github.com/emilkowalski/skills
+
+---
+
+这6个Skill怎么安装？
+
+直接把对应的GitHub地址交给Codex或者Claude Code，发送以下指令：
+
+「阅读该GitHub项目的官方文档，按照安装指南将其部署为可调用的设计Skill，并检查是否能够正常使用。」
+
+之后做网站、海报、品牌视觉或者UI设计时，让AI根据任务调用对应的Skill即可。
+
+尤其是做外贸跨境的，以前找人设计品牌官网、独立站、产品海报、广告落地页，随随便便就得花几千上万。
+
+现在完全可以尝试用AI搭建一套自己的品牌视觉设计工作流。
+
+AI已经让代码变得越来越便宜，接下来真正拉开产品差距的，可能就是审美！
+
+别光顾着给AI升级智商了，也该给它升级一下审美了！</title>
+<link>https://x.com/RachidSettas/status/2127427890119606298</link>
+<guid isPermaLink="true">https://x.com/RachidSettas/status/2127427890119606298</guid>
+<pubDate>Tue, 01 Dec 2026 07:13:04 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文在讲：@RachidSettas 推荐 6 个设计向 GitHub Skill，称可补上 AI 审美短板，并给出安装思路。我的判断：结合日报核对，不要一次全装 你于 00:26–07:13 连续转发三条相关帖；仓库均真实，其中 anthropics/skills 下的 canvas-design 是官方目录，其余为第三方，星数从约 2.5 万到约 15.7 万不等，多数在 2026-03 至 2026-10 已存在，并非今天才出现。</description>
+</item>
+<item>
+<title>裁员的流程全部走完，离职的走了，留下的也下班了。坐在空荡荡的办公室里，突然安静下来，反而觉得内心挺平静的
+
+之前一直忙着救火、算账、做决定，现在终于有时间一个人静静思考。有些阵痛虽然难受，但也是为了能活下去，更是为了一个全新的开始
+
+接下来的方向很明确，不贪大，求稳，求变：
+
+1、All in AI，重塑工作流。 不再只是把AI当成辅助工具，而是要更深入地用起来，从底层逻辑去建造一个真正AI Native的精悍组织，用极致的人效跑通业务
+
+2、死守现金流，保证收入为正。 抛掉不切实际的幻想，每一分钱都花在刀刃上，先让公司活着挺过这个寒冬
+
+商业世界里没有永远的顺风顺水，既然冬天已经来了，那就穿好衣服，轻装上阵，踏踏实实把眼前的事做好
+
+翻篇了，继续往前走，keep building！！
+
+谢谢大家！！！</title>
+<link>https://x.com/Jackie1101081/status/2127367913686565330</link>
+<guid isPermaLink="true">https://x.com/Jackie1101081/status/2127367913686565330</guid>
+<pubDate>Tue, 01 Dec 2026 07:12:38 +0800</pubDate>
+<category>求职</category>
+<description>这条推文在讲：@Jackie1101081 写裁员流程结束后的平静，以及 All in AI、守住现金流的下一步。我的判断：结合日报核对，三条关于裁员、30–40 岁和幸存者偏差的帖是个人叙述或截图主张，没有可执行的产品步骤 ，写裁员流程走完后的平静，以及 All in AI、死守现金流的个人计划，这是作者自己的处境与打算。「哈佛：一定要极度珍惜自己的 30-40 岁」，所附为多张图片，本报告未核对图片是否来自哈佛正式研究或出版物。，用创业者旧办公照讨论幸存者偏差：成功之后旧物才被说成起点。后。</description>
+</item>
+<item>
+<title>😭 感谢大家的认可，都去卖 Skill ！ 赚钱比卖软件快！
+
+信息差，冲冲冲 ，可以看看我是怎样的：https://skillpay.alipay.com/shelf/product?productId=P0806000215840012&amp;merchantId=2088002462479468
+
+要自己卖就通过这个接入：https://skillpay.alipay.com/  https://twitter.com/mileson07/status/2127067469160530386</title>
+<link>https://x.com/Mileson07/status/2127226280072577508</link>
+<guid isPermaLink="true">https://x.com/Mileson07/status/2127226280072577508</guid>
+<pubDate>Tue, 01 Dec 2026 07:08:31 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这条推文在讲：@Mileson07 号召去卖 Skill，并指向支付宝 SkillPay 商品页与接入站。我的判断：结合日报核对，「卖 Skill 比卖软件快」和「近 30 天新开 YouTube 频道最赚钱」是宣传与截图，不是已核实的副业路径 作者号召去卖 Skill，并给出支付宝 SkillPay 商品页和接入站。</description>
+</item>
+<item>
+<title>哈佛：一定要极度珍惜自己的30-40岁</title>
+<link>https://x.com/xupaopaogm/status/2127175776344707263</link>
+<guid isPermaLink="true">https://x.com/xupaopaogm/status/2127175776344707263</guid>
+<pubDate>Tue, 01 Dec 2026 00:31:26 +0800</pubDate>
+<category>行业观察</category>
+<description>这条推文在讲：@xupaopaogm 用多张图片配文「哈佛：一定要极度珍惜自己的 30-40 岁」。我的判断：结合日报核对，三条关于裁员、30–40 岁和幸存者偏差的帖是个人叙述或截图主张，没有可执行的产品步骤 ，写裁员流程走完后的平静，以及 All in AI、死守现金流的个人计划，这是作者自己的处境与打算。「哈佛：一定要极度珍惜自己的 30-40 岁」，所附为多张图片，本报告未核对图片是否来自哈佛正式研究或出版物。，用创业者旧办公照讨论幸存者偏差：成功之后旧物才被说成起点。后。</description>
+</item>
+<item>
+<title>让 AI 写前端，十次有九次吐出刺眼纯白配紫蓝渐变
+
+想直接治好这股 AI 味，把这个色系配置图喂给你的AI</title>
+<link>https://x.com/double_burger_2/status/2127307614195454169</link>
+<guid isPermaLink="true">https://x.com/double_burger_2/status/2127307614195454169</guid>
+<pubDate>Tue, 01 Dec 2026 00:27:50 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文在讲：@double_burger_2 用一组色系配置图，想直接压住 AI 前端常见的纯白配紫蓝渐变。我的判断：结合日报核对，不要一次全装 你于 00:26–07:13 连续转发三条相关帖；仓库均真实，其中 anthropics/skills 下的 canvas-design 是官方目录，其余为第三方，星数从约 2.5 万到约 15.7 万不等，多数在 2026-03 至 2026-10 已存在，并非今天才出现。</description>
+</item>
+<item>
+<title>GitHub 上发现一个开源 Skill：Ref-to-PPTX，专门解决 AI 生成 PPT 排版难看、无法二次编辑的问题。
+
+最实用的是，上传一份喜欢的 PPT、PDF 或截图，再给 AI 一份大纲，就能参考原稿的视觉风格生成新演示文稿
+
+支持先生成 HTML 预览，逐页检查布局、字体和图片效果，再导出可编辑的 PPTX 文件。
+
+经常做工作汇报、论文答辩、教学课件的，建议收藏！
+
+https://github.com/forguse/ref-to-pptx-skill</title>
+<link>https://x.com/fhwofjow51260/status/2127375898131439745</link>
+<guid isPermaLink="true">https://x.com/fhwofjow51260/status/2127375898131439745</guid>
+<pubDate>Tue, 01 Dec 2026 00:26:34 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文在讲：@fhwofjow51260 推荐开源 Skill Ref-to-PPTX：按参考稿视觉风格生成可预览、再导出的可编辑 PPTX。我的判断：结合日报核对，不要一次全装 你于 00:26–07:13 连续转发三条相关帖；仓库均真实，其中 anthropics/skills 下的 canvas-design 是官方目录，其余为第三方，星数从约 2.5 万到约 15.7 万不等，多数在 2026-03 至 2026-10 已存在，并非今天才出现。</description>
+</item>
+<item>
+<title>如果他们没有成功，这些老照片又有谁会看呢？🤔
+
+同样的旧电脑、简陋的办公室，今天依然有无数创业者在使用。
+
+只是他们的故事，还没有人愿意倾听。
+
+成功之后，旧桌子成了创业故事，小办公室成了「梦想开始的地方」。
+
+这或许就是幸存者偏差。
+
+不是当年的照片有多特别，而是我们知道了后来，才开始认真看待当年。📸</title>
+<link>https://x.com/gaooofy/status/2127208980858749348</link>
+<guid isPermaLink="true">https://x.com/gaooofy/status/2127208980858749348</guid>
+<pubDate>Tue, 01 Dec 2026 00:26:05 +0800</pubDate>
+<category>行业观察</category>
+<description>这条推文在讲：@gaooofy 用创业者旧办公照讨论幸存者偏差：成功之后，简陋起点才被认真看待。我的判断：结合日报核对，三条关于裁员、30–40 岁和幸存者偏差的帖是个人叙述或截图主张，没有可执行的产品步骤 ，写裁员流程走完后的平静，以及 All in AI、死守现金流的个人计划，这是作者自己的处境与打算。「哈佛：一定要极度珍惜自己的 30-40 岁」，所附为多张图片，本报告未核对图片是否来自哈佛正式研究或出版物。，用创业者旧办公照讨论幸存者偏差：成功之后旧物才被说成起点。后。</description>
+</item>
+<item>
+<title>别管你用的是 T3 Code、Orca 还是 Conductor，都强烈建议把 Cua 和 ego lite 配上，体验直接起飞！！！
+
+这俩绝对是目前桌面、浏览器操控效果最好的：
+
+1、Cua：后台操控桌面软件
+Cua 读系统的原生控件结构，在后台锁定单个软件窗口去点按钮、敲字、改设置，一连串操作还能打包一次跑完
+
+2、ego lite：专给 Agent 用的浏览器
+同步你 Chrome 等现有的登录态，而且每个 Agent 任务都在独立的后台 Space 里跑，相互之间也不干扰
+
+Cua：https://cua.ai/docs/cua-driver
+ego lite：https://github.com/citrolabs/ego-lite</title>
+<link>https://x.com/gkxspace/status/2127375467552587921</link>
+<guid isPermaLink="true">https://x.com/gkxspace/status/2127375467552587921</guid>
+<pubDate>Tue, 01 Dec 2026 00:22:27 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文在讲：@gkxspace 建议给现有 Agent 搭配 Cua 和 ego lite，分别管桌面软件和浏览器。我的判断：结合日报核对，Cua 与 ego lite 官方都写明支持 Windows，登录态和桌面权限仍是主要风险；这些是使用风险，不是对仓库真伪的否定。</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文 · GitHub 仓库</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedhub.xml</link>
+<description>@vevenlcf3 转发的 X 推文中出现的 GitHub 仓库</description>
+<item>
+<title>d2lang/d2：把文本描述渲成图的绘图语言，可导出 SVG/PNG/PDF，适合进 Git</title>
+<link>https://github.com/d2lang/d2</link>
+<guid isPermaLink="true">https://github.com/d2lang/d2</guid>
+<pubDate>Sun, 29 Nov 2026 23:28:11 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是把文本描述渲成图的绘图语言，可导出 SVG/PNG/PDF，适合进 Git。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>google-gemini/demolab：官方 demo 用 Skills/提示词/脚本</title>
+<link>https://github.com/google-gemini/demolab</link>
+<guid isPermaLink="true">https://github.com/google-gemini/demolab</guid>
+<pubDate>Sun, 29 Nov 2026 23:28:11 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是官方 demo 用 Skills/提示词/脚本。来源是 11-29 日报在评论区核对到的仓库，不是正文直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>larksuite/cli：飞书/Lark 官方 CLI</title>
+<link>https://github.com/larksuite/cli</link>
+<guid isPermaLink="true">https://github.com/larksuite/cli</guid>
+<pubDate>Sun, 29 Nov 2026 23:28:11 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是飞书/Lark 官方 CLI。来源是 11-29 日报按项目名核对到的仓库，不是正文 github.com 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>TapXWorld/ChinaTextbook：描述为「所有小初高、大学PDF教材」</title>
+<link>https://github.com/TapXWorld/ChinaTextbook</link>
+<guid isPermaLink="true">https://github.com/TapXWorld/ChinaTextbook</guid>
+<pubDate>Sun, 29 Nov 2026 23:27:05 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是描述为「所有小初高、大学PDF教材」。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：用途是汇总教材 PDF，版权风险高，不建议下载传播。</description>
+</item>
+<item>
+<title>google-gemini/gemini-cli：把 Gemini 带进终端的官方开源编程智能体</title>
+<link>https://github.com/google-gemini/gemini-cli</link>
+<guid isPermaLink="true">https://github.com/google-gemini/gemini-cli</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是把 Gemini 带进终端的官方开源编程智能体。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>google-gemini/gemini-api-cli：实验性 Gemini API 命令行工具</title>
+<link>https://github.com/google-gemini/gemini-api-cli</link>
+<guid isPermaLink="true">https://github.com/google-gemini/gemini-api-cli</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是实验性 Gemini API 命令行工具。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>google-gemini/cookbook：Gemini API 官方示例与指南</title>
+<link>https://github.com/google-gemini/cookbook</link>
+<guid isPermaLink="true">https://github.com/google-gemini/cookbook</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是Gemini API 官方示例与指南。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>google-gemini/gemini-skills：面向 Gemini API、SDK 与智能体交互的 Skills</title>
+<link>https://github.com/google-gemini/gemini-skills</link>
+<guid isPermaLink="true">https://github.com/google-gemini/gemini-skills</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是面向 Gemini API、SDK 与智能体交互的 Skills。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>google/adk-python：Google 官方 Agent Development Kit（Python），原帖建议优先研究的方向之一</title>
+<link>https://github.com/google/adk-python</link>
+<guid isPermaLink="true">https://github.com/google/adk-python</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是Google 官方 Agent Development Kit（Python），原帖建议优先研究的方向之一。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>google/adk-recipes：基于 ADK 的智能体案例与模式库</title>
+<link>https://github.com/google/adk-recipes</link>
+<guid isPermaLink="true">https://github.com/google/adk-recipes</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是基于 ADK 的智能体案例与模式库。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>google/agents-cli：让编程智能体掌握在 Google Cloud 上创建、评估和部署 Agent 的 CLI 与 Skills</title>
+<link>https://github.com/google/agents-cli</link>
+<guid isPermaLink="true">https://github.com/google/agents-cli</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是让编程智能体掌握在 Google Cloud 上创建、评估和部署 Agent 的 CLI 与 Skills。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>GoogleCloudPlatform/agent-starter-pack：生产向 Agent 模板</title>
+<link>https://github.com/GoogleCloudPlatform/agent-starter-pack</link>
+<guid isPermaLink="true">https://github.com/GoogleCloudPlatform/agent-starter-pack</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是生产向 Agent 模板。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>addyosmani/agent-skills：Addy Osmani 的生产级工程 Skills</title>
+<link>https://github.com/addyosmani/agent-skills</link>
+<guid isPermaLink="true">https://github.com/addyosmani/agent-skills</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是Addy Osmani 的生产级工程 Skills。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>google/skills：Google 官方产品与技术的 Agent Skills</title>
+<link>https://github.com/google/skills</link>
+<guid isPermaLink="true">https://github.com/google/skills</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是Google 官方产品与技术的 Agent Skills。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>google/elephant-goldfish-model：用「大象」保留完整上下文做设计、「金鱼」独立审查的协作插件</title>
+<link>https://github.com/google/elephant-goldfish-model</link>
+<guid isPermaLink="true">https://github.com/google/elephant-goldfish-model</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是用「大象」保留完整上下文做设计、「金鱼」独立审查的协作插件。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>google/ax：Google 开源的 Agent Executor 编排运行时</title>
+<link>https://github.com/google/ax</link>
+<guid isPermaLink="true">https://github.com/google/ax</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是Google 开源的 Agent Executor 编排运行时。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>a2aproject/A2A：Agent2Agent 开放通信协议</title>
+<link>https://github.com/a2aproject/A2A</link>
+<guid isPermaLink="true">https://github.com/a2aproject/A2A</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是Agent2Agent 开放通信协议。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>google/agentmesh：Agent 私有通信网络</title>
+<link>https://github.com/google/agentmesh</link>
+<guid isPermaLink="true">https://github.com/google/agentmesh</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是Agent 私有通信网络。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>genkit-ai/genkit：Google 用于生产的开源 AI 应用框架，支持 JS/Python/Go/Dart</title>
+<link>https://github.com/genkit-ai/genkit</link>
+<guid isPermaLink="true">https://github.com/genkit-ai/genkit</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是Google 用于生产的开源 AI 应用框架，支持 JS/Python/Go/Dart。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>ChromeDevTools/chrome-devtools-mcp：让编程智能体使用 Chrome DevTools 做调试、性能分析与自动化</title>
+<link>https://github.com/ChromeDevTools/chrome-devtools-mcp</link>
+<guid isPermaLink="true">https://github.com/ChromeDevTools/chrome-devtools-mcp</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是让编程智能体使用 Chrome DevTools 做调试、性能分析与自动化。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>googleapis/mcp-toolbox：面向数据库的开源 MCP 服务器</title>
+<link>https://github.com/googleapis/mcp-toolbox</link>
+<guid isPermaLink="true">https://github.com/googleapis/mcp-toolbox</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是面向数据库的开源 MCP 服务器。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>google/langextract：用大模型从非结构化文本提取结构化数据，并可回溯到原文</title>
+<link>https://github.com/google/langextract</link>
+<guid isPermaLink="true">https://github.com/google/langextract</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是用大模型从非结构化文本提取结构化数据，并可回溯到原文。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>google/mantis：给 AI 编程智能体用的安全工具包，用于在授权环境中发现、复现和修复漏洞</title>
+<link>https://github.com/google/mantis</link>
+<guid isPermaLink="true">https://github.com/google/mantis</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是给 AI 编程智能体用的安全工具包，用于在授权环境中发现、复现和修复漏洞。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>stan-smith/FossFLOW：等距架构图开源工具</title>
+<link>https://github.com/stan-smith/FossFLOW</link>
+<guid isPermaLink="true">https://github.com/stan-smith/FossFLOW</guid>
+<pubDate>Sun, 29 Nov 2026 22:06:32 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是等距架构图开源工具。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>terrastruct/d2：日报收录的相关开源仓库</title>
+<link>https://github.com/terrastruct/d2</link>
+<guid isPermaLink="true">https://github.com/terrastruct/d2</guid>
+<pubDate>Sun, 29 Nov 2026 22:05:47 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是 terrastruct/d2，出现在你 11-29 的转发相关日报里。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>Mashiro0619/PerPay：自部署支付宝个人收款与对账系统</title>
+<link>https://github.com/Mashiro0619/PerPay</link>
+<guid isPermaLink="true">https://github.com/Mashiro0619/PerPay</guid>
+<pubDate>Sun, 29 Nov 2026 20:16:25 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是自部署支付宝个人收款与对账系统。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：非官方产品，README 要求已上线的开放平台应用，并让使用者自行承担风控与资金风险。</description>
+</item>
+</channel>
+</rss>

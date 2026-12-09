@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedx.xml</link>
+<description>@vevenlcf3 每日转发的 X 推文</description>
+<item>
+<title>大胆预测一下2027年国产大模型的结局，一年后回来看看能对几条。
+
+1、DeepSeek： 再次掀翻全球API定价体系，推理成本继续暴降。其他厂商辛辛苦苦做了一年的商业化方案，被梁文锋一篇技术报告干废。
+
+2、阿里千问： 国产开源模型最大的赢家之一。阿里未必靠卖Token赚大钱，但会靠模型带动云计算、算力租赁和企业服务赚钱。
+
+3、字节豆包： 国内C端AI流量巨头，逐步吃掉搜索、教育、办公、内容创作市场。字节最恐怖的地方不是模型有多聪明，而是它太知道怎么让普通人上瘾了。
+
+4、MiniMax： 战略重心进一步转向视频、语音和多模态。纯文本API越来越不赚钱，反倒是海外内容创作者愿意为生成视频掏真金白银。
+
+5、智谱GLM： 技术实力依然在线，但商业化压力越来越大。最终可能把政企市场、私有化部署、行业解决方案当成主要收入来源。
+
+6、Kimi： 从全民AI助手转向专业生产力工具，重点押注Coding和Agent。如果打不出差异化，很容易被夹在千问、豆包和DeepSeek之间。
+
+7、阶跃星辰： 逐渐淡出大众聊天机器人市场，转向智能汽车、消费电子和端侧多模态，成为一家普通消费者不熟悉、产业客户却离不开的公司。
+
+8、腾讯混元： 模型跑分未必第一，但微信一旦全面接入AI，其他厂商花几十亿买来的用户，腾讯可能靠几个功能入口就拿到了。
+
+9、百度文心： 最大的麻烦不是模型技术，而是AI正在亲手拆掉百度过去二十年最赚钱的搜索广告生意。自己革自己的命，怎么革都是疼。
+
+10、快手可灵： 国产AI里面最有可能持续赚外国人钱的产品之一。与其跟几十家厂商卷文字生成，不如老老实实赚全球影视、广告、短视频行业的钱。
+
+11、小米MiMo： 不跟别人抢聊天机器人市场，重点布局手机、汽车、智能家居。未来小米最值钱的AI入口，可能根本不是一个APP。
+
+12、美团LongCat： 重点布局本地生活、商家经营和消费决策。别人研究怎么让AI回答问题，美团研究怎么让AI回答完问题以后，顺手把钱收了。
+
+13、讯飞星火： 继续深耕教育、医疗、语音和政企市场。互联网声量未必很大，但垂直行业的客户未必比通用聊天机器人少赚钱。
+
+14、剩下的二三线大模型厂商： 一批被收购，一批转型做行业应用，一批停止训练基座模型，最后拿着别人的开源模型做企业交付。
+
+我甚至怀疑，到2027年底，国内真正有能力持续独立训练顶级通用大模型的公司，可能只剩下五六家。
+
+2025年，大模型拼智商。
+
+2026年，大模型拼算力。
+
+2027年，大模型拼谁能把客户的钱真正收回来。
+
+最讽刺的结局可能是：研发大模型的人还在烧钱，拿着开源大模型做Agent、FDE和企业交付的人，已经开始闷声发财了。
+
+以上纯属个人预测，一年后见分晓。</title>
+<link>https://x.com/Stanleysobest/status/2125602695046402138</link>
+<guid isPermaLink="true">https://x.com/Stanleysobest/status/2125602695046402138</guid>
+<pubDate>Thu, 26 Nov 2026 21:09:19 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这条推文在讲：对 2027 年国产大模型格局做 14 条个人预测，并称可能是做 Agent / FDE 交付的人先赚到钱；作者标明是预测。我的判断：结合日报核对，可确认收藏仍为 0；另有行业预测和新内核浏览器，证据都偏观感 收藏接口仍无 saved-at，9 条书签与上次完全相同，没有新出现的条目，可确认收藏为 0。@Stanleysobest 的 2027 年国产大模型预测，作者自己写明「纯属个人预测」。@JohnnyBi_X 写在 Mac 上搭了一整套 Agent 团队，目标是工作中不再碰电脑，属于个人经历展示，。</description>
+</item>
+<item>
+<title>我本身并不是任何模型吹，但是在深度用完gemini4 Neon后，尤其是一个晚上口喷出QuotaView官网的核心内容后。
+我只能劝还在被A畜封出受虐倾向的朋友们一句：
+速速转投 Gemini，永别了A小弟！特别是眼馋 Claude 前端能力的朋友。
+这个网页全程耗时3小时，大白话口喷+网站链接示例+我脑洞的无理要求。Neon交出的答案我可以给95分。下面是他总结这个网页采用的技术：</title>
+<link>https://x.com/double_asa/status/2125628967692718192</link>
+<guid isPermaLink="true">https://x.com/double_asa/status/2125628967692718192</guid>
+<pubDate>Thu, 26 Nov 2026 20:39:58 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文称用 Gemini 4 Neon 约 3 小时口喷出 QuotaView 官网核心，自打 95 分，并劝人离开 Claude；视频未观看。我的判断：结合日报核对，Gemini 做官网和「一键组 Agent 团队」都是个人体验或传播帖，不是可复核的产品证据 。原帖事实：作者称深度用完 Gemini 4 Neon 后，用口语加示例和「无理要求」，约 3 小时做出 QuotaView 官网核心内容，自打 95 分，并劝人转向 Gemini、尤其是眼馋 Claude 前端能力的人。配了视频，正文和已搜到的评论里没有可点击的官。</description>
+</item>
+<item>
+<title>作为产品经理，我手搓了 6 年的原型图，用 AI 画了一年多，本地文件夹存了上百个 html 和 markdown 文件，每次自己看或者给 Agent 调用都要找半天，最烦的是设计好后，还要修改，找不到原来上下文，要折腾很久。
+
+我可以肯定 AI 可以 100% 的帮产品经理完成高质量的文档和原型。这带来的是 10 倍以上的提效，但是我发现很多人还是用手搓原型的方式，还是对 Agent 没有用起来。
+
+所以我做了 SpaceDesign 这个产品，它可以帮你一站式管理产品设计素材，完成原型和需求文档的编写。最后推送到飞书。
+
+素材库，收集全网上百个优秀网站、APP、小程序、图标、动效、组件等设计，随心调用，并提炼成风格 skill。
+风格卡，可以把网站、HTML、截图，提炼成 skill，供 Agent 调用
+原型绘制，可以把上述做的素材和风格，结合内置的提升词，调用 Agent，1:1 复刻原型
+需求文档，可以把上述原型，按你的模板，让 Agent 写文档，并完成修改，推送飞书
+
+以上，素材和风格提炼永久免费，产品目前还在内测，原型和需求文档收一个 49 元早鸟买断价，进群后再给大家返利优惠
+
+欢迎来体验，下载：https://design.konge.space/</title>
+<link>https://x.com/kongge_space/status/2125786390084370853</link>
+<guid isPermaLink="true">https://x.com/kongge_space/status/2125786390084370853</guid>
+<pubDate>Thu, 26 Nov 2026 20:29:41 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文在介绍自研 SpaceDesign：管理素材与风格、生成原型、按模板写需求并推飞书；产品页写明仅 macOS 14+。我的判断：结合日报核对，SpaceDesign 产品页真实可打开，但只支持 macOS，对你的 Windows 电脑不适用 介绍 SpaceDesign，19:35 还转发了同一作者的 12 个设计参考站推荐。原帖事实：作者称做了 SpaceDesign，用于管理设计素材、画原型、按模板写需求文档并推送飞书；素材和风格提炼永久免费，原型与需求文档收 49 元早鸟买断（进群再返利）。</description>
+</item>
+<item>
+<title>🔴 PEGA ESTO EN GEMINI Y TE MONTA UN EQUIPO DE AGENTES QUE TRABAJA POR TI.
+
+Primero te hace 5 preguntas sobre tu trabajo. Luego elige la tarea que más tiempo te roba y monta de 3 a 5 agentes para hacerla.
+
+Te dejo el prompt entero: 👇</title>
+<link>https://x.com/franpradasAI/status/2125685211421978874</link>
+<guid isPermaLink="true">https://x.com/franpradasAI/status/2125685211421978874</guid>
+<pubDate>Thu, 26 Nov 2026 19:50:48 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文在讲：西语帖称把一段提示词贴进 Gemini，可针对最耗时任务搭 3 到 5 个 agent；提示词在配图中，未识别全文。我的判断：结合日报核对，Gemini 做官网和「一键组 Agent 团队」都是个人体验或传播帖，不是可复核的产品证据 。原帖事实：作者称深度用完 Gemini 4 Neon 后，用口语加示例和「无理要求」，约 3 小时做出 QuotaView 官网核心内容，自打 95 分，并劝人转向 Gemini、尤其是眼馋 Claude 前端能力的人。配了视频，正文和已搜到的评论里没有可点击的官。</description>
+</item>
+<item>
+<title>安装了一个全新内核的浏览器 Ladybird，非常简洁，速度也还行。
+
+但 Chrome 生态太好了，如果这个浏览器不是专门给 agent 做的。
+
+未来前景不好说。下载地址见评论区</title>
+<link>https://x.com/vista8/status/2125813209206800652</link>
+<guid isPermaLink="true">https://x.com/vista8/status/2125813209206800652</guid>
+<pubDate>Thu, 26 Nov 2026 19:37:48 +0800</pubDate>
+<category>行业观察</category>
+<description>这条推文在安装独立内核浏览器 Ladybird，自评简洁、速度还行，但对能否成为日常或 Agent 浏览器存疑；下载在评论。我的判断：结合日报核对，可确认收藏仍为 0；另有行业预测和新内核浏览器，证据都偏观感 收藏接口仍无 saved-at，9 条书签与上次完全相同，没有新出现的条目，可确认收藏为 0。@Stanleysobest 的 2027 年国产大模型预测，作者自己写明「纯属个人预测」。@JohnnyBi_X 写在 Mac 上搭了一整套 Agent 团队，目标是工作中不再碰电脑，属于个人经历展示，。</description>
+</item>
+<item>
+<title>给大家推荐一些提升审美以及能给 Agent 当做设计素材的网站。
+
+1 Mobbin https://mobbin.com ：收录海量已上线 App 和网页的真实界面与完整业务流程，看产品怎么设计注册、支付、搜索最直观。
+
+2 Refero https://refero.design ：专注 B 端与 SaaS 产品的界面参考库，适合查找表格、筛选、设置页等高信息密度页面。
+
+3 Lapa Ninja https://www.lapa.ninja ：落地页灵感合集，首屏 Hero、定价页和功能模块案例极多，支持按行业筛选。
+
+4 Minimal Gallery https://minimal.gallery ：极简风格网站精选，专门训练减法设计、留白比例与排版节奏。
+
+5 Dark Design https://www.dark.design ：深色网站合集，学习暗色模式的对比度、层级、微光与渐变处理。
+
+6 Design Spells https://designspells.com ：专门收集让人眼前一亮的微交互、按钮反馈和交互彩蛋，给产品加一点细节质感。
+
+7 The Shape of AI https://www.shapeof.ai ：系统整理 AI 产品的交互模式（引导、思考链、引用溯源、人机控制权），做 AI 产品必看。
+
+8 Recent Design https://recent.design ：原 Godly，前沿大胆的网页与动效设计合集，适合突破常规寻找视觉冲击力。
+
+9 CTA Gallery https://www.cta.gallery ：专门收集高转化 CTA 按钮和行动区块，研究主次按钮层级与行动文案。
+
+10 Typewolf https://www.typewolf.com ：专注字体选择与搭配实例，看优秀网站如何把控字号、字重与行距节奏。
+
+11 Best Designs on X https://bestdesignsonx.com ：聚合 X 上设计师分享的最新界面与动效实验，直接看一线独立设计师的玩法。
+
+12 React Bits https://reactbits.dev ：开源动效组件库，文字动画、背景特效和交互反馈都能在线调参预览，非常适合直接喂给 Agent 写代码。
+
+这些网站我全都收录在了 SpaceDesign 里，全部集中免费看，提炼成 skill。 SpaceDesign 下载地址 https://design.konge.space/</title>
+<link>https://x.com/kongge_space/status/2125850208370082029</link>
+<guid isPermaLink="true">https://x.com/kongge_space/status/2125850208370082029</guid>
+<pubDate>Thu, 26 Nov 2026 19:35:04 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文在推荐 12 个可给 Agent 当设计素材的网站（含 Mobbin、Refero、React Bits 等），并导向 SpaceDesign。我的判断：结合日报核对，SpaceDesign 产品页真实可打开，但只支持 macOS，对你的 Windows 电脑不适用 介绍 SpaceDesign，19:35 还转发了同一作者的 12 个设计参考站推荐。原帖事实：作者称做了 SpaceDesign，用于管理设计素材、画原型、按模板写需求文档并推送飞书；素材和风格提炼永久免费，原型与需求文档收 49 元早鸟买断（进群再返利）。</description>
+</item>
+<item>
+<title>我折腾agent其实只有一个终极目标，那就是工作中我不用再碰电脑了，并且手机里除了我娱乐用的APP以外，有且只有一个IM就够了。
+
+因为我只需要社交就够了，别的事应该都有人（Agent）能替我做，而我指挥他们用IM也足够了。
+
+我在我的Mac mini和MacBook 上面搭建了一整套的团队，有我的私人助理、开发团队，到目前为止，无论手机还是电脑，每天都要删除几个APP，邮箱都用不到了😂
+
+我的私人助理对我的了解程度已经快赶上我老婆了。团队就更别说了，严格按照我给他们制定的流程开发、审核、发布。
+
+我抱着老婆亲热一会的工夫，新产品上线了😂
+
+我的团队现在强的可怕啊💃💃💃</title>
+<link>https://x.com/JohnnyBi_X/status/2125621817029116396</link>
+<guid isPermaLink="true">https://x.com/JohnnyBi_X/status/2125621817029116396</guid>
+<pubDate>Thu, 26 Nov 2026 15:56:33 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文称折腾 Agent 的目标是工作中不再碰电脑，只用一个 IM 指挥团队；无仓库，属个人经历展示。我的判断：结合日报核对，可确认收藏仍为 0；另有行业预测和新内核浏览器，证据都偏观感 收藏接口仍无 saved-at，9 条书签与上次完全相同，没有新出现的条目，可确认收藏为 0。@Stanleysobest 的 2027 年国产大模型预测，作者自己写明「纯属个人预测」。@JohnnyBi_X 写在 Mac 上搭了一整套 Agent 团队，目标是工作中不再碰电脑，属于个人经历展示，。</description>
+</item>
+<item>
+<title>兄弟们：
+
+ORCA 真的太爽了！！！
+
+用了之后脑雾都没了！</title>
+<link>https://x.com/voidJan/status/2125632420120772705</link>
+<guid isPermaLink="true">https://x.com/voidJan/status/2125632420120772705</guid>
+<pubDate>Thu, 26 Nov 2026 13:23:19 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文称 Orca「太爽了」、用完「脑雾都没了」；作者评论给出 GitHub 与官网，官方写明支持 Windows。我的判断：结合日报核对，昨天和你最相关的是 Orca：仓库真实、约 14 万星，官方写明支持 Windows，但不是新项目。</description>
+</item>
+<item>
+<title>这是我读过的关于 harness engineering 最好的论文之一，读完你看 agent 的眼光会彻底变掉
+
+它把 grok、deepseek、claude code（opus 5.5）、codex 一个个拆开，最后归结成一句话：
+
+agent = 模型 + harness
+
+同一个模型，换一套 harness，能干的活可以完全是两个级别。大家都盯着模型，钱却悄悄漏在 harness 上
+
+读完你能拿到：
+&gt; 用大白话讲清楚 harness 到底是什么，5 分钟就能给同事讲明白
+&gt; 现代编程 agent 的底层是怎么搭起来的
+&gt; 这些 agent 共有的几个模式，照着抄就能用
+&gt; 整个领域接下来往哪走，让你提前半步布局
+&gt; 一份自己动手搭 harness 的清单，拿来就能开工
+
+模型决定上限，harness 决定你每天能用到多少
+
+你烧掉的 token，大半都在给没搭好的 harness 交学费
+读完这一篇，这笔学费你能省回一大半</title>
+<link>https://x.com/savvy_luvvvv/status/2125616752583213132</link>
+<guid isPermaLink="true">https://x.com/savvy_luvvvv/status/2125616752583213132</guid>
+<pubDate>Thu, 26 Nov 2026 13:19:13 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文在推荐一篇 harness engineering 论文，把 agent 说成「模型 + harness」；论文链接在评论，原帖有视频（未观看）。我的判断：结合日报核对，Harness 论文本身可以打开，但原帖列举的系统与论文摘要并不完全一致。</description>
+</item>
+</channel>
+</rss>

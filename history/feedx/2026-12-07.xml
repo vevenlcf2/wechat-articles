@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedx.xml</link>
+<description>@vevenlcf3 每日转发的 X 推文</description>
+<item>
+<title>玩了一下午orca，太香了！
+
+用orca+tailscale将我的mac、win打通了，手机端也可以用tailscale或者relay连通，它的bot功能也很好用，搞不清楚agent怎么编排就直接让bot安排就行，最香的是能随便选订阅的模型！😍
+
+这要配上macmini就是自配版的grokbot云电脑不是！😆  https://twitter.com/KinGao476942/status/2129517422050767351</title>
+<link>https://x.com/tanglele0318/status/2129554456295719011</link>
+<guid isPermaLink="true">https://x.com/tanglele0318/status/2129554456295719011</guid>
+<pubDate>Mon, 07 Dec 2026 12:41:33 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文称 Orca 加 Tailscale 打通 Mac、Win 和手机，bot 可安排 agent 编排，并能选用已订阅的模型。我的判断：结合日报核对，按项目名核到 stablyai/orca：本次约 163,124 星，TypeScript，MIT，README 标注支持 macOS / Windows / Linux。</description>
+</item>
+<item>
+<title>全体起立！Orca再次封神！
+
+Orca+Bot让我关闭了T3 Code！</title>
+<link>https://x.com/servasyy_ai/status/2129460266320720274</link>
+<guid isPermaLink="true">https://x.com/servasyy_ai/status/2129460266320720274</guid>
+<pubDate>Mon, 07 Dec 2026 12:11:58 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文称 Orca 再次封神，Orca+Bot 让自己关掉了 T3 Code（配 11 秒视频）。我的判断：结合日报核对，按项目名核到 stablyai/orca：本次约 163,124 星，TypeScript，MIT，README 标注支持 macOS / Windows / Linux。</description>
+</item>
+<item>
+<title>Nokia est vraiment passé à un autre niveau ! Une caméra qui s’envole, prend ses images et revient se remettre à sa place. Qui avait vu ça venir ?</title>
+<link>https://x.com/jk_8080/status/2129458808623657401</link>
+<guid isPermaLink="true">https://x.com/jk_8080/status/2129458808623657401</guid>
+<pubDate>Mon, 07 Dec 2026 12:10:11 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文在讲：法语视频帖：称 Nokia 更进一步，一台相机会飞出去拍摄再回到原位。我的判断：信息主要在视频或图片里，文字能核对的有限，感兴趣再点开原帖。</description>
+</item>
+<item>
+<title>吴恩达的 OpenWorker 已经突破20K Star了！
+
+这是一个运行在自己电脑上的开源 AI Agent。
+
+可以处理本地文件、整理资料、撰写报告、执行定时任务，还能通过 MCP 扩展能力。
+
+支持 OpenAI、Claude、Gemini，也可以通过 Ollama 接入本地模型。
+
+更有价值的是，它还提供了 Harness SDK，开发者可以直接利用它构建自己的 Agent 产品，不必从零编写整个执行框架。
+
+MIT 开源，支持 Mac 和 Windows。
+
+https://github.com/andrewyng/openworker</title>
+<link>https://x.com/shenghouxuyao/status/2129291213597786126</link>
+<guid isPermaLink="true">https://x.com/shenghouxuyao/status/2129291213597786126</guid>
+<pubDate>Mon, 07 Dec 2026 01:01:23 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文称吴恩达的 OpenWorker 已破 20K Star：本地桌面 AI Agent，可接 MCP 与多家模型，并提供 Harness SDK。我的判断：结合日报核对，OpenWorker 仓库真实，星数已过作者说的 20K；现场核对：正文短链落到 ，本次约 21,905 星、3,235 fork，主语言 Python，许可 MIT，仓库 2026-07-20 创建。</description>
+</item>
+<item>
+<title>作为一个FDE，每次不同行业的老板，问我要 AI 落地案例
+
+我都会去这里抄🥹
+
+https://www.feishu.cn/practice_template</title>
+<link>https://x.com/long_jingai/status/2129215203833463286</link>
+<guid isPermaLink="true">https://x.com/long_jingai/status/2129215203833463286</guid>
+<pubDate>Mon, 07 Dec 2026 01:00:08 +0800</pubDate>
+<category>行业观察</category>
+<description>这条推文在讲：作者自称 FDE，说不同行业老板要 AI 落地案例时会去飞书最佳实践库「抄」。我的判断：结合日报核对，可以当行业流程模板索引，但「AI 落地案例」是作者的说法，页面本身没有这样标注。</description>
+</item>
+<item>
+<title>我们都太宿命论了。
+
+却忘了，易经的第一卦就是
+
+天行健，君子以自强不息。</title>
+<link>https://x.com/wanglongbird/status/2129148699909705872</link>
+<guid isPermaLink="true">https://x.com/wanglongbird/status/2129148699909705872</guid>
+<pubDate>Mon, 07 Dec 2026 00:59:12 +0800</pubDate>
+<category>行业观察</category>
+<description>这条推文在讲：短句：我们都太宿命论了，却忘了易经第一卦是「天行健，君子以自强不息」。我的判断：按日报口径，先看它讲的事实能否打开核对；作者的夸张表述先当主张，不先当结论。</description>
+</item>
+<item>
+<title>寒霜破甲 v2.0.2，最新版已支持 WorkBuddy
+
+这款开源工具，用来给Codex、Claude、Cursor、WorkBuddy、DeepSeek Harness、豆包等AI客户端注入自定义提示词和记忆。v2.0.2修复了安装稳定性问题，支持一键安装、卸载和备份还原。
+
+需要给现有AI客户端加自定义指令和技能的，可以用这个版本。
+
+🔗：https://pan.chatgptgi.com/yxJqnSZ6</title>
+<link>https://x.com/cj3214567667/status/2129204543460458862</link>
+<guid isPermaLink="true">https://x.com/cj3214567667/status/2129204543460458862</guid>
+<pubDate>Mon, 07 Dec 2026 00:55:30 +0800</pubDate>
+<category>安全逆向</category>
+<description>这条推文称寒霜破甲 v2.0.2 已支持 WorkBuddy，可给多种 AI 客户端注入自定义提示词和记忆；链接落到网盘。我的判断：结合日报核对，按项目名检索到 aimeoa/hanshuang-codex：本次约 1,263 星，Lua，无许可信息，简介为「针对GPT 6.0,workbuddyV4.1flash的破甲实验项目」，最近推送 2026-10-17。</description>
+</item>
+</channel>
+</rss>

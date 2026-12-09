@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedx.xml</link>
+<description>@vevenlcf3 每日转发的 X 推文</description>
+<item>
+<title>App 上线前自己测了好几轮，结果有人换个小屏手机、把字体调大，按钮就被挤出屏幕，根本点不到。
+
+mobile-agent-testers 让 20 个 AI 测试员，同时在 20 台不同的手机上试用我们的 App，不用写一行测试脚本。
+
+每个测试员都是一个 Claude Code Agent，带着自己的 iOS 或安卓模拟器，跑在 GitHub Actions 上。
+
+它们还会扮演不同的人，比如瑞典语加最大字号的 iPhone SE、字体放大到 200% 的 Pixel 7，像第一次打开的人一样点一遍，再写带截图的问题报告。
+
+GitHub：http://github.com/pierridotite/mobile-agent-testers
+
+拿 10 万 Star 的 LocalSend 实测过一次，20 台设备、14 种语言，69 分钟跑完，挑出 46 个不同的问题，模型费用一共 4.62 美元。
+
+其中一半以上的问题只在某一台手机上出现过，我觉得这正是人工轮流换机器最难测全的部分。Flutter、React Native、原生安卓和 iOS 这些常见写法都支持。</title>
+<link>https://x.com/GitHub_Daily/status/2124442800930591106</link>
+<guid isPermaLink="true">https://x.com/GitHub_Daily/status/2124442800930591106</guid>
+<pubDate>Mon, 23 Nov 2026 23:58:59 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文在讲：mobile-agent-testers 是本周新仓库：用 GitHub Actions 并行跑 20 个 Claude Code 移动端测试员。我的判断：结合日报核对，mobile-agent-testers 是本周新仓库：用 GitHub Actions 并行跑 20 个 Claude Code 移动端测试员 。原帖事实：仓库地址是 pierridotite/mobile-agent-testers。作者主张：20 个 Claude Code Agent 带着不同语言、字号和机型的模拟器跑在 GitHub Actions。</description>
+</item>
+<item>
+<title>对每个在跑 coding agent 的人来说，这份 pdf 基本就是作弊码
+
+jev 创始人、instructgpt 合著者 diogo almeida 放出了一份 pdf，讲清楚怎么搭一套 jev harness
+
+它的承诺：
+&gt; 速度最多快 300 倍
+&gt; 成本最多低 600 倍
+
+快和省，全都来自模型外面那层 harness
+
+用法：
+&gt; 把这份 pdf 和下面的文章一起丢给 claude code 或 codex
+&gt; 让它照着重建一遍自己的配置
+
+花 2 个小时，你的 agent 就能跑在一套很少有团队拥有的 harness 上 ↓</title>
+<link>https://x.com/savvy_luvvvv/status/2124521031754793030</link>
+<guid isPermaLink="true">https://x.com/savvy_luvvvv/status/2124521031754793030</guid>
+<pubDate>Mon, 23 Nov 2026 23:54:10 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文在讲：jev harness 的「快 300 倍、省 600 倍」目前只是宣传数字，我没有看到独立验证。我的判断：结合日报核对，jev harness 的「快 300 倍、省 600 倍」目前只是宣传数字，我没有看到独立验证。</description>
+</item>
+<item>
+<title>数据库连接、SSH 通道、SFTP 文件传输、命令行终端、服务器状态监测以及远程桌面操控
+
+这些功能竟然全部整合到了一个客户端里面？开源运维工具 Navop 凭借单一软件，便替代了你原本需要安装的多个工具。
+
+MySQL、PostgreSQL、Redis、MongoDB、Oracle、ClickHouse 等各类数据库，Navop 同样能够提供支持。
+
+对于日常频繁操作 VPS、维护数据库以及管理服务器的朋友来说，拥有 Navop 这一个工具，确实可以大幅减少需要安装的软件数量。
+
+项目地址：https://github.com/feigeCode/navop</title>
+<link>https://x.com/shenxiankk/status/2124539151030657177</link>
+<guid isPermaLink="true">https://x.com/shenxiankk/status/2124539151030657177</guid>
+<pubDate>Mon, 23 Nov 2026 22:16:55 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文在介绍开源运维客户端 Navop，把数据库、SSH、SFTP、终端、监控和远程桌面放到一个窗口里。我的判断：结合日报核对，feigeCode/navop Rust + GPUI 的原生桌面工作区，整合数据库、SSH/SFTP、终端、远程桌面和 AI。约 2,227 stars。2026-07-10 创建，官网 navop.dev。 Rust。</description>
+</item>
+<item>
+<title>朋友今年做了 20 多部 AI 短剧，有个红果播放超 5000 万。
+
+他说工作流中整合了一个叫老李 Skill 的东西。
+
+搜了下，原来叫“漫剧老李 AIGC 创作全流程 Skill”
+
+（竟一点没听过，果然隔行如隔山，目前Star 两千多）
+
+他说这个 Skill 分镜做的不错，让抽卡成功率提升很多，感兴趣的朋友可以试试。
+
+地址见评论区</title>
+<link>https://x.com/vista8/status/2124527741613830190</link>
+<guid isPermaLink="true">https://x.com/vista8/status/2124527741613830190</guid>
+<pubDate>Mon, 23 Nov 2026 22:15:24 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这条推文主要内容是：朋友今年做了 20 多部 AI 短剧，有个红果播放超 5000 万。我的判断：结合日报核对，副业向三条都要降权：老李 Skill 没有原帖链接，Xpert 时薪是作者主张，Cobalt 也不是新工具 @vista8 说朋友做了 20 多部 AI 短剧、有一部红果播放超 5,000 万，并提到「漫剧老李 AIGC 创作全流程 Skill」、自称约 2,000 Star，但地址只写「见评论区」，原帖没有可核验的仓库链接；用它批量下载别人的公开视频做「爆款素材库」有版权和平台条款风险。</description>
+</item>
+<item>
+<title>字节有一个赚外快的数据标注兼职平台，叫 Xpert 社区，具体工作就是给 AI 出题，给 AI 批改作业打分等。项目涵盖财务、建筑、电商、金融、医疗、供应链、英语、媒体等各大领域。门槛必须是本科学历，需要提交简历做学历认证通过。单价每小时 60~600 元不等，收入因人而异。</title>
+<link>https://x.com/siantgirl/status/2124509161639788720</link>
+<guid isPermaLink="true">https://x.com/siantgirl/status/2124509161639788720</guid>
+<pubDate>Mon, 23 Nov 2026 22:15:12 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这条推文主要内容是：字节有一个赚外快的数据标注兼职平台，叫 Xpert 社区，具体工作就是给 AI 出题，给 AI 批改作业打分等。项目涵盖财务、建筑、电商、金融、医疗、供应链、英语、媒体等各大领域。门槛必须是本科学历，。我的判断：结合日报核对，副业向三条都要降权：老李 Skill 没有原帖链接，Xpert 时薪是作者主张，Cobalt 也不是新工具 @vista8 说朋友做了 20 多部 AI 短剧、有一部红果播放超 5,000 万，并提到「漫剧老李 AIGC 创作全流程 Skill」、自称约 2,000 Star，但地址只写「见评论区」，原帖没有可核验的仓库链接；用它批量下载别人的公开视频做「爆款素材库」有版权和平台条款风险。</description>
+</item>
+<item>
+<title>别再把个人作品集做成简历页了，看看别人怎么玩的👇
+
+https://world.pablostanley.com/</title>
+<link>https://x.com/ianneo_ai/status/2124809657701273971</link>
+<guid isPermaLink="true">https://x.com/ianneo_ai/status/2124809657701273971</guid>
+<pubDate>Mon, 23 Nov 2026 22:14:47 +0800</pubDate>
+<category>求职</category>
+<description>这条推文在推荐 Pablo Stanley 可走入的手绘作品集网站，提醒不要把作品集做成简历页。我的判断：按日报口径，先看它讲的事实能否打开核对；作者的夸张表述先当主张，不先当结论。</description>
+</item>
+<item>
+<title>这个视频以最快的速度达到 100 万次观看 🔥
+
+劳伦的完整演讲：所有代码都是垃圾（除了我的）
+
+“智能体的输出取决于它的输入，所以输入的质量非常重要。”
+
+劳伦，SpaceX 首席工程师，她一个月往生产环境上线 3000 个 PR，团队一个月 11000 个，回滚率稳定在 0.5% 左右。
+
+劳伦·谭（SpaceX首席工程师）谈把垃圾代码变成金子 ⬇️
+
+1️⃣ 关键是信任：不是盲目信任，而是投入打造智能体的环境。
+
+最底层靠代码本身（API 设计、架构、lint 规则、类型系统、测试），再叠加运行时和形式化验证，最后才是规则、技能、AGENTS.md 这类文字说明。
+
+2️⃣ 代码库是智能体最大的输入，变通写法、反模式、技术债都会被下一个智能体照抄；
+
+工程师的工作越来越像园艺，要让代码库尽可能干净。
+
+3️⃣ 每次纠正智能体，都变成一条确定性检查：Grok Bot 直接禁掉了 99% 的注释，改用 lint 规则给出报错，告诉智能体去修根本原因；
+
+做得多了，大部分 PR 可以让智能体自己合并。
+
+4️⃣ 验证是信任的来源：她大部分 token 都花在验证上，团队还用 TLA+ 和 Lean 做形式化验证；
+
+她认为智能体让我们进入了软件测试和验证的黄金时代。地基打好了，再去搭“软件工厂”。
+
+00:00 开场 把垃圾代码变成金子
+01:50 信任倒金字塔与代码库质量
+04:45 Dune框架与可强制执行的架构
+06:44 用lint规则取代代码注释
+09:28 运行时验证与功能地图
+10:38 形式化验证与UI测试
+11:39 把token花在验证上
+13:10 1.1万个PR 回滚率0.5%
+14:58 先打地基 再建软件工厂
+15:54 用Grok Bot搭外层循环 收尾</title>
+<link>https://x.com/XAngus/status/2124516624934060159</link>
+<guid isPermaLink="true">https://x.com/XAngus/status/2124516624934060159</guid>
+<pubDate>Mon, 23 Nov 2026 22:08:31 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文主要内容是：这个视频以最快的速度达到 100 万次观看 🔥。我的判断：结合日报核对，昨天最值得深读的是劳伦·谭的演讲：智能体的输出取决于输入，应把纠错沉淀成可强制执行的检查 的中文整理。</description>
+</item>
+<item>
+<title>把家里的 YAML 网络清单，变成一张一眼看懂的 homelab 拓扑图！
+
+设备怎么连、走哪个端口、属于哪个 VLAN、线速是多少，都能清楚呈现。想让网络布局一目了然，快来看看这个工具
+
+https://github.com/Goblinmine/homelab-diagram</title>
+<link>https://x.com/annie_baby_69/status/2124499389381058935</link>
+<guid isPermaLink="true">https://x.com/annie_baby_69/status/2124499389381058935</guid>
+<pubDate>Mon, 23 Nov 2026 22:05:48 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文在讲：用 YAML 清单生成家庭网络拓扑图，仓库是 Goblinmine/homelab-diagram。我的判断：结合日报核对，Goblinmine/homelab-diagram 把 YAML 网络清单渲染成 homelab 风格拓扑图（SVG/PNG）。约 1,769 stars。2026-11-07 创建，最近推送在 2026-11-14。 Python。</description>
+</item>
+<item>
+<title>原来男人单身这么恐怖的吗？@grok</title>
+<link>https://x.com/themianoo/status/2124147338403078281</link>
+<guid isPermaLink="true">https://x.com/themianoo/status/2124147338403078281</guid>
+<pubDate>Mon, 23 Nov 2026 00:36:55 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这条推文在讲：一组配图调侃「男人单身」的生活对比，与产品和 Agent 无关。我的判断：按日报口径，先看它讲的事实能否打开核对；作者的夸张表述先当主张，不先当结论。</description>
+</item>
+<item>
+<title>刚接手一个复杂的开发项目时，让 Claude Code 帮忙改个功能，它每次都把代码从头翻一遍，聊到一半上下文就满了，只好再把项目结构重新讲一遍。
+
+LangChain 团队开源了一款工具 OpenWiki，能把整个代码库整理成一套相互链接的 Markdown 文档库，目前已拿下 17000+ Star。
+
+文档就放在仓库的 openwiki 文件夹里，归我们自己所有。Agent 回答问题、寻找上下文时直接查它，人也能读同一份。
+
+每条说法都能追溯到对应的源码，代码改了只更新受影响的部分，不用整份重写。
+
+GitHub：http://github.com/langchain-ai/openwiki
+
+不用另配模型，直接借常用的编码 Agent 来写，Codex、Claude Code、OpenCode、Cursor 等 10 个 Agent 都接好了。
+
+装好后在仓库里跟 Agent 说一句初始化 OpenWiki，它就开始逐页写。几个相关的仓库还能链成一个工作区，跨项目一起搜。
+
+项目一大，最缺的就是一份不过时的文档，这个方向我挺看好。</title>
+<link>https://x.com/Chenfacai0/status/2124312406734381450</link>
+<guid isPermaLink="true">https://x.com/Chenfacai0/status/2124312406734381450</guid>
+<pubDate>Mon, 23 Nov 2026 00:15:35 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文在讲：LangChain 的 OpenWiki 可以把代码库做成可追溯的 Markdown 文档库，但不是新项目。我的判断：结合日报核对，LangChain 的 OpenWiki 可以把代码库做成可追溯的 Markdown 文档库，但不是新项目；星数与宣传大致相符，但「刚开源」不成立。</description>
+</item>
+<item>
+<title>PÍDELE A CLAUDE QUE MAPEE TODA LA ARQUITECTURA DE TU APP EN UNA SOLA PÁGINA HTML Y UN ARCHIVO JSON.
+
+El HTML es para ti.
+
+El JSON es para el siguiente agente que trabaje en una nueva feature.
+
+Tu codebase ahora se explica solo 👇🏻</title>
+<link>https://x.com/josesilesdata/status/2124142140024308170</link>
+<guid isPermaLink="true">https://x.com/josesilesdata/status/2124142140024308170</guid>
+<pubDate>Mon, 23 Nov 2026 00:13:33 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文在讲：建议让 Claude 把应用架构映射成一页给人看的 HTML，再加一份给下一个 Agent 用的 JSON。我的判断：按日报口径，先看它讲的事实能否打开核对；作者的夸张表述先当主张，不先当结论。</description>
+</item>
+<item>
+<title>Oil UI GitHub 3.6k+ star 🌟 啦！
+
+这两天上线的 Oil UI Pro + Oil Art Landing 可以帮助大家更加轻松的做出有艺术感的网站设计，来看看我用 DeepSeek V4.1 Flash 实测的效果！
+
+Oil UI Skill：https://ui.oiloil.org/
+GitHub 仓库：https://github.com/oil-oil/oil-ui</title>
+<link>https://x.com/I_am_oil_oil/status/2124072603937804345</link>
+<guid isPermaLink="true">https://x.com/I_am_oil_oil/status/2124072603937804345</guid>
+<pubDate>Mon, 23 Nov 2026 00:12:41 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文称 Oil UI 已有 3.6k+ Star，并推广刚上线的 Oil UI Pro 与 Oil Art Landing，用 DeepSeek V4.1 Flash 做了演示。我的判断：结合日报核对，oil-oil/oil-ui 给 Claude Code、Codex 等 Agent 用的 UI 设计 Skill，可并排对比方案并按截图打磨。约 3,927 stars。2026-09-30 创建，官网 ui.oiloil.org。开源版以外还有 Pro 推广。 Python。</description>
+</item>
+<item>
+<title>Claude 中的白板真的是爽死了
+
+学习党狂喜啊</title>
+<link>https://x.com/ZeroZ_JQ/status/2124122596312801491</link>
+<guid isPermaLink="true">https://x.com/ZeroZ_JQ/status/2124122596312801491</guid>
+<pubDate>Mon, 23 Nov 2026 00:10:22 +0800</pubDate>
+<category>学习教育</category>
+<description>这条推文在讲：两张截图称赞 Claude 里的白板好用，适合学习。我的判断：按日报口径，先看它讲的事实能否打开核对；作者的夸张表述先当主张，不先当结论。</description>
+</item>
+<item>
+<title>终于知道为什么有人做 AI 自媒体，能做到每条视频都爆火了……
+
+原来他们根本不缺素材！
+
+今天发现一个 GitHub 上的开源神器，Star 数 46.4K：Cobalt
+
+它能直接下载 YouTube、TikTok、X、Instagram、B站等平台的公开视频
+
+而且完全开源，不用付费，不用注册会员
+
+你刷到的爆款内容，可以快速收集起来，建立自己的素材库。
+
+再让 AI 分析它的选题、开头、脚本、镜头和爆火逻辑
+
+最后结合自己的定位，重新创作内容
+
+真正厉害的人，早就不是每天坐在那里苦想选题了
+
+工具负责找素材，AI 负责分析，人负责创造
+
+项目完全开源，GitHub 已经有了：
+
+https://github.com/imputnet/cobalt
+
+官网：https://cobalt.tools
+
+建议做 AI 自媒体的人都收藏一个</title>
+<link>https://x.com/goan999999/status/2124392498642751983</link>
+<guid isPermaLink="true">https://x.com/goan999999/status/2124392498642751983</guid>
+<pubDate>Mon, 23 Nov 2026 00:08:05 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这条推文把 Cobalt 介绍成「今天发现」的下载神器，建议用它建爆款素材库再用 AI 仿写。我的判断：结合日报核对，副业向三条都要降权：老李 Skill 没有原帖链接，Xpert 时薪是作者主张，Cobalt 也不是新工具 @vista8 说朋友做了 20 多部 AI 短剧、有一部红果播放超 5,000 万，并提到「漫剧老李 AIGC 创作全流程 Skill」、自称约 2,000 Star，但地址只写「见评论区」，原帖没有可核验的仓库链接；用它批量下载别人的公开视频做「爆款素材库」有版权和平台条款风险。</description>
+</item>
+<item>
+<title>说实话，昨天这场长达一个半小时的硬核技术实战课，直接把为什么市面上 90% 的 AI Agent（智能体）一进真实业务场景就“翻车”的底裤给扒得一干二净。
+
+很多人平时在本地写个 Demo，看着大模型能聊天、能调几个接口，就以为自己造出了全天候自动干活的数字员工。结果真往生产环境一扔，立马现原形：你要它“每隔 10 秒帮我盯一下演唱会抢票排队进度”，它嘴上答应得比谁都痛快，转头就原地装死再也不动了；或者排队排到一半服务器重启，它瞬间失忆得干干净净；更要命的是，好不容易排到队首准备付款，原本看中的座位早被人抢走了，它还傻乎乎地按旧记忆闭着眼睛刷卡，甚至网络一卡顿直接给你连刷两笔重复扣款。
+
+这堂课用 Google 开源的智能体开发框架（ADK），拿“演唱会全自动蹲点抢票”当实战靶子，把一个真正能 7×24 小时在生产环境里扛住高并发、扛住宕机的智能体系统，从头到尾拆成了五道生死关：
+
+第一关，大模型自己根本没有“闹钟”概念。 你光在提示词里写一万遍“过 10 秒再帮我查一次”，它顶多嘴上哄你一句“好的，我会持续关注”，本质上是一次性买卖。想让它定时醒来干活，必须在系统外围接上实打实的事件触发器（Trigger）和定时调度器（Cloud Scheduler），到点推一把引擎（Runner），它才会真正睁眼干活。
+
+第二关，三层记忆缺一不可。 很多人的 Agent 之所以像金鱼一样只有七秒记忆，是因为把所有东西全塞进了内存里。真正能打的架构必须把记忆拆成三层：当下干活用的临时草稿纸（State）、存进持久化数据库（比如 Cloud SQL）保证服务器重启也不丢进度的单次对话账本（Session），以及跨对话记住“我朋友周末才能去、我不坐某些区域”的长期记忆库（Memory Service）。
+
+第三关，断点续传（Resumability）才是长周期任务的命根子。 真正有用的任务往往要等上好几天甚至几周，中途还要卡在关键节点等人类拍板（比如“票价 250 刀一张，确认买不买？”）。靠着持久化状态和可恢复工作流，哪怕半夜服务器崩溃重启，第二天一早它也能精准接着昨晚排队的位置往下跑，而不是傻乎乎地从头再来。
+
+第四关，生产环境里，记忆再好也会“过期”。 排队前你看中的那个好位置，轮到你付款时可能早被别人买走了。这时候不能全信大模型的脑子，必须在真正扣款的工具调用前强行插一道拦截器（Before-tool Callback），像安检门一样当场核验座位还在不在、有没有超预算；同时还得配上幂等键（Idempotency Key），死死锁住支付请求，防止网络超时重试时把用户的银行卡刷爆两次。
+
+第五关，没有评估体系，上线就是盲人摸象。 靠人工肉眼盯着看几轮对话根本不靠谱，必须把“大模型当裁判”、“固定规则轨迹校验”以及“自定义财务防超额代码检查”三板斧全接进流水线里。
+
+这就好比你雇了一个绝顶聪明、却天生没有时间观念、还很容易健忘的实习生去替你通宵排队买限量球鞋——如果只靠嘴上叮嘱他“盯紧点”，他转身就睡大觉了；你必须给他配一块每隔十分钟震动一次的电子表、一本撕不烂的防水记事本、一张刷超额会自动锁死的副卡，再定死一条铁律：临掏钱前一秒，必须先睁大眼睛看清货架上那双鞋是不是还在。
+
+说到底，决定一个智能体能不能真正上岗干活的，从来不只是底座大模型有多聪明，而是外围那套把时间触发、状态持久化、人工审批和防呆拦截死死兜住的硬核工程骨架（Harness）。</title>
+<link>https://x.com/tyay2015/status/2124142999387128205</link>
+<guid isPermaLink="true">https://x.com/tyay2015/status/2124142999387128205</guid>
+<pubDate>Mon, 23 Nov 2026 00:07:09 +0800</pubDate>
+<category>学习教育</category>
+<description>这条推文在讲：用一场约 1.5 小时课程，把生产级 Agent 失败归因到缺触发器、三层记忆、断点续传、回调校验和幂等键，并推销 Google ADK 实战课。我的判断：结合日报核对，不要跟，或至少先降权：jev 帖的「快 300 倍、省 600 倍」目前只是宣传承诺，我没有看到基准和可核验的 PDF 直链，最多把它当一篇待读材料，不要据此改生产配置；Cobalt 作为下载工具是旧项目，用它批量扒别人的视频再仿写，版权风险大于「素材自由」。</description>
+</item>
+</channel>
+</rss>

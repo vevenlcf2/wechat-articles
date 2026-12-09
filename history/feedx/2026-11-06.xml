@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedx.xml</link>
+<description>@vevenlcf3 每日转发的 X 推文</description>
+<item>
+<title>卧槽！GitHub 上有人开源了一个狠项目，专门研究爆款视频到底是怎么做出来的！🔥
+
+项目叫 rea-video，目前已有 1.7K Star，支持 Claude Code、Codex。
+
+直接丢进去一段视频，AI 就能逐镜头拆解：
+
+1、判断画面是实拍、AI 生成，还是代码渲染。
+2、分析运镜、灯光、转场、字幕和背景音乐。
+3、反推出每个镜头可能使用的 AI 提示词。
+4、生成完整的复刻方案，告诉你哪些要拍、哪些用 AI、哪些用代码实现。
+
+最狠的是，它连镜头节奏、字幕出现时间、音效位置都能拆出来！
+
+做短视频、AI 广告、视频号的，这个项目值得研究。
+
+GitHub：https://github.com/JuneYaooo/rea-video</title>
+<link>https://x.com/grgerwcwetwet/status/2118308946259874095</link>
+<guid isPermaLink="true">https://x.com/grgerwcwetwet/status/2118308946259874095</guid>
+<pubDate>Fri, 06 Nov 2026 21:27:28 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文在讲：rea-video：逐镜拆爆款视频（实拍/AI/代码、运镜字幕配乐、复刻方案），约 3k★。我的判断：结合日报核对，JuneYaooo/rea-video 逐镜逆向爆款视频并给出复刻方案，约 2953★ · Python。</description>
+</item>
+<item>
+<title>牛逼，从今天开始，从网上下载任何东西，都得简单到爆炸。
+
+有人发布了一个神级开源工具，能下载视频、整套课程，还有几乎所有网站上的文件。
+
+只要把链接粘进去就行。
+
+没广告。没限制。不用装扩展。没那么多麻烦事。
+
+它叫 OmniGet。
+
+仓库地址放下面了 👇</title>
+<link>https://x.com/0xluffy_eth/status/2118546422652182623</link>
+<guid isPermaLink="true">https://x.com/0xluffy_eth/status/2118546422652182623</guid>
+<pubDate>Fri, 06 Nov 2026 21:27:05 +0800</pubDate>
+<category>学习教育</category>
+<description>这条推文在讲：OmniGet：粘贴链接下载视频/课程/文件，无广告无扩展，开源桌面下载器。我的判断：信息主要在视频或图片里，文字能核对的有限，感兴趣再点开原帖。</description>
+</item>
+<item>
+<title>iPhone也能随时随刻，想Go就Go？？
+
+DSHGo即将支持ios系统，敬请期待！！
+
+DSHGo已达成10k star，没有stard小伙伴别忘了star哦～
+https://github.com/ccch1mneyyy/dsh-go</title>
+<link>https://x.com/cccch1mneyyyy/status/2118254041688100880</link>
+<guid isPermaLink="true">https://x.com/cccch1mneyyyy/status/2118254041688100880</guid>
+<pubDate>Fri, 06 Nov 2026 01:09:08 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文在讲：DSHGo 预告支持 iOS；宣称已达约 1 万星（DeepSeek Harness 口袋版）。我的判断：结合日报核对，ccch1mneyyy/dsh-Go DeepSeek Harness 口袋版：手机本机运行也可遥控电脑，约 12901★ · Dart。</description>
+</item>
+</channel>
+</rss>

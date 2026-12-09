@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文 · GitHub 仓库</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedhub.xml</link>
+<description>@vevenlcf3 转发的 X 推文中出现的 GitHub 仓库</description>
+<item>
+<title>joeseesun/qiaomu-3d：向阳乔木把 Forma 引擎打成 Agent Skill，用一句话生成水密几何模型并导出 STL/GLB/3MF/STE</title>
+<link>https://github.com/joeseesun/qiaomu-3d</link>
+<guid isPermaLink="true">https://github.com/joeseesun/qiaomu-3d</guid>
+<pubDate>Sat, 05 Dec 2026 23:48:03 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是向阳乔木把 Forma 引擎打成 Agent Skill，用一句话生成水密几何模型并导出 STL/GLB/3MF/STEP 等；约 16 星，Python，GPL-3.0，2026-12-05 21:49（Asia/Shanghai）新建，v0.1.0。来源是 12-05 原帖线程后续给出的仓库。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>wrong-nebula/forma：qiaomu-3d 内置的无头 3D 建模引擎</title>
+<link>https://github.com/wrong-nebula/forma</link>
+<guid isPermaLink="true">https://github.com/wrong-nebula/forma</guid>
+<pubDate>Sat, 05 Dec 2026 23:48:03 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是qiaomu-3d 内置的无头 3D 建模引擎；简介自称 1.2MB 级纯 Rust 重写，面向 AI Agent，提供 CLI 与 MCP。来源是 12-05 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+</channel>
+</rss>

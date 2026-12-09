@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedx.xml</link>
+<description>@vevenlcf3 每日转发的 X 推文</description>
+<item>
+<title>神医啊，AI 味拉满改几下就成这样了？？？
+
+Impeccable 这个 Skill 在 Github 91K star，刚好能解决这个问题：
+
+https://github.com/pbakaus/impeccable
+
+/impeccable layout 调间距和排版
+/impeccable typeset 改字体和层级
+/impeccable distill 把多余的东西砍掉
+/impeccable polish 上线前最后打磨
+/impeccable critique 打分挑毛病
+
+不懂设计也能让 AI 清楚哪里要改，冲！！！</title>
+<link>https://x.com/gkxspace/status/2115408503133307157</link>
+<guid isPermaLink="true">https://x.com/gkxspace/status/2115408503133307157</guid>
+<pubDate>Wed, 28 Oct 2026 21:42:47 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文在讲：Impeccable Skill（约 9 万星）用 layout/typeset/distill/polish 改掉模板感。我的判断：结合日报核对，pbakaus/impeccable · 93.1k★ · Rust · 治 AI slop 的设计 Skill。</description>
+</item>
+<item>
+<title>推荐一个我老大做的设计工具：OpenPencil。🎉🎉🎉🎉🎉🎉
+
+他是国内大厂的顶尖程序员，但我更佩服的是他的审美。界面好不好看，字体、间距、留白舒不舒服，他都很在意，细节也愿意反复打磨。
+
+我自己用下来，确实顺手。把想法说给 Codex，就能在 OpenPencil 里做设计，做完还能接着改。
+
+想试试的，直接对 Codex 说一句：
+
+「帮我安装 OpenPencil」
+
+装好之后，拿你一直想做的那个页面试一试。</title>
+<link>https://x.com/yangleiocx3/status/2115284387545723027</link>
+<guid isPermaLink="true">https://x.com/yangleiocx3/status/2115284387545723027</guid>
+<pubDate>Wed, 28 Oct 2026 20:27:59 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文在推荐 OpenPencil：把想法说给 Codex，就能在画布上做设计并继续改。我的判断：按日报口径，先看它讲的事实能否打开核对；作者的夸张表述先当主张，不先当结论。</description>
+</item>
+<item>
+<title>OpenPencil v0.8.5 预览版下载 👇
+https://github.com/ZSeven-W/openpencil
+欢迎使用 Issue 吐槽、PR、晒作品</title>
+<link>https://x.com/FiniYang/status/2115282222878200038</link>
+<guid isPermaLink="true">https://x.com/FiniYang/status/2115282222878200038</guid>
+<pubDate>Wed, 28 Oct 2026 20:26:51 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文在讲：OpenPencil v0.8.5 预览版下载，欢迎 Issue / PR / 晒作品。我的判断：结合日报核对，ZSeven-W/openpencil · 6.9k★ · Rust · AI-native 矢量设计。</description>
+</item>
+<item>
+<title>抖音上有位博主，靠AI动画视频讲单词，3 天涨了 2 万粉
+
+这个博主很有创意，通过词根词缀记忆法用 SVG 图像绘制出生动的元素，来解释单词的意思
+
+我把这套效果做成了 skill。输入一个词根，它去词典里挑可演的词，出构思表，再渲染成动画。
+
+仓库放评论区了，有需要的自取</title>
+<link>https://x.com/DongTao57263/status/2114988462386643159</link>
+<guid isPermaLink="true">https://x.com/DongTao57263/status/2114988462386643159</guid>
+<pubDate>Wed, 28 Oct 2026 18:21:47 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文在讲：词根词缀 + SVG 动画讲单词做成 skill，抖音同类内容涨粉案例。我的判断：信息主要在视频或图片里，文字能核对的有限，感兴趣再点开原帖。</description>
+</item>
+<item>
+<title>形象地展示了如何去除 UI 设计中的 AI 味。</title>
+<link>https://x.com/sundyme/status/2115106690836435400</link>
+<guid isPermaLink="true">https://x.com/sundyme/status/2115106690836435400</guid>
+<pubDate>Wed, 28 Oct 2026 12:48:37 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文在讲：视频演示如何去掉 UI 设计中的 AI 味。我的判断：信息主要在视频或图片里，文字能核对的有限，感兴趣再点开原帖。</description>
+</item>
+<item>
+<title>AI时代，我们到底要把孩子培养成什么样的人？
+人大附中 杨波教授这场讲座，干货太多了！
+强烈建议每位爸妈都点开认真看完。
+在AI越来越强大的今天，
+孩子光学习好、会考试已经远远不够了。
+未来真正能脱颖而出、活得幸福且有竞争力的人，到底需要具备哪些核心能力？
+杨波教授从教育一线出发，深刻剖析了AI时代的人才画像，给了很多非常务实又具有前瞻性的建议：
+- 孩子应该重点培养哪些能力？
+- 传统学习模式要怎么调整？
+- 家长最该做什么、不该做什么？
+这场讲座信息密度极高，听完让人既清醒又充满希望。
+AI不是来取代人类的，而是来筛选人类的。
+我们给孩子最好的礼物，就是帮他们成为那个「不可被替代」的人。
+家长们快存下来一起看！
+看完在评论区说说你的最大感触👇
+
+真的讲的特别好</title>
+<link>https://x.com/lesliedqbb/status/2115000817141051828</link>
+<guid isPermaLink="true">https://x.com/lesliedqbb/status/2115000817141051828</guid>
+<pubDate>Wed, 28 Oct 2026 10:29:48 +0800</pubDate>
+<category>学习教育</category>
+<description>这条推文在讲：人大附中杨波教授讲座：AI 时代要把孩子培养成什么样的人。我的判断：按日报口径，先看它讲的事实能否打开核对；作者的夸张表述先当主张，不先当结论。</description>
+</item>
+<item>
+<title>终于找到破解 Codex 前端设计一股“AI 味”的方法了。
+
+用Codex设计的界面，出来的总是一成不变的模板套路：清一色卡片套卡片风格。
+
+最近开源圈爆火的 Impeccable（近 9 万 Star）专门治这个，等于给Codex请了个驻场 UI/UX 总监：
+
+1. 立规矩（Context 固化）：用 /impeccable init 自动生成 PRODUCT.md 和 DESIGN.md，它会引导你把受众、场景和设计规范锁死，不让 AI 盲目自由发挥。
+
+2. 精准指令（24 个动作词）：不再只能苍白地说“改好看点”，而是用 /impeccable bolder（增强张力）、/impeccable distill（极简提纯）、/impeccable audit（排查无障碍与体验质检）。
+
+3. 本地拦截（Rust 引擎）：内置 62 条前端反模式静态检测，不耗Token直接拦截纯黑脏阴影、过时弹跳动效等AI味设计。
+
+全量适配 Codex、Cursor、Claude Code、Copilot 等主流环境。每次人工追着 AI 一点点扣样式，真的很浪费时间，使用Impeccable就可以在设计上节省大量时间了。
+https://github.com/pbakaus/impeccable/</title>
+<link>https://x.com/Stargridcompass/status/2114930086478852417</link>
+<guid isPermaLink="true">https://x.com/Stargridcompass/status/2114930086478852417</guid>
+<pubDate>Wed, 28 Oct 2026 07:14:57 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文在讲：Impeccable 治 Codex 前端「AI 味」，像给 Agent 请了驻场 UI 总监。我的判断：结合日报核对，pbakaus/impeccable · 93.1k★ · Rust · 治 AI slop 的设计 Skill。</description>
+</item>
+</channel>
+</rss>
