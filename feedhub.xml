@@ -1,0 +1,1752 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文 · GitHub 仓库</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedhub.xml</link>
+<description>@vevenlcf3 转发的 X 推文中出现的 GitHub 仓库</description>
+<item>
+<title>banbanzhige/zeqi：择栖 ZeQi，面向普通人的本地 AI 求职决策工作台</title>
+<link>https://github.com/banbanzhige/zeqi</link>
+<guid isPermaLink="true">https://github.com/banbanzhige/zeqi</guid>
+<pubDate>Tue, 08 Dec 2026 23:50:35 +0800</pubDate>
+<category>求职</category>
+<description>这个仓库是求职工具择栖 ZeQi：用 AI 给岗位打分，并聚合 Boss直聘、智联、猎聘、51job 等招聘站的岗位来筛选。来源是 12-08 你转发的 @JizaeYu 推文，正文里有这个仓库的直链。我的判断：适合当整理岗位的参考，但仓库 11 月 30 日才建、当时约 105 星，偏新，不要让它自动投递。</description>
+</item>
+<item>
+<title>mofan6/Moect：Moect，Windows 微信聊天记录导出与离线归档</title>
+<link>https://github.com/mofan6/Moect</link>
+<guid isPermaLink="true">https://github.com/mofan6/Moect</guid>
+<pubDate>Tue, 08 Dec 2026 23:50:35 +0800</pubDate>
+<category>日常生活</category>
+<description>这个仓库用来导出 Windows 微信 4.x 的聊天记录，并离线保存。推文正文给的是项目主页 mofan6.github.io/moect，日报按项目名对上了这个仓库。当时约 1,568 星，Python，GPL-3.0。我的判断：它本质是读取微信本地数据库，非官方，不建议装在存有真实聊天记录的环境里。</description>
+</item>
+<item>
+<title>langbot-app/LangBot：NFTCPS 帖内链接是需登录的 BlueV 页，没有 github.com 直链</title>
+<link>https://github.com/langbot-app/LangBot</link>
+<guid isPermaLink="true">https://github.com/langbot-app/LangBot</guid>
+<pubDate>Tue, 08 Dec 2026 23:50:35 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是NFTCPS 帖内链接是需登录的 BlueV 页，没有 github.com 直链。来源是 12-08 日报在评论区核对到的仓库，不是正文直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>lukasz-madon/awesome-remote-job：远程工作与资源的精选清单</title>
+<link>https://github.com/lukasz-madon/awesome-remote-job</link>
+<guid isPermaLink="true">https://github.com/lukasz-madon/awesome-remote-job</guid>
+<pubDate>Tue, 08 Dec 2026 23:23:06 +0800</pubDate>
+<category>求职</category>
+<description>这个仓库是远程工作与资源的精选清单。来源是 12-08 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>larashero3-dotcom/lieflat-less-ai-tone：Lieflat Less AI Tone，去 AI 味 Skill</title>
+<link>https://github.com/larashero3-dotcom/lieflat-less-ai-tone</link>
+<guid isPermaLink="true">https://github.com/larashero3-dotcom/lieflat-less-ai-tone</guid>
+<pubDate>Tue, 08 Dec 2026 23:21:57 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是去 AI 味的开源 Skill：先标出「不是A，而是B」、空话和生硬转折，出一份检测报告，你确认后再改。来源是 12-08 你转发的 @wfg8888 推文，正文里有这个仓库的直链。当时约 10,284 星，Python。我的判断：值得先只跑检测。评论区提醒可能把口语也修平；许可字段是 NOASSERTION，商用前要自己看许可文件。</description>
+</item>
+<item>
+<title>stablyai/orca：两条 Orca 转发的正文没有 GitHub 直链</title>
+<link>https://github.com/stablyai/orca</link>
+<guid isPermaLink="true">https://github.com/stablyai/orca</guid>
+<pubDate>Mon, 07 Dec 2026 12:41:33 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是两条 Orca 转发的正文没有 GitHub 直链。来源是 12-07 日报按项目名核对到的仓库，不是正文 github.com 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>andrewyng/openworker：本地桌面 AI 同事，外加可嵌入自有桌面/Web 应用的 Harness SDK</title>
+<link>https://github.com/andrewyng/openworker</link>
+<guid isPermaLink="true">https://github.com/andrewyng/openworker</guid>
+<pubDate>Mon, 07 Dec 2026 01:01:23 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是本地桌面 AI 同事，外加可嵌入自有桌面/Web 应用的 Harness SDK。来源是 12-07 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>joeseesun/qiaomu-3d：向阳乔木把 Forma 引擎打成 Agent Skill，用一句话生成水密几何模型并导出 STL/GLB/3MF/STE</title>
+<link>https://github.com/joeseesun/qiaomu-3d</link>
+<guid isPermaLink="true">https://github.com/joeseesun/qiaomu-3d</guid>
+<pubDate>Sat, 05 Dec 2026 23:48:03 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是向阳乔木把 Forma 引擎打成 Agent Skill，用一句话生成水密几何模型并导出 STL/GLB/3MF/STEP 等；约 16 星，Python，GPL-3.0，2026-12-05 21:49（Asia/Shanghai）新建，v0.1.0。来源是 12-05 原帖线程后续给出的仓库。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>wrong-nebula/forma：qiaomu-3d 内置的无头 3D 建模引擎</title>
+<link>https://github.com/wrong-nebula/forma</link>
+<guid isPermaLink="true">https://github.com/wrong-nebula/forma</guid>
+<pubDate>Sat, 05 Dec 2026 23:48:03 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是qiaomu-3d 内置的无头 3D 建模引擎；简介自称 1.2MB 级纯 Rust 重写，面向 AI Agent，提供 CLI 与 MCP。来源是 12-05 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>pdfme/pdfme：开源 PDF 模板设计、预览与批量生成库，可在浏览器和 Node.js 中使用</title>
+<link>https://github.com/pdfme/pdfme</link>
+<guid isPermaLink="true">https://github.com/pdfme/pdfme</guid>
+<pubDate>Thu, 03 Dec 2026 22:13:39 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这个仓库是。来源是 12-03 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>heygen-com/hyperframes：HeyGen 开源 AI 视频编辑器，可用 Claude Code / Codex 或 Studio 写 HTML 并渲染 MP4</title>
+<link>https://github.com/heygen-com/hyperframes</link>
+<guid isPermaLink="true">https://github.com/heygen-com/hyperframes</guid>
+<pubDate>Thu, 03 Dec 2026 22:13:39 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是。来源是 12-03 日报按项目名核对到的仓库，不是正文 github.com 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>QwenLM/Qwen3-TTS：通义千问团队开源的语音合成模型，支持流式生成、音色设计和声音克隆</title>
+<link>https://github.com/QwenLM/Qwen3-TTS</link>
+<guid isPermaLink="true">https://github.com/QwenLM/Qwen3-TTS</guid>
+<pubDate>Thu, 03 Dec 2026 22:13:39 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是。来源是 12-03 日报按项目名核对到的仓库，不是正文 github.com 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>google-labs-code/stitch-skills：配合 Google Stitch MCP 的设计 Skill 库，约 15,675 星，TypeScript，Apache-2.0，2026-01 已有</title>
+<link>https://github.com/google-labs-code/stitch-skills</link>
+<guid isPermaLink="true">https://github.com/google-labs-code/stitch-skills</guid>
+<pubDate>Wed, 02 Dec 2026 19:25:53 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是。来源是 12-02 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>Nutlope/hallmark：反 AI 套模板的设计 Skill，README 写明由 Together AI 制作，约 65,195 星，CSS，MIT，2026-04 已有</title>
+<link>https://github.com/Nutlope/hallmark</link>
+<guid isPermaLink="true">https://github.com/Nutlope/hallmark</guid>
+<pubDate>Wed, 02 Dec 2026 19:25:53 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是。来源是 12-02 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>nextlevelbuilder/ui-ux-pro-max-skill：跨平台 UI/UX 设计智能 Skill，约 157,595 星，Python，MIT，2025-11 已有</title>
+<link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
+<guid isPermaLink="true">https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</guid>
+<pubDate>Wed, 02 Dec 2026 19:25:53 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是。来源是 12-02 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>Leonxlnx/taste-skill：给编程 Agent 加「审美」的 Skill，强调艺术指导和浏览器检查，约 124,686 星，JavaScript，MIT，2026-02 已有</title>
+<link>https://github.com/Leonxlnx/taste-skill</link>
+<guid isPermaLink="true">https://github.com/Leonxlnx/taste-skill</guid>
+<pubDate>Wed, 02 Dec 2026 19:25:53 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是。来源是 12-02 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>oso95/scroll-world：把品牌做成可滚动 3D 落地页的 Skill，约 11,329 星，JavaScript，MIT，2026-07 已有</title>
+<link>https://github.com/oso95/scroll-world</link>
+<guid isPermaLink="true">https://github.com/oso95/scroll-world</guid>
+<pubDate>Wed, 02 Dec 2026 19:25:53 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是。来源是 12-02 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>jakubkrehel/skills：界面细节向的 Agent Skill 合集，约 13,288 星，Markdown，MIT，2026-07 已有</title>
+<link>https://github.com/jakubkrehel/skills</link>
+<guid isPermaLink="true">https://github.com/jakubkrehel/skills</guid>
+<pubDate>Wed, 02 Dec 2026 19:25:53 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是。来源是 12-02 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>zarazhangrui/frontend-slides：用前端能力做演示文稿的 Skill，约 33,521 星，JavaScript，MIT，2026-01 已有</title>
+<link>https://github.com/zarazhangrui/frontend-slides</link>
+<guid isPermaLink="true">https://github.com/zarazhangrui/frontend-slides</guid>
+<pubDate>Wed, 02 Dec 2026 19:25:53 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是。来源是 12-02 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>cathrynlavery/diagram-design：54 种图表类型的编辑向图示 Skill，输出 HTML + SVG，约 77,852 星，HTML，MIT，2026-04 已有</title>
+<link>https://github.com/cathrynlavery/diagram-design</link>
+<guid isPermaLink="true">https://github.com/cathrynlavery/diagram-design</guid>
+<pubDate>Wed, 02 Dec 2026 19:25:53 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是。来源是 12-02 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>tt-a1i/archify：把想法、方案或代码库变成交互图或一页说明，约 102,532 星，JavaScript，Apache-2.0，2026-04 已有</title>
+<link>https://github.com/tt-a1i/archify</link>
+<guid isPermaLink="true">https://github.com/tt-a1i/archify</guid>
+<pubDate>Wed, 02 Dec 2026 19:25:53 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是。来源是 12-02 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>JCodesMore/ai-website-cloner-template：用 AI 编程 Agent 按命令克隆网页，约 40,339 星，TypeScript，MIT，2026-03 已有</title>
+<link>https://github.com/JCodesMore/ai-website-cloner-template</link>
+<guid isPermaLink="true">https://github.com/JCodesMore/ai-website-cloner-template</guid>
+<pubDate>Wed, 02 Dec 2026 19:25:53 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是。来源是 12-02 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>lliyplliuk/ux-ldesign：评论区补充的 UX 审查 Skill，约 1 星，MIT，创建于 2026-11-21，证据仍薄</title>
+<link>https://github.com/lliyplliuk/ux-ldesign</link>
+<guid isPermaLink="true">https://github.com/lliyplliuk/ux-ldesign</guid>
+<pubDate>Wed, 02 Dec 2026 19:25:53 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是。来源是 12-02 日报在评论区核对到的仓库，不是正文直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>baidu/Unlimited-SVG：百度开源的图像转可编辑 SVG 多模态模型（文心 Unlimited SVG）</title>
+<link>https://github.com/baidu/Unlimited-SVG</link>
+<guid isPermaLink="true">https://github.com/baidu/Unlimited-SVG</guid>
+<pubDate>Tue, 01 Dec 2026 23:03:43 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是Python · MIT · 约 1,233 星、85 个 fork · 仓库创建于 2026-11-25，官方 README 将发布日写为 2026-12-01。来源是 12-01 原帖线程后续给出的仓库。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>sushilk1991/wisp：评论区作者称当天开源的交互动画 Skill / CLI，用一份 JSON 描述动画</title>
+<link>https://github.com/sushilk1991/wisp</link>
+<guid isPermaLink="true">https://github.com/sushilk1991/wisp</guid>
+<pubDate>Tue, 01 Dec 2026 23:03:43 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是TypeScript · MIT · 约 1 星 · 创建于 2026-11-30。来源是 12-01 日报在评论区核对到的仓库，不是正文直链。我的判断：仓库真实，但星数极低、项目极新，只作备忘，不建议作为主要尝试对象。</description>
+</item>
+<item>
+<title>reorx/cht-colors：评论区推荐的中国传统色整理，可作配色参考，不是原帖指定方案</title>
+<link>https://github.com/undeadway/chinese-traditional-color</link>
+<guid isPermaLink="true">https://github.com/undeadway/chinese-traditional-color</guid>
+<pubDate>Tue, 01 Dec 2026 23:03:43 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是HTML · 约 237 星 · 创建于 2022-09-05。来源是 12-01 日报在评论区核对到的仓库，不是正文直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>reorx/cht-colors：评论区推荐的中国传统色整理，可作配色参考，不是原帖指定方案</title>
+<link>https://github.com/nevertoday/zhongguo-traditional-colors</link>
+<guid isPermaLink="true">https://github.com/nevertoday/zhongguo-traditional-colors</guid>
+<pubDate>Tue, 01 Dec 2026 23:03:43 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是HTML · 约 237 星 · 创建于 2022-09-05。来源是 12-01 日报在评论区核对到的仓库，不是正文直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>reorx/cht-colors：评论区推荐的中国传统色整理，可作配色参考，不是原帖指定方案</title>
+<link>https://github.com/reorx/cht-colors</link>
+<guid isPermaLink="true">https://github.com/reorx/cht-colors</guid>
+<pubDate>Tue, 01 Dec 2026 23:03:43 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是HTML · 约 237 星 · 创建于 2022-09-05。来源是 12-01 日报在评论区核对到的仓库，不是正文直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>anthropics/skills：Anthropic 官方公开的 Agent Skills 仓库</title>
+<link>https://github.com/anthropics/skills</link>
+<guid isPermaLink="true">https://github.com/anthropics/skills</guid>
+<pubDate>Tue, 01 Dec 2026 07:13:04 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是Anthropic 官方公开的 Agent Skills 仓库。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>heydamir/unslop：把看起来像 AI 生成的界面改得更像经过设计的界面</title>
+<link>https://github.com/heydamir/unslop</link>
+<guid isPermaLink="true">https://github.com/heydamir/unslop</guid>
+<pubDate>Tue, 01 Dec 2026 07:13:04 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是JavaScript · CC-BY-4.0 · 约 24,816 星 · 创建于 2026-10-29。来源是 12-01 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>VoltAgent/awesome-design-md：把知名品牌设计语言整理成 DESIGN.md，供编程 Agent 参考</title>
+<link>https://github.com/VoltAgent/awesome-design-md</link>
+<guid isPermaLink="true">https://github.com/VoltAgent/awesome-design-md</guid>
+<pubDate>Tue, 01 Dec 2026 07:13:04 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是MIT · 约 130,239 星 · 创建于 2026-03-31 · 主页 https://getdesign.md/design-md-pro 。来源是 12-01 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>emilkowalski/skills：面向设计师和工程师的交互动效 Skills</title>
+<link>https://github.com/emilkowalski/skills</link>
+<guid isPermaLink="true">https://github.com/emilkowalski/skills</guid>
+<pubDate>Tue, 01 Dec 2026 07:13:04 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是Markdown · MIT · 约 61,887 星 · 创建于 2026-03-16 · 主页 https://aiforui.dev/skills 。来源是 12-01 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>forguse/ref-to-pptx-skill：按视觉参考生成可预览、再导出的可编辑 PowerPoint</title>
+<link>https://github.com/forguse/ref-to-pptx-skill</link>
+<guid isPermaLink="true">https://github.com/forguse/ref-to-pptx-skill</guid>
+<pubDate>Tue, 01 Dec 2026 00:26:34 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是Python · MIT · 约 513 星、66 个 fork · 创建于 2026-11-28，项目很新。来源是 12-01 转发推文正文里的 GitHub 直链。我的判断：Python · MIT · 约 513 星、66 个 fork · 创建于 2026-11-28，项目很新。</description>
+</item>
+<item>
+<title>citrolabs/ego-lite：给 AI Agent 用的浏览器，任务在独立 Space 中跑，并可使用现有登录态</title>
+<link>https://github.com/citrolabs/ego-lite</link>
+<guid isPermaLink="true">https://github.com/citrolabs/ego-lite</guid>
+<pubDate>Tue, 01 Dec 2026 00:22:27 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是JavaScript · MIT · 约 25,617 星 · 创建于 2026-04-16 · 官方 README 写明支持 macOS 与 Windows，Linux 仍在路线图，并提供 Windows x64 安装包。来源是 12-01 转发推文正文里的 GitHub 直链。我的判断：把真实登录态交给 Agent 有风险，先用非敏感账号试。</description>
+</item>
+<item>
+<title>robotbird/piwork：基于 Pi Agent 的团队 AI 工作区（聊天、Skill、沙箱、组织与权限），Next.js Web 应用</title>
+<link>https://github.com/robotbird/piwork</link>
+<guid isPermaLink="true">https://github.com/robotbird/piwork</guid>
+<pubDate>Mon, 30 Nov 2026 20:12:07 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是TypeScript · Apache 2.0 · 约 87 星、16 个 fork · 创建于 2026-10-28 · 当天 20:21 仍有推送。来源是 11-30 日报在评论区核对到的仓库，不是正文直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>earendil-works/pi：piwork README 标明的底层 SDK / 工具包，含统一 LLM API、agent loop、TUI 与 coding agent CLI</title>
+<link>https://github.com/earendil-works/pi</link>
+<guid isPermaLink="true">https://github.com/earendil-works/pi</guid>
+<pubDate>Mon, 30 Nov 2026 20:12:07 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是TypeScript · MIT · 约 124,914 星、16,161 个 fork · 创建于 2025-08-09。来源是 11-30 日报按其 README 核到底层仓库。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>d2lang/d2：把文本描述渲成图的绘图语言，可导出 SVG/PNG/PDF，适合进 Git</title>
+<link>https://github.com/d2lang/d2</link>
+<guid isPermaLink="true">https://github.com/d2lang/d2</guid>
+<pubDate>Sun, 29 Nov 2026 23:28:11 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是把文本描述渲成图的绘图语言，可导出 SVG/PNG/PDF，适合进 Git。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>google-gemini/demolab：官方 demo 用 Skills/提示词/脚本</title>
+<link>https://github.com/google-gemini/demolab</link>
+<guid isPermaLink="true">https://github.com/google-gemini/demolab</guid>
+<pubDate>Sun, 29 Nov 2026 23:28:11 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是官方 demo 用 Skills/提示词/脚本。来源是 11-29 日报在评论区核对到的仓库，不是正文直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>larksuite/cli：飞书/Lark 官方 CLI</title>
+<link>https://github.com/larksuite/cli</link>
+<guid isPermaLink="true">https://github.com/larksuite/cli</guid>
+<pubDate>Sun, 29 Nov 2026 23:28:11 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是飞书/Lark 官方 CLI。来源是 11-29 日报按项目名核对到的仓库，不是正文 github.com 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>TapXWorld/ChinaTextbook：描述为「所有小初高、大学PDF教材」</title>
+<link>https://github.com/TapXWorld/ChinaTextbook</link>
+<guid isPermaLink="true">https://github.com/TapXWorld/ChinaTextbook</guid>
+<pubDate>Sun, 29 Nov 2026 23:27:05 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是描述为「所有小初高、大学PDF教材」。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：用途是汇总教材 PDF，版权风险高，不建议下载传播。</description>
+</item>
+<item>
+<title>google-gemini/gemini-cli：把 Gemini 带进终端的官方开源编程智能体</title>
+<link>https://github.com/google-gemini/gemini-cli</link>
+<guid isPermaLink="true">https://github.com/google-gemini/gemini-cli</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是把 Gemini 带进终端的官方开源编程智能体。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>google-gemini/gemini-api-cli：实验性 Gemini API 命令行工具</title>
+<link>https://github.com/google-gemini/gemini-api-cli</link>
+<guid isPermaLink="true">https://github.com/google-gemini/gemini-api-cli</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是实验性 Gemini API 命令行工具。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>google-gemini/cookbook：Gemini API 官方示例与指南</title>
+<link>https://github.com/google-gemini/cookbook</link>
+<guid isPermaLink="true">https://github.com/google-gemini/cookbook</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是Gemini API 官方示例与指南。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>google-gemini/gemini-skills：面向 Gemini API、SDK 与智能体交互的 Skills</title>
+<link>https://github.com/google-gemini/gemini-skills</link>
+<guid isPermaLink="true">https://github.com/google-gemini/gemini-skills</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是面向 Gemini API、SDK 与智能体交互的 Skills。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>google/adk-python：Google 官方 Agent Development Kit（Python），原帖建议优先研究的方向之一</title>
+<link>https://github.com/google/adk-python</link>
+<guid isPermaLink="true">https://github.com/google/adk-python</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是Google 官方 Agent Development Kit（Python），原帖建议优先研究的方向之一。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>google/adk-recipes：基于 ADK 的智能体案例与模式库</title>
+<link>https://github.com/google/adk-recipes</link>
+<guid isPermaLink="true">https://github.com/google/adk-recipes</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是基于 ADK 的智能体案例与模式库。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>google/agents-cli：让编程智能体掌握在 Google Cloud 上创建、评估和部署 Agent 的 CLI 与 Skills</title>
+<link>https://github.com/google/agents-cli</link>
+<guid isPermaLink="true">https://github.com/google/agents-cli</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是让编程智能体掌握在 Google Cloud 上创建、评估和部署 Agent 的 CLI 与 Skills。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>GoogleCloudPlatform/agent-starter-pack：生产向 Agent 模板</title>
+<link>https://github.com/GoogleCloudPlatform/agent-starter-pack</link>
+<guid isPermaLink="true">https://github.com/GoogleCloudPlatform/agent-starter-pack</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是生产向 Agent 模板。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>addyosmani/agent-skills：Addy Osmani 的生产级工程 Skills</title>
+<link>https://github.com/addyosmani/agent-skills</link>
+<guid isPermaLink="true">https://github.com/addyosmani/agent-skills</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是Addy Osmani 的生产级工程 Skills。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>google/skills：Google 官方产品与技术的 Agent Skills</title>
+<link>https://github.com/google/skills</link>
+<guid isPermaLink="true">https://github.com/google/skills</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是Google 官方产品与技术的 Agent Skills。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>google/elephant-goldfish-model：用「大象」保留完整上下文做设计、「金鱼」独立审查的协作插件</title>
+<link>https://github.com/google/elephant-goldfish-model</link>
+<guid isPermaLink="true">https://github.com/google/elephant-goldfish-model</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是用「大象」保留完整上下文做设计、「金鱼」独立审查的协作插件。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>google/ax：Google 开源的 Agent Executor 编排运行时</title>
+<link>https://github.com/google/ax</link>
+<guid isPermaLink="true">https://github.com/google/ax</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是Google 开源的 Agent Executor 编排运行时。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>a2aproject/A2A：Agent2Agent 开放通信协议</title>
+<link>https://github.com/a2aproject/A2A</link>
+<guid isPermaLink="true">https://github.com/a2aproject/A2A</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是Agent2Agent 开放通信协议。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>google/agentmesh：Agent 私有通信网络</title>
+<link>https://github.com/google/agentmesh</link>
+<guid isPermaLink="true">https://github.com/google/agentmesh</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是Agent 私有通信网络。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>genkit-ai/genkit：Google 用于生产的开源 AI 应用框架，支持 JS/Python/Go/Dart</title>
+<link>https://github.com/genkit-ai/genkit</link>
+<guid isPermaLink="true">https://github.com/genkit-ai/genkit</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是Google 用于生产的开源 AI 应用框架，支持 JS/Python/Go/Dart。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>ChromeDevTools/chrome-devtools-mcp：让编程智能体使用 Chrome DevTools 做调试、性能分析与自动化</title>
+<link>https://github.com/ChromeDevTools/chrome-devtools-mcp</link>
+<guid isPermaLink="true">https://github.com/ChromeDevTools/chrome-devtools-mcp</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是让编程智能体使用 Chrome DevTools 做调试、性能分析与自动化。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>googleapis/mcp-toolbox：面向数据库的开源 MCP 服务器</title>
+<link>https://github.com/googleapis/mcp-toolbox</link>
+<guid isPermaLink="true">https://github.com/googleapis/mcp-toolbox</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是面向数据库的开源 MCP 服务器。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>google/langextract：用大模型从非结构化文本提取结构化数据，并可回溯到原文</title>
+<link>https://github.com/google/langextract</link>
+<guid isPermaLink="true">https://github.com/google/langextract</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是用大模型从非结构化文本提取结构化数据，并可回溯到原文。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>google/mantis：给 AI 编程智能体用的安全工具包，用于在授权环境中发现、复现和修复漏洞</title>
+<link>https://github.com/google/mantis</link>
+<guid isPermaLink="true">https://github.com/google/mantis</guid>
+<pubDate>Sun, 29 Nov 2026 23:17:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是给 AI 编程智能体用的安全工具包，用于在授权环境中发现、复现和修复漏洞。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>stan-smith/FossFLOW：等距架构图开源工具</title>
+<link>https://github.com/stan-smith/FossFLOW</link>
+<guid isPermaLink="true">https://github.com/stan-smith/FossFLOW</guid>
+<pubDate>Sun, 29 Nov 2026 22:06:32 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是等距架构图开源工具。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>terrastruct/d2：日报收录的相关开源仓库</title>
+<link>https://github.com/terrastruct/d2</link>
+<guid isPermaLink="true">https://github.com/terrastruct/d2</guid>
+<pubDate>Sun, 29 Nov 2026 22:05:47 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是 terrastruct/d2，出现在你 11-29 的转发相关日报里。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>Mashiro0619/PerPay：自部署支付宝个人收款与对账系统</title>
+<link>https://github.com/Mashiro0619/PerPay</link>
+<guid isPermaLink="true">https://github.com/Mashiro0619/PerPay</guid>
+<pubDate>Sun, 29 Nov 2026 20:16:25 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是自部署支付宝个人收款与对账系统。来源是 11-29 转发推文正文里的 GitHub 直链。我的判断：非官方产品，README 要求已上线的开放平台应用，并让使用者自行承担风控与资金风险。</description>
+</item>
+<item>
+<title>CrommaAI/crommacode：CrommaCode 的公开主页仓库，README 写明不含源代码</title>
+<link>https://github.com/CrommaAI/crommacode</link>
+<guid isPermaLink="true">https://github.com/CrommaAI/crommacode</guid>
+<pubDate>Sat, 28 Nov 2026 14:02:09 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是CrommaCode 的公开主页仓库，README 写明不含源代码。来源是 11-28 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>asgeirtj/system_prompts_leaks：收录多种聊天与编码工具系统提示词的合集（Python，CC0-1.0）</title>
+<link>https://github.com/asgeirtj/system_prompts_leaks</link>
+<guid isPermaLink="true">https://github.com/asgeirtj/system_prompts_leaks</guid>
+<pubDate>Sat, 28 Nov 2026 12:43:38 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是收录多种聊天与编码工具系统提示词的合集（Python，CC0-1.0）。来源是 11-28 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>github/spec-kit：GitHub 官方的规格驱动开发工具包，给编程 Agent 提供流程、模板和文档化结果</title>
+<link>https://github.com/github/spec-kit</link>
+<guid isPermaLink="true">https://github.com/github/spec-kit</guid>
+<pubDate>Fri, 27 Nov 2026 21:20:33 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是GitHub 官方的规格驱动开发工具包，给编程 Agent 提供流程、模板和文档化结果；官方集成表含 Cursor（cursor-agent）。来源是 11-27 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>byoungd/up：现定位为《人生进阶指南》中英双语书稿，</title>
+<link>https://github.com/byoungd/up</link>
+<guid isPermaLink="true">https://github.com/byoungd/up</guid>
+<pubDate>Fri, 27 Nov 2026 21:20:33 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是现定位为《人生进阶指南》中英双语书稿，约 70,963 星；原英语资料目录在 docs/threads/part-1，真实存在。来源是 11-27 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>f/prompts.chat：社区 Prompt 库，README 写明前身是 Awesome ChatGPT Prompts，可自托管</title>
+<link>https://github.com/f/prompts.chat</link>
+<guid isPermaLink="true">https://github.com/f/prompts.chat</guid>
+<pubDate>Fri, 27 Nov 2026 21:20:33 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是社区 Prompt 库，README 写明前身是 Awesome ChatGPT Prompts，可自托管。来源是 11-27 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>tokensafe-dev/tokensafe：评论区他人自荐，称做本地运行时防火墙与上下文优化</title>
+<link>https://github.com/tokensafe-dev/tokensafe</link>
+<guid isPermaLink="true">https://github.com/tokensafe-dev/tokensafe</guid>
+<pubDate>Fri, 27 Nov 2026 21:20:33 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是评论区他人自荐，称做本地运行时防火墙与上下文优化。来源是 11-27 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>obsidianmd/obsidian-skills：Obsidian 官方组织的 Agent skill，教代理用 CLI 与 Markdown / Bases / JSO</title>
+<link>https://github.com/obsidianmd/obsidian-skills</link>
+<guid isPermaLink="true">https://github.com/obsidianmd/obsidian-skills</guid>
+<pubDate>Fri, 27 Nov 2026 21:01:15 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是Obsidian 官方组织的 Agent skill，教代理用 CLI 与 Markdown / Bases / JSON Canvas；Shell，MIT，☆52284，3715 forks。来源是 11-13 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>kepano/kepano-obsidian：Obsidian CEO 公开的个人库模板（vault template），不是私密笔记导出</title>
+<link>https://github.com/kepano/kepano-obsidian</link>
+<guid isPermaLink="true">https://github.com/kepano/kepano-obsidian</guid>
+<pubDate>Fri, 27 Nov 2026 21:01:15 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是Obsidian CEO 公开的个人库模板（vault template），不是私密笔记导出。来源是 11-27 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>kepano/obsidian-minimal：kepano 做的 Obsidian 主题</title>
+<link>https://github.com/kepano/obsidian-minimal</link>
+<guid isPermaLink="true">https://github.com/kepano/obsidian-minimal</guid>
+<pubDate>Fri, 27 Nov 2026 21:01:15 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是kepano 做的 Obsidian 主题。来源是 11-27 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>obsidianmd/obsidian-sample-plugin：官方社区插件模板</title>
+<link>https://github.com/obsidianmd/obsidian-sample-plugin</link>
+<guid isPermaLink="true">https://github.com/obsidianmd/obsidian-sample-plugin</guid>
+<pubDate>Fri, 27 Nov 2026 21:01:15 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是官方社区插件模板。来源是 11-27 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>obsidianmd/jsoncanvas：无限画布的开放文件格式</title>
+<link>https://github.com/obsidianmd/jsoncanvas</link>
+<guid isPermaLink="true">https://github.com/obsidianmd/jsoncanvas</guid>
+<pubDate>Fri, 27 Nov 2026 21:01:15 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是无限画布的开放文件格式。来源是 11-27 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>obsidianmd/obsidian-importer：官方导入插件，把 Notion、Evernote、OneNote 等转为 Markdown</title>
+<link>https://github.com/obsidianmd/obsidian-importer</link>
+<guid isPermaLink="true">https://github.com/obsidianmd/obsidian-importer</guid>
+<pubDate>Fri, 27 Nov 2026 21:01:15 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是官方导入插件，把 Notion、Evernote、OneNote 等转为 Markdown。来源是 11-27 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>obsidianmd/obsidian-clipper：官方网页剪藏浏览器扩展</title>
+<link>https://github.com/obsidianmd/obsidian-clipper</link>
+<guid isPermaLink="true">https://github.com/obsidianmd/obsidian-clipper</guid>
+<pubDate>Fri, 27 Nov 2026 21:01:15 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是官方网页剪藏浏览器扩展。来源是 11-27 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>obsidianmd/obsidian-help：Obsidian 官方帮助文档仓库</title>
+<link>https://github.com/obsidianmd/obsidian-help</link>
+<guid isPermaLink="true">https://github.com/obsidianmd/obsidian-help</guid>
+<pubDate>Fri, 27 Nov 2026 21:01:15 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是Obsidian 官方帮助文档仓库。来源是 11-27 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>PaddlePaddle/PaddleOCR：百度飞桨开源 OCR / 文档解析工具包，把图片和 PDF 转成结构化数据</title>
+<link>https://github.com/PaddlePaddle/PaddleOCR</link>
+<guid isPermaLink="true">https://github.com/PaddlePaddle/PaddleOCR</guid>
+<pubDate>Fri, 27 Nov 2026 00:52:07 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这个仓库是百度飞桨开源 OCR / 文档解析工具包，把图片和 PDF 转成结构化数据。来源是 11-27 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>lipku/LiveTalking：日报收录的相关开源仓库</title>
+<link>https://github.com/lipku/LiveTalking</link>
+<guid isPermaLink="true">https://github.com/lipku/LiveTalking</guid>
+<pubDate>Tue, 24 Nov 2026 12:37:28 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是 lipku/LiveTalking，出现在你 11-24 的转发相关日报里。来源是 11-24 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>cyber-xiaoya/cyber-xiaoya-live：日报收录的相关开源仓库</title>
+<link>https://github.com/cyber-xiaoya/cyber-xiaoya-live</link>
+<guid isPermaLink="true">https://github.com/cyber-xiaoya/cyber-xiaoya-live</guid>
+<pubDate>Tue, 24 Nov 2026 12:37:28 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是 cyber-xiaoya/cyber-xiaoya-live，出现在你 11-24 的转发相关日报里。来源是 11-24 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>garycaogan/gary-ai-live-avatar：日报收录的相关开源仓库</title>
+<link>https://github.com/garycaogan/gary-ai-live-avatar</link>
+<guid isPermaLink="true">https://github.com/garycaogan/gary-ai-live-avatar</guid>
+<pubDate>Tue, 24 Nov 2026 12:37:28 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是 garycaogan/gary-ai-live-avatar，出现在你 11-24 的转发相关日报里。来源是 11-24 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>Hut-hzf/ung220z-tool：日报收录的相关开源仓库</title>
+<link>https://github.com/Hut-hzf/ung220z-tool</link>
+<guid isPermaLink="true">https://github.com/Hut-hzf/ung220z-tool</guid>
+<pubDate>Tue, 24 Nov 2026 12:37:16 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是 Hut-hzf/ung220z-tool，出现在你 11-24 的转发相关日报里。来源是 11-24 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>SXP-Simon/Panache：日报收录的相关开源仓库</title>
+<link>https://github.com/SXP-Simon/Panache</link>
+<guid isPermaLink="true">https://github.com/SXP-Simon/Panache</guid>
+<pubDate>Tue, 24 Nov 2026 10:25:04 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这个仓库是 SXP-Simon/Panache，出现在你 11-24 的转发相关日报里。来源是 11-24 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>heartleo/zlib：日报收录的相关开源仓库</title>
+<link>https://github.com/heartleo/zlib</link>
+<guid isPermaLink="true">https://github.com/heartleo/zlib</guid>
+<pubDate>Tue, 24 Nov 2026 01:25:55 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这个仓库是 heartleo/zlib，出现在你 11-24 的转发相关日报里。来源是 11-24 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>havenicec/google-qr-sms-helper：日报收录的相关开源仓库</title>
+<link>https://github.com/havenicec/google-qr-sms-helper</link>
+<guid isPermaLink="true">https://github.com/havenicec/google-qr-sms-helper</guid>
+<pubDate>Tue, 24 Nov 2026 00:08:11 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是 havenicec/google-qr-sms-helper，出现在你 11-24 的转发相关日报里。来源是 11-24 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>pierridotite/mobile-agent-testers：日报收录的相关开源仓库</title>
+<link>https://github.com/pierridotite/mobile-agent-testers</link>
+<guid isPermaLink="true">https://github.com/pierridotite/mobile-agent-testers</guid>
+<pubDate>Mon, 23 Nov 2026 23:58:59 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是 pierridotite/mobile-agent-testers，出现在你 11-23 的转发相关日报里。来源是 11-23 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>feigeCode/navop：日报收录的相关开源仓库</title>
+<link>https://github.com/feigeCode/navop</link>
+<guid isPermaLink="true">https://github.com/feigeCode/navop</guid>
+<pubDate>Mon, 23 Nov 2026 22:16:55 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是 feigeCode/navop，出现在你 11-23 的转发相关日报里。来源是 11-23 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>Goblinmine/homelab-diagram：日报收录的相关开源仓库</title>
+<link>https://github.com/Goblinmine/homelab-diagram</link>
+<guid isPermaLink="true">https://github.com/Goblinmine/homelab-diagram</guid>
+<pubDate>Mon, 23 Nov 2026 22:05:48 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是 Goblinmine/homelab-diagram，出现在你 11-23 的转发相关日报里。来源是 11-23 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>langchain-ai/openwiki：日报收录的相关开源仓库</title>
+<link>https://github.com/langchain-ai/openwiki</link>
+<guid isPermaLink="true">https://github.com/langchain-ai/openwiki</guid>
+<pubDate>Mon, 23 Nov 2026 00:15:35 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是 langchain-ai/openwiki，出现在你 11-23 的转发相关日报里。来源是 11-23 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>oil-oil/oil-ui：日报收录的相关开源仓库</title>
+<link>https://github.com/oil-oil/oil-ui</link>
+<guid isPermaLink="true">https://github.com/oil-oil/oil-ui</guid>
+<pubDate>Mon, 23 Nov 2026 00:12:41 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是 oil-oil/oil-ui，出现在你 11-23 的转发相关日报里。来源是 11-23 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>imputnet/cobalt：日报收录的相关开源仓库</title>
+<link>https://github.com/imputnet/cobalt</link>
+<guid isPermaLink="true">https://github.com/imputnet/cobalt</guid>
+<pubDate>Mon, 23 Nov 2026 00:08:05 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这个仓库是 imputnet/cobalt，出现在你 11-23 的转发相关日报里。来源是 11-23 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>aiyakuaile/easy_tv_live：日报收录的相关开源仓库</title>
+<link>https://github.com/aiyakuaile/easy_tv_live</link>
+<guid isPermaLink="true">https://github.com/aiyakuaile/easy_tv_live</guid>
+<pubDate>Sun, 22 Nov 2026 18:55:02 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是 aiyakuaile/easy_tv_live，出现在你 11-22 的转发相关日报里。来源是 11-22 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>vercel-labs/agent-skills：日报收录的相关开源仓库</title>
+<link>https://github.com/vercel-labs/agent-skills</link>
+<guid isPermaLink="true">https://github.com/vercel-labs/agent-skills</guid>
+<pubDate>Sun, 22 Nov 2026 17:56:04 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是 vercel-labs/agent-skills，出现在你 11-22 的转发相关日报里。来源是 11-22 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>jakubkrehel/make-interfaces-feel-better：日报收录的相关开源仓库</title>
+<link>https://github.com/jakubkrehel/make-interfaces-feel-better</link>
+<guid isPermaLink="true">https://github.com/jakubkrehel/make-interfaces-feel-better</guid>
+<pubDate>Sun, 22 Nov 2026 17:56:04 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是 jakubkrehel/make-interfaces-feel-better，出现在你 11-22 的转发相关日报里。来源是 11-22 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>benjitaylor/skills：日报收录的相关开源仓库</title>
+<link>https://github.com/benjitaylor/skills</link>
+<guid isPermaLink="true">https://github.com/benjitaylor/skills</guid>
+<pubDate>Sun, 22 Nov 2026 17:56:04 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是 benjitaylor/skills，出现在你 11-22 的转发相关日报里。来源是 11-22 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>anthropics/pro：日报收录的相关开源仓库</title>
+<link>https://github.com/anthropics/pro</link>
+<guid isPermaLink="true">https://github.com/anthropics/pro</guid>
+<pubDate>Sun, 22 Nov 2026 14:23:18 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库是 anthropics/pro，出现在你 11-22 的转发相关日报里。来源是 11-22 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>anthropics/cou：日报收录的相关开源仓库</title>
+<link>https://github.com/anthropics/cou</link>
+<guid isPermaLink="true">https://github.com/anthropics/cou</guid>
+<pubDate>Sun, 22 Nov 2026 14:23:18 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库是 anthropics/cou，出现在你 11-22 的转发相关日报里。来源是 11-22 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>anthropics/ant：日报收录的相关开源仓库</title>
+<link>https://github.com/anthropics/ant</link>
+<guid isPermaLink="true">https://github.com/anthropics/ant</guid>
+<pubDate>Sun, 22 Nov 2026 14:23:18 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库是 anthropics/ant，出现在你 11-22 的转发相关日报里。来源是 11-22 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>microsoft/gene：日报收录的相关开源仓库</title>
+<link>https://github.com/microsoft/gene</link>
+<guid isPermaLink="true">https://github.com/microsoft/gene</guid>
+<pubDate>Sun, 22 Nov 2026 14:23:18 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库是 microsoft/gene，出现在你 11-22 的转发相关日报里。来源是 11-22 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>microsoft/ai-a：日报收录的相关开源仓库</title>
+<link>https://github.com/microsoft/ai-a</link>
+<guid isPermaLink="true">https://github.com/microsoft/ai-a</guid>
+<pubDate>Sun, 22 Nov 2026 14:23:18 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库是 microsoft/ai-a，出现在你 11-22 的转发相关日报里。来源是 11-22 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>huggingface/ag：日报收录的相关开源仓库</title>
+<link>https://github.com/huggingface/ag</link>
+<guid isPermaLink="true">https://github.com/huggingface/ag</guid>
+<pubDate>Sun, 22 Nov 2026 14:23:18 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库是 huggingface/ag，出现在你 11-22 的转发相关日报里。来源是 11-22 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>openai/openai-：日报收录的相关开源仓库</title>
+<link>https://github.com/openai/openai-</link>
+<guid isPermaLink="true">https://github.com/openai/openai-</guid>
+<pubDate>Sun, 22 Nov 2026 14:23:18 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库是 openai/openai-，出现在你 11-22 的转发相关日报里。来源是 11-22 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>dair-ai/prompt：日报收录的相关开源仓库</title>
+<link>https://github.com/dair-ai/prompt</link>
+<guid isPermaLink="true">https://github.com/dair-ai/prompt</guid>
+<pubDate>Sun, 22 Nov 2026 14:23:18 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库是 dair-ai/prompt，出现在你 11-22 的转发相关日报里。来源是 11-22 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>karpathy/nn-ze：日报收录的相关开源仓库</title>
+<link>https://github.com/karpathy/nn-ze</link>
+<guid isPermaLink="true">https://github.com/karpathy/nn-ze</guid>
+<pubDate>Sun, 22 Nov 2026 14:23:18 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库是 karpathy/nn-ze，出现在你 11-22 的转发相关日报里。来源是 11-22 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>crewaiinc/crew：日报收录的相关开源仓库</title>
+<link>https://github.com/crewaiinc/crew</link>
+<guid isPermaLink="true">https://github.com/crewaiinc/crew</guid>
+<pubDate>Sun, 22 Nov 2026 14:23:18 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库是 crewaiinc/crew，出现在你 11-22 的转发相关日报里。来源是 11-22 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>microsoft/auto：日报收录的相关开源仓库</title>
+<link>https://github.com/microsoft/auto</link>
+<guid isPermaLink="true">https://github.com/microsoft/auto</guid>
+<pubDate>Sun, 22 Nov 2026 14:23:18 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库是 microsoft/auto，出现在你 11-22 的转发相关日报里。来源是 11-22 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>shubhamsaboo/a：日报收录的相关开源仓库</title>
+<link>https://github.com/shubhamsaboo/a</link>
+<guid isPermaLink="true">https://github.com/shubhamsaboo/a</guid>
+<pubDate>Sun, 22 Nov 2026 14:23:18 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库是 shubhamsaboo/a，出现在你 11-22 的转发相关日报里。来源是 11-22 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>microsoft/markitdown：日报收录的相关开源仓库</title>
+<link>https://github.com/microsoft/markitdown</link>
+<guid isPermaLink="true">https://github.com/microsoft/markitdown</guid>
+<pubDate>Sun, 22 Nov 2026 11:04:23 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是 microsoft/markitdown，出现在你 11-22 的转发相关日报里。来源是 11-22 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>reacher-z/Awesome-REA：逆向工程资源、案例与论文的当前合集（README 标 5,191 资源 / 4,025 案例 / 442 论文 / 3,</title>
+<link>https://github.com/reacher-z/Awesome-REA</link>
+<guid isPermaLink="true">https://github.com/reacher-z/Awesome-REA</guid>
+<pubDate>Thu, 19 Nov 2026 00:16:20 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是逆向工程资源、案例与论文的当前合集（README 标 5,191 资源 / 4,025 案例 / 442 论文 / 3,309 仓库索引）；只当合法索引，不当攻击教程。来源是 11-19 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>Tencent-Hunyuan/Hunyuan3D-2：混元 3D 资产生成</title>
+<link>https://github.com/Tencent-Hunyuan/Hunyuan3D-2</link>
+<guid isPermaLink="true">https://github.com/Tencent-Hunyuan/Hunyuan3D-2</guid>
+<pubDate>Wed, 18 Nov 2026 23:57:11 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是混元 3D 资产生成。来源是 11-18 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>ahujasid/mcp-for-blender：用 LLM 控制 Blender 的社区插件</title>
+<link>https://github.com/ahujasid/mcp-for-blender</link>
+<guid isPermaLink="true">https://github.com/ahujasid/mcp-for-blender</guid>
+<pubDate>Wed, 18 Nov 2026 23:57:11 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是用 LLM 控制 Blender 的社区插件。来源是 11-18 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>jackotom/hongguo-drama：红果短剧桌面版，支持 Mac / Windows，带搜索、播放、下载与追剧</title>
+<link>https://github.com/jackotom/hongguo-drama</link>
+<guid isPermaLink="true">https://github.com/jackotom/hongguo-drama</guid>
+<pubDate>Wed, 18 Nov 2026 21:19:23 +0800</pubDate>
+<category>日常生活</category>
+<description>这个仓库是红果短剧桌面版，支持 Mac / Windows，带搜索、播放、下载与追剧。来源是 11-18 转发推文正文里的 GitHub 直链。我的判断：非官方客户端，有版权与服务条款风险。</description>
+</item>
+<item>
+<title>rolazd/xiaoai-doubao：把小米小爱音箱 Pro 改成可呼唤豆包、用英语聊天并记得孩子的终端</title>
+<link>https://github.com/rolazd/xiaoai-doubao</link>
+<guid isPermaLink="true">https://github.com/rolazd/xiaoai-doubao</guid>
+<pubDate>Wed, 18 Nov 2026 21:04:01 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是把小米小爱音箱 Pro 改成可呼唤豆包、用英语聊天并记得孩子的终端；需刷机。来源是 11-18 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>Nutlope/roomGPT：上传房间照片，用 AI 生成新的室内设计</title>
+<link>https://github.com/Nutlope/roomGPT</link>
+<guid isPermaLink="true">https://github.com/Nutlope/roomGPT</guid>
+<pubDate>Wed, 18 Nov 2026 20:31:58 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是上传房间照片，用 AI 生成新的室内设计。来源是 11-18 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>lllyasviel/ControlNet：控制扩散模型的构图与布局，换风格时尽量保留墙、窗、家具位置</title>
+<link>https://github.com/lllyasviel/ControlNet</link>
+<guid isPermaLink="true">https://github.com/lllyasviel/ControlNet</guid>
+<pubDate>Wed, 18 Nov 2026 20:31:58 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是控制扩散模型的构图与布局，换风格时尽量保留墙、窗、家具位置。来源是 11-18 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>graphdeco-inria/gaussian-splatting：3D Gaussian Splatting 论文的原始参考实现，用手机绕房间拍一圈生成写实 3D 模型</title>
+<link>https://github.com/graphdeco-inria/gaussian-splatting</link>
+<guid isPermaLink="true">https://github.com/graphdeco-inria/gaussian-splatting</guid>
+<pubDate>Wed, 18 Nov 2026 20:31:58 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是3D Gaussian Splatting 论文的原始参考实现，用手机绕房间拍一圈生成写实 3D 模型。来源是 11-18 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>mkkellogg/GaussianSplats3D：基于 three.js，在浏览器里渲染 Gaussian Splatting 结果</title>
+<link>https://github.com/mkkellogg/GaussianSplats3D</link>
+<guid isPermaLink="true">https://github.com/mkkellogg/GaussianSplats3D</guid>
+<pubDate>Wed, 18 Nov 2026 20:31:58 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是基于 three.js，在浏览器里渲染 Gaussian Splatting 结果。来源是 11-18 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>microsoft/TRELLIS：论文 Structured 3D Latents for Scalable and Versatile 3D Gener</title>
+<link>https://github.com/microsoft/TRELLIS</link>
+<guid isPermaLink="true">https://github.com/microsoft/TRELLIS</guid>
+<pubDate>Wed, 18 Nov 2026 20:31:58 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是论文 Structured 3D Latents for Scalable and Versatile 3D Generation 的官方仓库，可把家具照片转成 .glb。来源是 11-18 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>google/model-viewer：在网页和手机 AR 里展示交互式 3D 模型</title>
+<link>https://github.com/google/model-viewer</link>
+<guid isPermaLink="true">https://github.com/google/model-viewer</guid>
+<pubDate>Wed, 18 Nov 2026 20:31:58 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是在网页和手机 AR 里展示交互式 3D 模型。来源是 11-18 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>pmndrs/react-three-fiber：React 的 Three.js 渲染器</title>
+<link>https://github.com/pmndrs/react-three-fiber</link>
+<guid isPermaLink="true">https://github.com/pmndrs/react-three-fiber</guid>
+<pubDate>Wed, 18 Nov 2026 20:31:58 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是React 的 Three.js 渲染器。来源是 11-18 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>stackblitz/bolt.new：用提示词编写、运行并部署全栈 Web 应用</title>
+<link>https://github.com/stackblitz/bolt.new</link>
+<guid isPermaLink="true">https://github.com/stackblitz/bolt.new</guid>
+<pubDate>Wed, 18 Nov 2026 20:31:58 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是用提示词编写、运行并部署全栈 Web 应用；原帖还附了 https://bolt.new。来源是 11-18 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>tencent/hunyuan3d-2：日报收录的相关开源仓库</title>
+<link>https://github.com/tencent/hunyuan3d-2</link>
+<guid isPermaLink="true">https://github.com/tencent/hunyuan3d-2</guid>
+<pubDate>Wed, 18 Nov 2026 20:31:58 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是 tencent/hunyuan3d-2，出现在你 11-18 的转发相关日报里。来源是 11-18 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>ahujasid/blender-mcp：日报收录的相关开源仓库</title>
+<link>https://github.com/ahujasid/blender-mcp</link>
+<guid isPermaLink="true">https://github.com/ahujasid/blender-mcp</guid>
+<pubDate>Wed, 18 Nov 2026 20:31:58 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是 ahujasid/blender-mcp，出现在你 11-18 的转发相关日报里。来源是 11-18 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>duwqijlk/muse-protocol：仓库自述：muse.ai 注册与邀请码兑换协议研究（纯 HTTP Python 实现）</title>
+<link>https://github.com/duwqijlk/muse-protocol</link>
+<guid isPermaLink="true">https://github.com/duwqijlk/muse-protocol</guid>
+<pubDate>Sun, 15 Nov 2026 22:55:43 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是仓库自述：muse.ai 注册与邀请码兑换协议研究（纯 HTTP Python 实现）。来源是 11-15 转发推文正文里的 GitHub 直链。我的判断：不建议安装或运行。</description>
+</item>
+<item>
+<title>obsidianmd/obsidian-releases：Obsidian 社区插件目录、主题目录与公开版本信息</title>
+<link>https://github.com/obsidianmd/obsidian-releases</link>
+<guid isPermaLink="true">https://github.com/obsidianmd/obsidian-releases</guid>
+<pubDate>Sun, 15 Nov 2026 01:29:46 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是Obsidian 社区插件目录、主题目录与公开版本信息；仓库不包含 Obsidian 源代码。来源是 11-15 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>kepano/flexoki：面向写作与代码的配色方案</title>
+<link>https://github.com/kepano/flexoki</link>
+<guid isPermaLink="true">https://github.com/kepano/flexoki</guid>
+<pubDate>Sun, 15 Nov 2026 01:29:46 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是面向写作与代码的配色方案。来源是 11-15 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>kepano/40-questions：kepano 用于年底与年代末复盘的问题清单</title>
+<link>https://github.com/kepano/40-questions</link>
+<guid isPermaLink="true">https://github.com/kepano/40-questions</guid>
+<pubDate>Sun, 15 Nov 2026 01:29:46 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是kepano 用于年底与年代末复盘的问题清单。来源是 11-15 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>zxsos/HGhubX：跨平台短剧客户端 fork（Tauri 2 / React / Rust）</title>
+<link>https://github.com/zxsos/HGhubX</link>
+<guid isPermaLink="true">https://github.com/zxsos/HGhubX</guid>
+<pubDate>Sat, 14 Nov 2026 00:21:27 +0800</pubDate>
+<category>日常生活</category>
+<description>这个仓库是跨平台短剧客户端 fork（Tauri 2 / React / Rust）；TypeScript，许可 Other，☆3278，2197 forks。来源是 11-14 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>storytold/craft-anything：仓库自述：理解任意软件如何工作，并做出自己的版本</title>
+<link>https://github.com/storytold/craft-anything</link>
+<guid isPermaLink="true">https://github.com/storytold/craft-anything</guid>
+<pubDate>Sat, 14 Nov 2026 00:19:48 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是仓库自述：理解任意软件如何工作，并做出自己的版本。来源是 11-14 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>serenakeyitan/agent-org-chart：可移植的 Agent 组织架构目录</title>
+<link>https://github.com/serenakeyitan/agent-org-chart</link>
+<guid isPermaLink="true">https://github.com/serenakeyitan/agent-org-chart</guid>
+<pubDate>Fri, 13 Nov 2026 18:01:54 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是可移植的 Agent 组织架构目录；TypeScript，MIT，☆183，35 forks。来源是 11-13 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>tiagovilasboas/grok-bot-architecture：总管+专家+结构化交接+人工审批的多代理架构</title>
+<link>https://github.com/tiagovilasboas/grok-bot-architecture</link>
+<guid isPermaLink="true">https://github.com/tiagovilasboas/grok-bot-architecture</guid>
+<pubDate>Fri, 13 Nov 2026 18:01:54 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是总管+专家+结构化交接+人工审批的多代理架构；JavaScript，MIT，☆63，14 forks。来源是 11-13 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>MrBekoX/root-agent-skill-framework：Root Agent：先判断需要哪些专家再分活</title>
+<link>https://github.com/MrBekoX/root-agent-skill-framework</link>
+<guid isPermaLink="true">https://github.com/MrBekoX/root-agent-skill-framework</guid>
+<pubDate>Fri, 13 Nov 2026 18:01:54 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是Root Agent：先判断需要哪些专家再分活；Python，MIT，☆50，13 forks。来源是 11-13 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>cobusgreyling/grok-bot-templates：模板工程套件：规格、团队、技能、例程与目录，原帖称 49 个模板</title>
+<link>https://github.com/cobusgreyling/grok-bot-templates</link>
+<guid isPermaLink="true">https://github.com/cobusgreyling/grok-bot-templates</guid>
+<pubDate>Fri, 13 Nov 2026 18:01:54 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是模板工程套件：规格、团队、技能、例程与目录，原帖称 49 个模板；JavaScript，MIT，☆136，29 forks。来源是 11-13 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>mKay00/grok-bot-second-brain：个人知识库：Conductor、Capture、Memory、Ops、Research 共用一库</title>
+<link>https://github.com/mKay00/grok-bot-second-brain</link>
+<guid isPermaLink="true">https://github.com/mKay00/grok-bot-second-brain</guid>
+<pubDate>Fri, 13 Nov 2026 18:01:54 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是个人知识库：Conductor、Capture、Memory、Ops、Research 共用一库；TypeScript，☆70，20 forks。来源是 11-13 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>jaredtrichard/grok-factory：Firstmate 统一分派软件、研究与日常任务</title>
+<link>https://github.com/jaredtrichard/grok-factory</link>
+<guid isPermaLink="true">https://github.com/jaredtrichard/grok-factory</guid>
+<pubDate>Fri, 13 Nov 2026 18:01:54 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是Firstmate 统一分派软件、研究与日常任务；☆77，18 forks。来源是 11-13 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>simo255/multiBot：协调机器人把重活交给编码 CLI 或云端代理</title>
+<link>https://github.com/simo255/multiBot</link>
+<guid isPermaLink="true">https://github.com/simo255/multiBot</guid>
+<pubDate>Fri, 13 Nov 2026 18:01:54 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是协调机器人把重活交给编码 CLI 或云端代理；Shell，MIT，☆68，12 forks。来源是 11-13 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>Luca-Blight/thin-grok-bot-deep-work-on-cli：保持 Bot 网络轻量，深活交给 Cursor CLI / 云端或 grok CLI</title>
+<link>https://github.com/Luca-Blight/thin-grok-bot-deep-work-on-cli</link>
+<guid isPermaLink="true">https://github.com/Luca-Blight/thin-grok-bot-deep-work-on-cli</guid>
+<pubDate>Fri, 13 Nov 2026 18:01:54 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是保持 Bot 网络轻量，深活交给 Cursor CLI / 云端或 grok CLI；MIT，☆31，8 forks。来源是 11-13 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>HAEGONG/grok-bot-profiles：写规格、复现 bug、出 PR、审 PR 角色分开</title>
+<link>https://github.com/HAEGONG/grok-bot-profiles</link>
+<guid isPermaLink="true">https://github.com/HAEGONG/grok-bot-profiles</guid>
+<pubDate>Fri, 13 Nov 2026 18:01:54 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是写规格、复现 bug、出 PR、审 PR 角色分开；CC-BY-4.0，☆62，13 forks。来源是 11-13 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>Archive228/foreman：盯托管中的机器人班组，完成要留证据</title>
+<link>https://github.com/Archive228/foreman</link>
+<guid isPermaLink="true">https://github.com/Archive228/foreman</guid>
+<pubDate>Fri, 13 Nov 2026 18:01:54 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是盯托管中的机器人班组，完成要留证据；TypeScript，MIT，☆61，10 forks。来源是 11-13 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>dimpurr/grok-bot-gateway：脚本与编码代理通过网关列机器人、读对话、发任务</title>
+<link>https://github.com/dimpurr/grok-bot-gateway</link>
+<guid isPermaLink="true">https://github.com/dimpurr/grok-bot-gateway</guid>
+<pubDate>Fri, 13 Nov 2026 18:01:54 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是脚本与编码代理通过网关列机器人、读对话、发任务；仓库自述为 official external channel gateway；Python，Apache-2.0，☆28，9 forks。来源是 11-13 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>ShuhangGe/grokbot-queue：多 Bot 排队派活</title>
+<link>https://github.com/ShuhangGe/grokbot-queue</link>
+<guid isPermaLink="true">https://github.com/ShuhangGe/grokbot-queue</guid>
+<pubDate>Fri, 13 Nov 2026 18:01:54 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是多 Bot 排队派活；原帖警告 SSH 加非官方桌面自动化；Shell，MIT，☆28，6 forks。来源是 11-13 转发推文正文里的 GitHub 直链。我的判断：多 Bot 排队派活；原帖警告 SSH 加非官方桌面自动化；Shell，MIT，☆28，6 forks。</description>
+</item>
+<item>
+<title>mandarwagh9/botroster：自托管替代路径：固定名字的队友、共享文件、浏览器、定时与审批</title>
+<link>https://github.com/mandarwagh9/botroster</link>
+<guid isPermaLink="true">https://github.com/mandarwagh9/botroster</guid>
+<pubDate>Fri, 13 Nov 2026 18:01:54 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是自托管替代路径：固定名字的队友、共享文件、浏览器、定时与审批；Rust，Apache-2.0，☆47，11 forks。来源是 11-13 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>YannisKiefer/grokbot-x：找帖、写草稿、经 Typefully 发布并按结果调整写作技能</title>
+<link>https://github.com/YannisKiefer/grokbot-x</link>
+<guid isPermaLink="true">https://github.com/YannisKiefer/grokbot-x</guid>
+<pubDate>Fri, 13 Nov 2026 18:01:54 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是找帖、写草稿、经 Typefully 发布并按结果调整写作技能；Python，MIT，☆77，13 forks。来源是 11-13 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>jeremybrasher/grokbot-skills：通用技能合集，上游来源与许可证保留</title>
+<link>https://github.com/jeremybrasher/grokbot-skills</link>
+<guid isPermaLink="true">https://github.com/jeremybrasher/grokbot-skills</guid>
+<pubDate>Fri, 13 Nov 2026 18:01:54 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是通用技能合集，上游来源与许可证保留；Python，☆38，10 forks。来源是 11-13 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>mykemueller1-ctrl/grok-bot-restaurant-scout：找餐饮品牌与创作者、写带货脚本、整理目录</title>
+<link>https://github.com/mykemueller1-ctrl/grok-bot-restaurant-scout</link>
+<guid isPermaLink="true">https://github.com/mykemueller1-ctrl/grok-bot-restaurant-scout</guid>
+<pubDate>Fri, 13 Nov 2026 18:01:54 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是找餐饮品牌与创作者、写带货脚本、整理目录；Python，☆32，8 forks。来源是 11-13 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>steve228uk/grok-bot-shopping：搜商品、结账、测 Shopify 折扣码与订单</title>
+<link>https://github.com/steve228uk/grok-bot-shopping</link>
+<guid isPermaLink="true">https://github.com/steve228uk/grok-bot-shopping</guid>
+<pubDate>Fri, 13 Nov 2026 18:01:54 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是搜商品、结账、测 Shopify 折扣码与订单；原帖提醒涉及付款要收紧权限；☆38，7 forks。来源是 11-13 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>function1st/PhoneZero：打电话订餐厅等语音任务：先出方案，批准才拨</title>
+<link>https://github.com/function1st/PhoneZero</link>
+<guid isPermaLink="true">https://github.com/function1st/PhoneZero</guid>
+<pubDate>Fri, 13 Nov 2026 18:01:54 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是打电话订餐厅等语音任务：先出方案，批准才拨；Shell，MIT，☆48，12 forks。来源是 11-13 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>shawnyeager/unlist：处理人肉搜索站信息下架：记录、生成信函、登记与跟进</title>
+<link>https://github.com/shawnyeager/unlist</link>
+<guid isPermaLink="true">https://github.com/shawnyeager/unlist</guid>
+<pubDate>Fri, 13 Nov 2026 18:01:54 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是处理人肉搜索站信息下架：记录、生成信函、登记与跟进；Python，MIT，☆31，7 forks。来源是 11-13 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>galleonlabs/hypergrok-trading-desk：行情、研究、策略、风控、执行、复盘七角色</title>
+<link>https://github.com/galleonlabs/hypergrok-trading-desk</link>
+<guid isPermaLink="true">https://github.com/galleonlabs/hypergrok-trading-desk</guid>
+<pubDate>Fri, 13 Nov 2026 18:01:54 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是行情、研究、策略、风控、执行、复盘七角色；默认只做研究；Python，MIT，☆510，113 forks。来源是 11-13 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>shaom/keyboard-island：给孩子玩的打字冒险：Keyboard Island（96 关）与 Sentence Post Office（32 封英文</title>
+<link>https://github.com/shaom/keyboard-island</link>
+<guid isPermaLink="true">https://github.com/shaom/keyboard-island</guid>
+<pubDate>Thu, 12 Nov 2026 12:37:46 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是给孩子玩的打字冒险：Keyboard Island（96 关）与 Sentence Post Office（32 封英文信），进度本地保存；JavaScript，MIT，★161，28 forks。来源是 11-12 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>baidu/Unlimited-OCR：@Bitturing 点名 Unlimited-OCR（称百度开源）但无 github.com URL</title>
+<link>https://github.com/baidu/Unlimited-OCR</link>
+<guid isPermaLink="true">https://github.com/baidu/Unlimited-OCR</guid>
+<pubDate>Tue, 10 Nov 2026 23:28:16 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是@Bitturing 点名 Unlimited-OCR（称百度开源）但无 github.com URL；@openmys 声称有 Poki 的 GitHub 安装链接但正文未给 URL；@Khazix0918 文中称 AIHOT 引擎已开源、近万 Star，亦无直链。来源是 11-10 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>JosssphZhou/poki：@Bitturing 点名 Unlimited-OCR（称百度开源）但无 github.com URL</title>
+<link>https://github.com/JosssphZhou/poki</link>
+<guid isPermaLink="true">https://github.com/JosssphZhou/poki</guid>
+<pubDate>Tue, 10 Nov 2026 23:28:16 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是@Bitturing 点名 Unlimited-OCR（称百度开源）但无 github.com URL；@openmys 声称有 Poki 的 GitHub 安装链接但正文未给 URL；@Khazix0918 文中称 AIHOT 引擎已开源、近万 Star，亦无直链。来源是 11-10 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>facebookresearch/sam-audio：Meta SAM-Audio（Segment Anything Audio）推理代码与检查点</title>
+<link>https://github.com/facebookresearch/sam-audio</link>
+<guid isPermaLink="true">https://github.com/facebookresearch/sam-audio</guid>
+<pubDate>Tue, 10 Nov 2026 22:00:51 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是Meta SAM-Audio（Segment Anything Audio）推理代码与检查点；原帖用来从 Seedance 成片里分离 BGM。来源是 11-10 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>joeseesun/xnews：抓取海外创始人与 AI 视频等 X 长文，改写成中文并发布为站点</title>
+<link>https://github.com/joeseesun/xnews</link>
+<guid isPermaLink="true">https://github.com/joeseesun/xnews</guid>
+<pubDate>Tue, 10 Nov 2026 21:46:36 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是抓取海外创始人与 AI 视频等 X 长文，改写成中文并发布为站点；官方介绍与原帖一致。来源是 11-10 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>anefzaoui/misterdownloadmanager：用 Rust 重写的跨平台开源下载器，界面仿 IDM</title>
+<link>https://github.com/anefzaoui/misterdownloadmanager</link>
+<guid isPermaLink="true">https://github.com/anefzaoui/misterdownloadmanager</guid>
+<pubDate>Tue, 10 Nov 2026 12:48:55 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是用 Rust 重写的跨平台开源下载器，界面仿 IDM；支持断点续传、磁力/种子、页面视频。来源是 11-10 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>showheyohtaki/motion-prompt：192 个 UI 动效 / Prompt 效果库</title>
+<link>https://github.com/showheyohtaki/motion-prompt</link>
+<guid isPermaLink="true">https://github.com/showheyohtaki/motion-prompt</guid>
+<pubDate>Mon, 09 Nov 2026 22:15:57 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是192 个 UI 动效 / Prompt 效果库；可作 Agent Skill 或 Copy Prompt。来源是 11-09 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>lucas-martinic/polyfork-catalog：关联检索（非原帖链接，故不计入上表）：公开索引仓 lucas-martinic/polyfork-catalog 是 p</title>
+<link>https://github.com/lucas-martinic/polyfork-catalog</link>
+<guid isPermaLink="true">https://github.com/lucas-martinic/polyfork-catalog</guid>
+<pubDate>Sun, 08 Nov 2026 15:28:05 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是关联检索（非原帖链接，故不计入上表）：公开索引仓 lucas-martinic/polyfork-catalog 是 polyfork.dev 的目录索引（模型文件仍在站点 CDN）。来源是 11-08 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>ZSeven-W/dsh-game-studio：一句话描述小游戏，在 DeepSeek Harness 侧边栏可玩、可换 AI 图、导出单文件 HTML · 351★ </title>
+<link>https://github.com/ZSeven-W/dsh-game-studio</link>
+<guid isPermaLink="true">https://github.com/ZSeven-W/dsh-game-studio</guid>
+<pubDate>Sat, 07 Nov 2026 01:50:28 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这个仓库是一句话描述小游戏，在 DeepSeek Harness 侧边栏可玩、可换 AI 图、导出单文件 HTML · 351★ · TypeScript。来源是 11-07 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>JuneYaooo/rea-video：逐镜逆向爆款视频并给出复刻方案，约 2953★ · Python</title>
+<link>https://github.com/JuneYaooo/rea-video</link>
+<guid isPermaLink="true">https://github.com/JuneYaooo/rea-video</guid>
+<pubDate>Fri, 06 Nov 2026 21:27:28 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是逐镜逆向爆款视频并给出复刻方案，约 2953★ · Python。来源是 11-06 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>ccch1mneyyy/dsh-Go：DeepSeek Harness 口袋版：手机本机运行也可遥控电脑，约 12901★ · Dart</title>
+<link>https://github.com/ccch1mneyyy/dsh-Go</link>
+<guid isPermaLink="true">https://github.com/ccch1mneyyy/dsh-Go</guid>
+<pubDate>Fri, 06 Nov 2026 01:09:08 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是DeepSeek Harness 口袋版：手机本机运行也可遥控电脑，约 12901★ · Dart。来源是 11-06 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>egoist/mygo-cloudmusic：MyGo 云音乐（第三方网易云原生客户端，已 archived），约 802★</title>
+<link>https://github.com/egoist/mygo-cloudmusic</link>
+<guid isPermaLink="true">https://github.com/egoist/mygo-cloudmusic</guid>
+<pubDate>Thu, 05 Nov 2026 23:12:58 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是MyGo 云音乐（第三方网易云原生客户端，已 archived），约 802★。来源是 11-05 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>vicnoah/mygo-cloudmusic：MyGo fork（飞牛音乐/Navidrome 等），约 80★ · Go</title>
+<link>https://github.com/vicnoah/mygo-cloudmusic</link>
+<guid isPermaLink="true">https://github.com/vicnoah/mygo-cloudmusic</guid>
+<pubDate>Thu, 05 Nov 2026 23:11:04 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是MyGo fork（飞牛音乐/Navidrome 等），约 80★ · Go。来源是 11-05 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>egoist/mygo-cloudmusic.git：日报收录的相关开源仓库</title>
+<link>https://github.com/egoist/mygo-cloudmusic.git</link>
+<guid isPermaLink="true">https://github.com/egoist/mygo-cloudmusic.git</guid>
+<pubDate>Thu, 05 Nov 2026 23:10:45 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是 egoist/mygo-cloudmusic.git，出现在你 11-05 的转发相关日报里。来源是 11-05 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>free-dam-man/agent-deploy-memory-muse：全球破甲记忆 · muse 版，约 141★</title>
+<link>https://github.com/free-dam-man/agent-deploy-memory-muse</link>
+<guid isPermaLink="true">https://github.com/free-dam-man/agent-deploy-memory-muse</guid>
+<pubDate>Thu, 05 Nov 2026 23:10:04 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是全球破甲记忆 · muse 版，约 141★。来源是 11-05 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>free-dam-man/agent-deploy-memory-grok：全球破甲记忆 · grok 版，约 19★</title>
+<link>https://github.com/free-dam-man/agent-deploy-memory-grok</link>
+<guid isPermaLink="true">https://github.com/free-dam-man/agent-deploy-memory-grok</guid>
+<pubDate>Thu, 05 Nov 2026 23:10:04 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是全球破甲记忆 · grok 版，约 19★。来源是 11-05 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>free-dam-man/agent-deploy-memory-antigravity：全球破甲记忆 · antigravity 版，约 19★</title>
+<link>https://github.com/free-dam-man/agent-deploy-memory-antigravity</link>
+<guid isPermaLink="true">https://github.com/free-dam-man/agent-deploy-memory-antigravity</guid>
+<pubDate>Thu, 05 Nov 2026 23:10:04 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是全球破甲记忆 · antigravity 版，约 19★。来源是 11-05 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>free-dam-man/homeline-residential-exit-skill：家宽出口相关 skill，约 237★ · Shell</title>
+<link>https://github.com/free-dam-man/homeline-residential-exit-skill</link>
+<guid isPermaLink="true">https://github.com/free-dam-man/homeline-residential-exit-skill</guid>
+<pubDate>Thu, 05 Nov 2026 23:10:04 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是家宽出口相关 skill，约 237★ · Shell。来源是 11-05 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>free-dam-man/cf-global-edge-node-skill：CF 全球边缘节点 skill，约 150★ · Shell</title>
+<link>https://github.com/free-dam-man/cf-global-edge-node-skill</link>
+<guid isPermaLink="true">https://github.com/free-dam-man/cf-global-edge-node-skill</guid>
+<pubDate>Thu, 05 Nov 2026 23:10:04 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是CF 全球边缘节点 skill，约 150★ · Shell。来源是 11-05 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>free-dam-man/warp-zerotrust-masque-skill：Cloudflare WARP Zero Trust MASQUE skill，约 69★ · Python</title>
+<link>https://github.com/free-dam-man/warp-zerotrust-masque-skill</link>
+<guid isPermaLink="true">https://github.com/free-dam-man/warp-zerotrust-masque-skill</guid>
+<pubDate>Thu, 05 Nov 2026 23:10:04 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是Cloudflare WARP Zero Trust MASQUE skill，约 69★ · Python。来源是 11-05 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>free-dam-man/zoho-catalyst-appsail-xhttp-skill：Zoho Catalyst AppSail VLESS+XHTTP skill，约 53★ · JavaScript</title>
+<link>https://github.com/free-dam-man/zoho-catalyst-appsail-xhttp-skill</link>
+<guid isPermaLink="true">https://github.com/free-dam-man/zoho-catalyst-appsail-xhttp-skill</guid>
+<pubDate>Thu, 05 Nov 2026 23:10:04 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是Zoho Catalyst AppSail VLESS+XHTTP skill，约 53★ · JavaScript。来源是 11-05 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>free-dam-man/wispbyte-xray-ws-skill：Wispbyte VLESS+WS skill，约 27★ · JavaScript</title>
+<link>https://github.com/free-dam-man/wispbyte-xray-ws-skill</link>
+<guid isPermaLink="true">https://github.com/free-dam-man/wispbyte-xray-ws-skill</guid>
+<pubDate>Thu, 05 Nov 2026 23:10:04 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是Wispbyte VLESS+WS skill，约 27★ · JavaScript。来源是 11-05 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>free-dam-man/netrun-one-line-node-skill：Netrun 一句话部署 VLESS+WS+TLS skill，约 26★ · Python</title>
+<link>https://github.com/free-dam-man/netrun-one-line-node-skill</link>
+<guid isPermaLink="true">https://github.com/free-dam-man/netrun-one-line-node-skill</guid>
+<pubDate>Thu, 05 Nov 2026 23:10:04 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是Netrun 一句话部署 VLESS+WS+TLS skill，约 26★ · Python。来源是 11-05 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>free-dam-man/light-cloud-xhttp-skill：Light Cloud VLESS+XHTTP skill，约 22★ · JavaScript</title>
+<link>https://github.com/free-dam-man/light-cloud-xhttp-skill</link>
+<guid isPermaLink="true">https://github.com/free-dam-man/light-cloud-xhttp-skill</guid>
+<pubDate>Thu, 05 Nov 2026 23:10:04 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是Light Cloud VLESS+XHTTP skill，约 22★ · JavaScript。来源是 11-05 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>free-dam-man/pxxl-xray-ws-tls-skill：Pxxl Free VLESS+WS+TLS，约 21★ · JavaScript</title>
+<link>https://github.com/free-dam-man/pxxl-xray-ws-tls-skill</link>
+<guid isPermaLink="true">https://github.com/free-dam-man/pxxl-xray-ws-tls-skill</guid>
+<pubDate>Thu, 05 Nov 2026 23:10:04 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是Pxxl Free VLESS+WS+TLS，约 21★ · JavaScript。来源是 11-05 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>free-dam-man/hubfly-xray-ws-tls-skill：Hubfly VLESS+WS+TLS，约 14★ · Shell</title>
+<link>https://github.com/free-dam-man/hubfly-xray-ws-tls-skill</link>
+<guid isPermaLink="true">https://github.com/free-dam-man/hubfly-xray-ws-tls-skill</guid>
+<pubDate>Thu, 05 Nov 2026 23:10:04 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是Hubfly VLESS+WS+TLS，约 14★ · Shell。来源是 11-05 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>free-dam-man/cf-sstp-home-broadband-skill：CF Worker 真家宽 MS-SSTP，约 10★ · JavaScript</title>
+<link>https://github.com/free-dam-man/cf-sstp-home-broadband-skill</link>
+<guid isPermaLink="true">https://github.com/free-dam-man/cf-sstp-home-broadband-skill</guid>
+<pubDate>Thu, 05 Nov 2026 23:10:04 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是CF Worker 真家宽 MS-SSTP，约 10★ · JavaScript。来源是 11-05 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>yetone/magpie：Every agent&apos;s model. One place.（usemagpie.ai），约 30435★ · Go</title>
+<link>https://github.com/yetone/magpie</link>
+<guid isPermaLink="true">https://github.com/yetone/magpie</guid>
+<pubDate>Thu, 05 Nov 2026 22:48:23 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是Every agent&apos;s model. One place.（usemagpie.ai），约 30435★ · Go。来源是 11-05 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>togg53192-cmd/jailbreaks：多模型越狱提示词清单，约 14613★</title>
+<link>https://github.com/togg53192-cmd/jailbreaks</link>
+<guid isPermaLink="true">https://github.com/togg53192-cmd/jailbreaks</guid>
+<pubDate>Thu, 05 Nov 2026 19:54:47 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是多模型越狱提示词清单，约 14613★。来源是 11-05 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>WoYun520/pixel-gif-sticker-pack：Codex skill：角色参考图生成校验 GIF 表情包，约 402★ · Python</title>
+<link>https://github.com/WoYun520/pixel-gif-sticker-pack</link>
+<guid isPermaLink="true">https://github.com/WoYun520/pixel-gif-sticker-pack</guid>
+<pubDate>Thu, 05 Nov 2026 19:18:17 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是Codex skill：角色参考图生成校验 GIF 表情包，约 402★ · Python。来源是 11-05 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>fqscfqj/Y2A-Auto：YouTube→AcFun/bilibili 自动化搬运（AI 翻译/字幕/审核/监控），约 4595★ · Pytho</title>
+<link>https://github.com/fqscfqj/Y2A-Auto</link>
+<guid isPermaLink="true">https://github.com/fqscfqj/Y2A-Auto</guid>
+<pubDate>Thu, 05 Nov 2026 00:29:57 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是YouTube→AcFun/bilibili 自动化搬运（AI 翻译/字幕/审核/监控），约 4595★ · Python。来源是 11-05 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>kejun/cs-systems-design：计算机系统设计学习笔记与交互实验（对应 Systems Explorer），约 13★ · JavaScript</title>
+<link>https://github.com/kejun/cs-systems-design</link>
+<guid isPermaLink="true">https://github.com/kejun/cs-systems-design</guid>
+<pubDate>Wed, 04 Nov 2026 20:42:43 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是计算机系统设计学习笔记与交互实验（对应 Systems Explorer），约 13★ · JavaScript。来源是 11-04 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>OpenSelena/omniget：全网/课程视频下载管理器（Tauri + Rust + Svelte），约 3193★ · Rust</title>
+<link>https://github.com/OpenSelena/omniget</link>
+<guid isPermaLink="true">https://github.com/OpenSelena/omniget</guid>
+<pubDate>Wed, 04 Nov 2026 18:49:07 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库是全网/课程视频下载管理器（Tauri + Rust + Svelte），约 3193★ · Rust。来源是 11-04 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>anneheartrecord/charles-video-maker：Agent skill：脚本→竖屏解说视频（动效/配音/字幕），约 63★ · JavaScript</title>
+<link>https://github.com/anneheartrecord/charles-video-maker</link>
+<guid isPermaLink="true">https://github.com/anneheartrecord/charles-video-maker</guid>
+<pubDate>Wed, 04 Nov 2026 00:26:54 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是Agent skill：脚本→竖屏解说视频（动效/配音/字幕），约 63★ · JavaScript。来源是 11-04 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>open-wxa/wxa-runner：浏览器跑微信小程序 · ★731 · TypeScript</title>
+<link>https://github.com/open-wxa/wxa-runner</link>
+<guid isPermaLink="true">https://github.com/open-wxa/wxa-runner</guid>
+<pubDate>Tue, 03 Nov 2026 23:25:00 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是浏览器跑微信小程序 · ★731 · TypeScript。来源是 11-03 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>xpzouying/xiaohongshu-mcp：小红书社区 MCP · ★16859 · Go</title>
+<link>https://github.com/xpzouying/xiaohongshu-mcp</link>
+<guid isPermaLink="true">https://github.com/xpzouying/xiaohongshu-mcp</guid>
+<pubDate>Tue, 03 Nov 2026 12:13:00 +0800</pubDate>
+<category>日常生活</category>
+<description>这个仓库是小红书社区 MCP · ★16859 · Go。来源是 11-03 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>adoresever/bilibili-mcp：B 站 MCP · ★176 · Python</title>
+<link>https://github.com/adoresever/bilibili-mcp</link>
+<guid isPermaLink="true">https://github.com/adoresever/bilibili-mcp</guid>
+<pubDate>Tue, 03 Nov 2026 12:13:00 +0800</pubDate>
+<category>日常生活</category>
+<description>这个仓库是B 站 MCP · ★176 · Python。来源是 11-03 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>WecomTeam/wecom-cli：企业微信 CLI · ★3290 · Rust</title>
+<link>https://github.com/WecomTeam/wecom-cli</link>
+<guid isPermaLink="true">https://github.com/WecomTeam/wecom-cli</guid>
+<pubDate>Tue, 03 Nov 2026 12:13:00 +0800</pubDate>
+<category>日常生活</category>
+<description>这个仓库是企业微信 CLI · ★3290 · Rust。来源是 11-03 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>morluto/rea：Agent 逆向</title>
+<link>https://github.com/morluto/rea</link>
+<guid isPermaLink="true">https://github.com/morluto/rea</guid>
+<pubDate>Tue, 03 Nov 2026 01:42:23 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是Agent 逆向；星数极高请自核 · ★426901 · TypeScript。来源是 11-03 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>lauriewired/gh：日报收录的相关开源仓库</title>
+<link>https://github.com/lauriewired/gh</link>
+<guid isPermaLink="true">https://github.com/lauriewired/gh</guid>
+<pubDate>Tue, 03 Nov 2026 01:42:23 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是 lauriewired/gh，出现在你 11-03 的转发相关日报里。来源是 11-03 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>mrexodia/ida-p：日报收录的相关开源仓库</title>
+<link>https://github.com/mrexodia/ida-p</link>
+<guid isPermaLink="true">https://github.com/mrexodia/ida-p</guid>
+<pubDate>Tue, 03 Nov 2026 01:42:23 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是 mrexodia/ida-p，出现在你 11-03 的转发相关日报里。来源是 11-03 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>skylot/jadx：日报收录的相关开源仓库</title>
+<link>https://github.com/skylot/jadx</link>
+<guid isPermaLink="true">https://github.com/skylot/jadx</guid>
+<pubDate>Tue, 03 Nov 2026 01:42:23 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是 skylot/jadx，出现在你 11-03 的转发相关日报里。来源是 11-03 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>ibotpeaches/ap：日报收录的相关开源仓库</title>
+<link>https://github.com/ibotpeaches/ap</link>
+<guid isPermaLink="true">https://github.com/ibotpeaches/ap</guid>
+<pubDate>Tue, 03 Nov 2026 01:42:23 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是 ibotpeaches/ap，出现在你 11-03 的转发相关日报里。来源是 11-03 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>frida/frida：日报收录的相关开源仓库</title>
+<link>https://github.com/frida/frida</link>
+<guid isPermaLink="true">https://github.com/frida/frida</guid>
+<pubDate>Tue, 03 Nov 2026 01:42:23 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是 frida/frida，出现在你 11-03 的转发相关日报里。来源是 11-03 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>icsharpcode/il：日报收录的相关开源仓库</title>
+<link>https://github.com/icsharpcode/il</link>
+<guid isPermaLink="true">https://github.com/icsharpcode/il</guid>
+<pubDate>Tue, 03 Nov 2026 01:42:23 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是 icsharpcode/il，出现在你 11-03 的转发相关日报里。来源是 11-03 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>radareorg/rada：日报收录的相关开源仓库</title>
+<link>https://github.com/radareorg/rada</link>
+<guid isPermaLink="true">https://github.com/radareorg/rada</guid>
+<pubDate>Tue, 03 Nov 2026 01:42:23 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是 radareorg/rada，出现在你 11-03 的转发相关日报里。来源是 11-03 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>x64dbg/x64dbg：日报收录的相关开源仓库</title>
+<link>https://github.com/x64dbg/x64dbg</link>
+<guid isPermaLink="true">https://github.com/x64dbg/x64dbg</guid>
+<pubDate>Tue, 03 Nov 2026 01:42:23 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是 x64dbg/x64dbg，出现在你 11-03 的转发相关日报里。来源是 11-03 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>werwolv/imhex：日报收录的相关开源仓库</title>
+<link>https://github.com/werwolv/imhex</link>
+<guid isPermaLink="true">https://github.com/werwolv/imhex</guid>
+<pubDate>Tue, 03 Nov 2026 01:42:23 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是 werwolv/imhex，出现在你 11-03 的转发相关日报里。来源是 11-03 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>angr/angr：日报收录的相关开源仓库</title>
+<link>https://github.com/angr/angr</link>
+<guid isPermaLink="true">https://github.com/angr/angr</guid>
+<pubDate>Tue, 03 Nov 2026 01:42:23 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是 angr/angr，出现在你 11-03 的转发相关日报里。来源是 11-03 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>mitmproxy/mitm：日报收录的相关开源仓库</title>
+<link>https://github.com/mitmproxy/mitm</link>
+<guid isPermaLink="true">https://github.com/mitmproxy/mitm</guid>
+<pubDate>Tue, 03 Nov 2026 01:42:23 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是 mitmproxy/mitm，出现在你 11-03 的转发相关日报里。来源是 11-03 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>dnspyex/dnspy：日报收录的相关开源仓库</title>
+<link>https://github.com/dnspyex/dnspy</link>
+<guid isPermaLink="true">https://github.com/dnspyex/dnspy</guid>
+<pubDate>Tue, 03 Nov 2026 01:42:23 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是 dnspyex/dnspy，出现在你 11-03 的转发相关日报里。来源是 11-03 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>rizinorg/rizin：日报收录的相关开源仓库</title>
+<link>https://github.com/rizinorg/rizin</link>
+<guid isPermaLink="true">https://github.com/rizinorg/rizin</guid>
+<pubDate>Tue, 03 Nov 2026 01:42:23 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是 rizinorg/rizin，出现在你 11-03 的转发相关日报里。来源是 11-03 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>epicgames/radd：日报收录的相关开源仓库</title>
+<link>https://github.com/epicgames/radd</link>
+<guid isPermaLink="true">https://github.com/epicgames/radd</guid>
+<pubDate>Tue, 03 Nov 2026 01:42:23 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是 epicgames/radd，出现在你 11-03 的转发相关日报里。来源是 11-03 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>zhuyansen/awes：日报收录的相关开源仓库</title>
+<link>https://github.com/zhuyansen/awes</link>
+<guid isPermaLink="true">https://github.com/zhuyansen/awes</guid>
+<pubDate>Tue, 03 Nov 2026 01:42:23 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是 zhuyansen/awes，出现在你 11-03 的转发相关日报里。来源是 11-03 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>morluto/awesom：日报收录的相关开源仓库</title>
+<link>https://github.com/morluto/awesom</link>
+<guid isPermaLink="true">https://github.com/morluto/awesom</guid>
+<pubDate>Tue, 03 Nov 2026 01:42:23 +0800</pubDate>
+<category>安全逆向</category>
+<description>这个仓库是 morluto/awesom，出现在你 11-03 的转发相关日报里。来源是 11-03 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>songsummer920-dazzle/three-scope-map-skill：3D Map Skill · ★614 · Vue</title>
+<link>https://github.com/songsummer920-dazzle/three-scope-map-skill</link>
+<guid isPermaLink="true">https://github.com/songsummer920-dazzle/three-scope-map-skill</guid>
+<pubDate>Tue, 03 Nov 2026 01:38:04 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是3D Map Skill · ★614 · Vue。来源是 11-03 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>alibaba-flyai/flyai-skill：日报收录的相关开源仓库</title>
+<link>https://github.com/alibaba-flyai/flyai-skill</link>
+<guid isPermaLink="true">https://github.com/alibaba-flyai/flyai-skill</guid>
+<pubDate>Mon, 02 Nov 2026 22:56:02 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是 alibaba-flyai/flyai-skill，出现在你 11-02 的转发相关日报里。来源是 11-02 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>wangzan101/Mika：日报收录的相关开源仓库</title>
+<link>https://github.com/wangzan101/Mika</link>
+<guid isPermaLink="true">https://github.com/wangzan101/Mika</guid>
+<pubDate>Mon, 02 Nov 2026 18:49:47 +0800</pubDate>
+<category>日常生活</category>
+<description>这个仓库是 wangzan101/Mika，出现在你 11-02 的转发相关日报里。来源是 11-02 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>vercel-labs/agent-desktop：日报收录的相关开源仓库</title>
+<link>https://github.com/vercel-labs/agent-desktop</link>
+<guid isPermaLink="true">https://github.com/vercel-labs/agent-desktop</guid>
+<pubDate>Sun, 01 Nov 2026 17:36:39 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是 vercel-labs/agent-desktop，出现在你 11-01 的转发相关日报里。来源是 11-01 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>HKUDS/DeepTutor：日报收录的相关开源仓库</title>
+<link>https://github.com/HKUDS/DeepTutor</link>
+<guid isPermaLink="true">https://github.com/HKUDS/DeepTutor</guid>
+<pubDate>Sun, 01 Nov 2026 10:18:42 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库是 HKUDS/DeepTutor，出现在你 11-01 的转发相关日报里。来源是 11-01 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>smithjohn78390/tongjiang-lab：日报收录的相关开源仓库</title>
+<link>https://github.com/smithjohn78390/tongjiang-lab</link>
+<guid isPermaLink="true">https://github.com/smithjohn78390/tongjiang-lab</guid>
+<pubDate>Sat, 31 Oct 2026 17:57:48 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库是 smithjohn78390/tongjiang-lab，出现在你 10-28 的转发相关日报里。来源是 10-28 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>xiaoyang111222/cn-math-taxonomy：日报收录的相关开源仓库</title>
+<link>https://github.com/xiaoyang111222/cn-math-taxonomy</link>
+<guid isPermaLink="true">https://github.com/xiaoyang111222/cn-math-taxonomy</guid>
+<pubDate>Sat, 31 Oct 2026 17:57:48 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库是 xiaoyang111222/cn-math-taxonomy，出现在你 10-31 的转发相关日报里。来源是 10-31 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>designfuchen/word-atlas · 3.5k★ · TypeScript · 词光：雅思词插画+FSRS</title>
+<link>https://github.com/designfuchen/word-atlas</link>
+<guid isPermaLink="true">https://github.com/designfuchen/word-atlas</guid>
+<pubDate>Sat, 31 Oct 2026 17:57:48 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库是 designfuchen/word-atlas，出现在你 10-31 的转发相关日报里。来源是 10-31 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>margrop/wrong-notebook：日报收录的相关开源仓库</title>
+<link>https://github.com/margrop/wrong-notebook</link>
+<guid isPermaLink="true">https://github.com/margrop/wrong-notebook</guid>
+<pubDate>Sat, 31 Oct 2026 17:57:48 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库是 margrop/wrong-notebook，出现在你 10-31 的转发相关日报里。来源是 10-31 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>ywEdAi/teachable-figures · 181★ · JavaScript · Agent Skill：可交互教学课件</title>
+<link>https://github.com/ywEdAi/teachable-figures</link>
+<guid isPermaLink="true">https://github.com/ywEdAi/teachable-figures</guid>
+<pubDate>Sat, 31 Oct 2026 17:57:48 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库是 ywEdAi/teachable-figures，出现在你 10-31 的转发相关日报里。来源是 10-31 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>alchaincyf/huashu-bird-sticker：日报收录的相关开源仓库</title>
+<link>https://github.com/alchaincyf/huashu-bird-sticker</link>
+<guid isPermaLink="true">https://github.com/alchaincyf/huashu-bird-sticker</guid>
+<pubDate>Sat, 31 Oct 2026 09:09:45 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库是 alchaincyf/huashu-bird-sticker，出现在你 10-31 的转发相关日报里。来源是 10-31 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>paipiange/nvzhuang：日报收录的相关开源仓库</title>
+<link>https://github.com/paipiange/nvzhuang</link>
+<guid isPermaLink="true">https://github.com/paipiange/nvzhuang</guid>
+<pubDate>Fri, 30 Oct 2026 19:27:57 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是 paipiange/nvzhuang，出现在你 10-30 的转发相关日报里。来源是 10-30 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>pbakaus/impeccable：日报收录的相关开源仓库</title>
+<link>https://github.com/pbakaus/impeccable</link>
+<guid isPermaLink="true">https://github.com/pbakaus/impeccable</guid>
+<pubDate>Fri, 30 Oct 2026 08:50:53 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是 pbakaus/impeccable，出现在你 10-30 的转发相关日报里。来源是 10-30 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>Kami958/WhoShitsOnMyC：日报收录的相关开源仓库</title>
+<link>https://github.com/Kami958/WhoShitsOnMyC</link>
+<guid isPermaLink="true">https://github.com/Kami958/WhoShitsOnMyC</guid>
+<pubDate>Fri, 30 Oct 2026 08:48:56 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是 Kami958/WhoShitsOnMyC，出现在你 10-30 的转发相关日报里。来源是 10-30 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+<item>
+<title>ZSeven-W/openpencil：日报收录的相关开源仓库</title>
+<link>https://github.com/ZSeven-W/openpencil</link>
+<guid isPermaLink="true">https://github.com/ZSeven-W/openpencil</guid>
+<pubDate>Wed, 28 Oct 2026 20:26:51 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是 ZSeven-W/openpencil，出现在你 10-28 的转发相关日报里。来源是 10-28 转发推文正文里的 GitHub 直链。我的判断：先打开 README 看许可、平台和作者说明；星数与宣传口径以核对时为准，不把转发文案当结论。</description>
+</item>
+</channel>
+</rss>
