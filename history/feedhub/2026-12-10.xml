@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文 · GitHub 仓库</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedhub.xml</link>
+<description>@vevenlcf3 转发的 X 推文中出现的 GitHub 仓库</description>
+<item>
+<title>komako-workshop/stringers：给 AI 编程助手用的 iOS 界面风格库，含 300 多套 UI 风格</title>
+<link>https://github.com/komako-workshop/stringers</link>
+<guid isPermaLink="true">https://github.com/komako-workshop/stringers</guid>
+<pubDate>Thu, 10 Dec 2026 23:12:04 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是 Stringers，给 Claude Code、Cursor 等编程助手用的开源移动端设计素材库。README 写明包含 300 多套 iOS UI 风格，以及交互动效、付费墙、上架检查等素材，安装命令是 npx skills add komako-workshop/stringers。它来自 12-10 你转发的 @komako2026 推文，作者在首评给出了这个仓库的直链。我的判断：现在约 818 星，MIT 许可。那条推文主要讲 301 套 iOS 风格，仓库范围更大，还覆盖动效和上架素材。适合先用风格库试一次界面改稿，再决定要不要装全套。</description>
+</item>
+<item>
+<title>DaBinBinah/croli-bridge：Croli 的 Magpie 反代插件，把额度接到 Claude Code 等终端并支持每日签到</title>
+<link>https://github.com/DaBinBinah/croli-bridge</link>
+<guid isPermaLink="true">https://github.com/DaBinBinah/croli-bridge</guid>
+<pubDate>Thu, 10 Dec 2026 22:18:29 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是 croli-bridge，一个给 Magpie 用的社区插件：不用下载 Croli 客户端，就能把 Croli 额度代理到 Claude Code、Codex 等终端，并在后台做每日自动签到。它来自 12-10 你转发的 @yedabinbinah 推文，正文点名了 croli-bridge，作者在回复里给出了这个仓库的直链。我的判断：README 写明这是社区项目，不是 Croli 官方出品，走的是客户端私有协议，账号有被限制的可能。仓库在 2026-12-10 创建，目前约 15 星。原帖作者同一天还说官方关闭了注册，所以帖子里的免费额度说法当时已经不稳定。</description>
+</item>
+</channel>
+</rss>

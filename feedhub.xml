@@ -5,20 +5,20 @@
 <link>https://vevenlcf2.github.io/wechat-articles/feedhub.xml</link>
 <description>@vevenlcf3 转发的 X 推文中出现的 GitHub 仓库</description>
 <item>
-<title>komako-workshop/stringers：给 AI 编程助手用的 iOS 界面风格库，含 300 多套 UI 风格</title>
-<link>https://github.com/komako-workshop/stringers</link>
-<guid isPermaLink="true">https://github.com/komako-workshop/stringers</guid>
-<pubDate>Thu, 10 Dec 2026 23:12:04 +0800</pubDate>
-<category>设计创作</category>
-<description>这个仓库是 Stringers，给 Claude Code、Cursor 等编程助手用的开源移动端设计素材库。README 写明包含 300 多套 iOS UI 风格，以及交互动效、付费墙、上架检查等素材，安装命令是 npx skills add komako-workshop/stringers。它来自 12-10 你转发的 @komako2026 推文，作者在首评给出了这个仓库的直链。我的判断：现在约 818 星，MIT 许可。那条推文主要讲 301 套 iOS 风格，仓库范围更大，还覆盖动效和上架素材。适合先用风格库试一次界面改稿，再决定要不要装全套。</description>
+<title>dikeckaan/mu300-linux：在中兴 F50、U30 Air 等 5G 随身路由上安装 Ubuntu 或 OpenWrt</title>
+<link>https://github.com/dikeckaan/mu300-linux</link>
+<guid isPermaLink="true">https://github.com/dikeckaan/mu300-linux</guid>
+<pubDate>Fri, 11 Dec 2026 08:17:00 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库用来在中兴 F50 / MU300、U30 Air 和 V50 这些 5G 随身路由上安装 Ubuntu 24.04/26.04 或 OpenWrt，让设备变成带 5G 调制解调器和 Wi-Fi 的小 Linux 电脑，同时保留原来的 Android，可以再切回去。它来自 12-11 你转发的 @hackerxiao 推文：正文没有仓库链接，作者在回复里说有人在维护中兴相关的 OpenWrt 系统，并给出这个仓库，另一条回复说刷 OpenWrt 和写 eSIM 这两步依赖它和 lpac。我的判断：README 把项目说成「已经带了 5G 调制解调器的树莓派」，和作者用 F50 刷 OpenWrt 的说法对得上。仓库现在约 1103 星，许可徽章写的是 MIT / GPL-2.0，GitHub 的许可字段是 NOASSERTION。刷机仍有把设备刷坏的风险，README 也写了复位会把密码恢复成默认值。</description>
 </item>
 <item>
-<title>DaBinBinah/croli-bridge：Croli 的 Magpie 反代插件，把额度接到 Claude Code 等终端并支持每日签到</title>
-<link>https://github.com/DaBinBinah/croli-bridge</link>
-<guid isPermaLink="true">https://github.com/DaBinBinah/croli-bridge</guid>
-<pubDate>Thu, 10 Dec 2026 22:18:29 +0800</pubDate>
+<title>estkme-group/lpac：跨平台的 eUICC 本地配置代理，用来下载和管理 eSIM 配置文件</title>
+<link>https://github.com/estkme-group/lpac</link>
+<guid isPermaLink="true">https://github.com/estkme-group/lpac</guid>
+<pubDate>Fri, 11 Dec 2026 08:17:00 +0800</pubDate>
 <category>开发工具</category>
-<description>这个仓库是 croli-bridge，一个给 Magpie 用的社区插件：不用下载 Croli 客户端，就能把 Croli 额度代理到 Claude Code、Codex 等终端，并在后台做每日自动签到。它来自 12-10 你转发的 @yedabinbinah 推文，正文点名了 croli-bridge，作者在回复里给出了这个仓库的直链。我的判断：README 写明这是社区项目，不是 Croli 官方出品，走的是客户端私有协议，账号有被限制的可能。仓库在 2026-12-10 创建，目前约 15 星。原帖作者同一天还说官方关闭了注册，所以帖子里的免费额度说法当时已经不稳定。</description>
+<description>这个仓库是 lpac，一个用 C 写的跨平台本地配置代理，兼容 GSMA SGP.22，用来在 eUICC 卡上下载、启用、停用、删除 eSIM 配置文件，并查看芯片信息。它来自 12-11 你转发的 @hackerxiao 推文：有人问刷 OpenWrt 和把 dtcpay 的 eSIM 写入小白卡是不是都让 AI 做，作者回复「对的 依赖两个项目」，并同时给出 mu300-linux 和这个仓库。我的判断：README 写明它支持激活码和确认码，以及配置文件的列出、启用、停用和删除，对应的是把 eSIM 写进可编程卡这一步，不是刷 OpenWrt。仓库现在约 774 星，许可是 AGPL-3.0，项目从 2023 年就开始维护。</description>
 </item>
 </channel>
 </rss>
