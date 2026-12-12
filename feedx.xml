@@ -4,21 +4,5 @@
 <title>X 推文</title>
 <link>https://vevenlcf2.github.io/wechat-articles/feedx.xml</link>
 <description>@vevenlcf3 每日转发的 X 推文</description>
-<item>
-<title>claude code防封号的终极解决方案！
-
-买了一台中兴f50插入小白卡
-
-然后让gemini 4帮我刷入openwrt
-
-再把dtcpay的esim卡写入小白卡！
-
-这样f50的热点wifi就是纯净家宽了！</title>
-<link>https://x.com/hackerxiao/status/2130352947586535859</link>
-<guid isPermaLink="true">https://x.com/hackerxiao/status/2130352947586535859</guid>
-<pubDate>Fri, 11 Dec 2026 08:17:00 +0800</pubDate>
-<category>开发工具</category>
-<description>这条推文在讲一套给 Claude Code 换网络出口的做法：买一台中兴 F50，插入可以写入 eSIM 的小白卡，让 Gemini 4 帮忙刷入 OpenWrt，再把 dtcpay 的 eSIM 写进小白卡，作者称这样 F50 的热点就是「纯净家宽」。配图是一只手拿着中兴 5G 随身设备，背景管理页显示已运行 48 分钟。视频里手机连上 ZTE_6A721F 后打开 ipfinal.com，显示 IPv4 119.234.32.112，位置新加坡，ASN 为 AS45143 singtel.com，并标成原生 IP、住宅宽带，纯净度评分 100。我的判断：这段检测只能说明拍摄当时的出口被该网站标成新加坡 Singtel 的住宅宽带，不能证明账号因此不会被封。作者后来在回复里说，这张 dtcpay eSIM 是开户赠送的测试卡，每月 5GB，真要用得另找大流量的家宽 eSIM；同一串回复里，作者还给出了刷系统和写卡依赖的两个仓库。</description>
-</item>
 </channel>
 </rss>
