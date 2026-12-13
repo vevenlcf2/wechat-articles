@@ -4,5 +4,101 @@
 <title>X 推文 · GitHub 仓库</title>
 <link>https://vevenlcf2.github.io/wechat-articles/feedhub.xml</link>
 <description>@vevenlcf3 转发的 X 推文中出现的 GitHub 仓库</description>
+<item>
+<title>tamirgur/rega-album-maker：Rega – AI Album Maker，把一组照片做成可印刷的纪念相册 PDF</title>
+<link>https://github.com/tamirgur/rega-album-maker</link>
+<guid isPermaLink="true">https://github.com/tamirgur/rega-album-maker</guid>
+<pubDate>Sun, 13 Dec 2026 22:20:35 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是一个给 Claude 用的 Skill，把一个文件夹里的照片做成可印刷的相册：筛选照片、整理时间线、写纪念文案、自动排版并导出 PDF，有 15 种设计风格，支持不同印刷尺寸，可用于情侣回忆录、婚礼纪念册、宝宝成长记录等。它出现在 12-13 你转发的 @RachidSettas 情侣回忆录推文正文里。我的判断：仓库说明写的是支持英文、希伯来语或任意语言，作者 Tamir Gur。现在约 42 星，许可字段是 NOASSERTION，2026 年 11 月 5 日之后没有更新，拿来接定制单之前，最好先用自己的照片跑一遍，看导出的 PDF 尺寸和清晰度是否适合印刷。</description>
+</item>
+<item>
+<title>sailingbikeruk/model-downloader：按 @MagNornsX 清单批量下载 26 个模型仓库的命令行脚本</title>
+<link>https://github.com/sailingbikeruk/model-downloader</link>
+<guid isPermaLink="true">https://github.com/sailingbikeruk/model-downloader</guid>
+<pubDate>Sun, 13 Dec 2026 22:08:47 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是一个 Bash 命令行工具，按 @MagNornsX 本地模型清单里的 26 个 Hugging Face 仓库批量下载全部文件，并按 1TB、4TB、8TB 三档选择，下载后做校验。它出现在 12-13 你转发的 @MagNornsX 模型清单推文的回复里，回复者说自己写了个夜间下载到 Unraid 的流程，又让 Hermes 改写成 Linux 可用版本。我的判断：README 说明它下载的是每个仓库固定版本的全部文件，不负责挑量化版本，也不安装推理环境，所以下完的体积可能很大。仓库 2026 年 12 月 13 日才创建，目前 0 星，许可字段是 NOASSERTION，属于个人临时分享的脚本，运行前应先看脚本内容，并用 dry-run 确认会下载什么。</description>
+</item>
+<item>
+<title>openface-ai/openface：用 BitTorrent 和社区节点长期保存开源 AI 模型与数据集的归档工具</title>
+<link>https://github.com/openface-ai/openface</link>
+<guid isPermaLink="true">https://github.com/openface-ai/openface</guid>
+<pubDate>Sun, 13 Dec 2026 22:08:47 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是 OpenFace，一个用 Go 写的归档协议和命令行工具，配合 BitTorrent v2 做种网络和可替代 HF_ENDPOINT 的代理，目标是在 Hugging Face 等中心化平台下架或无法访问时，开源模型权重和数据集仍能被下载和校验。它出现在 12-13 你转发的 @MagNornsX 模型清单推文的回复里，回复者建议用 OpenFace 以种子方式下载和分享这些模型。我的判断：README 说 openface.co 只存清单和种子元数据，权重分散在社区节点和上游 HTTP 源上，MIT 许可。仓库 2026 年 12 月 10 日才创建，现在约 413 星，还很新；它解决的是长期保存和分发，不是推理，下载来源分散也意味着要自己确认文件校验结果。</description>
+</item>
+<item>
+<title>k2-fsa/OmniVoice：支持 600 多种语言的零样本声音克隆文本转语音模型</title>
+<link>https://github.com/k2-fsa/OmniVoice</link>
+<guid isPermaLink="true">https://github.com/k2-fsa/OmniVoice</guid>
+<pubDate>Sun, 13 Dec 2026 22:07:04 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是 OmniVoice，一个 Python 写的多语言文本转语音模型，可以用一小段参考录音克隆说话人的声音，支持 600 多种语言，并能按性别、年龄、音调、口音等属性设计声音。它出现在 12-13 你转发的 @haoge6699 推文正文里。我的判断：仓库说明写的是高质量声音克隆 TTS，现在约 1.8 万星，Apache-2.0，和推文里「就要蹿到 17.9 万」的说法不符。Apache-2.0 允许商用，但克隆他人声音还涉及本人授权，做配音或对外发布前要确认声音来源。</description>
+</item>
+<item>
+<title>modengsir/speaking-island：开口小岛，给低龄孩子练英语听说的网页应用</title>
+<link>https://github.com/modengsir/speaking-island</link>
+<guid isPermaLink="true">https://github.com/modengsir/speaking-island</guid>
+<pubDate>Sun, 13 Dec 2026 22:06:01 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库是「开口小岛」，一个 TypeScript 写的儿童英语启蒙网页应用，基于 Ming 语音模型，让孩子跟着小熊做任务、开口说英语。它出现在 12-13 你转发的 @knowledgefxg 推文正文里。我的判断：仓库说明和推文一致，面向的是低龄孩子的听说练习。现在约 105 星，MIT 许可，但 2026 年 10 月 22 日创建当天之后没有再提交，作为参考或二次开发可以，直接给孩子长期使用前最好自己部署跑一遍，确认语音识别和反馈是否稳定。</description>
+</item>
+<item>
+<title>OpenRefine/OpenRefine：整理和清洗杂乱表格数据的开源工具</title>
+<link>https://github.com/OpenRefine/OpenRefine</link>
+<guid isPermaLink="true">https://github.com/OpenRefine/OpenRefine</guid>
+<pubDate>Sun, 13 Dec 2026 15:44:35 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是 OpenRefine，一个 Java 写的数据处理工具，用来清理、转换杂乱的表格数据，比如把拼写、大小写、空格不同但实际相同的名称聚在一起统一修改。它出现在 12-13 你转发的 @RachidSettas 推文正文里，那条推文讲的是用它给外贸公司做客户名称清洗服务。我的判断：项目从 2012 年就开始维护，现在约 1.2 万星，BSD-3-Clause，允许商业使用，和推文说法相符。它是在本机运行的工具，适合处理表格；聚类结果仍需人工确认，名字相近的两条记录不一定是同一个客户。</description>
+</item>
+<item>
+<title>stackia/rtp2httpd：把组播 RTP/RTSP 转成单播 HTTP 流，并内置网页播放器</title>
+<link>https://github.com/stackia/rtp2httpd</link>
+<guid isPermaLink="true">https://github.com/stackia/rtp2httpd</guid>
+<pubDate>Sun, 13 Dec 2026 15:43:30 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是 rtp2httpd，一个 C 写的转换程序，把运营商 IPTV 常用的组播 RTP/RTSP 流转换成单播 HTTP 流，内置网页播放器、状态面板，支持快速换台。它出现在 12-13 你转发的 @suversal 推文正文里，作者在群晖上的 OpenWrt 里用它在浏览器和 Apple TV 看江苏电信 IPTV。我的判断：仓库说明和推文用途一致，现在约 2,797 星，GPL-2.0。它只负责转发和播放，能不能看到取决于当地运营商是否提供可接收的组播源，而且通常要在接入运营商 IPTV 网络的设备上运行。</description>
+</item>
+<item>
+<title>nczyw/iptv：江苏电信 IPTV 组播地址列表</title>
+<link>https://github.com/nczyw/iptv</link>
+<guid isPermaLink="true">https://github.com/nczyw/iptv</guid>
+<pubDate>Sun, 13 Dec 2026 15:43:30 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库的说明是「江苏电信最新IPTV组播地址」，提供江苏电信 IPTV 的组播地址列表。它出现在 12-13 你转发的 @suversal 推文正文里，被列为「江苏电信源」。我的判断：仓库名和说明都很简单，没有代码语言标注，也没有标明许可，现在约 158 星，最近一次更新是 2026 年 10 月 24 日。组播地址会随运营商调整而变化，而且只对江苏电信的内网有意义，其他地区或其他运营商的用户用不上。</description>
+</item>
+<item>
+<title>CCSH/IPTV：自动采集、测速并整理直播源、台标和 EPG 节目单的工具</title>
+<link>https://github.com/CCSH/IPTV</link>
+<guid isPermaLink="true">https://github.com/CCSH/IPTV</guid>
+<pubDate>Sun, 13 Dec 2026 15:43:30 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是一个 Python 写的自动化工具，从互联网公开资源采集直播源、台标和 EPG 电子节目指南，测速后整理成 IPTV、电视盒子和手机直播应用可用的格式。它出现在 12-13 你转发的 @suversal 推文正文里，被列为「EPG 节目单」来源。我的判断：仓库说明强调自动采集、测速、无广告，现在约 614 星，MIT 许可，最近仍在更新。它汇总的是互联网公开直播源，和运营商内网组播不是一回事；公开源的稳定性和版权状况参差不齐，拿来当节目单补充比当主要直播源更稳妥。</description>
+</item>
+<item>
+<title>fanmingming/live：可直连访问的电视和广播台标图标库及相关工具</title>
+<link>https://github.com/fanmingming/live</link>
+<guid isPermaLink="true">https://github.com/fanmingming/live</guid>
+<pubDate>Sun, 13 Dec 2026 15:43:30 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是一个电视和广播频道的台标图标库，并带有相关工具，支持 IPv4/IPv6 直连访问。它出现在 12-13 你转发的 @suversal 推文正文里，被列为「频道台标」来源，配图里也提到台标取自 fanmingming/live。我的判断：这个台标库关注度很高，约 2.9 万星，GPL-3.0，最近仍在更新。它提供的是台标图片资源，不提供直播内容，用来给播放列表补台标正合适；如果二次分发，要遵守 GPL-3.0。</description>
+</item>
+<item>
+<title>yuanyang749/yuanmingyuan：圆明三园 · 画中行，圆明园复原漫游影片的源码与导览页</title>
+<link>https://github.com/yuanyang749/yuanmingyuan</link>
+<guid isPermaLink="true">https://github.com/yuanyang749/yuanmingyuan</guid>
+<pubDate>Sun, 13 Dec 2026 15:40:17 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库保存了「圆明三园 · 画中行」的源码和资料：一段约 7 分钟的圆明园、长春园、绮春园三维漫游影片，分为 71 章，附带随片读图的导览页和历史资料索引。它出现在 12-13 你转发的 @Delroy715 圆明园复原推文下作者自己的回复里，回复写的是「仓库地址」。我的判断：仓库说明与推文对应，现在约 6 星，没有标明许可。README 写明本地生成 4K 成片的脚本面向支持 Metal 的 Mac，需要 Blender 5.2、Chrome、Node.js 等，并预留数十 GB 空间；只想看内容的话，用在线 1080p 导览页就够了。</description>
+</item>
+<item>
+<title>PaddlePaddle/PaddleOCR：把 PDF 和图片文档转成结构化数据的 OCR 工具库</title>
+<link>https://github.com/PaddlePaddle/PaddleOCR</link>
+<guid isPermaLink="true">https://github.com/PaddlePaddle/PaddleOCR</guid>
+<pubDate>Sun, 13 Dec 2026 15:33:06 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是 PaddleOCR，百度飞桨的 OCR 工具库，用来把 PDF 或图片文档转换成结构化数据，支持 100 多种语言，也是 PaddleOCR-VL 系列文档解析模型的代码所在。它出现在 12-13 你转发的 @karminski3 介绍 PaddleOCR-VL-1.8 的推文评论区，@grok 在回复里给出了这个 GitHub 地址；原帖正文只说已经开源，没有附链接。我的判断：仓库现在约 9.4 万星，Apache-2.0，是成熟项目。推文里的 97.44% 等分数针对的是 VL-1.8 模型，不是整个工具库；要复现扫书效果，需要按 VL-1.8 的流程部署，评论里提到完整流程需要 GPU 或电脑。</description>
+</item>
 </channel>
 </rss>
