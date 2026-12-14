@@ -1,0 +1,465 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedx.xml</link>
+<description>@vevenlcf3 每日转发的 X 推文</description>
+<item>
+<title>卧槽！有人靠AI做情侣回忆录，一份卖98元，单品销量1.2万单！整个店铺累计卖了2.2万单，最高规格的定制款甚至卖到了299元！
+
+光是按照98元的标价估算，单品流水就超过了117万元！
+
+但这门生意真正值得研究的，还不是回忆录本身，而是它背后的客户价值。
+
+第一，利用AI降低产品制作成本。
+
+以前做这种定制回忆录，需要会PS、修图、写文案、设计排版。
+
+现在客户提供情侣合照、聊天记录、恋爱经历，利用豆包、GPT等AI工具，就能辅助完成：
+
+情侣故事文案撰写。
+照片转手绘插画。
+回忆录封面设计。
+恋爱时间轴整理。
+内页设计与排版。
+
+我还专门在GitHub上找到了一个非常适合做这个项目的Skill，叫 Rega – AI Album Maker。
+
+它可以帮助Claude完成照片筛选、时间线整理、纪念文案撰写、自动排版和PDF导出。
+
+内置15种设计风格，包括极简风、北欧风、复古手账风等，还支持不同的印刷尺寸。
+
+除了情侣回忆录，还可以用来制作婚礼纪念册、宝宝成长记录、家庭旅行相册。
+
+GitHub：
+https://github.com/tamirgur/rega-album-maker
+
+设计完成后，去1688找印刷厂家按单制作，不需要提前囤货。
+
+第二，研究这批客户到底是谁。
+
+购买情侣回忆录的潜在核心客群，主要是18—30岁的年轻人，尤其是注重仪式感、愿意为情绪价值付费的女性消费者。
+
+她们有消费意愿，又不想花几个小时自己设计礼物。
+
+这批用户买的不是一本相册，而是一份独一无二的感情纪念品。
+
+第三，把回忆录当成获客产品，围绕同一批客户做二次变现。
+
+既然客户愿意花一两百块钱定制情侣回忆录，那她大概率也有其他礼物定制需求。
+
+完全可以继续拓展：
+
+情侣合照定制拼图。
+AI情侣漫画书。
+恋爱纪念日台历。
+情侣照片定制积木。
+专属零食礼盒。
+定制钥匙扣、冰箱贴。
+情侣专属歌曲、纪念视频。
+
+这些产品面对的都是同一批消费者，可以大幅降低后续获客成本。
+
+第四，利用消费节点做持续复购。
+
+情人节、520、七夕、恋爱纪念日、双方生日、圣诞节，每年都有大量送礼场景。
+
+假设你积累了1000个精准客户，每个客户一年复购5次，每次贡献50元利润。
+
+1000×5×50＝25万元利润。
+
+这才是值得研究的商业模型：前端通过AI定制产品获客，后端通过产品矩阵和节日营销提高客户生命周期价值。
+
+很多人做电商，只考虑这一单能赚多少钱。
+
+真正会做生意的人，考虑的是拿下这个客户之后，未来还能卖给他多少东西。
+
+回忆录只是入口，真正值钱的是你手里那批愿意持续为情绪价值买单的精准客户！</title>
+<link>https://x.com/RachidSettas/status/2131778603902022023</link>
+<guid isPermaLink="true">https://x.com/RachidSettas/status/2131778603902022023</guid>
+<pubDate>Sun, 13 Dec 2026 22:20:35 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这条推文讲一门用 AI 做情侣回忆录的定制生意：客户提供合照、聊天记录和恋爱经历，用豆包、GPT 等工具写文案、把照片转成插画、设计封面和排版，再到 1688 找印刷厂按单制作。作者推荐 GitHub 上的 Rega – AI Album Maker，说它能帮 Claude 筛照片、整理时间线、写纪念文案并导出 PDF，内置 15 种风格。后半篇主张把回忆录当获客入口，再向同一批客户卖拼图、台历、定制歌曲等。配图是小红书上几本定制纪念册的商品页，标价大约 82 到 110 元。我的判断：单品 1.2 万单、按 98 元估算流水超过 117 万元，都是作者的说法，配图只能看到商品页，核对不了店铺账。「1000 个客户 × 每年 5 次 × 50 元 = 25 万元」是假设出来的复购模型，不是实际结果。Rega 仓库现在约 42 星，许可字段是 NOASSERTION，2026 年 11 月 5 日之后没有更新，适合先试它导出的 PDF 能不能直接送印。</description>
+</item>
+<item>
+<title>会翻墙又会用AI的人，2026年已经悄悄开始赚差价了
+
+大部分人还在纠结要不要学编程，少数人已经靠信息差把AI变成稳定现金流
+
+下面这7条路，几乎都是正在跑的
+
+1、盯着Product Hunt每天上新的产品，打包做成每日AI简报，发到微信群、知识星球和邮件列表，每月稳收会员费。
+
+2、用ChatGPT把海外几十页深度研报压缩成3分钟精华版发到社交平台，账号流量一直在稳步上涨。
+
+3、专门找YouTube一小时长视频，让AI拆成十条核心干货，配图同步发小红书、公众号和X，一份素材吃全网。
+
+4、完全不碰产品开发，纯靠AI搭网站、铺SEO文章，精准吃下Google搜索流量，靠广告和推广分佣持续赚美金。
+
+5、天天泡在X和Reddit上挖刚冒头的新AI工具，抢先写成中文实测发到各大平台，靠商单和知识付费变现。
+
+6、用AI批量做简历、PPT、海报和Logo，挂闲鱼、淘宝或Fiverr接单，一套模板反复卖几十上百份。
+
+7、每天拆解国外独立开发者的赚钱模式，结合国内环境重新包装成本土案例，直接拿去卖课做付费咨询。
+
+看完你就会明白：
+
+AI本身根本不是赚钱的秘籍
+
+真正帮你赚到钱的是——
+
+信息差 × 执行力 × 持续输出</title>
+<link>https://x.com/Guochengdao/status/2131968703621366103</link>
+<guid isPermaLink="true">https://x.com/Guochengdao/status/2131968703621366103</guid>
+<pubDate>Sun, 13 Dec 2026 22:19:42 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这条推文列了 7 种靠信息差用 AI 赚钱的做法：把 Product Hunt 每天的新品做成 AI 简报收会员费；把海外长研报压成 3 分钟摘要发社交平台；把 YouTube 长视频拆成干货图文发到小红书、公众号和 X；用 AI 搭网站铺 SEO 文章赚广告和分佣；抢先写新 AI 工具的中文实测，接商单或做知识付费；批量做简历、PPT、海报和 Logo 在闲鱼、淘宝、Fiverr 接单；把国外独立开发者的赚钱模式改写成本土案例去卖课。结论是赚钱靠信息差、执行力和持续输出。我的判断：7 条都只是方向，没有收入、成本或具体案例，开头「会翻墙」也和后面的做法没有直接关系。第 2、3、7 条本质是搬运和改写别人的内容，可能碰到版权和平台原创规则；想试的话先挑一条能连续做两周的，用实际反馈判断，而不是同时铺开。</description>
+</item>
+<item>
+<title>“笑的上气不接下气，这么有艺术细胞和内涵的作品不多了！”</title>
+<link>https://x.com/52hz_lab/status/2131967707084144944</link>
+<guid isPermaLink="true">https://x.com/52hz_lab/status/2131967707084144944</guid>
+<pubDate>Sun, 13 Dec 2026 22:18:47 +0800</pubDate>
+<category>日常生活</category>
+<description>这条推文只有一句引语：「笑的上气不接下气，这么有艺术细胞和内涵的作品不多了！」配一段约 2 分钟的动画短片。画面是乡村里的猪、狗、猫、鸡、鸭和鹅，它们用中英双语字幕对话，有猪说自己见过会上树的狗、猫爬到树顶，还有挂着「停停村村长竞选」横幅的场景，结尾一群动物聚在一起。我的判断：这是一条娱乐向的搞笑动画，文字没有交代作品出处、作者或制作工具。笑点在配音和动物之间的对话，值不值得看取决于你是否喜欢这种风格，没有可以跟进的工具或资料。</description>
+</item>
+<item>
+<title>喜欢本地跑模型的朋友，我按容量列了个囤货清单：
+
+1TB 硬盘，先囤这些：
+Qwen4-35B-A3B https://huggingface.co/Qwen/Qwen4-35B-A3B
+Gemma 4 31B https://huggingface.co/google/gemma-4-31B-it
+Qwen3.8-27B https://huggingface.co/Qwen/Qwen3.8-27B
+gpt-oss-120b https://huggingface.co/openai/gpt-oss-120b
+Qwen3-Coder-Next https://huggingface.co/Qwen/Qwen3-Coder-Next
+DeepSeek V4 Flash https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash
+Ideogram 4.6 Dev https://huggingface.co/ideogram-ai/Ideogram-4.6-dev
+Qwen-Image 2.1 https://huggingface.co/Qwen/Qwen-Image-2.1
+FLUX 3 Klein https://huggingface.co/black-forest-labs/flux-3-image-klein
+LTX-2.5 https://huggingface.co/Lightricks/LTX-2.5
+Cohere Transcribe 2.0 https://huggingface.co/CohereLabs/cohere-transcribe-2.0
+Kokoro https://huggingface.co/hexgrad/Kokoro-82M
+Chatterbox https://huggingface.co/ResembleAI/chatterbox
+
+4TB，再加：
+DeepSeek V4.1 Flash https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash
+Nemotron 3 Ultra https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16
+Inkling 2 Small https://huggingface.co/thinkingmachines/Inkling-2-Small
+MiniMax M3.1 Flash https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash
+GLM-5.3 Flash https://huggingface.co/zai-org/GLM-5.3-Flash
+Qwen3.8 Flash Next https://huggingface.co/Qwen/Qwen3.8-Flash-Next
+MiniMax H3 Video https://huggingface.co/MiniMaxAI/MiniMax-H3
+MiniMax H3 Image https://huggingface.co/MiniMaxAI/MiniMax-H3-Image
+
+8TB，再加：
+Kimi K3.1 Pro https://huggingface.co/moonshotai/Kimi-K3.1-Pro
+DeepSeek V4 Pro https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro
+Amazon Ergo https://huggingface.co/Amazon-FMR/Ergo
+Kimi K2.7 Code https://huggingface.co/moonshotai/Kimi-K2.7-Code
+GLM-5.3 https://huggingface.co/zai-org/GLM-5.3
+
+聊天、写代码、画图、做视频、语音，基本全覆盖了。
+
+你们硬盘里现在囤了多少个模型了？</title>
+<link>https://x.com/MagNornsX/status/2131890843304817078</link>
+<guid isPermaLink="true">https://x.com/MagNornsX/status/2131890843304817078</guid>
+<pubDate>Sun, 13 Dec 2026 22:08:47 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文按硬盘容量给喜欢本地跑模型的人列了一份下载清单：1TB 先下 Qwen4-35B-A3B、Gemma 4 31B、Qwen3.8-27B、gpt-oss-120b、Qwen3-Coder-Next、DeepSeek V4 Flash，以及 Ideogram、Qwen-Image、FLUX、LTX 视频和 Kokoro、Chatterbox 等语音模型；4TB 再加 DeepSeek V4.1 Flash、Nemotron 3 Ultra、GLM-5.3 Flash、MiniMax H3 等；8TB 再加 Kimi K3.1 Pro、DeepSeek V4 Pro、GLM-5.3 等。每个名字都链到 Hugging Face 模型页，作者说聊天、写代码、画图、做视频、语音基本都覆盖了。我的判断：这是下载清单，不是评测，没有写各模型的文件体积和显存要求。清单里有 Nemotron 3 Ultra 550B、DeepSeek V4 Pro 这类超大模型，就算硬盘放得下，普通电脑也跑不动，要按自己的显存和内存挑，并先看具体量化版本的大小。</description>
+</item>
+<item>
+<title>刷到个开源语音项目，听完我脊梁骨嗖嗖冒凉气。
+
+这玩意儿名叫 OmniVoice，拿 Python 写的，GitHub 上的星标数眼瞅着就要蹿到 17.9 万了。我本身就吃声音这一套，瞅见这东西二话没说抬手就是一个 star。
+
+它到底能干嘛，我一句话给你掰扯明白：
+
+你随手甩一段自己讲话的录音进去，它就能把你那嗓子从头到脚复刻出来——听好了，是彻头彻尾，可不是只学个皮毛。
+
+六百多种语言，岁数、音调、地方口音、气声全都能拧着调，而且完全不用事先训练，拿起来就能使。
+
+最邪门的是出活速度，比实时快出整整 40 倍。你这边话还没落音，它那边就把你的声音塞进随便哪门语言里了。
+
+剪视频配旁白、整多语种内容的哥们儿，这基本上跟白送一件趁手家伙没两样。
+
+项目地址：https://github.com/k2-fsa/OmniVoice</title>
+<link>https://x.com/haoge6699/status/2131905187472134571</link>
+<guid isPermaLink="true">https://x.com/haoge6699/status/2131905187472134571</guid>
+<pubDate>Sun, 13 Dec 2026 22:07:04 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文介绍开源语音项目 OmniVoice：给一段自己说话的录音，它就能复刻这个声音，支持六百多种语言，可以调年龄、音调、口音和气声，不用事先训练；作者称速度比实时快 40 倍，适合剪视频配旁白和做多语种内容。配图是项目页，写明它是零样本文本转语音模型，RTF 低至 0.025（比实时快 40 倍）。我的判断：链接指向 k2-fsa/OmniVoice，仓库现在约 1.8 万星，正文说「星标数眼瞅着就要蹿到 17.9 万」和实际差了近十倍，属于夸大。许可是 Apache-2.0。声音复刻能做配音，也容易被用来冒充别人说话，克隆他人声音前应取得本人同意。</description>
+</item>
+<item>
+<title>一个给小朋友练英语开口的开源web应用 :Speaking Island
+
+面向幼儿园和小学低年级的孩子，由一只小熊带着孩子完成任务，让孩子去听、去说，并练习礼貌用语，界面不错，刚起步的小项目，如果你家里有学龄前的孩子，或者你在做儿童语音类产品，可以拿来参考
+https://github.com/modengsir/speaking-island</title>
+<link>https://x.com/knowledgefxg/status/2131725999406797169</link>
+<guid isPermaLink="true">https://x.com/knowledgefxg/status/2131725999406797169</guid>
+<pubDate>Sun, 13 Dec 2026 22:06:01 +0800</pubDate>
+<category>学习教育</category>
+<description>这条推文介绍给小朋友练英语开口的开源网页应用 Speaking Island，面向幼儿园和小学低年级孩子，由一只小熊带孩子完成任务，练习听、说和礼貌用语。作者说界面不错、项目刚起步，适合家里有学龄前孩子或在做儿童语音产品的人参考。配图是「小熊的野餐」一关：孩子先选一种水果和颜色，小熊问「Apple! Can you say apple?」，右侧有「开口说」按钮和任务清单。我的判断：从界面看，它是低龄孩子的听说练习，不是语法课。仓库 modengsir/speaking-island 现在约 105 星，MIT 许可，基于 Ming 语音模型，但 2026 年 10 月 22 日创建当天之后没有再更新，适合当参考或自己部署试一下，不宜默认它还在持续维护。</description>
+</item>
+<item>
+<title>到处都是挣钱的法子，而你却选择了上班</title>
+<link>https://x.com/shayu788/status/2131607479838552333</link>
+<guid isPermaLink="true">https://x.com/shayu788/status/2131607479838552333</guid>
+<pubDate>Sun, 13 Dec 2026 22:02:11 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这条推文的文字只有一句「到处都是挣钱的法子，而你却选择了上班」。三张配图标题是「跨境大生意」，列了 12 类适合做跨境电商的小商品：美妆个护小工具、穆斯林时尚配饰、车载收纳与装饰、宠物智能与清洁、居家收纳整理、母婴育儿、办公解压、厨房工具、防潮除湿、健身小配件、创意氛围灯具、文具解压玩具。每类写了卖点、大约 40% 到 70% 的毛利率，以及 1688 或各地产业带的货源。我的判断：图上的毛利率是选品估算，没有扣物流、广告、退货和平台费用。不少品类写明面向东南亚或中东市场，而且这类小商品竞争已经很密，这份清单适合当选品目录，不能当成利润保证。</description>
+</item>
+<item>
+<title>这简直是宝藏。
+
+Demis Hassabis 在剑桥做了一场 60 分钟的演讲，讲未来 5 年 AI 的发展。
+
+存下来，抽一小时看看。之后你会感谢自己的。</title>
+<link>https://x.com/AIExplorerTim/status/2132003151192719526</link>
+<guid isPermaLink="true">https://x.com/AIExplorerTim/status/2132003151192719526</guid>
+<pubDate>Sun, 13 Dec 2026 22:00:49 +0800</pubDate>
+<category>行业观察</category>
+<description>这条推文推荐 Demis Hassabis 在剑桥做的一场演讲，说时长 60 分钟，讲未来 5 年 AI 的发展，建议存下来抽一小时看。附带的视频实际约 61 分钟。画面是 University of Cambridge 讲台，幻灯片包括「Build AI responsibly to benefit humanity」、AlphaFold 获得诺贝尔奖及对科研的影响、化学空间、寻找最好的分子、Veo 2.0 视频生成，以及 Project Astra 的手机助手演示。我的判断：视频长度和「60 分钟」基本相符，是现场演讲录像。从幻灯片看，内容回顾了 AlphaFold 和 Gemini 相关产品，也讲负责任地发展 AI，不全是对未来 5 年的预测。演讲里的展望是讲者个人判断；只想了解要点的话，可以先拖到各段幻灯片看。</description>
+</item>
+<item>
+<title>北京宣传片，用GPT 6.3 Astra + Google Flow， 灵感来自于Claude产品发布片，以及 @zahT3zuo 大佬的China短片</title>
+<link>https://x.com/AIDREAMMAN/status/2131776627243938296</link>
+<guid isPermaLink="true">https://x.com/AIDREAMMAN/status/2131776627243938296</guid>
+<pubDate>Sun, 13 Dec 2026 21:56:38 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文展示一支北京宣传片，作者说用 GPT 6.3 Astra 和 Google Flow 制作，灵感来自 Claude 的产品发布片和 @zahT3zuo 的 China 短片。视频约 27 秒，画面依次有胡同晨光、故宫、居庸关花海、什刹海冰场、京剧青衣、胡同人家、国家大剧院和雪中鼓楼，结尾叠有「北京」字样。我的判断：成片是一组北京城市意象的镜头剪辑，偏氛围宣传片，没有解说。帖子没有给出提示词、分镜或工程文件，想做类似片子只能参考作者点名的两支片子的风格，无法从这条推文直接复现。</description>
+</item>
+<item>
+<title>卧槽！一套敢向外贸公司报价1999元的数据清洗服务，底层居然是GitHub上免费的开源项目！
+
+做外贸、企业数字化、AI创业和软件服务的，真可以研究一下这个项目。
+
+今天挖到一个开源项目：OpenRefine。
+
+GitHub已经超过1.22万Stars、2200多Forks，采用BSD-3-Clause开源协议，允许商业使用，分发时需要保留相应版权和许可声明。
+
+它是一款专业的数据清洗工具，可以识别拼写相近、格式不同的数据，把杂乱的Excel表格整理成统一的数据。
+
+这东西真正的商业价值，是解决外贸公司一个特别容易被忽视的痛点：同一个客户，在公司不同部门的Excel里居然有三个名字！
+
+比如销售写的是 ABC Tools Ltd.，仓库写的是 ABC TOOLS，财务又写成 ABC Tools Limited。
+
+明明是同一家客户，月底统计销售额却被拆成了三行。
+
+第一步：锁定垂直、高频的商业场景。
+
+外贸公司：客户名称、供应商名称统一。
+
+跨境电商：不同平台的商品及订单数据清洗。
+
+代理记账公司：不同客户的账单、报表合并。
+
+物流公司：收货人、供应商及运输记录整理。
+
+制造工厂：供应商档案、采购记录去重。
+
+尤其是每个月需要合并多份出货表、采购表的外贸公司，这种重复的数据清洗工作非常适合做成收费服务。
+
+第二步：把免费开源项目包装成商业服务。
+
+① 收集客户一个月的出货表，保留原始文件，先选客户名称这一列进行处理。
+
+② 使用OpenRefine的Cluster and Edit功能，根据拼写、空格、大小写等差异，把疑似相同的名称分组。
+
+③ 人工核对客户编号、开票抬头、收货信息，确认是否属于同一家客户，不能仅凭名字相似就直接合并。
+
+④ 统一客户名称，生成一份清洗后的出货表。
+
+⑤ 额外交付一份客户别名对照表，记录原始名称与标准名称的对应关系。
+
+⑥ 下个月有新数据时，直接复用这套规则，只处理新增名称和异常记录。
+
+第三步：真正赚钱的地方来了。
+
+可以尝试三层收费模式：
+
+数据清洗试单：1999元/次，限定一个月的数据、一个字段。
+
+企业数据整理：3999～6999元/项目，处理多份表格和多个字段。
+
+月度数据维护：499～1999元/月，持续处理新增数据、维护别名词库。
+
+第一单就从1999元试单开始，不要一上来就承诺帮客户整理整个公司的ERP。
+
+第四步：怎么获取客户？
+
+直接做几个功能演示：
+
+《同一个客户在Excel里出现三个名字，月底怎么对账？》
+
+《几万条外贸客户数据，如何快速识别疑似重复记录？》
+
+《用免费开源工具，把一堆乱七八糟的Excel整理成标准数据库》
+
+发到抖音、小红书、X，再主动联系外贸公司、代理记账公司和中小型企业。
+
+先拿下一家客户，把数据清洗流程跑通，再把这套服务复制给同行。
+
+很多人天天想着开发一个拥有几十万用户的AI产品，却忽略了企业每天都在为这些琐碎、重复的数据整理工作付钱。
+
+GitHub已经有人帮你解决了底层技术问题。
+
+你真正需要研究的，是怎么把一项没人愿意天天做的脏活，变成企业愿意持续付费的服务。
+
+GitHub开源地址：
+
+https://github.com/OpenRefine/OpenRefine</title>
+<link>https://x.com/RachidSettas/status/2131672907428556911</link>
+<guid isPermaLink="true">https://x.com/RachidSettas/status/2131672907428556911</guid>
+<pubDate>Sun, 13 Dec 2026 15:44:35 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这条推文把开源数据清洗工具 OpenRefine 包装成可以向外贸公司收费的服务：同一个客户在销售、仓库、财务的 Excel 里名字写法不同，月底统计会被拆成几行。作者给出流程：用 Cluster and Edit 按拼写、空格、大小写把疑似相同的名称分组，人工核对客户编号和开票抬头后再统一，并交付一份客户别名对照表。报价设想是试单 1999 元、多表项目 3999 到 6999 元、月度维护 499 到 1999 元，再通过演示视频去联系外贸和代理记账公司。我的判断：OpenRefine 是真实的老牌开源工具，仓库约 1.2 万星，BSD-3-Clause，和正文说的星数、协议相符。1999 元是作者建议的报价，不是已成交的价格。名称相似不等于同一家客户，作者自己也写了要人工核对，交付质量取决于这一步。</description>
+</item>
+<item>
+<title>牛逼！试了下星球老哥推荐的开源项目 rtp2httpd 
+
+直接把自家电信 IPTV 搬进浏览器和 Apple TV，4K 原盘秒开，客厅机顶盒还不掉线！📺
+
+全程基本丢给 AI，十分钟搞定，手机、iPad、电脑、Apple TV 全家设备都能看：
+
+✅ 走自家光纤内网组播，不占宽带、永不失效
+✅ 浏览器即开即看，自动生成单播 M3U 导进 APTV
+✅ 频道分组 + 台标 + EPG 节目单一步配齐
+
+我的配置步骤（江苏电信 + 群晖 NAS + OpenWrt）：
+1️⃣ 光猫 iTV 口拉根网线插群晖网口 2，VMM 单独分给 OpenWrt
+2️⃣ OpenWrt 给新网卡建个静态接口（不拨号、不设网关）
+3️⃣ 安装 rtp2httpd，导入江苏电信组播源、台标和 EPG
+4️⃣ 浏览器打开 /player 直接看，APTV 订阅 /playlist.m3u 秒播
+
+📦 相关项目
+- 核心代理：https://github.com/stackia/rtp2httpd
+- 江苏电信源：https://github.com/nczyw/iptv
+- EPG 节目单：https://github.com/CCSH/IPTV
+- 频道台标：https://github.com/fanmingming/live</title>
+<link>https://x.com/suversal/status/2131692215424700630</link>
+<guid isPermaLink="true">https://x.com/suversal/status/2131692215424700630</guid>
+<pubDate>Sun, 13 Dec 2026 15:43:30 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文记录作者用开源项目 rtp2httpd 把江苏电信 IPTV 搬进浏览器和 Apple TV 的过程：从光猫 iTV 口拉网线到群晖，在虚拟机里的 OpenWrt 上装 rtp2httpd，导入江苏电信组播源、台标和 EPG，然后浏览器打开 /player 观看，或让 Apple TV 订阅 /playlist.m3u。正文列出核心代理 stackia/rtp2httpd，以及江苏电信源 nczyw/iptv、EPG 节目单 CCSH/IPTV、频道台标 fanmingming/live。配图是作者让 AI 安装配置的记录，写到共导入 101 个频道。我的判断：这是在自家运营商内网接收组播的观看方式，依赖当地能收到的 IPTV 源，换城市或运营商不能照搬。「永不失效」指的是走内网组播、不占宽带，不代表源地址永远不变。rtp2httpd 约 2,797 星，GPL-2.0；nczyw/iptv 没有标明许可。</description>
+</item>
+<item>
+<title>圆明园被毁前，走进去会是什么样？
+
+7分钟 2.03G的视频，请耐心观看
+
+众所周知，由于一些历史原因，我们无法完整看到圆明园的样子，我让Gpt-6.3 astra复原了一下。它查阅了《圆明园四十景图》和历史资料，用 Blender 建模、Three.js 做动画，最后做成了一段 7 分钟的漫游。从圆明园四十景出发，再走进长春园和绮春园
+
+由于本人不懂模型细节渲染，欢迎懂建模和渲染的朋友接着打磨，所有样片及源码已推送Github
+
+提示词也很简单：我是一名历史系的学生，对圆明园被毁之前的样子很热衷，你能使用astra 6.3的能力生成一段视频，让我看到圆明园完整样貌的样子吗？拜托了</title>
+<link>https://x.com/Delroy715/status/2131678339857625329</link>
+<guid isPermaLink="true">https://x.com/Delroy715/status/2131678339857625329</guid>
+<pubDate>Sun, 13 Dec 2026 15:40:17 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文展示一段圆明园被毁前样貌的复原漫游，作者说让 GPT-6.3 Astra 查阅《圆明园四十景图》和历史资料，用 Blender 建模、Three.js 做动画，做成约 7 分钟的漫游，从圆明园四十景出发，再走进长春园和绮春园，并欢迎懂建模渲染的人接着打磨。视频画面上有「万方安和」「水木明瑟」「别有洞天」等景观标注，还有一张三园的俯瞰图。我的判断：这是依据图样和史料做的三维想象复原，不是当时的实拍，建筑细节不必当成史实。作者在自己的回复里给出源码仓库 yuanyang749/yuanmingyuan，现在约 6 星，没有标明许可；README 写明本地生成 4K 成片的脚本面向支持 Metal 的 Mac，在线可以看 1080p 版本。</description>
+</item>
+<item>
+<title>看网站名你就知道啥意思了
+
+https://fakedetail.com
+
+这tm合法啊😱</title>
+<link>https://x.com/OnlyCS01/status/2131422701655105775</link>
+<guid isPermaLink="true">https://x.com/OnlyCS01/status/2131422701655105775</guid>
+<pubDate>Sun, 13 Dec 2026 15:36:10 +0800</pubDate>
+<category>日常生活</category>
+<description>这条推文只说「看网站名你就知道啥意思了」，附上网址 https://fakedetail.com，并感叹「这tm合法啊」。配图是这个网站的首页，标题为「虚假细节生成器」，写着几秒钟内即可生成虚假聊天记录、帖子和通话截图，下面列出 WhatsApp 聊天、Instagram 私信、YouTube 视频、Messenger 聊天、TikTok 帖子等模板，页面标注共 65 种工具。我的判断：这是专门生成伪造聊天、帖子和通话截图的网站。拿来做界面演示或防骗科普尚可，用来冒充真实对话去骗人则可能构成欺诈或伪造证据，转发时的「合法」感叹不等于可以随便使用。</description>
+</item>
+<item>
+<title>注意⚠️GPT-6.3 Astra发布，这件事必须马上做！
+
+你之前攒下的 AGENTS.md、规则、Skills、记忆很多都是为之前的模型写的，继续使用只会成为它的绊脚石、限制它的实力。
+
+Open AI的官方建议也是换新模型，必须给之前的全局规则来个大体检做专项适配！
+
+所以立即把下面这段提示词发给Codex：
+
+【GPT-6.3 Astra 规则体检与迁移】
+
+你现在运行在 GPT-6.3 Astra 上。我积累的全局规则、skills 和记忆里，有很多是为了弥补旧模型的短板写的。放到更强的模型上，它们反而会拖慢你、限制你。请帮我做一次完整的体检和迁移。
+
+第一步：盘点（这一步只读，不改动任何东西）
+找出所有会影响你行为的东西，列出路径或位置：
+- 规则文件：全局和各项目的 AGENTS.md / AGENTS.override.md，以及 CLAUDE.md、.cursorrules 等同类文件
+- Skills：所有 skills 目录下的 SKILL.md 和它们引用的子文档
+- 配置：写死的模型 ID、reasoning / mode、service_tier 等参数
+- 自定义指令、记忆、项目说明（你改不了的也要列出来）
+- 其他：MCP 和工具配置、提示词模板、hooks、自动化脚本里的 prompt
+
+第二步：逐条诊断
+对每条规则都问一句：它是在补旧模型的短板，还是在表达我真实的需求？重点找这几类：
+1. 过时的强制步骤：比如"每次修改前先读完 A/B/C 文档""每次都要跑全部测试"。改成按情境引用，比如"改 schema 时看 database.md"
+2. 过度刹车：比如"任何操作都先问我""第一版写完就停下等我审核"。这会让新模型过早停工。改成写清楚"做到什么程度算完成"
+3. 一步步的操作菜谱：删掉，只留下目标、约束和完成标准
+4. 模糊的 skill 触发：比如"处理数据库相关工作"，改成明确的时机，比如"新增或修改 migration 时使用"。SKILL.md 主文件只做路由，细节放进子文档按需读取
+5. 6.3 已经原生具备的能力：比如"视频先截帧、音频先转录再分析"这类绕路规则
+6. 冲突和重复：互相矛盾、重复叠加、优先级不清的规则要合并。并明确写上"我当前的指令优先于 skill 里的指令"
+7. 过期配置：模型 ID 还指向 gpt-6.2-astra；6.3 不支持的 Pro mode；"ultrafast" 档位（改成 "fast" 或删掉）
+8. 情绪化写法：全大写、"绝对不要""否则后果严重"这类恐吓式措辞，改成平静、说明原因的表述
+
+第三步：这些必须保留
+- 安全和权限边界：密钥和凭证、删除、付款、对外发布、不可逆操作前的确认
+- 业务硬约束：输出格式、命名规范、设计规范、品牌风格、下游系统依赖的约定
+- 我明确表达过的个人偏好（语言、语气、篇幅等）
+- 拿不准的标记出来问我，不要自己删
+
+第四步：输出与执行
+1. 先给我一份报告：每个文件标出「保留 / 精简 / 改写 / 删除」，各附一句理由；改写的部分给出 diff
+2. 等我回复"执行"后，先把原文件备份（命名为 *.bak-6.2 或放进 _backup 目录），再动手修改
+3. 你没法直接修改的（如 ChatGPT 自定义指令、记忆），给我一份可以直接粘贴的新版本
+4. 删减风格类规则时尽量分批，方便我在同样的任务上对比效果
+5. 最后汇总：改了哪些文件、删了多少条规则、哪些地方还需要我人工确认
+
+完成标准：所有规则来源都已审过，每处改动都有备份，我能一眼看懂每处改动的原因。
+
+调提示词会让AI检查一遍你所有的规则、skills、和配置，过时的就会删掉，冲突的就会合并，重要的留下！发给你的AI，十分钟搞定！</title>
+<link>https://x.com/EianLu/status/2131627484479438968</link>
+<guid isPermaLink="true">https://x.com/EianLu/status/2131627484479438968</guid>
+<pubDate>Sun, 13 Dec 2026 15:33:48 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文认为 GPT-6.3 Astra 发布后，之前为旧模型写的 AGENTS.md、规则、Skills 和记忆可能反而限制新模型，于是给出一段发给 Codex 的提示词「GPT-6.3 Astra 规则体检与迁移」。提示词要求先只读盘点所有规则文件、Skills、配置和记忆，逐条区分是在补旧模型短板还是表达真实需求，合并冲突、改掉过期模型配置；安全与权限边界、业务硬约束和个人偏好必须保留；先出一份保留/精简/改写/删除的报告，等用户回复「执行」后备份原文件再修改。我的判断：这段提示词把动手修改放在报告和确认之后，并要求保留删除、付款、对外发布前的确认，比直接让模型清空规则稳妥。帖子说「Open AI 的官方建议也是换新模型必须体检规则」，但没有给出处。它终究会改你的规则文件，同意执行前应自己看一遍 diff。</description>
+</item>
+<item>
+<title>百度文心刚刚正式发布并开源了 PaddleOCR-VL-1.8! 看到官方说单张 A100 每秒能解析 4.34 页, 我立马在本地显卡上部署了一套, 还顺手搓了个摄像头扫书工具测了一波, 识别速度和效果大家可以看视频.
+
+其实最离谱的是, 这玩意是个只有 0.9B 参数的轻量级小模型! 消费级显卡本地就能轻松跑起来, 而且性能不是"不弱", 而是霸榜了, 综合文档解析 OmniDocBench v1.6 直接干到了 97.44% 拿下了 SOTA, 至反超了万亿参数级的旗舰大模型.
+
+另外专门测真实世界歪斜、模糊、退化扫描件的 Real5-OmniDocBench 和 Wild-OmniDocBench 全拿了第一.
+另外的另外覆盖 17 种语言的 MDPBench 跑出了 91.02%, 是目前全球第一个在这个基准上破 90% 的模型.
+
+那问题来了, 一个 0.9B 的小模型凭什么能把扫书和复杂版面识别得这么稳? 
+
+#百度 #文心 #PaddleOCR #paddleocrvl18 #文档解析 #表格识别 #AI本地部署 #AI</title>
+<link>https://x.com/karminski3/status/2131586590086770761</link>
+<guid isPermaLink="true">https://x.com/karminski3/status/2131586590086770761</guid>
+<pubDate>Sun, 13 Dec 2026 15:33:06 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文介绍百度文心发布并开源的文档解析模型 PaddleOCR-VL-1.8。作者说它只有 0.9B 参数，官方称单张 A100 每秒能解析 4.34 页，自己在本地显卡部署并做了摄像头扫书测试。正文列出综合文档解析 OmniDocBench v1.6 得分 97.44%、在真实退化扫描件的 Real5 和 Wild 测试上第一，以及 17 种语言的 MDPBench 91.02%。视频里有对着书页拍摄识别、识别速度对比和榜单截图。我的判断：这些分数是作者转述的官方基准结果，视频能看到部分榜单画面，但没有可独立复跑的测试条件。正文没有仓库链接，评论区 @grok 给出的代码仓库是 PaddlePaddle/PaddleOCR，约 9.4 万星，Apache-2.0。0.9B 指这个 VL 模型本身，评论也提到完整流程需要 GPU 或电脑。</description>
+</item>
+<item>
+<title>做了一个奇遇博物馆 ，化身昆虫进入微观世界，欢迎大家体验 https://qiyu-microworld.moyu-ji.chatgpt.site</title>
+<link>https://x.com/Arvin_ITBP/status/2132007233005421036</link>
+<guid isPermaLink="true">https://x.com/Arvin_ITBP/status/2132007233005421036</guid>
+<pubDate>Sun, 13 Dec 2026 15:31:09 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文说作者做了一个「奇遇博物馆」，让人化身昆虫进入微观世界，邀请大家体验，并附上网址 https://qiyu-microworld.moyu-ji.chatgpt.site。配图是网页首页：标题「水下世界」，副标题「蜻蜓的一生」，说明文字是「化身一只水虿，潜入水草深处，从池底到天空，见证蜻蜓的第一次飞行」，下方可选的体验有水下世界、蝴蝶访花、蚁群运粮、瓢虫巡叶、四季飞行，右上角有生态实验、观察手册和语言切换。我的判断：从页面看，这是一个在浏览器里体验的互动科普作品，画面风格偏写实 3D。帖子没有给源码或说明用什么工具制作，适合直接打开体验，无法从这条推文判断它是否开源。</description>
+</item>
+<item>
+<title>如果你现在正处于失业状态，或者想往 AI 方向发展，却不知道自己未来该干什么，真心建议你看看这篇文章。
+
+我刚刚从头到尾读完了，感触还挺深的。
+
+建议直接把原帖链接丢给 ChatGPT、Claude 或 Gemini，结合自己的现状，选一个最想突破的领域，让 AI 按照文章里的复利思维，帮你规划接下来一年的行动方向。</title>
+<link>https://x.com/xuxiaoxiao666/status/2131433328154726455</link>
+<guid isPermaLink="true">https://x.com/xuxiaoxiao666/status/2131433328154726455</guid>
+<pubDate>Sun, 13 Dec 2026 15:31:00 +0800</pubDate>
+<category>求职</category>
+<description>这条推文推荐一篇文章，面向正在失业、或想往 AI 方向发展却不知道该做什么的人，作者说自己读完感触挺深，建议把原帖链接丢给 ChatGPT、Claude 或 Gemini，结合自己的现状选一个最想突破的领域，按文章里的复利思维规划接下来一年。它引用的是一篇 X 长文章，标题为 How to master the game of money，开头讲一个人面对不想做的事时，会先算自己能不能承受说「不」的代价，主张通过长期投资积累财富、换取支配自己时间的自由，并提到每年花一天写下自己的投资操作手册。我的判断：被引用的文章是英文写的个人理财和长期投资方法，不是 AI 求职或职业方向指南。如果你失业后想找 AI 方向的工作，它最多提供「先攒下退路」的思路，具体选哪个领域还得另外找资料。</description>
+</item>
+</channel>
+</rss>
