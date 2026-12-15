@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文 · GitHub 仓库</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedhub.xml</link>
+<description>@vevenlcf3 转发的 X 推文中出现的 GitHub 仓库</description>
+<item>
+<title>google-gemini/demolab：Gemini 团队整理的创意、前端与实验性 Agent Skill 合集</title>
+<link>https://github.com/google-gemini/demolab</link>
+<guid isPermaLink="true">https://github.com/google-gemini/demolab</guid>
+<pubDate>Mon, 14 Dec 2026 23:52:49 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是 Gemini DemoLab，收录 Gemini 团队制作和测试的 Agent Skill，目前有 deep-research、gemini-frontend-design 和 nano-banana-parallax 三个。12-14 你转发的 @SeTi553191 推文推荐给 Antigravity 安装「谷歌官方 Skill」，链接指向其中 skills/gemini-frontend-design/SKILL.md；这个 Skill 用来设计和制作网站与网页应用，覆盖首屏形式、布局、配色、字体、图像、文案和动效。我的判断：仓库现在约 7,753 星，Apache-2.0 许可，README 给出了 Antigravity、Claude Code、Cursor、Codex 等的安装方式。README 也写明它「不是 Google 官方支持的产品」，推文里「谷歌官方」的说法并不准确。README 称在评测中用户有 67% 的时候更偏好用这个 Skill 生成的前端设计，这是官方自评，实际效果要看你的页面需求。</description>
+</item>
+<item>
+<title>wenyachen/ai-wedding-photo-skill：AI 婚纱照生成 Skill，9 种风格和多模型提示词适配</title>
+<link>https://github.com/wenyachen/ai-wedding-photo-skill</link>
+<guid isPermaLink="true">https://github.com/wenyachen/ai-wedding-photo-skill</guid>
+<pubDate>Mon, 14 Dec 2026 23:21:20 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是一套面向 Codex 和其他支持 Agent Skill 规范工具的 AI 婚纱照工作流：先展示 9 种风格和九宫格参考图，引导选择风格和生图模型，再输出适配该模型的提示词、分镜清单和负面提示词；在 Codex 里如果有生图工具，还能用上传的情侣或宠物照片直接生成图片。它出现在 12-14 你转发的 @RachidSettas AI 婚纱照生意推文正文里。我的判断：仓库说明和推文介绍的 9 种风格一致，现在约 162 星，MIT 许可，但 2026 年 6 月 8 日之后没有再更新。README 特别说明，示例图片的肖像权和著作权不随 MIT 许可一起授予，拿示例人物图做商业样片前要单独确认。</description>
+</item>
+<item>
+<title>10291124jcjc-dotcom/guiji-wedding-mv：用新人照片和故事制作 AI 婚礼 MV 的 Skill</title>
+<link>https://github.com/10291124jcjc-dotcom/guiji-wedding-mv</link>
+<guid isPermaLink="true">https://github.com/10291124jcjc-dotcom/guiji-wedding-mv</guid>
+<pubDate>Mon, 14 Dec 2026 23:21:20 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是一个 AI 婚礼视频 Skill：用两位新人的照片和一段回忆先写剧本，每段写清时间、机位、动作和切镜方式；再用 ImageGen 制作新人定妆和场景空景，最后在一条 MAGI-2 提示词里绑定素材、生成视频并配乐。仓库附了一条 30 秒的海边婚礼 MV 实测样片。它出现在 12-14 你转发的 @RachidSettas AI 婚纱照生意推文正文里。我的判断：仓库现在约 563 星，没有标明许可，2026 年 12 月 7 日创建后没有再更新。README 写明制作参考图和视频需要相应的 ImageGen 和 MAGI-2 渠道，只有 Codex 并不够；没有标明许可也意味着商用前要先确认作者的授权态度。</description>
+</item>
+<item>
+<title>msitarzewski/agency-agents：The Agency，按岗位划分的 AI 专家角色提示词库</title>
+<link>https://github.com/msitarzewski/agency-agents</link>
+<guid isPermaLink="true">https://github.com/msitarzewski/agency-agents</guid>
+<pubDate>Mon, 14 Dec 2026 23:10:30 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是 The Agency，一套按岗位划分的 AI 角色设定，每个角色是一份写好身份、工作流程、交付物和沟通风格的文件，覆盖工程、设计、营销、财务、产品、测试等方向，可以装进 Claude Code、Cursor、Codex、Gemini CLI 等工具，也可以用配套的桌面应用一键安装。它出现在 12-14 你转发的 @haoge6699 推文正文里。我的判断：仓库现在约 17.5 万星，MIT 许可，README 的中文截图里也是 174k，推文说的「173 万星」与实际相差十倍。推文说有 140 多个角色，仓库里按部门分目录存放的角色文件数量已经更多，具体以仓库为准。角色设定能让 AI 更快进入专业语境，但输出仍需自己判断。</description>
+</item>
+<item>
+<title>NaitOah/AI-ReadBridge：把 X 帖子、长文章和截图里的文字转成 Markdown，方便从 iPhone 分享给 ChatGPT</title>
+<link>https://github.com/NaitOah/AI-ReadBridge</link>
+<guid isPermaLink="true">https://github.com/NaitOah/AI-ReadBridge</guid>
+<pubDate>Mon, 14 Dec 2026 23:09:36 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是 AI ReadBridge，提供一个 iPhone 快捷指令「X 快传」：在 X App 里打开公开帖子，从分享菜单选它，就能把帖子或长文章正文转成纯文本或带原文链接的 Markdown，也可以识别帖子配图里的文字，再分享出去或复制后打开 ChatGPT；另有在 Mac 上运行的本地阅读器和浏览器扩展，用来处理引用、串帖和网页。它出现在 12-14 你转发的 @wuyi_ai「AI 一人公司」推文的回复里，回复者 @nait_oah 说用 iPhone 直接发链接给 GPT 看不到长文正文，于是自己做了这个快捷指令并开源。我的判断：它正好解决那条推文建议的「把长文丢给 GPT」在手机上的卡点，MIT 许可，但 2026 年 12 月 14 日才创建，目前 0 星，还没有其他用户的使用反馈。快捷指令通过第三方 FxTwitter 读取帖子，README 也提醒图片识别可能漏字或重复，长文是否完整要自己核对开头和结尾。</description>
+</item>
+</channel>
+</rss>
