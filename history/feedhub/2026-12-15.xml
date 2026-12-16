@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文 · GitHub 仓库</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedhub.xml</link>
+<description>@vevenlcf3 转发的 X 推文中出现的 GitHub 仓库</description>
+<item>
+<title>walidboulanouar/freefall：Freefall，macOS 上可用任意模型、用语音和屏幕操作电脑的开源 Agent</title>
+<link>https://github.com/walidboulanouar/freefall</link>
+<guid isPermaLink="true">https://github.com/walidboulanouar/freefall</guid>
+<pubDate>Tue, 15 Dec 2026 22:01:45 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是 Freefall，一个 macOS 上的语音和屏幕 Agent：它持续获取屏幕画面和你的语音，由规划模型逐步写出操作指令，再交给 Mac 执行鼠标和键盘操作，支持 OpenAI、Anthropic、Gemini、OpenRouter 以及 Ollama、LM Studio 等本地模型。它有菜单栏 App，提供 dry-run、Background、Drive、Guide 几种模式，按两次 Esc 可以停止。它出现在 12-15 你转发的 @NFT_Chen 推文正文里，帖子给出了仓库链接和从源码构建的步骤。我的判断：仓库创建于北京时间 2026-12-15 08:03，目前约 6,255 星、1,083 个 fork，MIT 许可，README 自称是 OpenAI Skydive 的开源替代品。README 写明命令行默认 dry-run，但 App 默认是 Background 模式，只在发送、删除、支付或输入密码前要求确认，帖子说的「默认 dry-run」对 App 并不准确。DMG 尚未用 Apple 开发者证书签名，首次打开需要在系统设置里手动允许；屏幕画面和语音会发送给你选择的模型服务商，介意的话可以改用本地模型。</description>
+</item>
+<item>
+<title>VaneAi888/vane-gpt-image-skills：GPT Image 生图 Skill 合集，含微信红包封面制作等 7 个玩法</title>
+<link>https://github.com/VaneAi888/vane-gpt-image-skills</link>
+<guid isPermaLink="true">https://github.com/VaneAi888/vane-gpt-image-skills</guid>
+<pubDate>Tue, 15 Dec 2026 21:48:55 +0800</pubDate>
+<category>设计创作</category>
+<description>这个仓库是一组 AI 生图 Skill，README 列出 7 个：照片转动态表情包、电影级海报设计、书页里的电影、微信红包封面制作、宠物新年写真、小红书图文设计、百变封面设计师。其中微信红包封面 Skill 用自然语言或参考图生成封面，流程是生成原图、确认、查看模拟红包效果、再导出 957×1278 的 JPEG，并附 36 种风格的参考图。它出现在 12-15 你转发的 @toolkaer 微信红包封面生意推文里：正文说工具放在下方，作者随后在自己的串帖回复中给出了这个仓库的链接，并让读者把链接发给 Codex 安装其中的 wechat-red-packet-cover 技能。我的判断：仓库目前约 2,326 星，MIT 许可，最近一次提交是 2026 年 12 月 3 日。红包封面 Skill 的说明写明，图片生成依赖运行环境本身提供的生图能力，仓库不提供模型或 API 密钥；模拟预览图只是示意界面，不是微信官方模板，上传要求要以微信红包封面开放平台为准。</description>
+</item>
+</channel>
+</rss>
