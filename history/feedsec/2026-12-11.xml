@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>安恒信息助力某大型险企落地AI+DLP，筑牢邮件外发安全防线</title>
+<link>https://www.dbappsecurity.com.cn/content/details6004_231526.html</link>
+<guid isPermaLink="true">https://www.dbappsecurity.com.cn/content/details6004_231526.html</guid>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+<category>AI</category>
+<description>介绍国内某大型保险机构与安恒信息共建的“AI+网络DLP”项目：部署3台10G信创网络DLP设备（AiDLP），与恒脑AI大模型一体机联动，并对接客户邮件网关与OA系统，形成“邮件网关导入→AiDLP智能分析、命中送审→OA审批→回传结果→邮件网关处置”的检测—审批—处置闭环；AiDLP采用“传统匹配筛选+AI大模型分析”双引擎，覆盖局点29项关键敏感信息检测要求。取样一周共分析邮件177,732封，AI识别出含敏感信息邮件257封（0.14%），并自动生成内容摘要与敏感样例供审批复核。专家观点提出数据防泄漏正进入“AI原生”时代。</description>
+</item>
+</channel>
+</rss>

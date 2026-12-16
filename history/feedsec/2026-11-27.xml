@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>AIDR是什么？一句话讲清楚：给企业AI装上“安全刹车”</title>
+<link>https://www.asiainfo-sec.com/about/news/detail-8244.html</link>
+<guid isPermaLink="true">https://www.asiainfo-sec.com/about/news/detail-8244.html</guid>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体</category>
+<description>对照 EDR 护终端、XDR 关联事件，提出 AIDR（AI Detection &amp; Response）保护 AI 运行；指出大量员工使用未经公司提供的 AI 工具与智能体，形成看不见、看不懂、管不住的影子 AI 盲区，并给出看见/看懂/判断/控制/验证五步，覆盖终端、服务器、网关、MCP Server、AI 应用与数据中心，定位为面向 Protect AI 的检测与响应体系。</description>
+</item>
+</channel>
+</rss>

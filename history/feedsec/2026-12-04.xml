@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>AI黑客 ARTEX 现形：潜伏14.6小时，超7000次攻击，被猎影AI蜜罐捕获</title>
+<link>https://www.dbappsecurity.com.cn/content/details6004_228763.html</link>
+<guid isPermaLink="true">https://www.dbappsecurity.com.cn/content/details6004_228763.html</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+<category>AI、自动化渗透</category>
+<description>2026年11月30日晚，猎影AI蜜罐捕获一起针对某工程智能运维平台的攻击：14.6小时内超7000次攻击，走完登录爆破、权限获取、批量窃密，并以失陷主机为跳板向内网横向扫描。行为特征比对认定攻击者并非人工操作，而是 ARTEX 家族这类 AI 渗透框架：文件名写入任务编号、1.5秒内连试12种编码、200毫秒内同一父进程派生数十子进程并行。文章对比传统被动检测，介绍猎影对 AI 黑客的主动诱捕。</description>
+</item>
+</channel>
+</rss>

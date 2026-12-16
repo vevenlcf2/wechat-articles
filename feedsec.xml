@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>让 AI 更懂日志：AiLOG v7.5 全新发布</title>
+<link>https://www.dbappsecurity.com.cn/content/details6004_233267.html</link>
+<guid isPermaLink="true">https://www.dbappsecurity.com.cn/content/details6004_233267.html</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体</category>
+<description>安恒信息发布 AiLOG v7.5 日志平台：Copilot 对话式智能助手内置 SPL 技能，业务人员用自然语言描述分析目标即可生成 SPL 查询草稿；支持多智能体自适应编排（日志分析师、数据分析专家、报告生成专家组成自动化分析流水线，“一句话生成报告”）；SPL 管道式分析引擎；通过 MCP 开放平台能力给智能体与工作流（读写分权、写入操作人工确认）；分层存储引擎按日志等级/类型配置留存策略，并增强多表关联与高并发查询。</description>
+</item>
+</channel>
+</rss>

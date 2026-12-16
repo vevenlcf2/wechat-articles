@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>美国八大巨头齐呼加速后量子密码迁移，安恒信息提醒：最难的不是算法</title>
+<link>https://www.dbappsecurity.com.cn/content/details6004_230322.html</link>
+<guid isPermaLink="true">https://www.dbappsecurity.com.cn/content/details6004_230322.html</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
+<category>AI</category>
+<description>当地时间12月2日，OpenAI、Anthropic、谷歌、微软、苹果、亚马逊、Cloudflare、甲骨文八大科技巨头联合声明呼吁加速后量子密码（PQC）迁移；文章梳理11月30日 Anthropic 公布AI辅助格密码学研究成果等事件，指出AI、数学研究与量子计算交叉发展为密码安全风险时间表增加不确定性，密码迁移可能需1—3年，迁移主要成本是业务改造而非算法本身，建议梳理密码资产、识别高价值数据、探索“国密+PQC”混合部署；文末介绍安恒量御系列抗量子密码产品。</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>国家网安周 | 亚信携手中国联通共建“AI应用安全联合实验室”，为智能体时代筑牢信任底座</title>
+<link>https://www.asiainfo-sec.com/about/news/detail-8158.html</link>
+<guid isPermaLink="true">https://www.asiainfo-sec.com/about/news/detail-8158.html</guid>
+<pubDate>Tue, 15 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体、资产测绘</category>
+<description>与中国联通揭牌AI应用安全联合实验室；提出Agent Trust Fabric与任务本体框架，强调智能体身份/意图/行为/审计与AI资产自动发现、影子智能体纳管、InBAC意图驱动访问控制及思维链审计。</description>
+</item>
+<item>
+<title>天融信发布《智能体全域安全防护框架》</title>
+<link>http://www.gubit.cn/neimu/002212/202609159936.html</link>
+<guid isPermaLink="true">http://www.gubit.cn/neimu/002212/202609159936.html</guid>
+<pubDate>Tue, 15 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体</category>
+<description>网安周现场发布框架：以风险上限度量智能体任务边界，提出三域联防（供应链准入、运行行为、数据内容）与统一安全控制面，覆盖发现盘点—检测评估—准入—授权—监测处置—复评退出闭环。</description>
+</item>
+<item>
+<title>网安周重磅！天融信首批获得《人工智能防火墙产品测评》证书</title>
+<link>https://finance.sina.com.cn/roll/2026-09-13/doc-inirsuvw4433563.shtml</link>
+<guid isPermaLink="true">https://finance.sina.com.cn/roll/2026-09-13/doc-inirsuvw4433563.shtml</guid>
+<pubDate>Sun, 13 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体、漏洞扫描</category>
+<description>首批通过T/CCIA 006-2026人工智能防火墙测评；支持AI流量智能接入、提示注入防护、NHI识别、敏感数据防泄漏、Token熔断，并对流行AI组件漏洞利用与智能体异常行为做审计可视化。</description>
+</item>
+<item>
+<title>360首批获得国家级人工智能安全一级资质</title>
+<link>https://tech.cnr.cn/techgd/20260923/t20260923_527823010.shtml</link>
+<guid isPermaLink="true">https://tech.cnr.cn/techgd/20260923/t20260923_527823010.shtml</guid>
+<pubDate>Wed, 23 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体、漏洞挖掘、自动化渗透</category>
+<description>获中国信息安全测评中心首批人工智能安全类一级服务资质；文内点名图龙锋（漏挖超万）与仪天阵（安全智能体蜂群自动发现—验证—协同处置），强调智能体全生命周期可审计可阻断。</description>
+</item>
+</channel>
+</rss>

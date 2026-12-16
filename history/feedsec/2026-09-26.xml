@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>安恒正式推出中国版“Claude Code Security”!恒脑安全智能体漏洞挖掘能力跑出行业加速度</title>
+<link>https://www.dbappsecurity.com.cn/content/details6004_109448.html</link>
+<guid isPermaLink="true">https://www.dbappsecurity.com.cn/content/details6004_109448.html</guid>
+<pubDate>Sat, 26 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体、漏洞挖掘、自动化渗透</category>
+<description>安恒发布恒脑AI代码审计/安全智能体，称上线三月全自动挖出近百个0day、复现超2000个1day，并对标Claude Code Security做漏洞挖掘闭环。</description>
+</item>
+<item>
+<title>恒脑AI代码审计智能体2.0发布:更准、更快、更省心——支持公有云服务与私有化部署</title>
+<link>https://www.dbappsecurity.com.cn/content/details6004_138182.html</link>
+<guid isPermaLink="true">https://www.dbappsecurity.com.cn/content/details6004_138182.html</guid>
+<pubDate>Sat, 26 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体、漏洞挖掘</category>
+<description>恒脑代码审计智能体升级到2.0，强调多智能体并行、可复现验证与公有云/私有化双模式，覆盖更深代码与二进制分析。</description>
+</item>
+<item>
+<title>13 vs 3，国产安全AI悄悄完成了对Claude的超越</title>
+<link>https://mp.weixin.qq.com/s/HXUFePFi7dKgJx2i0IyYVg</link>
+<guid isPermaLink="true">https://mp.weixin.qq.com/s/HXUFePFi7dKgJx2i0IyYVg</guid>
+<pubDate>Sat, 26 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体、漏洞挖掘、自动化渗透</category>
+<description>报道恒脑安全智能体100%复现Claude Code Security披露的3个0day，并在同模块额外挖出10个新0day，强调全流程自动化挖洞。</description>
+</item>
+<item>
+<title>绿盟科技两项成果入选CCIA“网络安全新技术新产品新服务（第一批）”</title>
+<link>https://mp.weixin.qq.com/s/lJJ6ExxoAg5ohAAdZWiwGg</link>
+<guid isPermaLink="true">https://mp.weixin.qq.com/s/lJJ6ExxoAg5ohAAdZWiwGg</guid>
+<pubDate>Sat, 26 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体</category>
+<description>风云卫AI安全能力平台入选新产品，基于风云卫大模型的威胁检测与响应服务入选新服务。</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>奇安信漏洞扫描系统全面升级：紧扣公安部176号令、补齐合规闭环</title>
+<link>https://www.qianxin.com/news/detail?news_id=15571</link>
+<guid isPermaLink="true">https://www.qianxin.com/news/detail?news_id=15571</guid>
+<pubDate>Tue, 17 Nov 2026 00:00:00 +0800</pubDate>
+<category>漏洞扫描</category>
+<description></description>
+</item>
+<item>
+<title>众说纷纭的AIDR是什么？亚信厘清概念</title>
+<link>https://www.asiainfo-sec.com/about/news/detail-8235.html</link>
+<guid isPermaLink="true">https://www.asiainfo-sec.com/about/news/detail-8235.html</guid>
+<pubDate>Tue, 17 Nov 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体</category>
+<description></description>
+</item>
+</channel>
+</rss>

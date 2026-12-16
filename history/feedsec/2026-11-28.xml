@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>某商业银行×安恒漏扫：智能体进了安全运营中心，谁来替它按下“扫描”键？</title>
+<link>https://www.dbappsecurity.com.cn/content/details6004_226327.html</link>
+<guid isPermaLink="true">https://www.dbappsecurity.com.cn/content/details6004_226327.html</guid>
+<pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体、漏洞扫描</category>
+<description>客户实践·金融篇。银行 SOC 里智能体已能读告警、对资产、排修复优先级，但“按下扫描”仍缺检测事实；将明鉴漏洞扫描系统（DAS-RAS）做 MCP 协议封装后接入行内智能体调度，智能体构造并下发扫描任务，漏扫引擎返回结构化结果，智能体做研判和处置排序，高危由人复核。检测底座含 46 万余条主机漏洞特征、16 种任务类型等；MCP 部署在私有化环境内，调用鉴权留痕，主动扫描受授权白名单约束。</description>
+</item>
+</channel>
+</rss>

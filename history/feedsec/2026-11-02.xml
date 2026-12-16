@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>供应链高危0Day漏洞预警 | 灵脉CodeAI发现Jenkins远程代码执行漏洞（CVE-2026-117612）</title>
+<link>https://www.xmirror.cn/page/particulars?type=dt&amp;id=3292</link>
+<guid isPermaLink="true">https://www.xmirror.cn/page/particulars?type=dt&amp;id=3292</guid>
+<pubDate>Thu, 29 Oct 2026 00:00:00 +0800</pubDate>
+<category>漏洞挖掘、AI</category>
+<description></description>
+</item>
+</channel>
+</rss>

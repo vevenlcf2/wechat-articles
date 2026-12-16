@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>当数据安全进入“AI对抗AI”时代，AI是最强盾，也是最锋利的矛</title>
+<link>https://blog.nsfocus.net/%e5%bd%93%e6%95%b0%e6%8d%ae%e5%ae%89%e5%85%a8%e8%bf%9b%e5%85%a5ai%e5%af%b9%e6%8a%97ai%e6%97%b6%e4%bb%a3%ef%bc%8cai%e6%98%af%e6%9c%80%e5%bc%ba%e7%9b%be%ef%bc%8c%e4%b9%9f%e6%98%af/</link>
+<guid isPermaLink="true">https://blog.nsfocus.net/%e5%bd%93%e6%95%b0%e6%8d%ae%e5%ae%89%e5%85%a8%e8%bf%9b%e5%85%a5ai%e5%af%b9%e6%8a%97ai%e6%97%b6%e4%bb%a3%ef%bc%8cai%e6%98%af%e6%9c%80%e5%bc%ba%e7%9b%be%ef%bc%8c%e4%b9%9f%e6%98%af/</guid>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体</category>
+<description>讨论提示词注入、训练投毒、模型逆向、智能体越权与非结构化数据失控五类攻击面，对应绿盟 AI-GR 语义围栏、AI-SCAN 上线前评估、DMS+PCP 脱敏与隐私计算、AI-DR 智能体检测响应、IDR+UEBA；强调数据「可用不可见」，并提及国内首张智能体管理能力成熟度 L2 认证。</description>
+</item>
+</channel>
+</rss>

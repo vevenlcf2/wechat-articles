@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>技术分享 | CVE-2026-87902 WordPress 页面模版路径穿越漏洞分析</title>
+<link>https://nosec.org/home/detail/6738.html</link>
+<guid isPermaLink="true">https://nosec.org/home/detail/6738.html</guid>
+<pubDate>Fri, 16 Oct 2026 00:00:00 +0800</pubDate>
+<category>漏洞挖掘、漏洞扫描</category>
+<description></description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>网安周速递｜产学研用显深度、国家支撑见功底、全民科普有温度——盛邦安全三向发力</title>
+<link>https://www.webray.com.cn/news-286/7493.html</link>
+<guid isPermaLink="true">https://www.webray.com.cn/news-286/7493.html</guid>
+<pubDate>Wed, 16 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体、资产测绘、漏洞挖掘</category>
+<description>网安周年会：AI攻防测试第五名；复盘AI资产拓线/RayToken/智能体三层防御与全球AI资产测绘报告；CNVD/CNNVD漏洞贡献与DayDayMap学术社区上线。</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>八家科技巨头联合呼吁后量子密码升级，奇安信量子安全已落地多个关基行业</title>
+<link>https://www.qianxin.com/news/detail?news_id=15630</link>
+<guid isPermaLink="true">https://www.qianxin.com/news/detail?news_id=15630</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+<category>AI</category>
+<description>文章跟进12月2日亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI与甲骨文八家科技巨头联合声明支持加速后量子密码（PQC）迁移，以及同日NSA关于AI企业研究发现对部分加密系统构成“重大威胁”的声明；指出触发警报的是Anthropic 11月30日披露的Claude辅助格问题量子算法研究，但CIRG评估认为所需量子操作远超2^1000、不构成现实威胁。文章认为真正值得警惕的是AI正在加速密码分析迭代本身，安全架构不能押注任何算法“永远安全”；随后介绍奇安信量子安全SD-WAN（QKD物理层密钥+PQC双引擎、零改造即插即用、基于密码敏捷性的算法热加载/热卸载），并列举政务试点、能源行业入选信通院领航计划案例、金融行业向密码机与零信任延伸。</description>
+</item>
+</channel>
+</rss>

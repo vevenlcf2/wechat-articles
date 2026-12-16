@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>长亭科技2026国家网络安全宣传周斩获9项荣誉，AI智能体检测与大模型安全众测双第一</title>
+<link>https://mp.weixin.qq.com/s/IT2S7qAQ9AQiurlcZdMpQQ</link>
+<guid isPermaLink="true">https://mp.weixin.qq.com/s/IT2S7qAQ9AQiurlcZdMpQQ</guid>
+<pubDate>Tue, 15 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体、漏洞挖掘</category>
+<description>网安周获9项荣誉：AI智能体恶意操作行为检测第一、大模型安全众测第一；并提及MonkeyScan漏洞挖掘智能体与CNVD/CNNVD漏洞贡献。</description>
+</item>
+</channel>
+</rss>

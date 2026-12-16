@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>问境AgentAI：依托多模态AIST+AIDR双引擎，构筑AI原生智能体安全治理防线</title>
+<link>https://www.xmirror.cn/page/particulars?type=dt&amp;id=3295</link>
+<guid isPermaLink="true">https://www.xmirror.cn/page/particulars?type=dt&amp;id=3295</guid>
+<pubDate>Fri, 06 Nov 2026 00:00:00 +0800</pubDate>
+<category>智能体、AI</category>
+<description></description>
+</item>
+<item>
+<title>从规则定义到AI驱动，天融信新一代自动化渗透测试系统正式发布！</title>
+<link>https://www.topsec.com.cn/newsx/6966</link>
+<guid isPermaLink="true">https://www.topsec.com.cn/newsx/6966</guid>
+<pubDate>Tue, 03 Nov 2026 00:00:00 +0800</pubDate>
+<category>自动化渗透、AI、智能体</category>
+<description></description>
+</item>
+<item>
+<title>世界互联网大会｜天融信发布“三域一平面”智能体全域安全框架</title>
+<link>https://www.topsec.com.cn/newsx/6968</link>
+<guid isPermaLink="true">https://www.topsec.com.cn/newsx/6968</guid>
+<pubDate>Wed, 04 Nov 2026 00:00:00 +0800</pubDate>
+<category>智能体、AI</category>
+<description></description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>聚焦智能体规模化落地：360亮相CCS 2026分享安全与人才创新实践</title>
+<link>https://tech.cnr.cn/techgd/20260916/t20260916_527815584.shtml</link>
+<guid isPermaLink="true">https://tech.cnr.cn/techgd/20260916/t20260916_527815584.shtml</guid>
+<pubDate>Wed, 16 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体、漏洞挖掘、自动化渗透</category>
+<description>CCS2026上卜思南谈智能体规模化两道必答题：可控落地与人才；以模治模覆盖大模型本体与智能体运行安全，纳米Work/图龙锋/仪天阵协同；推动米字型人才与ADE标准、产教融合。</description>
+</item>
+<item>
+<title>顶会论文+1｜360AI安全研究成果入选ICML 2026</title>
+<link>https://weishi.360.cn/dnzs/13049.html</link>
+<guid isPermaLink="true">https://weishi.360.cn/dnzs/13049.html</guid>
+<pubDate>Mon, 07 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体</category>
+<description>WatchLog将超长EDR日志转为视频供多模态大模型推理，恶意行为识别率99.8%；文内串联图龙锋/仪天阵，强调漏洞发现—攻击检测—自动响应的AI安全能力体系。</description>
+</item>
+<item>
+<title>天融信：政务智能体加速落地，须防止智能体“做错事”</title>
+<link>http://ddx.gubit.cn/fenxi/002212/202609181021.html</link>
+<guid isPermaLink="true">http://ddx.gubit.cn/fenxi/002212/202609181021.html</guid>
+<pubDate>Fri, 18 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体</category>
+<description>网安周政务分论坛：风险从说错话升级为做错事；建议上线前评估、运行时AI应用安全网关（提示注入/MCP劫持/Skill注入等）、持续监测审计三道防线，并以安全智能体一体机支撑私有化部署。</description>
+</item>
+<item>
+<title>山石网科：行稳自身AI之路，共建可信AI生产力</title>
+<link>http://www.gubit.cn/neimu/688030/202608263748.html</link>
+<guid isPermaLink="true">http://www.gubit.cn/neimu/688030/202608263748.html</guid>
+<pubDate>Wed, 26 Aug 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体</category>
+<description>提出Agentify Everything Securely；AI for Security（AI原生运营中心/Agent Loop/Skills）、Security for AI（AI安全网关与Agent可信底座：身份权限、人机审批、执行环境、全量审计）、AI for Hillstone内部先行落地。</description>
+</item>
+</channel>
+</rss>

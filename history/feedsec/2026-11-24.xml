@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>《中国信息安全》：Mythos类模型对网络安全的系统性冲击与防御范式重构</title>
+<link>https://www.dbappsecurity.com.cn/content/details6004_224651.html</link>
+<guid isPermaLink="true">https://www.dbappsecurity.com.cn/content/details6004_224651.html</guid>
+<pubDate>Mon, 23 Nov 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体、漏洞挖掘</category>
+<description>安恒研究院院长王欣刊于《中国信息安全》。讨论 Claude Mythos 类模型使漏洞发现工业化、利用与端到端攻击自主化，并探讨防御范式重构。</description>
+</item>
+</channel>
+</rss>

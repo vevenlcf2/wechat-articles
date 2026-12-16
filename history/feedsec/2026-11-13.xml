@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>只让AI写摘要，它却打开了合同，云主机AIDR如何追查根因</title>
+<link>https://www.asiainfo-sec.com/about/news/detail-8231.html</link>
+<guid isPermaLink="true">https://www.asiainfo-sec.com/about/news/detail-8231.html</guid>
+<pubDate>Wed, 11 Nov 2026 00:00:00 +0800</pubDate>
+<category>AI</category>
+<description></description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>天融信专家对话央视：一句话“骗”过AI，警惕“提示词注入”攻击</title>
+<link>https://www.topsec.com.cn/newsx/6881</link>
+<guid isPermaLink="true">https://www.topsec.com.cn/newsx/6881</guid>
+<pubDate>Thu, 17 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体</category>
+<description>网安周主会场体验区稿：副总裁唐宁解释提示词注入本质与危害（政企文档与核心数据泄露），归纳越狱型、数据投毒型、渐进诱导型、认知欺骗型、逃逸攻击五类并给防范建议。</description>
+</item>
+</channel>
+</rss>

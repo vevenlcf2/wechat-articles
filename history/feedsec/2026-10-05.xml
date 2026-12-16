@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>首届中国网络空间安全大会，长亭科技杨坤谈大模型自主攻防能力构建</title>
+<link>https://mp.weixin.qq.com/s/MlvXLgSOENyquJyrmvsq8A</link>
+<guid isPermaLink="true">https://mp.weixin.qq.com/s/MlvXLgSOENyquJyrmvsq8A</guid>
+<pubDate>Sun, 20 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体、漏洞挖掘、自动化渗透、漏洞扫描</category>
+<description>CCSC2026分论坛《Mythos启示》报告：攻防从手艺人走向工业化；白盒漏挖智能体MonkeyScan累计发现5.6万+漏洞（高危3万+），黑盒WebHunter每周稳定发现500+高危、成本约人力5%；Agentic SOC以开源Agent-Compose/OctoBus（149个适配包）落地，并推数据集开放计划。</description>
+</item>
+<item>
+<title>满分领跑，中国市场第一！亚信获评IDC“中国智能体身份安全治理” 综合实力第一</title>
+<link>https://www.asiainfo-sec.com/about/news/detail-8166.html</link>
+<guid isPermaLink="true">https://www.asiainfo-sec.com/about/news/detail-8166.html</guid>
+<pubDate>Mon, 21 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体、资产测绘</category>
+<description>IDC《中国智能体身份安全治理技术评估，2026》7维36项中亚信6维满分；平台以“身份+意图+行为+审计”为主线，含意图驱动动态授权、运行时隔离、链式密码学审计，以及AI-BOM与影子智能体/未纳管工具自动发现。</description>
+</item>
+<item>
+<title>斩获CSA标杆案例，亚信AI智能体身份可信治理方案树立行业典范</title>
+<link>https://www.asiainfo-sec.com/about/news/detail-8176.html</link>
+<guid isPermaLink="true">https://www.asiainfo-sec.com/about/news/detail-8176.html</guid>
+<pubDate>Wed, 23 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体</category>
+<description>与中移九天及江苏/山东/甘肃移动联合案例获CSA 2026 AI+安全「标杆案例」（31选6）：智能体全局唯一数字身份、链式委托动态授权、沙箱隔离+高危人机审批、链式签名与区块链存证审计，已在号码调拨、安全运营、算网订购等场景落地。</description>
+</item>
+<item>
+<title>天融信出席CSA大中华区大会建言智能体安全，AI安全实践获标杆案例</title>
+<link>https://finance.sina.com.cn/roll/2026-09-24/doc-inisxafc8289977.shtml</link>
+<guid isPermaLink="true">https://finance.sina.com.cn/roll/2026-09-24/doc-inisxafc8289977.shtml</guid>
+<pubDate>Thu, 24 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体、漏洞扫描</category>
+<description>毕学尧谈混合部署下智能体风险沿任务链跨域放大，提出平台可信、行为可控、数据可管、防护有效四条路径；长春黄金研究院智算云安全底座获标杆案例（接口攻击面缩减90%+），TopLMA全生命周期管控事前扫描模型/开源组件/MCP服务代码漏洞。</description>
+</item>
+<item>
+<title>周鸿祎委员：“以模治模”，用AI对抗AI</title>
+<link>https://www.rmzxw.com.cn/c/2026-09-23/3980298.shtml</link>
+<guid isPermaLink="true">https://www.rmzxw.com.cn/c/2026-09-23/3980298.shtml</guid>
+<pubDate>Wed, 23 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体、漏洞挖掘</category>
+<description>人民政协报专访：AI原生威胁（AI生成恶意代码、辅助漏洞挖掘）与AI自身风险（模型漏洞、智能体行为失控）并存；主张发展安全大模型与安全智能体实现7×24自动化防护、“漏洞穷尽式发现”，推动安全即服务与防线前移。</description>
+</item>
+</channel>
+</rss>

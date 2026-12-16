@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>如果AI找到了密码学的新攻击路径，浅析Claude与“模格密码”研究事件</title>
+<link>https://www.asiainfo-sec.com/about/news/detail-8248.html</link>
+<guid isPermaLink="true">https://www.asiainfo-sec.com/about/news/detail-8248.html</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<category>AI</category>
+<description>Anthropic 披露内部研究版 Claude 发现格密码学理论成果（含针对部分模格问题的量子拟多项式时间算法），并发布 Lean 4 形式化证明。正文强调攻击算法不等于攻破现实系统，讨论 AI for Security / Security for AI 与企业密码敏捷性。</description>
+</item>
+</channel>
+</rss>

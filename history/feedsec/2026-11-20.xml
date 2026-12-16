@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>当AI开始批量喊“狼来了”：公开PoC失真的时代，零日雷达把“验证”做在了告警之前</title>
+<link>https://www.dbappsecurity.com.cn/content/details6004_223119.html</link>
+<guid isPermaLink="true">https://www.dbappsecurity.com.cn/content/details6004_223119.html</guid>
+<pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
+<category>AI、漏洞挖掘</category>
+<description></description>
+</item>
+</channel>
+</rss>

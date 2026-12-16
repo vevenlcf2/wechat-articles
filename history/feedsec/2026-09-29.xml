@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>启明星辰入选国家人工智能安全漏洞库首批技术支撑单位</title>
+<link>https://www.venustech.com.cn/new_type/gsxw/20260924/29655.html</link>
+<guid isPermaLink="true">https://www.venustech.com.cn/new_type/gsxw/20260924/29655.html</guid>
+<pubDate>Thu, 24 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、漏洞挖掘</category>
+<description>VARA2026入选国家人工智能安全漏洞库（AIVD）首批技术支撑单位并获优秀技术支撑单位；聚焦人工智能安全漏洞支撑与协同治理。</description>
+</item>
+<item>
+<title>智能体重构网络攻防，AI安全防御须迈向“前置+主动”</title>
+<link>https://www.webray.com.cn/news-286/7497.html</link>
+<guid isPermaLink="true">https://www.webray.com.cn/news-286/7497.html</guid>
+<pubDate>Tue, 22 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体、资产测绘</category>
+<description>CCSC2026权小文演讲：智能体改写攻防；提出情报失真/暴露面收敛/路径失效三层AI防御；强调AI资产情报分析与暴露面治理。</description>
+</item>
+<item>
+<title>掀开AI时代的安全底牌｜《全球人工智能资产测绘分析洞察报告》纵横论坛重磅发布</title>
+<link>https://www.webray.com.cn/news-286/7491.html</link>
+<guid isPermaLink="true">https://www.webray.com.cn/news-286/7491.html</guid>
+<pubDate>Tue, 08 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体、资产测绘</category>
+<description>纵横论坛发布全球首份AI资产测绘洞察报告：智能体78.4万成最大资产类别；影子AI与暴露面风险；DayDayMap同步上线。</description>
+</item>
+</channel>
+</rss>

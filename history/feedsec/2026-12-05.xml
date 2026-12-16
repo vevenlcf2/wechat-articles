@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>密码分析能力跃升，NSA急推后量子迁移：抗量子改造窗口正在收窄</title>
+<link>https://www.webray.com.cn/news-286/7565.html</link>
+<guid isPermaLink="true">https://www.webray.com.cn/news-286/7565.html</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
+<category>AI</category>
+<description>文章由 Anthropic 近日公布的 AI 辅助密码学研究成果切入，称美国国家安全局随后建议国家安全系统加快向抗量子密码迁移。盛邦安全技术专家介绍了格密码等PQC路线及国内外标准进展，并指出传统RSA/ECC密码机存在算法固定、生命周期长的风险，抗量子改造需在算法、芯片、协议和密钥体系上协同升级、预留“密码敏捷”架构。文末称盛邦自2024年已开展抗量子密码研究。</description>
+</item>
+<item>
+<title>TrustOne EDR AI升级：告别“救火式”终端运营 从断链走向闭环</title>
+<link>https://www.asiainfo-sec.com/about/news/detail-8251.html</link>
+<guid isPermaLink="true">https://www.asiainfo-sec.com/about/news/detail-8251.html</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+<category>AI</category>
+<description>亚信发布 TrustOne EDR 新一轮AI升级，针对海量告警难定性、攻击链断裂、处置无法闭环等问题，把运营从“告警视角”切到“事件视角”。实验室实测中，10万条原始告警经降噪、关联后收敛为数十个核心事件，再交由AI研判定性；并补齐WMI、服务、计划任务等行为链路，支持一键下发处置与统一响应中心，目标是少看告警、查清攻击、快速闭环、全网免疫。</description>
+</item>
+<item>
+<title>不用0day，也能搬空加密机构：百个AI Agent昼夜攻击实录</title>
+<link>https://nosec.org/home/detail/6760.html</link>
+<guid isPermaLink="true">https://nosec.org/home/detail/6760.html</guid>
+<pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体、资产测绘、漏洞挖掘</category>
+<description>白帽汇复盘多起加密资产被盗事件：攻击方以大量 AI Agent 昼夜开展信息收集与漏洞挖掘，未必依赖 0day，而是利用暴露入口、日志中的云凭证和弱口令等扩大战果，数日内为两千余台主机建档并攻陷上百台服务器。文章认为攻防不对称来自 AI 持续梳理资产的速度，建议防守方同样用 AI/资产测绘抢先盘点暴露面；文末介绍 Ferret 依托 FOFA 资产测绘与 AI 摘要持续监控攻击者资产并提取 IOC。</description>
+</item>
+</channel>
+</rss>

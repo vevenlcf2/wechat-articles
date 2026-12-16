@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>安全新范式：从发现到复现的全流程自动化</title>
+<link>https://weishi.360.cn/dnzs/13053.html</link>
+<guid isPermaLink="true">https://weishi.360.cn/dnzs/13053.html</guid>
+<pubDate>Tue, 29 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体、漏洞挖掘、自动化渗透</category>
+<description>以真实Web RCE案例展示AI安全专家闭环：语义级日志研判→攻击链路还原→漏洞本体定位→侦察/分析/复现/研判多智能体沙箱验证→标准化提报并反哺防护规则。</description>
+</item>
+<item>
+<title>AI巨头罕见“集体踩刹车”，亚信安全用AI治理能力让限速落到实处</title>
+<link>https://www.asiainfo-sec.com/about/news/detail-8156.html</link>
+<guid isPermaLink="true">https://www.asiainfo-sec.com/about/news/detail-8156.html</guid>
+<pubDate>Mon, 14 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体、资产测绘</category>
+<description>对照Anthropic“限速/可验证”主张，给出四道防线：AI-BOM看见模型/Agent/MCP/影子智能体；ATF身份与任务授权；AISMAF ToolGuard/SkillGuard运行时管控；测评红队与AI XDR联动兜底。</description>
+</item>
+<item>
+<title>亚信安全入选国家人工智能安全漏洞库首批技术支撑单位，获评年度优秀技术支撑单位</title>
+<link>https://www.asiainfo-sec.com/about/news/detail-8177.html</link>
+<guid isPermaLink="true">https://www.asiainfo-sec.com/about/news/detail-8177.html</guid>
+<pubDate>Thu, 24 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体、漏洞挖掘</category>
+<description>VARA2026入选AIVD首批技术支撑单位并获年度优秀；围绕提示注入/越权/敏感泄露开展上线前测评、自动化红队与运行时防护，参与大模型护栏与评测团标编写。</description>
+</item>
+<item>
+<title>天融信：以风险上限为判断依据，智能体安全是让所有行为都可度量、可控制</title>
+<link>https://stock.10jqka.com.cn/20260921/c680117273.shtml</link>
+<guid isPermaLink="true">https://stock.10jqka.com.cn/20260921/c680117273.shtml</guid>
+<pubDate>Mon, 21 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体</category>
+<description>CCSC2026分享：以任务风险上限（自主度/级联/权限/可逆性/数据敏感度/外部暴露）替代威胁清单；三域联防（供应链准入、运行行为、数据内容）追求对象可管、权限可控、行为可断、数据可追。</description>
+</item>
+<item>
+<title>金融AI安全面临三重挑战，如何筑牢防御体系？</title>
+<link>https://www.sangfor.com.cn/news/76f6d4e390ad4ff7aedc22989088d1a4</link>
+<guid isPermaLink="true">https://www.sangfor.com.cn/news/76f6d4e390ad4ff7aedc22989088d1a4</guid>
+<pubDate>Tue, 01 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体、自动化渗透</category>
+<description>新金融联盟研讨会：Agent时代安全从内容转向执行；深信服主张AI原生安全闭环；同行分享渗透测试–动态护栏–智能研判–应急响应与五层可信AI体系。</description>
+</item>
+</channel>
+</rss>

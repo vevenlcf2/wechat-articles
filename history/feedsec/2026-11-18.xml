@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>天融信：三步闭环，治理“影子AI”盲区</title>
+<link>https://www.topsec.com.cn/newsx/6989</link>
+<guid isPermaLink="true">https://www.topsec.com.cn/newsx/6989</guid>
+<pubDate>Tue, 17 Nov 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体</category>
+<description></description>
+</item>
+<item>
+<title>跳出告警洪峰圈！AI驱动，天融信重新定义高级威胁防御</title>
+<link>https://www.topsec.com.cn/newsx/6985</link>
+<guid isPermaLink="true">https://www.topsec.com.cn/newsx/6985</guid>
+<pubDate>Fri, 13 Nov 2026 00:00:00 +0800</pubDate>
+<category>AI</category>
+<description></description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>AI 安全风险评估，限时免费开放！</title>
+<link>https://www.sangfor.com.cn/news/dfad5f112c9a4391b213cf1bb97a8abe</link>
+<guid isPermaLink="true">https://www.sangfor.com.cn/news/dfad5f112c9a4391b213cf1bb97a8abe</guid>
+<pubDate>Mon, 28 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体、漏洞扫描、自动化渗透</category>
+<description>保护AI推出AI安全风险评估限时免费：AI红队多轮检测模型内容安全、Skills/MCP插件风险扫描、底层运行环境漏洞排查，输出可回溯整改报告。</description>
+</item>
+<item>
+<title>大模型、智能体满天飞，AI资产互联网暴露如何探知</title>
+<link>https://www.asiainfo-sec.com/about/news/detail-8175.html</link>
+<guid isPermaLink="true">https://www.asiainfo-sec.com/about/news/detail-8175.html</guid>
+<pubDate>Tue, 22 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体、资产测绘、漏洞扫描</category>
+<description>星海EASM以企业名为入口做外部攻击面图谱；AI指纹识别大模型/智能体/MCP/API暴露，循环发现与攻击路径可视化，并联动高危POC扫描。</description>
+</item>
+<item>
+<title>大模型呼吁“限速”，安全产品要“加速” 亚信AIDR方案正式发布</title>
+<link>https://www.asiainfo-sec.com/about/news/detail-8159.html</link>
+<guid isPermaLink="true">https://www.asiainfo-sec.com/about/news/detail-8159.html</guid>
+<pubDate>Wed, 16 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体</category>
+<description>TrustOne终端AIDR落地：盘点Agent/大模型/MCP/Skills，任务归因与行为记录，数据/行为/外连三边界，六级处置从告警到Agent终止与权限收敛。</description>
+</item>
+<item>
+<title>亚信《AIDR（AI检测与响应）白皮书》重磅发布</title>
+<link>https://www.asiainfo-sec.com/about/news/detail-8148.html</link>
+<guid isPermaLink="true">https://www.asiainfo-sec.com/about/news/detail-8148.html</guid>
+<pubDate>Wed, 09 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体</category>
+<description>白皮书定义AIDR为面向AI/Agent运行时的检测响应体系（Protect AI）；六层能力模型与发现—检测—调查—响应—验证闭环，含Agent Kill Switch与三态验证。</description>
+</item>
+</channel>
+</rss>

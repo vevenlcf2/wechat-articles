@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>360 AI安全专家捕获最新“银狐”利用样本</title>
+<link>https://www.360.cn/n/13051.html</link>
+<guid isPermaLink="true">https://www.360.cn/n/13051.html</guid>
+<pubDate>Thu, 24 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体</category>
+<description>360 AI安全专家首次接替人类专家，自主完成一类“管控软件利用”银狐变种的发现、溯源与处置，从首次攻击到处置完成不到4小时；钓鱼站仿冒DeepSeek/豆包/通义千问/腾讯元宝，域名批量注册、页面由AI批量生成并带Referer反分析；载荷为二次打包的合法远控RdViewer（签名免杀），是近两年第12款此类变种。</description>
+</item>
+</channel>
+</rss>

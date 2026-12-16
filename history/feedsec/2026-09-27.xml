@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>安全厂商日更</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedsec.xml</link>
+<description>国内安全厂商每日新增的 AI、智能体、自动化渗透、资产测绘、漏洞相关文章</description>
+<item>
+<title>2026人工智能赋能网络安全应用测试结果公布：安恒唯二入选网络系统及源代码漏洞智能挖掘场景</title>
+<link>https://www.dbappsecurity.com.cn/content/details6004_198125.html</link>
+<guid isPermaLink="true">https://www.dbappsecurity.com.cn/content/details6004_198125.html</guid>
+<pubDate>Mon, 14 Sep 2026 00:00:00 +0800</pubDate>
+<category>AI、智能体、漏洞挖掘</category>
+<description>安恒恒脑AI代码审计智能体团队成为该场景唯二入选。</description>
+</item>
+</channel>
+</rss>
