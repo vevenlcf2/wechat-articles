@@ -1,6 +1,13 @@
 {
   "articles": [
     {
+      "account": "亚信集团",
+      "title": "老板要砍一半AI预算，技术部连“钱花哪了”都答不上来…",
+      "digest": "",
+      "published": 1797501083,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzY5NzUwMzg5NQ==&mid=2247530272&idx=1&sn=2abc47abdac8da2c2f9afc6bd1a38dc3&chksm=f56c1461678475e2e73281a2940a99da7a22bdf698d9bdcac232c58baf6cbc6e5ae9b0f98a16#rd"
+    },
+    {
       "account": "数探局",
       "title": "大模型与AI算力市场每日中标项目（2026.12.16）",
       "digest": "",
@@ -1392,13 +1399,6 @@
       "digest": "",
       "published": 1796617722,
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2649999912&idx=1&sn=f41f788bc1a2fa262807242ed4f25e74&chksm=bf504d940ba3a296d4fd4966da4fb5dd6d094e0c57b422be4ba6908824701bce0b05ded16c67#rd"
-    },
-    {
-      "account": "博智安全科技股份有限公司",
-      "title": "博智安全深度参与新一代通信网韧性安全产业化及科普论坛",
-      "digest": "",
-      "published": 1796617458,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MDMwMjE2Mg==&mid=2247507431&idx=1&sn=213e2c474c8e46754c6a3560d22126a3&scene=58&subscene=0"
     }
   ]
 }
