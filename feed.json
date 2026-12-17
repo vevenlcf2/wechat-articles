@@ -1,6 +1,48 @@
 {
   "articles": [
     {
+      "account": "数探局",
+      "title": "大模型与AI算力市场每日中标项目（2026.12.16）",
+      "digest": "",
+      "published": 1797474632,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkzNTk3NjA2Mw==&mid=2247488174&idx=4&sn=ebd0988a0f4ba80a28656455918d488d&scene=58&subscene=0"
+    },
+    {
+      "account": "数探局",
+      "title": "大模型与AI算力市场每日重点招标项目（2026.12.16）",
+      "digest": "",
+      "published": 1797474632,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkzNTk3NjA2Mw==&mid=2247488174&idx=3&sn=19d09288ee2438476b8cc4fc7ea4f25f&scene=58&subscene=0"
+    },
+    {
+      "account": "数探局",
+      "title": "网安市场每日重点招标项目（2026.12.16）",
+      "digest": "",
+      "published": 1797474632,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkzNTk3NjA2Mw==&mid=2247488174&idx=2&sn=8aee7f6119f7fd694594817979569db1&chksm=c38903b502c495eb7e661a481c75bbbbbd0f9750b9c251b37a852301427a63623cc425ec5424#rd"
+    },
+    {
+      "account": "数探局",
+      "title": "网安公司每日中标项目（2026.12.16）",
+      "digest": "",
+      "published": 1797474632,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkzNTk3NjA2Mw==&mid=2247488174&idx=1&sn=6c27c088a1908c8db0240a9c08941633&chksm=c3cc0d255f58ad1d1d047388d3e4b210217c26b1bc3b13f47402c5b527cbc6c6b4e664f587ff#rd"
+    },
+    {
+      "account": "威努特安全网络",
+      "title": "WinClaw入选2026“Agent100”标杆实践成果",
+      "digest": "",
+      "published": 1797465672,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145611&idx=1&sn=844e1e15203091479264d4009f62eb74&scene=58&subscene=0"
+    },
+    {
+      "account": "数字生命卡兹克",
+      "title": "GPT-6.3 Astra让打码这件事，从此再无意义。",
+      "digest": "",
+      "published": 1797465396,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA==&mid=2647689594&idx=1&sn=be1d584b199aa750ec01cd026a42d37b&chksm=f124a4a5da47e3561b08fe649b3fefe80eff8185238af870fad6eadfda436248d003b772b639#rd"
+    },
+    {
       "account": "亚信集团",
       "title": "领跑AI算力治理！亚信入选IDC中国AI混合算力治理代表厂商",
       "digest": "",
@@ -106,6 +148,13 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145593&idx=1&sn=603fcf1b50bbf073b837fc3a0e6f8f33&chksm=81bd1137cae8d727594ec37696925e41d2667e3923f04bed1a904da68912b66a93b8a04ee17b#rd"
     },
     {
+      "account": "数字生命卡兹克",
+      "title": "分享5种GPT-6.3 Astra的多模态神级玩法，我愿称之为当代赛博魔法。",
+      "digest": "",
+      "published": 1797379006,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA==&mid=2647689534&idx=1&sn=9e141ac47501e78be962391d483971c5&chksm=f1a51f90466362e8f23f4a7959e0a361372b10585866130785af9e507289a86034b6b9bc8d9e#rd"
+    },
+    {
       "account": "南京发布",
       "title": "南京下雪最新预报：南部地区大雪到暴雪，其他地区小雪到中雪",
       "digest": "",
@@ -209,6 +258,13 @@
       "digest": "",
       "published": 1797295562,
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650000926&idx=1&sn=cb512bc86bad81ff8cb2b517e0dbc0de&chksm=bfe02d90867acd71582134edb277c97e116a3fe26d91d89508697119123376b418a7d8c9d291#rd"
+    },
+    {
+      "account": "数字生命卡兹克",
+      "title": "聊聊为何我如此喜欢GPT-6.3 Astra。",
+      "digest": "",
+      "published": 1797294246,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA==&mid=2647689445&idx=1&sn=b0189d11a2240bb28d4fd745489ea5c2&chksm=f191c2c8aa7237e8ea633e17329b51272ab892339408e44ec1bebdb6aace50ec11b53d4ab91b#rd"
     },
     {
       "account": "威努特安全网络",
@@ -321,6 +377,13 @@
       "digest": "",
       "published": 1797212352,
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650000821&idx=1&sn=fcc86d4e5cbb3ea60c7fdc13b830b78f&chksm=bff7cc27b8ba9d8aa178616bab328a52d6c42ea8f63d94a791b76bb18b09a2d7efa3d8edaf59#rd"
+    },
+    {
+      "account": "数字生命卡兹克",
+      "title": "来感受一下GPT-6.3 Astra迭代持续24小时的视觉盛宴吧。",
+      "digest": "",
+      "published": 1797211074,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA==&mid=2647689428&idx=1&sn=002d76d7fbaddb81cd3d0017f9ddcc21&chksm=f1495b44b2f1050f7357576e56d179fcaa5287ddefd125a899cc0ae70a9e2ef06ec13ea5ca19#rd"
     },
     {
       "account": "南京发布",
@@ -568,6 +631,13 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650000485&idx=1&sn=4736f6c7b9b0c5c3561e3d4ffa71ded9&chksm=bf6db430bbf50e595e524ea5742baac97d1e462ecbe0c564a303f606716b29945e8736e57865#rd"
     },
     {
+      "account": "数字生命卡兹克",
+      "title": "实测GPT-6.3 Astra，抱歉，这次我真的眩晕瘫坐了...",
+      "digest": "",
+      "published": 1797033720,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA==&mid=2647689410&idx=1&sn=59dd19bdb85f520410b996269d6f8504&chksm=f184581d232efdeb9fe7855aac5fce19c71b9cc0bcc49fb37a1eb0c999b8e866d2daf6b5b37e#rd"
+    },
+    {
       "account": "南京发布",
       "title": "南京又一家古茗来了",
       "digest": "",
@@ -692,6 +762,13 @@
       "digest": "",
       "published": 1796947282,
       "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145530&idx=1&sn=1001557cfc83b783e6de44c929d1b1a4&chksm=810c5986f07ff59d6ffb6e8a2f18f465a198068fa91c209fb7d3c5658ee1c4935fd3c7217b4f#rd"
+    },
+    {
+      "account": "数字生命卡兹克",
+      "title": "从0到1带你速通Google Antigravity，最新版完全攻略来了。",
+      "digest": "",
+      "published": 1796947010,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA==&mid=2647689353&idx=1&sn=aac6bbb7bfd70b17432a306ad06b6b9e&chksm=f13c0e7d943f959a6f0caab68f3b84fc9ff55860391628a5fda435aac86c7ca0918bad12f288#rd"
     },
     {
       "account": "南京发布",
@@ -825,6 +902,13 @@
       "digest": "",
       "published": 1796860839,
       "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145515&idx=1&sn=bb8f010f5f606a83dda4f71ffbc613a7&chksm=81315af9f8897217ae7a75d53ac515d1476bbee15d0314c1995cfe5d6d263b5386aed062b295#rd"
+    },
+    {
+      "account": "数字生命卡兹克",
+      "title": "分享一个我自己的Agent调度Skill，让Claude、GPT和Gemini完美协同。",
+      "digest": "",
+      "published": 1796860623,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA==&mid=2647689265&idx=1&sn=c143fc50cdc553e64030f7ab119418c5&chksm=f1594bc24a520cde87e0a0e15be8a566bc18dac1b23de43e7e93eabaedf5ec4a98963613fc3a#rd"
     },
     {
       "account": "南京发布",
@@ -965,6 +1049,13 @@
       "digest": "",
       "published": 1796778437,
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650000065&idx=1&sn=d91f099c16f055a96913a5a9e3fcdcb6&chksm=bfeea05894d6c088f7060748f6ec96c6f90df8e690e629e0904cca6b514f1565d758e87a98e6#rd"
+    },
+    {
+      "account": "数字生命卡兹克",
+      "title": "实测Nano Banana 3，又一个极致的偏科战神。",
+      "digest": "",
+      "published": 1796774689,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA==&mid=2647689241&idx=1&sn=b50c17dc40b3af19dfec39bf44cf9e94&chksm=f1e0a7690b2991f642d03e697e8f7a3c1739a13b55e6b8aa3ba89f4b825af9f73baa86a63c4a#rd"
     },
     {
       "account": "威努特安全网络",
@@ -1142,6 +1233,13 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145471&idx=1&sn=8280b1132a1fd504854d3ba932c7a0c6&chksm=81768e7298556dff9b61965dd4bf3f099beef6affe88419a7110d290199123d291b0f9676fe8#rd"
     },
     {
+      "account": "数字生命卡兹克",
+      "title": "分享一个我最近玩上瘾的Prompt，一句话把一切优化100倍。",
+      "digest": "",
+      "published": 1796687815,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA==&mid=2647689196&idx=1&sn=e8fbd2230b52bf25f58bc31cf15623f7&chksm=f1ad2e232ddc21e6fbfbb3a3ecdc0e18e518e58155bfae080e4dd4a54e884cacc7d036cb0d5d#rd"
+    },
+    {
       "account": "南京发布",
       "title": "三店齐开！南京又一大型超市来了",
       "digest": "",
@@ -1301,104 +1399,6 @@
       "digest": "",
       "published": 1796617458,
       "url": "https://mp.weixin.qq.com/s?__biz=MzI1MDMwMjE2Mg==&mid=2247507431&idx=1&sn=213e2c474c8e46754c6a3560d22126a3&scene=58&subscene=0"
-    },
-    {
-      "account": "南京发布",
-      "title": "玄武湖不是+A，而是A+",
-      "digest": "",
-      "published": 1796617068,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2649999907&idx=1&sn=5a9aeaaa4a93383e06cf3284d3fda321&chksm=bf1ad52121dc73b5172574a92bf81094116d6656193dee793ab483a942e3e39d0adcfb134643#rd"
-    },
-    {
-      "account": "南京发布",
-      "title": "南京玄武湖官宣：AAAAA",
-      "digest": "",
-      "published": 1796610041,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2649999879&idx=1&sn=f9d5c639c28ca1b7e5abe61c71bb4fd0&chksm=bfe8d8dc8786f35df287b18a7d7b72c4f5696d45050be053f73dbadc4dc8dd7744b06e6e4430#rd"
-    },
-    {
-      "account": "安恒信息",
-      "title": "OpenAI、Anthropic再次联合发声！密码迁移时间表提前，政企客户如何应对？",
-      "digest": "",
-      "published": 1796606208,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650654375&idx=1&sn=f58fbad716bc702148de671ca7531bac&chksm=bfd02b97b4ddd28826001ca0dbadfa9b2d3e879d4c6e397ebe8ff3ca148123cc1673cd851bb1#rd"
-    },
-    {
-      "account": "南京发布",
-      "title": "南京又一雪场来了",
-      "digest": "",
-      "published": 1796603125,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2649953736&idx=1&sn=b98a37300c76d323d4768c897f651ef3&chksm=bfa1fab972db6d21b7752a358dba0bb8772a1e70731d33aff546029b73d721be9cbb2ed50d95&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "南京发布",
-      "title": "南京又一雪场来了",
-      "digest": "",
-      "published": 1796603125,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2649999868&idx=1&sn=d70bfc9c3c6e94ba11982c337289eb76&chksm=bf119822d519668d618270df2b70116a99405a6558925ba9188755e7a5cf168f2e502499d500#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "为什么网络安全资质证书上都有 CNAS？",
-      "digest": "",
-      "published": 1796602024,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494315&idx=1&sn=7eb7598dd422ead98e0d3357ebe260ea&scene=58&subscene=0"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "为什么网络安全资质证书上都有 CNAS？",
-      "digest": "",
-      "published": 1796602024,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494315&idx=1&sn=7eb7598dd422ead98e0d3357ebe260ea&chksm=ea1dfe7abb383a333c1d76bd3dc2faa2b17ef1cb57a437938ee470523f25338a3badb5fbdc35#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "黑客攻击冲击全球冷链防线：拆解制冷系统攻击链与OT防护重点",
-      "digest": "",
-      "published": 1796601726,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145450&idx=1&sn=bbfb158237d2da8df759c3fe7c3d16bb&scene=58&subscene=0"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "黑客攻击冲击全球冷链防线：拆解制冷系统攻击链与OT防护重点",
-      "digest": "",
-      "published": 1796601726,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145450&idx=1&sn=bbfb158237d2da8df759c3fe7c3d16bb&chksm=814de7eb2e70dfca041dd312617495378b8a5e74d502d753eef21ff77670ec6e318bba94bf83#rd"
-    },
-    {
-      "account": "南京发布",
-      "title": "大 雪 来 了",
-      "digest": "",
-      "published": 1796598031,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2649999867&idx=1&sn=6dc6d9d1e85c7c53cf0aff0c660ddf06&chksm=bfa8635d099ba1f5252bac84d96cbc8ab25c245a5e0e9f58e8ff414dd37053908d9f57088210#rd"
-    },
-    {
-      "account": "南京发布",
-      "title": "报！8级雷暴大风，请注意防范",
-      "digest": "",
-      "published": 1796573755,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2649999866&idx=1&sn=e654de33ae696704588b392a93ae24c2&chksm=bfd85cd74154f65b0e52e0cf4f7c35fdf54d381d2be0617f40af6b73c5d6cd49d875c11e4e88#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "截止目前，仅6家公司通过信息安全服务资质（人工智能安全类一级）测评",
-      "digest": "",
-      "published": 1796572036,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494309&idx=1&sn=754d719db3d964a41fc71b6f24562d2b&scene=58&subscene=0"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "截止目前，仅6家公司通过信息安全服务资质（人工智能安全类一级）测评",
-      "digest": "",
-      "published": 1796572036,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494309&idx=1&sn=754d719db3d964a41fc71b6f24562d2b&chksm=ea1fdbface2b86a61c9c9f76964f8d991db130f3e428e54f740dd0358a266f8ee81a934f6531#rd"
-    },
-    {
-      "account": "南京发布",
-      "title": "一笔350元的“投资”",
-      "digest": "",
-      "published": 1796565749,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2649999855&idx=1&sn=154057e41d15b977d5f049f2b610c609&scene=58&subscene=0"
     }
   ]
 }
