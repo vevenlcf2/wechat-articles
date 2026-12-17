@@ -5,108 +5,20 @@
 <link>https://vevenlcf2.github.io/wechat-articles/feedhub.xml</link>
 <description>@vevenlcf3 转发的 X 推文中出现的 GitHub 仓库</description>
 <item>
-<title>joeseesun/sip：Sip 细品，macOS 上集 RSS、电子书、播客和 AI 辅助于一体的阅读器</title>
+<title>Thysrael/Horizon：多平台 AI 新闻雷达，自动筛选去重并生成中英文每日简报</title>
+<link>https://github.com/Thysrael/Horizon</link>
+<guid isPermaLink="true">https://github.com/Thysrael/Horizon</guid>
+<pubDate>Thu, 17 Dec 2026 12:57:42 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是一个开源 AI 新闻雷达：把 X、Telegram、Reddit、GitHub、Hacker News 和 RSS 多个来源聚到一起，让 AI 自动筛选、打分、去重，并每天输出带事件背景与评论摘要的中英文简报。来源是 12-17 你转发的 @facaishijia 推文，正文里有直链。目前约 16,027 星，Python，MIT 协议。我的判断：星数高且协议宽松，适合自建信息流简报或按需二次开发；实际部署时要提前规划 X/Telegram 抓取凭证的稳定性和每日大模型调用开销。</description>
+</item>
+<item>
+<title>joeseesun/sip：Sip 细品，macOS 原生 RSS、电子书与播客 AI 阅读软件</title>
 <link>https://github.com/joeseesun/sip</link>
 <guid isPermaLink="true">https://github.com/joeseesun/sip</guid>
-<pubDate>Wed, 16 Dec 2026 23:57:34 +0800</pubDate>
-<category>开发工具</category>
-<description>这个仓库是 Sip 细品，一个 macOS 原生阅读器，用来读 RSS、电子书和播客，支持双语字幕和 AI 辅助，README 的介绍是「像读书一样读播客」，可以选中一句字幕回听原声、做笔记。它出现在 12-16 你转发的 @vista8 推文里：正文说「开源地址见评论区」，作者随后在自己的回复中给出了官网下载和这个仓库的开源地址。我的判断：仓库目前约 108 星，AGPL-3.0 许可，创建于 2026 年 12 月 11 日，最新正式版 v0.3.7 发布于北京时间 12 月 16 日 20:07，提供 Apple Silicon 和 Intel 两种 Mac 安装包。README 说明随附 6 本书可以离线阅读、无需配置 AI，阅读进度、订阅和笔记保存在本机 SQLite 数据库。作者在回复中说它是在 Subcast 基础上开发的，其他平台版本要等 mac 稳定以后再说。</description>
-</item>
-<item>
-<title>PopostAI/popost：用 AI Agent 复刻社媒爆款视频和图文，生成可编辑的项目</title>
-<link>https://github.com/PopostAI/popost</link>
-<guid isPermaLink="true">https://github.com/PopostAI/popost</guid>
-<pubDate>Wed, 16 Dec 2026 22:45:29 +0800</pubDate>
-<category>设计创作</category>
-<description>这个仓库是 Popost，用 AI Agent 复刻爆款视频和图文：把 TikTok、Instagram、YouTube、小红书、抖音等 10 多个平台的链接转成可编辑的项目，提供 200 多个模板，支持 Codex、Claude Code 等 20 多个 Agent，可在本地免费运行。它出现在 12-16 你转发的 @axichuhai 推文里：正文推荐 popost 并说「项目地址放评论区了」，作者随后在自己的回复中给出了这个仓库的链接。我的判断：仓库目前约 2,767 星，创建于 2026 年 11 月 19 日。GitHub 的许可字段是 NOASSERTION，仓库许可文件写明以 Apache 2.0 为基础，但附加条款规定对外提供托管服务或出售需要商业授权，自己使用和给客户做内容则不需要。视频演示里提到一次复刻消耗 23 个 credits，评论区也有人说「试了 需要花钱」，使用前最好确认费用。</description>
-</item>
-<item>
-<title>Jorgut/terms-atlas：Terms Atlas，给 AI Agent 按行业选用专业术语的词库</title>
-<link>https://github.com/Jorgut/terms-atlas</link>
-<guid isPermaLink="true">https://github.com/Jorgut/terms-atlas</guid>
-<pubDate>Wed, 16 Dec 2026 22:25:39 +0800</pubDate>
-<category>开发工具</category>
-<description>这个仓库是术语词库 Terms Atlas，给 AI Agent 用的全行业术语表：README 写明收录 3162 个术语、覆盖 26 个行业领域，分为常用、非常用、偏门三层，每个术语带中英文名称、定义和 agent 选用提示。用法有三种：把仓库里的 SKILL.md 直接发给对话模型，装成 Claude Code、Cursor 等工具的 Agent Skill，或者用命令行查词。它的定位是用户只描述感觉，比如「效果图高级一点」，由 agent 挑出轮廓逆光这类专业词。它出现在 12-16 你转发的 @hyunki20935769 视觉术语图推文的回复里：网友 @Jorgutyn 在该帖评论区的一条回复下，说自己做了这个给 agent 用的术语词库，并附上了仓库链接。我的判断：仓库创建于北京时间 2026 年 12 月 16 日 13:06，目前 0 星、0 个 fork，MIT 许可，Python。它和原帖整理的视觉术语方向相近，但覆盖的是多个行业，而且是评论区网友自己推广的项目，不是原帖作者发布的。仓库刚建、还没有使用反馈，可以先用命令行查几个熟悉领域的词，看收录和解释是否准确。</description>
-</item>
-<item>
-<title>stablyai/orca：Orca，用自己的订阅同时运行和管理多个编程 Agent</title>
-<link>https://github.com/stablyai/orca</link>
-<guid isPermaLink="true">https://github.com/stablyai/orca</guid>
-<pubDate>Wed, 16 Dec 2026 22:24:30 +0800</pubDate>
-<category>开发工具</category>
-<description>这个仓库是 Orca，可以用你自己的订阅运行一批 bot，例如 Claude Code、Grok、Codex，提供桌面端、移动端和远程运行。它出现在 12-16 你转发的 @HeLi8866「本周 GitHub 上涨星最猛的 AI 仓库」推文正文第 1 位，帖子说它本周新增 19,479 星。我的判断：仓库目前约 18.9 万星，MIT 许可，TypeScript，创建于 2026 年 3 月 17 日。帖子配图展示了协调者把任务分给 Codex 和 Grok 上的不同 worker 并汇总结果；评论区有人提醒，并行跑完之后最终结果仍需要人来核对。</description>
-</item>
-<item>
-<title>ccch1mneyyy/dsh-Go：dsh-go，把 DeepSeek Harness 装进手机，本机运行或遥控电脑</title>
-<link>https://github.com/ccch1mneyyy/dsh-Go</link>
-<guid isPermaLink="true">https://github.com/ccch1mneyyy/dsh-Go</guid>
-<pubDate>Wed, 16 Dec 2026 22:24:30 +0800</pubDate>
-<category>开发工具</category>
-<description>这个仓库是 dsh-go，把 DeepSeek Harness 装进口袋，可以在手机本机运行，也能遥控电脑。它出现在 12-16 你转发的 @HeLi8866 周榜推文正文第 2 位，帖子说它本周新增 12,530 星。我的判断：仓库目前约 5.9 万星，AGPL-3.0 许可，Dart，创建于 2026 年 10 月 25 日。帖子配图写明需要 Android 8 以上，并注明它不是 DeepSeek 官方应用。AGPL-3.0 对修改后再通过网络提供服务有开源义务，二次开发前需要留意。</description>
-</item>
-<item>
-<title>wrong-nebula/sculta：Sculta，面向 AI Agent 的纯 Rust 3D 建模引擎，提供 CLI 和 MCP 服务</title>
-<link>https://github.com/wrong-nebula/sculta</link>
-<guid isPermaLink="true">https://github.com/wrong-nebula/sculta</guid>
-<pubDate>Wed, 16 Dec 2026 22:24:30 +0800</pubDate>
-<category>开发工具</category>
-<description>这个仓库是 Sculta，一个纯 Rust 的 3D 建模引擎，面向 AI Agent，定位为无头 Blender 的独立替代，支持 B-rep 建模、命令行和 MCP 服务。它出现在 12-16 你转发的 @HeLi8866 周榜推文正文第 3 位，帖子说它本周新增 11,142 星。我的判断：仓库目前约 3.0 万星，GPL-3.0 许可，创建于 2026 年 12 月 2 日。帖子说它仅约 1.7MB，但仓库说明写的是 1.2 MB，两者不一致。GPL-3.0 对分发修改版本有开源要求，集成进商业产品前需要确认。</description>
-</item>
-<item>
-<title>elementalsouls/Claude-BugHunter：给 Claude Code 用的漏洞挖掘与红队技能包</title>
-<link>https://github.com/elementalsouls/Claude-BugHunter</link>
-<guid isPermaLink="true">https://github.com/elementalsouls/Claude-BugHunter</guid>
-<pubDate>Wed, 16 Dec 2026 22:24:30 +0800</pubDate>
-<category>安全逆向</category>
-<description>这个仓库是一个 Claude Code 技能包，用于漏洞挖掘和外部红队工作，包含 87 个技能、17 条斜杠命令，以及从 24 类核心漏洞中整理的 681 种已公开报告模式，另有企业身份和基础设施攻击矩阵。它出现在 12-16 你转发的 @HeLi8866 周榜推文正文第 4 位，帖子说它本周新增 9,864 星。我的判断：仓库目前约 3.9 万星，MIT 许可，Python，创建于 2026 年 5 月 5 日。帖子写的是 85 个 Skills、16 条命令，和仓库说明的 87 个技能、17 条命令不一致。它属于进攻性安全工具，只应在获得授权的测试中使用。</description>
-</item>
-<item>
-<title>microsoft/FreeHand：FreeHand，只保留一个 Bash 工具的极简 Agent 框架</title>
-<link>https://github.com/microsoft/FreeHand</link>
-<guid isPermaLink="true">https://github.com/microsoft/FreeHand</guid>
-<pubDate>Wed, 16 Dec 2026 22:24:30 +0800</pubDate>
+<pubDate>Thu, 17 Dec 2026 00:00:27 +0800</pubDate>
 <category>开源代码</category>
-<description>这个仓库是 FreeHand，把「苦涩的教训」应用到 Agent 框架上：预设工作流对较弱的模型有帮助，但会限制前沿模型，所以它只保留一个 bash 工具、约 200 词的提示词、由模型自己管理的上下文，以及记录上下文、成本和时间的计量器，其余交给模型。它出现在 12-16 你转发的 @HeLi8866 周榜推文正文第 5 位，帖子称它是微软开源的极简 Agent 框架，本周新增 7,602 星。我的判断：仓库在 microsoft 组织下，目前约 1.3 万星，MIT 许可，Python，创建于 2026 年 11 月 17 日。它只给 Agent 一个 bash 工具，意味着执行范围很大，试用时最好放在隔离环境里。</description>
-</item>
-<item>
-<title>morluto/rea：REA，让 AI 从应用行为到原生二进制做逆向分析</title>
-<link>https://github.com/morluto/rea</link>
-<guid isPermaLink="true">https://github.com/morluto/rea</guid>
-<pubDate>Wed, 16 Dec 2026 22:24:30 +0800</pubDate>
-<category>安全逆向</category>
-<description>这个仓库是 REA，主打「逆向一切、重新构想一切」，可以从应用行为一直分析到底层原生二进制。它出现在 12-16 你转发的 @HeLi8866 周榜推文正文第 6 位，帖子说它给 AI 编程助手装上逆向分析能力，本周新增 6,996 星。我的判断：仓库目前约 50.2 万星，MIT 许可，TypeScript，创建于 2026 年 4 月 14 日，是这份榜单里星数最多的仓库之一。逆向分析第三方软件可能涉及软件许可和授权问题，用于自己的项目或获得授权的分析更稳妥。</description>
-</item>
-<item>
-<title>DietrichGebert/ponytail：Ponytail，让 AI 编程助手像资深开发者一样少写代码</title>
-<link>https://github.com/DietrichGebert/ponytail</link>
-<guid isPermaLink="true">https://github.com/DietrichGebert/ponytail</guid>
-<pubDate>Wed, 16 Dec 2026 22:24:30 +0800</pubDate>
-<category>开发工具</category>
-<description>这个仓库是 Ponytail，让 AI Agent 像房间里最「懒」的资深开发者一样思考，主张最好的代码是根本不用写的代码。它出现在 12-16 你转发的 @HeLi8866 周榜推文正文第 7 位，帖子说它专治 AI 编程过度设计、堆代码的毛病，本周新增 6,229 星。我的判断：仓库目前约 21.5 万星，MIT 许可，JavaScript，创建于 2026 年 6 月 12 日，标签包括 agent-skills、claude-code-plugin 和 cursor-rules。它本质上是约束 Agent 行为的规则或技能，效果取决于所用模型和任务，适合在已有项目上对比开启前后的改动大小。</description>
-</item>
-<item>
-<title>HKUDS/Game-Anything：Game-Anything，把学习内容变成可以玩的游戏</title>
-<link>https://github.com/HKUDS/Game-Anything</link>
-<guid isPermaLink="true">https://github.com/HKUDS/Game-Anything</guid>
-<pubDate>Wed, 16 Dec 2026 22:24:30 +0800</pubDate>
-<category>学习教育</category>
-<description>这个仓库是 Game-Anything，口号是「Play Games. Learn Anything」，用游戏化的方式帮助学习。它出现在 12-16 你转发的 @HeLi8866 周榜推文正文第 8 位，帖子说它把枯燥的知识点和学习资料变成可以游玩的互动游戏，本周新增 6,104 星。我的判断：仓库目前约 8,028 星，MIT 许可，JavaScript，创建于 2026 年 12 月 6 日，属于港大数据智能实验室 HKUDS 组织，标签包括游戏化学习、浏览器游戏和游戏生成。它创建才十天左右，功能和稳定性还需要实际试用。</description>
-</item>
-<item>
-<title>heygen-com/hyperframes：HyperFrames，HeyGen 开源的 AI 视频编辑工具，用 HTML 编写并渲染成 MP4</title>
-<link>https://github.com/heygen-com/hyperframes</link>
-<guid isPermaLink="true">https://github.com/heygen-com/hyperframes</guid>
-<pubDate>Wed, 16 Dec 2026 22:24:30 +0800</pubDate>
-<category>设计创作</category>
-<description>这个仓库是 HyperFrames，HeyGen 开源的 AI 视频编辑工具，可以编辑自己的素材，也可以配合 Claude Code、Codex 或免费的 Studio 应用创作和重做视频，写法是编写 HTML、渲染成 MP4。它出现在 12-16 你转发的 @HeLi8866 周榜推文正文第 9 位，帖子说它本周新增 5,454 星。我的判断：仓库目前约 10.9 万星，Apache-2.0 许可，TypeScript，创建于 2026 年 3 月 10 日。它把视频当作网页来写，适合已经在用编程 Agent 的人；渲染依赖浏览器和 FFmpeg 这类工具链，本机环境需要先配好。</description>
-</item>
-<item>
-<title>affaan-m/ECC：ECC，面向 Claude Code、Codex、Cursor 等的 Agent 能力增强系统</title>
-<link>https://github.com/affaan-m/ECC</link>
-<guid isPermaLink="true">https://github.com/affaan-m/ECC</guid>
-<pubDate>Wed, 16 Dec 2026 22:24:30 +0800</pubDate>
-<category>开发工具</category>
-<description>这个仓库是 ECC，一个优化 Agent 框架表现的系统，包含技能、直觉、记忆、安全和研究优先的开发方式，支持 Claude Code、Codex、Opencode、Cursor 等工具。它出现在 12-16 你转发的 @HeLi8866 周榜推文正文第 10 位，帖子说它本周新增 4,713 星。我的判断：仓库目前约 32.4 万星，MIT 许可，JavaScript，创建于 2026 年 1 月 18 日，是榜单中星数最多的项目。这类能力增强集合内容很多，建议先挑和自己工作流相关的部分试用，而不是一次全部启用。</description>
+<description>这个仓库是 macOS 原生阅读软件 Sip（细品）：把 RSS、电子书、播客逐句精听、微信读书划线笔记和英语生词学习整合在一起，并结合 AI 提供双语字幕与辅助阅读。来源是 12-17 你转发的 @vista8 推文，正文里有直链。2026 年 12 月 11 日建库，目前约 189 星，Rust，AGPL-3.0 协议。我的判断：播客「像读书一样点一句听原声做笔记」的切入点很讨巧，但项目仅一周龄且只支持 macOS，Windows 环境下无法直接使用，若要基于它改商用产品需注意 AGPL-3.0 的开源传染要求。</description>
 </item>
 </channel>
 </rss>
