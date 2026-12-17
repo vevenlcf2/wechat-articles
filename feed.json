@@ -2,6 +2,13 @@
   "articles": [
     {
       "account": "南京发布",
+      "title": "杨潮苇，澳门小伙，放弃去清华做博士后，来南京造芯片",
+      "digest": "",
+      "published": 1797513171,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650001746&idx=1&sn=491a2d60749d14494d50eb07e321d71b&chksm=bf73e4b38851582289705f865d9e5032e249a9ed11e86853b59951a7e87e98ffe34777deede4#rd"
+    },
+    {
+      "account": "南京发布",
       "title": "“南京提前过年啦”",
       "digest": "",
       "published": 1797507765,
@@ -20,6 +27,13 @@
       "digest": "",
       "published": 1797501083,
       "url": "https://mp.weixin.qq.com/s?__biz=MzY5NzUwMzg5NQ==&mid=2247530272&idx=1&sn=2abc47abdac8da2c2f9afc6bd1a38dc3&chksm=f56c1461678475e2e73281a2940a99da7a22bdf698d9bdcac232c58baf6cbc6e5ae9b0f98a16#rd"
+    },
+    {
+      "account": "启明星辰集团",
+      "title": "告别“糖葫芦串”模式！启明星辰助力某智慧城市重构网络安全架构",
+      "digest": "",
+      "published": 1797500197,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740532&idx=1&sn=7e546f20d4be898e8dc9e7252ce73d6e&chksm=85381fbc26b3e08f8ebaa995dcfb640ca6f75056050d4e4acaed28b8549513523110a26ab9f6#rd"
     },
     {
       "account": "南京发布",
@@ -134,11 +148,32 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650001306&idx=1&sn=900adad13de0e65f0078b94c18c51168&chksm=bf8c512634d431a3c13233167687998020512db74cc5c7fbce41f6b5aa2c3528c795c8c76cb6#rd"
     },
     {
+      "account": "长亭安全应急响应中心",
+      "title": "【二次更新】NemesIIS 多环境复现与检测处置（CVE-2026-142748）",
+      "digest": "",
+      "published": 1797418321,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493643&idx=2&sn=dedb37fac7958214ebc8b8ceb0cd97e5&scene=58&subscene=0"
+    },
+    {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】Oracle Database 预认证远程代码执行漏洞（CVE-2026-127507）",
+      "digest": "",
+      "published": 1797418321,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493643&idx=1&sn=63077a0c954de57f9b9264c61cedae44&scene=58&subscene=0"
+    },
+    {
       "account": "南京发布",
       "title": "报！南京文旅集团上榜全国20强",
       "digest": "",
       "published": 1797417269,
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650001268&idx=1&sn=49e7ae8def123050f6153b821ae2ec02&chksm=bf05fb793bf0a71e96ac7d5aebf08c72dd174573dbe385163cbf97eb562f86aa7e21dae0c0dc#rd"
+    },
+    {
+      "account": "墨云安全",
+      "title": "未鉴权只是开始：喀秋莎 Gatyusha 是怎么拿下这台 GPU 服务器的",
+      "digest": "",
+      "published": 1797416996,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU5ODE2NDA3NA==&mid=2247497548&idx=1&sn=b4713d504ce6cb6e6f5cdca0bce16339&chksm=ffec9f68ff0d47137e8785426606ce38c240418355fad3c90bb047606bb9742dc6ebc0330760#rd"
     },
     {
       "account": "亚信集团",
@@ -160,6 +195,13 @@
       "digest": "",
       "published": 1797415568,
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481442&idx=1&sn=fa60ae253ef30377574a54e8553fe532&chksm=bfbb4c367ede1a3beb849fcf211a958eee28e6548661117e5d3203952371c2ef82b7ac5e2efc#rd"
+    },
+    {
+      "account": "绿盟科技",
+      "title": "以智制智：绿盟 WAF 构筑 AI 自主渗透防护新防线",
+      "digest": "",
+      "published": 1797415568,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481442&idx=2&sn=cc287a70b690dbad8f056289c3889b00&chksm=bf912d6e0422dad21f05cba44b88c7bdcfce1d297feb8caff1db412963f8afbe6800fbca65cf#rd"
     },
     {
       "account": "南京发布",
@@ -279,6 +321,13 @@
       "digest": "",
       "published": 1797336037,
       "url": "https://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494350&idx=1&sn=c208f76788b0667ed183df6de76ac111&chksm=eadb1f1ebc6c069786b1151bc636963dd8d18a0f82d9593c7d6ae9326c6c08d32549188f253f#rd"
+    },
+    {
+      "account": "启明星辰集团",
+      "title": "🥇🥇🥇🥇🥇",
+      "digest": "",
+      "published": 1797331961,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740521&idx=1&sn=f1ac7f9fbd9a3f440f680477688e44ff&scene=58&subscene=0"
     },
     {
       "account": "南京发布",
@@ -435,11 +484,25 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650000882&idx=1&sn=e371425dfefb73bb109b48a56eb3907d&chksm=bf5e7bb873bcd3628d5ee0fed3278ab43cb1a39db6f431fe410655ec736a6937fd843c29fb88#rd"
     },
     {
+      "account": "启明星辰集团",
+      "title": "启明星辰发布工业垂域安全智能体系统！",
+      "digest": "",
+      "published": 1797240355,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740485&idx=1&sn=deb664887b99f772ecf33cf0f28970e4&chksm=856c07161841ec28ab7354490ed21633b56838eb7c40707b41594b1c5bedb9ef2c313d1f4d06#rd"
+    },
+    {
       "account": "南京发布",
       "title": "恭喜南京这36位老师",
       "digest": "",
       "published": 1797232969,
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650000840&idx=1&sn=6e9e0d15042c3bbd57280c2f9bb7c65f&chksm=bf0dcd84f1d61c931e29b78f66846e0551ba4b303c691b72c94a329775415a0903ddfb250b8e#rd"
+    },
+    {
+      "account": "墨云安全",
+      "title": "亮相 Black Hat Europe！墨云科技喀秋莎Gatyusha展现 AI 安全推理新势力",
+      "digest": "",
+      "published": 1797228983,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU5ODE2NDA3NA==&mid=2247497538&idx=1&sn=96cd0e99edf4eeb3569d20146171dcc8&chksm=ffbd0e7e376a4fac98c747f06d24b98d93f63b770fe4158e7ebea0b0c195719d1aaebd99a389#rd"
     },
     {
       "account": "南京发布",
@@ -778,6 +841,13 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500489&idx=1&sn=d92b2afca1d4c5537cb5541af7470b6f&chksm=e9d83bed5f31e3748a433c25cdc0c12b2a85c01d068c9e88a2ec00b251ed98bc62c15f54c111#rd"
     },
     {
+      "account": "启明星辰集团",
+      "title": "代表性解决方案！启明星辰“银狐”防御方案，构筑产业化攻击一站式防线",
+      "digest": "",
+      "published": 1796984283,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740479&idx=1&sn=a99b24462fc19639b85ef147bd17837a&scene=58&subscene=0"
+    },
+    {
       "account": "南京发布",
       "title": "南京，第17次获得“最具幸福感城市”称号",
       "digest": "",
@@ -804,6 +874,20 @@
       "digest": "",
       "published": 1796979950,
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481419&idx=1&sn=f0c625880c932af0cadba0c74251531e&chksm=bf8b74ce849c2fd0af185f2d7a8c7fecbcb99723e7ff47d835b58b1b86462e493fe3642c4e31#rd"
+    },
+    {
+      "account": "长亭科技",
+      "title": "百万奖池，冠军最高50万！阿里Agent攻防挑战赛报名开启",
+      "digest": "",
+      "published": 1796979304,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390924&idx=2&sn=509ec89746cbf80844bdf4a763348852&chksm=8c90f5ee12ded7e9968c7478c791af7559144c19da10650f1315fbdd7c09c72e20a45b170074#rd"
+    },
+    {
+      "account": "长亭科技",
+      "title": "用 7 个智能体改造安全运营：一家大型工业集团的 AI 落地实践",
+      "digest": "",
+      "published": 1796979304,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390924&idx=1&sn=6287defe8463fab9be642e0b16344bb7&scene=58&subscene=0"
     },
     {
       "account": "南京发布",
@@ -895,6 +979,13 @@
       "digest": "",
       "published": 1796907126,
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650000337&idx=1&sn=18bf56fbb5ba106fd7773c2527c2f2f6&scene=58&subscene=0"
+    },
+    {
+      "account": "墨云安全",
+      "title": "喀秋莎 Gatyusha：业务越权漏洞是怎么挖出来的",
+      "digest": "",
+      "published": 1796896736,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU5ODE2NDA3NA==&mid=2247497522&idx=1&sn=5536329af7739fdef64d44d204915318&scene=58&subscene=0"
     },
     {
       "account": "南京发布",
@@ -1128,6 +1219,13 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650000124&idx=1&sn=4ed04ebcf4ef533680d43643b70d1b7d&chksm=bf8b159c991e9bb75ae62b71bff7f2b29d3c38ce2d1f6125f9a4de2400f403d114201de82364#rd"
     },
     {
+      "account": "长亭安全应急响应中心",
+      "title": "【已复现】Microsoft IIS ASP.NET 远程代码执行漏洞（CVE-2026-142748）",
+      "digest": "",
+      "published": 1796791652,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493610&idx=1&sn=582ba359e4b80b30b12e1b0496079345&chksm=979fd37ac2544026f5e3f626f5110016a7364a2ef418180e67c683396bf8f776cff55ff93ac6#rd"
+    },
+    {
       "account": "南京发布",
       "title": "南京下雪有消息了",
       "digest": "",
@@ -1212,6 +1310,20 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247634037&idx=1&sn=b7b9070cee9a9ba116293d3257853ab4&chksm=fafc81445176aad4fbb360d7aeea68bad1e2edddc8c3b2850a1ab2e81b822ea7f7a8af9ac665#rd"
     },
     {
+      "account": "启明星辰集团",
+      "title": "启明星辰AI安全实践获认可!",
+      "digest": "",
+      "published": 1796724758,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740470&idx=1&sn=3aef7c6df0f00fec189f8c51bf6528e5&chksm=852069dd69cf0832cccd353bee02bb83e74436158d3300a860d5e019d223c7d454a888600021#rd"
+    },
+    {
+      "account": "博智安全科技股份有限公司",
+      "title": "密码产教融合｜博智密安参与南京校院政企沙龙共话产业新局",
+      "digest": "",
+      "published": 1796722670,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MDMwMjE2Mg==&mid=2247507442&idx=1&sn=50062a815f53012cbdd008a9bcd330e4&scene=58&subscene=0"
+    },
+    {
       "account": "南京发布",
       "title": "433名科技副总！拟选派对象公示",
       "digest": "",
@@ -1287,118 +1399,6 @@
       "digest": "",
       "published": 1796698824,
       "url": "https://mp.weixin.qq.com/s?__biz=MzkzNTk3NjA2Mw==&mid=2247488084&idx=3&sn=f4518dfa06327c2c10eb1798bff98f64&chksm=c39520794b2716706162b98fbae5e56a925b953a14dd0ef89f55433bd9052fc862ddf4bd0243#rd"
-    },
-    {
-      "account": "数探局",
-      "title": "网安市场每日重点招标项目（2026.12.7）",
-      "digest": "",
-      "published": 1796698824,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkzNTk3NjA2Mw==&mid=2247488084&idx=2&sn=91ba094b621b775e0758345cf263c04a&chksm=c3917ba2d6113558eb91dcf76b9c2a12652b4898dc79f3ff53aeadb78f24b15c4ef64ea33ce7#rd"
-    },
-    {
-      "account": "数探局",
-      "title": "网安公司每日中标项目（2026.12.7）",
-      "digest": "",
-      "published": 1796698824,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkzNTk3NjA2Mw==&mid=2247488084&idx=1&sn=54b49e444e786751f70f033085270cd5&chksm=c3e654ed76dba028aa39b1d7e3a9838427b60d6cf15f0e437e9026549a35ceae5b8de424da01#rd"
-    },
-    {
-      "account": "安恒信息",
-      "title": "2026全国数字安全行业产教融合共同体大会成功举办",
-      "digest": "",
-      "published": 1796694589,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTE0MjQyMg==&mid=2650654442&idx=1&sn=296fe4dfaebb96f6dd5345afde3fda84&chksm=bf4672bad3413ea4fd3b13a9a6b718a9c1ad407d51c9fd80c2c7df081aedde16cb9a5b88347f#rd"
-    },
-    {
-      "account": "南京发布",
-      "title": "你的公积金可以交物业费了",
-      "digest": "",
-      "published": 1796693569,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2649999950&idx=1&sn=eb7a99b87d15fc7d6ce4464a2d5174c2&scene=58&subscene=0"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "3306 端口裸奔在公网：山东网信 4 起通报，全是低级错误",
-      "digest": "",
-      "published": 1796692515,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494325&idx=1&sn=37009b3102ce6a3f88ecaeaf6d9c94ba&chksm=eac34f50c628eb6520f54d059daa25fd5503fa4df696e739b2abbdc11288513760171261696e#rd"
-    },
-    {
-      "account": "威努特安全网络",
-      "title": "威努特超融合系统解决方案，重塑高速公路数据中心云化架构",
-      "digest": "",
-      "published": 1796688107,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145471&idx=1&sn=8280b1132a1fd504854d3ba932c7a0c6&chksm=81768e7298556dff9b61965dd4bf3f099beef6affe88419a7110d290199123d291b0f9676fe8#rd"
-    },
-    {
-      "account": "数字生命卡兹克",
-      "title": "分享一个我最近玩上瘾的Prompt，一句话把一切优化100倍。",
-      "digest": "",
-      "published": 1796687815,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA==&mid=2647689196&idx=1&sn=e8fbd2230b52bf25f58bc31cf15623f7&chksm=f1ad2e232ddc21e6fbfbb3a3ecdc0e18e518e58155bfae080e4dd4a54e884cacc7d036cb0d5d#rd"
-    },
-    {
-      "account": "南京发布",
-      "title": "三店齐开！南京又一大型超市来了",
-      "digest": "",
-      "published": 1796684622,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2649999949&idx=1&sn=605404ce692a24f3cd6abf28f8a16e12&scene=58&subscene=0"
-    },
-    {
-      "account": "南京发布",
-      "title": "又有全国首店南京开业",
-      "digest": "",
-      "published": 1796653963,
-      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2649994830&idx=1&sn=2f6768e18ca76378ebd00c81c0b37fde&chksm=bfa9b0f792ffe1a922c741914f7008e4b52aa190f19974451cef4b8708ded8c2113b818a2a5f&scene=0&xtrack=1#rd"
-    },
-    {
-      "account": "南京发布",
-      "title": "又有全国首店南京开业",
-      "digest": "",
-      "published": 1796653963,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2649999948&idx=1&sn=c5e86f945b01bb3ae5a7ac9ed2441f66&chksm=bfe940206dbd697107e275954d7561f70b72c0152f001d1dd10fa82478c4f49d12d5b7588057#rd"
-    },
-    {
-      "account": "南京发布",
-      "title": "被低估的“健脑高手”！研究发现：每周吃点，认知受损风险降58%",
-      "digest": "",
-      "published": 1796645051,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2649999947&idx=1&sn=8df922bd49a6e6318a8abdac3556d272&chksm=bf199647caa97a165302cc564b1c15ccf3b3dd12b8dd00066773324613c8b7e3de8b7ab45dc9#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "绿盟科技亮相中国电信2026数智科技生态大会，共话数智新生态",
-      "digest": "",
-      "published": 1796641606,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481387&idx=2&sn=bc9d299dbd7709c17e958840d3e75394&chksm=bf98bd6af9cbdee06856f4ae8269029381a014a598db066d9c72380ca9c80d940729e759721d#rd"
-    },
-    {
-      "account": "绿盟科技",
-      "title": "绿盟科技出席2026中国通信学会学术年会，产学研用协同创新成果获行业权威认可",
-      "digest": "",
-      "published": 1796641606,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481387&idx=1&sn=25bc279f26490d76c52c0d764e9b3574&chksm=bf0fa81ff60aef6c61111d238cde16028a87cd7aa5617f14daa02020ad17377599e543d54ea0#rd"
-    },
-    {
-      "account": "360数字安全",
-      "title": "360发布11月勒索软件态势报告：攻击链走向AI化，供应链、OT 资产成新软肋",
-      "digest": "",
-      "published": 1796639886,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587361&idx=1&sn=4273b4270b873c35253972d80595985c&chksm=9e1830e47ef7831feb3a655af223472162a914e8aba0e1dabf1e80ca4fd6564e25a038512a1c#rd"
-    },
-    {
-      "account": "启明星辰集团",
-      "title": "启明星辰发布天镜AI漏洞挖掘与验证系统！",
-      "digest": "",
-      "published": 1796639260,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3NDQ0MzkzMA==&mid=2651740455&idx=1&sn=a27772cb261ce5383d0f5137d103d34b&scene=58&subscene=0"
-    },
-    {
-      "account": "奇安信集团",
-      "title": "电池巨头因网络攻击全球停产，南京九座工厂亦受影响",
-      "digest": "",
-      "published": 1796639043,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247634025&idx=3&sn=54f1d97f9351d6c4ade7ad54e29d8657&scene=58&subscene=0"
     }
   ]
 }
