@@ -5,20 +5,20 @@
 <link>https://vevenlcf2.github.io/wechat-articles/feedhub.xml</link>
 <description>@vevenlcf3 转发的 X 推文中出现的 GitHub 仓库</description>
 <item>
-<title>Thysrael/Horizon：多平台 AI 新闻雷达，自动筛选去重并生成中英文每日简报</title>
-<link>https://github.com/Thysrael/Horizon</link>
-<guid isPermaLink="true">https://github.com/Thysrael/Horizon</guid>
-<pubDate>Thu, 17 Dec 2026 12:57:42 +0800</pubDate>
+<title>yikart/AiToEarn：开源多平台内容营销 AI Agent，覆盖图文视频生成与自动发布</title>
+<link>https://github.com/yikart/AiToEarn</link>
+<guid isPermaLink="true">https://github.com/yikart/AiToEarn</guid>
+<pubDate>Fri, 18 Dec 2026 23:42:59 +0800</pubDate>
 <category>开源代码</category>
-<description>这个仓库是一个开源 AI 新闻雷达：把 X、Telegram、Reddit、GitHub、Hacker News 和 RSS 多个来源聚到一起，让 AI 自动筛选、打分、去重，并每天输出带事件背景与评论摘要的中英文简报。来源是 12-17 你转发的 @facaishijia 推文，正文里有直链。目前约 16,027 星，Python，MIT 协议。我的判断：星数高且协议宽松，适合自建信息流简报或按需二次开发；实际部署时要提前规划 X/Telegram 抓取凭证的稳定性和每日大模型调用开销。</description>
+<description>这个仓库是开源内容营销 AI Agent 项目 AiToEarn，支持接入抖音、小红书、快手、B站、视频号、公众号及 TikTok、YouTube、X 等国内外 14 个主流平台，把内容生成、定时发布、评论互动与商单任务流程自动化。目前约 30,298 星，TypeScript，MIT 许可。来源是 12-18 你转发的 @wuyi_ai 推文。我的判断：社区体量大且采用 MIT 许可，代码结构值得做自媒体工具链的人拆解复用；但国内平台对自动化批量发布和营销号风控严格，直接跑全自动发帖很容易限流或封号，更适合先用它的内容生成与多端排期模块，发布环节保留人工把关。</description>
 </item>
 <item>
-<title>joeseesun/sip：Sip 细品，macOS 原生 RSS、电子书与播客 AI 阅读软件</title>
-<link>https://github.com/joeseesun/sip</link>
-<guid isPermaLink="true">https://github.com/joeseesun/sip</guid>
-<pubDate>Thu, 17 Dec 2026 00:00:27 +0800</pubDate>
+<title>cyberdaddyleo/workstation-teacher：教师班主任单文件工作台，集成班务管理、互动课件与班级大屏</title>
+<link>https://github.com/cyberdaddyleo/workstation-teacher</link>
+<guid isPermaLink="true">https://github.com/cyberdaddyleo/workstation-teacher</guid>
+<pubDate>Fri, 18 Dec 2026 23:28:06 +0800</pubDate>
 <category>开源代码</category>
-<description>这个仓库是 macOS 原生阅读软件 Sip（细品）：把 RSS、电子书、播客逐句精听、微信读书划线笔记和英语生词学习整合在一起，并结合 AI 提供双语字幕与辅助阅读。来源是 12-17 你转发的 @vista8 推文，正文里有直链。2026 年 12 月 11 日建库，目前约 189 星，Rust，AGPL-3.0 协议。我的判断：播客「像读书一样点一句听原声做笔记」的切入点很讨巧，但项目仅一周龄且只支持 macOS，Windows 环境下无法直接使用，若要基于它改商用产品需注意 AGPL-3.0 的开源传染要求。</description>
+<description>这个仓库是面向班主任和任课老师的离线工作台，单个 index.html 双击即可打开，覆盖课表考勤、9 学科 93 个互动课件模板、AI 辅助批改、成绩分析和 v6.0 新增的 30 种 16:9 班级大屏，数据默认存在本机浏览器。目前约 492 星，HTML，采用作者自定义的「非商业许可协议 1.0」。来源是 12-18 你转发的 @shupeng 推文。我的判断：免安装、抗还原卡的设计非常贴合中小学一线机房环境，开箱即用价值高；使用前要注意两点——浏览器清缓存会丢本地数据，必须定期导出备份，且非商业许可明确禁止任何形式的商用或收费二次分发。</description>
 </item>
 </channel>
 </rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文 · GitHub 仓库</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedhub.xml</link>
+<description>@vevenlcf3 转发的 X 推文中出现的 GitHub 仓库</description>
+<item>
+<title>Thysrael/Horizon：多平台 AI 新闻雷达，自动筛选去重并生成中英文每日简报</title>
+<link>https://github.com/Thysrael/Horizon</link>
+<guid isPermaLink="true">https://github.com/Thysrael/Horizon</guid>
+<pubDate>Thu, 17 Dec 2026 12:57:42 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是一个开源 AI 新闻雷达：把 X、Telegram、Reddit、GitHub、Hacker News 和 RSS 多个来源聚到一起，让 AI 自动筛选、打分、去重，并每天输出带事件背景与评论摘要的中英文简报。来源是 12-17 你转发的 @facaishijia 推文，正文里有直链。目前约 16,027 星，Python，MIT 协议。我的判断：星数高且协议宽松，适合自建信息流简报或按需二次开发；实际部署时要提前规划 X/Telegram 抓取凭证的稳定性和每日大模型调用开销。</description>
+</item>
+<item>
+<title>joeseesun/sip：Sip 细品，macOS 原生 RSS、电子书与播客 AI 阅读软件</title>
+<link>https://github.com/joeseesun/sip</link>
+<guid isPermaLink="true">https://github.com/joeseesun/sip</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:27 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是 macOS 原生阅读软件 Sip（细品）：把 RSS、电子书、播客逐句精听、微信读书划线笔记和英语生词学习整合在一起，并结合 AI 提供双语字幕与辅助阅读。来源是 12-17 你转发的 @vista8 推文，正文里有直链。2026 年 12 月 11 日建库，目前约 189 星，Rust，AGPL-3.0 协议。我的判断：播客「像读书一样点一句听原声做笔记」的切入点很讨巧，但项目仅一周龄且只支持 macOS，Windows 环境下无法直接使用，若要基于它改商用产品需注意 AGPL-3.0 的开源传染要求。</description>
+</item>
+</channel>
+</rss>
