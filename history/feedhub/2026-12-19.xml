@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文 · GitHub 仓库</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedhub.xml</link>
+<description>@vevenlcf3 转发的 X 推文中出现的 GitHub 仓库</description>
+<item>
+<title>opendataloader-project/opendataloader-pdf：面向 AI 场景的本地高速 PDF 转 Markdown 解析器</title>
+<link>https://github.com/opendataloader-project/opendataloader-pdf</link>
+<guid isPermaLink="true">https://github.com/opendataloader-project/opendataloader-pdf</guid>
+<pubDate>Sat, 19 Dec 2026 20:21:53 +0800</pubDate>
+<category>开源代码</category>
+<description>这个仓库是开源 PDF 解析器 OpenDataLoader，主打无需 GPU 和云端 API，在本地高速把 PDF 转成适合 AI 和 RAG 使用的结构化 Markdown，重点处理复杂表格、破损布局和扫描件。目前约 30.6k 星。来源是 12-19 你转发的 @wfg8888 推文。我的判断：社区体量很大，适合放进知识库预处理工具链里试用；但宣传的 100 页/秒和表格还原率在不同版式上差异很大，建议直接拿几份自己常用的中文表格和扫描件 PDF 跑一遍，和 MarkItDown 等方案做实测对比后再替换。</description>
+</item>
+<item>
+<title>THU-MAIC/OpenMAIC：清华团队开源的多智能体互动课堂与教学课件生成平台</title>
+<link>https://github.com/THU-MAIC/OpenMAIC</link>
+<guid isPermaLink="true">https://github.com/THU-MAIC/OpenMAIC</guid>
+<pubDate>Sat, 19 Dec 2026 18:28:42 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库是清华大学团队开源的 OpenMAIC（Open Multi-Agent Interactive Classroom），输入知识点或上传教学资料即可一键生成带多智能体交互的互动课堂、模拟实验、课堂小游戏和随堂测验。目前约 48.0k 星。来源是 12-19 你转发的 @Tanghulu188 推文。我的判断：背靠高校团队且星标体量极高，用来给孩子做课后互动练习或帮老师快速搭公开课课件很有实用价值；如果要拿来对外卖定制课件，重点不在跑通部署，而在按具体教材版本校对知识点准确度并控制生成成本。</description>
+</item>
+<item>
+<title>cn-vhql/StoryCraft：面向 3–5 岁儿童的 AI 故事与插画绘本生成器</title>
+<link>https://github.com/cn-vhql/StoryCraft</link>
+<guid isPermaLink="true">https://github.com/cn-vhql/StoryCraft</guid>
+<pubDate>Sat, 19 Dec 2026 18:28:42 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库是 AI 儿童绘本生成工具 StoryCraft，主要面向 3–5 岁儿童，可根据孩子名字、喜好与日常趣事生成童话故事和配套插画并导出 PDF。目前约 324 星。来源是 12-19 你转发的 @Tanghulu188 推文。我的判断：适合给家里小朋友做定制睡前故事或试水轻量级绘本样张，但项目体量还偏小，AI 绘本最常见的角色形象跨页不一致和排版生硬问题仍需人工挑图微调，打算接单做实体印制前建议先实测完整导出效果。</description>
+</item>
+<item>
+<title>AgentPhone-AI/skills：让 AI Agent 拥有美加手机号并收发短信和语音通话的 Skill 插件</title>
+<link>https://github.com/AgentPhone-AI/skills</link>
+<guid isPermaLink="true">https://github.com/AgentPhone-AI/skills</guid>
+<pubDate>Sat, 19 Dec 2026 18:26:04 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是面向 Claude Code 等 AI Agent 的 AgentPhone Skill 插件，让 Agent 能通过接口申请并使用美国或加拿大手机号进行短信收发与语音通话。目前约 468 星。来源是 12-19 你转发的 @Miduowa 推文。我的判断：把通信能力封装成 Skill 方便 Agent 接验证码和外呼，但把邮箱验证码读取和外部账号注册全自动交给 Agent 存在权限过大风险；尝鲜时建议用独立小号邮箱隔离，并提前验证其号段能否通过目标服务的短信风控。</description>
+</item>
+<item>
+<title>jackwener/Kaze：内置 AI Agent、可复用登录态操作标签页的桌面浏览器</title>
+<link>https://github.com/jackwener/Kaze</link>
+<guid isPermaLink="true">https://github.com/jackwener/Kaze</guid>
+<pubDate>Sat, 19 Dec 2026 18:14:05 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是开源 AI 桌面浏览器 Kaze，基于 Chromium 并内置在独立标签页中工作的 AI Agent，可直接复用用户已登录态自动操作网页、导出数据，并能在付款、发送或删除前征求确认。目前约 393 星，仓库介绍主打 macOS。来源是 12-19 你转发的 @vista8 推文（作者在评论区给出仓库地址）。我的判断：把 Agent 嵌入浏览器复用登录态大幅降低了网页自动化门槛，但浏览器直接持有主账号 Cookie，且项目仍处早期阶段，建议仅在测试环境或只读抓取任务中试用，避免直接挂载核心生产与支付账号。</description>
+</item>
+<item>
+<title>FB208/OpenBidKit_Yibiao：易标投标工具箱，支持标书生成、查重与废标项检查的本地 AI 桌面应用</title>
+<link>https://github.com/FB208/OpenBidKit_Yibiao</link>
+<guid isPermaLink="true">https://github.com/FB208/OpenBidKit_Yibiao</guid>
+<pubDate>Sat, 19 Dec 2026 16:53:23 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是开源桌面端 AI 标书工具「易标投标工具箱」，支持解析长篇招标文件、生成技术方案与商务标、维护本地企业知识库，并提供多份标书查重、废标项核查和逻辑纠错，数据存本机并可接入本地模型或 OpenAI 兼容接口。目前约 3.6k 星。来源是 12-19 你转发的 @0xGky 推文。我的判断：切中了政企招投标最看重的本地数据保密和废标风控痛点，已积累一定用户基础；实际使用时适合用来快速出初稿和做辅助查重，关键商务条款、资质响应和废标红线仍必须由业务人员逐条终审。</description>
+</item>
+<item>
+<title>vbskycn/iptv：支持 IPv4/IPv6 双栈、定时自动测活更新的电视直播源与播放器合集</title>
+<link>https://github.com/vbskycn/iptv</link>
+<guid isPermaLink="true">https://github.com/vbskycn/iptv</guid>
+<pubDate>Sat, 19 Dec 2026 13:44:33 +0800</pubDate>
+<category>日常生活</category>
+<description>这个仓库长期维护国内央视、卫视等电视直播源列表，支持 IPv4/IPv6 双栈访问，每隔数小时自动扫描并剔除失效源，附带台标、节目单以及适配电视盒子、手机和电脑的现成播放器方案。目前约 11.6k 星。来源是 12-19 你转发的 @bitmeowAI 推文。我的判断：持续维护五年且自动测活，是家里闲置电视盒子看直播的高性价比方案；不过公开聚合源难免在晚高峰卡顿或临时失效，建议优先把 m3u 订阅链接填进自己信任的开源播放器，少直接安装来路不明的打包 APK。</description>
+</item>
+<item>
+<title>konlu/VideoHot：面向短视频创作者的 Windows 本地对标监控、离线口播转写与 Obsidian 归档工作台</title>
+<link>https://github.com/konlu/VideoHot</link>
+<guid isPermaLink="true">https://github.com/konlu/VideoHot</guid>
+<pubDate>Sat, 19 Dec 2026 13:42:09 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这个仓库是按 MIT 协议开源的 Windows 桌面工作台 VideoHot，面向视频号等短视频创作者，提供免配环境的一键安装包，可本地监控对标账号、发现起量爆款、离线转写口播文案并标记带货句，再自动归档进 Obsidian。目前约 298 星，MIT 许可。来源是 12-19 你转发的 @Tanghulu188 X 长文。我的判断：精准替代了动辄数千元年费的数据监控与语音转写会员，而且输出直连 Obsidian 方便做选题库；不过这类工具对平台抓取规则变化非常敏感，使用前建议先看最近一次提交和 Issue 反馈，并控制抓取频率避免触发风控。</description>
+</item>
+</channel>
+</rss>

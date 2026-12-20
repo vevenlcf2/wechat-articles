@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedx.xml</link>
+<description>@vevenlcf3 每日转发的 X 推文</description>
+<item>
+<title>毫无保留地分享一下，我用GPT-6.3 Astra复原圆明园的完整工作流。
+https://x.com/i/article/2133769243854557184</title>
+<link>https://x.com/Khazix0918/status/2133770464149623120</link>
+<guid isPermaLink="true">https://x.com/Khazix0918/status/2133770464149623120</guid>
+<pubDate>Sat, 19 Dec 2026 20:33:09 +0800</pubDate>
+<category>设计创作</category>
+<description>这篇 X 长文复盘了作者用 Codex 搭配 GPT-6.3 Astra 写 Python 脚本驱动开源 3D 软件 Blender 复原圆明园的完整工作流，重点讲了如何让 Agent 自主审视迭代、处理大场景性能瓶颈与并行渲染，并给出具体工程踩坑数据——例如把树林动画改为实例化后，Blender 采样阶段内存从 33GB 降到 2GB，以及跨镜头复用工程文件来压缩体积。我的判断：属于少见的大场景 Agent 实战复盘，最有价值的不是「让 AI 建 3D」的噱头，而是模型在百倍规模下暴露的工程与内存问题；如果你平时用 Coding Agent 做复杂自动化，这篇里「先立工程约束再放手生成」的思路很值得借鉴，直接照搬跑大场景则仍需较强本地算力和耐心调优。</description>
+</item>
+<item>
+<title>做AI Agent注意了！！这8 张图直接帮你搞懂生产级 AI Agent 记忆系统。
+
+核心记住四句话：对话历史不是工作记忆，长期记忆不是向量库，召回内容只是数据不是指令，加了记忆必须对照实测。
+
+从架构分层、异步整合、多租户隔离，到遗忘策略与评估监控全画齐了，做 Agent 开发的直接收藏当参考手册。 https://twitter.com/ConsciousRide/status/2133915122292920661</title>
+<link>https://x.com/szw666888/status/2134151106569859131</link>
+<guid isPermaLink="true">https://x.com/szw666888/status/2134151106569859131</guid>
+<pubDate>Sat, 19 Dec 2026 20:22:58 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文引用并配了 8 张架构图，总结生产级 AI Agent 记忆系统的设计要点，核心概括为四句话：对话历史不是工作记忆、长期记忆不是向量库、召回内容只是数据不是指令、加了记忆必须对照实测，并覆盖架构分层、异步整合、多租户隔离、遗忘策略与评估监控。我的判断：四条原则切中当前做 Agent 记忆最容易踩的坑（尤其是把向量检索当全部记忆和忽略召回内容注入风险），适合做 Agent 产品或架构设计时当检查清单翻一遍；落地时不要一口气全套照搬，先按业务场景把工作记忆与长期记忆拆开，并补上带基线对照的评测集。</description>
+</item>
+<item>
+<title>各位，刚有位牛人做了款工具，能把 PDF 瞬间转成非常干净的 Markdown，速度高达 100 页/秒，你敢信？🤯
+
+不需要显卡、不掏 API 费用、也没有那些杂七杂八的解析环节。拿到的就是原始、好用的数据，真爽。
+
+它到底能干嘛？我一条条给你说：
+1️⃣ 表格？提取得很完美，数据一点不丢
+2️⃣ 破损布局？自动修复，烂页面变整齐
+3️⃣ 嵌套数据？结构化清理，不绕弯子
+4️⃣ 扫描稿？乱七八糟直接变可读
+
+跟你说，这可不是小打小闹的升级。它一上线，九成的手动数据清理工作都要被干掉，一夜之间没人再熬夜扒数据。
+
+工具名叫 OpenDataLoader，完全开源，免费拿走。
+
+项目地址：https://github.com/opendataloader-project/opendataloader-pdf</title>
+<link>https://x.com/wfg8888/status/2134160800482750644</link>
+<guid isPermaLink="true">https://x.com/wfg8888/status/2134160800482750644</guid>
+<pubDate>Sat, 19 Dec 2026 20:21:53 +0800</pubDate>
+<category>开源代码</category>
+<description>这条推文推荐了开源 PDF 解析工具 OpenDataLoader（GitHub 约 30.6k 星），主打无需 GPU 和外部 API、本地把 PDF 转成面向 AI 的干净 Markdown，号称速度可达 100 页/秒，并处理复杂表格、破损排版、嵌套结构和扫描件。我的判断：仓库体量已经很成熟，确实值得放进文档入库与 RAG 预处理备选，但「干掉九成手动清理」和「100 页/秒」属于宣传口径，对中文多栏排版、合并单元格表格和低清扫描件的真实还原度，最好拿自己手头的典型 PDF 和 MarkItDown、MinerU 等工具同批盲测再定。</description>
+</item>
+<item>
+<title>FDE这个岗位！
+
+很多人把它理解成「程序员去跟客户聊需求」，这个理解是错的。
+
+FDE的思维里，最核心的一条是：你的交付对象不是代码库，是客户的业务结果。
+
+程序员习惯的思维是先想清楚再动手，需求文档、接口设计、测试用例，一层层往下推。
+
+FDE面对的场景经常是反过来的：客户说不清自己要什么，但能说清自己每天在哪个环节卡住。你得先陪他把问题跑一遍，再决定用什么技术。
+
+第二条思维：能用现成工具解决的，不自己造，客户要一个自动回复，你写一套系统是浪费他的钱；客户要一个能跑三个月的小工具，你按三年架构设计也是浪费他的钱。
+
+第三条思维：把「演示」当成沟通工具。带着AI当场做出原型，比写十页方案更能让客户说清自己要什么。原型不是为了炫技，是为了让客户在你面前改主意。
+
+第四条思维：算清楚这笔账。客户花多少钱、省多少时间、多久能回本。算不出来，这个单子就不该接。
+
+FDE不是更高级的程序员。是换了一套判断标准：从「这个功能怎么实现」，换成「这个客户的问题值不值得用技术解决」。</title>
+<link>https://x.com/yisvin/status/2133939071299031416</link>
+<guid isPermaLink="true">https://x.com/yisvin/status/2133939071299031416</guid>
+<pubDate>Sat, 19 Dec 2026 18:29:27 +0800</pubDate>
+<category>求职</category>
+<description>这条推文拆解了 FDE（前线部署工程师）岗位的四条核心思维：交付对象是客户业务结果而非代码库、能用现成工具绝不重复造轮子、用 AI 现场做原型把「演示」当沟通工具、以及先算清客户花多少钱省多少时间多久回本。我的判断：写得非常到位，其实不仅适用于 FDE，也直接对应 B 端产品经理与 AI 解决方案交付的核心能力——用最小原型快速对齐模糊需求、拿 ROI 过滤伪需求，做企业级项目或接外部定制时可以直接当工作原则对照自查。</description>
+</item>
+<item>
+<title>我发现了一个 AI 时代非常适合闷声发财的赛道 🤫🤫🤫
+
+AI ➕儿童教育 甚至连生产工具都有人帮你开源好了！
+
+这个世界就是一个巨大的信息差，GitHub 上免费开源的东西，换个地方就有人愿意花钱买。
+
+之前我分享过一个案例，小红书一篇不到 500 赞的笔记，靠卖 60 多款课前热身小游戏 PPT，12.9 元一份，居然成交了 1075 单，销售额接近 1.4 万。
+
+今天又刷到了几个 AI 教育方向的开源项目，顺着这个思路，我挑了 3 个普通人可以重点研究的方向。
+
+1、给老师做互动课件
+
+去小红书搜「HTML互动课件」「教师公开课」「课堂互动小游戏」。
+
+很多老师平时上课、参加教学比赛、准备公开课，都需要一些能让学生参与进来的互动课件。
+
+比如拖动图形讲解数学原理、模拟物理实验、课堂随机点名、闯关答题小游戏。
+
+清华团队开源的 OpenMAIC 就可以用来做这类东西。
+
+输入知识点或者上传教学资料，AI 可以生成互动课堂、模拟实验、小游戏和随堂测验。
+
+做成通用合集可以卖虚拟资料，有个性化需求的老师还可以单独接定制。
+
+https://github.com/THU-MAIC/OpenMAIC
+
+2、给宝妈做儿童专属绘本
+
+这个方向我觉得特别适合在小红书做。
+
+去搜「宝宝定制绘本」「幼儿园自制绘本」「AI绘本接单」。
+
+把孩子的名字、喜欢的小动物、生活中的趣事写进故事里，让孩子成为一本童话书的主人公。
+
+幼儿园绘本作业、生日礼物、入园纪念、毕业纪念，都可以是具体的消费场景。
+
+GitHub 上有一个叫 StoryCraft 的开源项目，可以用 AI 生成儿童故事、配套插画，最后导出 PDF。
+
+前期可以先接电子版定制，有订单之后再去 1688 找支持一本起印的厂家做实体书。
+
+https://github.com/cn-vhql/StoryCraft</title>
+<link>https://x.com/Tanghulu188/status/2133891275414020454</link>
+<guid isPermaLink="true">https://x.com/Tanghulu188/status/2133891275414020454</guid>
+<pubDate>Sat, 19 Dec 2026 18:28:42 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这条推文结合小红书卖课前小游戏 PPT 的成交案例，分享了「AI + 儿童教育」信息差变现的两个落地方向，并给出对应开源工具：一是用清华团队的 OpenMAIC 给老师做互动课件与教学小游戏，二是用 StoryCraft 给宝妈定制儿童专属绘本并可对接 1688 一本起印做实体书。我的判断：切入点抓得很准，家长和教师确实有明确付费场景，但工具本身零门槛意味着很快会卷起同质化——真正决定能否出单的不是跑通开源项目，而是选品包装、小红书起号流量和定制交付效率，如果要试水建议先用现成样张测点击和私信转化，别先囤印或大改代码。</description>
+</item>
+<item>
+<title>啊啊啊！！我的 AI 也有自己的美国手机号了！！！🙀
+
+全程就发了一段提示词，让 AI 自己申请，没绑银行卡，也没扣我一分钱！
+
+用的是这个开源项目：AgentPhone Skill。
+
+📱 支持美国、加拿大手机号
+💬 支持收发短信、拨打电话
+🎁 新用户赠送 $5 额度
+💰 号码月租 $3
+💳 无需绑定银行卡
+
+开源地址👇
+https://github.com/AgentPhone-AI/skills
+
+把链接和下面这段提示词一起发给 Muse 或 Dot：
+
+「读取仓库中的 SKILL.md，按照官方流程给你自己申请一个美国手机号。只使用赠送额度，不绑卡、不充值、不自动续费。自行处理有权限访问的邮箱验证码，安全保存 API Key。完成后告诉我手机号、剩余额度和到期时间。」</title>
+<link>https://x.com/Miduowa/status/2134154352369746261</link>
+<guid isPermaLink="true">https://x.com/Miduowa/status/2134154352369746261</guid>
+<pubDate>Sat, 19 Dec 2026 18:26:04 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文介绍了开源项目 AgentPhone Skill（GitHub 约 468 星），并给出一段现成提示词，让 AI Agent 自行申请一个美/加手机号用于收发短信和拨打电话，声称新用户送 5 美元额度、号码月租 3 美元且免绑银行卡。我的判断：给 Agent 补上独立通信通道是个实用思路，但帖内提示词要求把邮箱验证码读取权限和 API Key 申请全交给 Agent 自动跑，安全边界很宽；如果想试用，务必用独立小号邮箱隔离，并确认这类虚拟号段在目标网站的短信验证风控下是否能收码、免费额度用完后号码如何回收。</description>
+</item>
+<item>
+<title>🎼🎄</title>
+<link>https://x.com/MonicaDrie/status/2133882253302255853</link>
+<guid isPermaLink="true">https://x.com/MonicaDrie/status/2133882253302255853</guid>
+<pubDate>Sat, 19 Dec 2026 18:15:38 +0800</pubDate>
+<category>日常生活</category>
+<description>这条推文没有正文说明，只配了「🎼🎄」两个符号和一段 35 秒的圣诞音乐主题短视频。我的判断：属于轻松的节日氛围短视频转发，不涉及工具、方法或行业决策，当成休息时的随手小品在原帖看一眼即可，不用花时间延展整理。</description>
+</item>
+<item>
+<title>一款免费、免注册、主打内置 AI Agent 的桌面浏览器 Kaze。
+
+直接复用登录状态去自动操作网页、导出数据或发内容。
+
+来自 卡比卡比 @jakevin 作品，前几天看他线下演示，实在太强了。
+
+完全基于 Chromium，做了相当多 Agent 友好的优化，能自动根据你的网页浏览行为生成 Skill。
+
+用上就是赚到，开源地址见评论区</title>
+<link>https://x.com/vista8/status/2134110434987024685</link>
+<guid isPermaLink="true">https://x.com/vista8/status/2134110434987024685</guid>
+<pubDate>Sat, 19 Dec 2026 18:14:05 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文推荐了基于 Chromium 的开源桌面浏览器 Kaze（作者在评论区补了仓库 jackwener/Kaze 与官网 kaze.build），主打免费免注册、内置 AI Agent，可直接复用浏览器登录态自动操作网页、导出数据或发布内容，并能根据浏览行为生成 Skill。我的判断：把 Agent 直接做进浏览器并复用登录态确实省去了反复配置鉴权的麻烦，但这类工具直接握着你的网站 Cookie 和会话权限，风险远高于普通插件；加上项目目前仅约 393 星且主打 macOS 体验，试玩时建议先用测试账号或只读任务，涉及发帖、删除、支付等动作务必开启人工确认。</description>
+</item>
+<item>
+<title>能同时让李飞飞和马斯克评论的文章不多见。
+
+硅谷顶级投资人Elad Gil 刚发了一篇预测：《2027 年 AI 将迎来 10 倍加速》。
+李飞飞：每位教育工作者都应该读一读。”
+马斯克：听起来差不多是这样。
+原文专业词很多，但翻成大白话其实只讲了一个让 99% 的人细思极恐的真相——人类正在进入“时间错位”。
+
+现在地球上，其实同时存在着三个平行时空：
+
+0.0001% 的顶尖实验室（活在明年）AI 已经跨过“聊天工具”阶段。实验室里不再是人类一行行写代码升级模型，而是成千上万个 AI 组队干活，甚至开始帮自己造下一代更强的 AI。数学界已经被刷爆，2027 年这股海啸会冲向新药研发、物理、材料和机器人。
+
+1% 的超级行动者（活在今天）他们不造大模型，但把 AI 用到了极致——把 AI 当成随时能拉起的虚拟部门，用 AI 建数据中心、改造传统公司、解前沿难题，效率已经是普通人的十几倍。
+
+99% 的普通人（活在两年前）大部分人还把 AI 当成高级搜索引擎，偶尔聊聊天、润色下邮件，看新闻觉得“AI 也就那样”。
+
+这就是为什么两位大佬同时认同：
+
+马斯克认同是因为他就在 0.0001% 的最前线，亲眼看着 AI 从屏幕里的代码，冲进算力、能源和真实物理世界。
+
+李飞飞喊话教育者，是因为学校往往是社会里反应最慢的一环。如果老师们还在纠结“怎么防学生用 AI 写作业”，而外面的世界已经进入“一人带一支 AI 团队”的时代，教育就会彻底脱节。
+
+AI 的能力是翻倍式暴涨的，但新闻传播和普通人的体感总是慢半拍。
+
+对我们普通人来说，2027 年最大的分水岭，不是你会不会用 AI，而是你继续把它当“聊天机器人”，还是开始学会让它替你干活解决问题。
+
+看懂了这道时间差，你就已经跑在大多数人前面了。</title>
+<link>https://x.com/LongChenNotes/status/2134149344555315440</link>
+<guid isPermaLink="true">https://x.com/LongChenNotes/status/2134149344555315440</guid>
+<pubDate>Sat, 19 Dec 2026 18:12:50 +0800</pubDate>
+<category>行业观察</category>
+<description>这条推文引用并白话解读了硅谷投资人 Elad Gil 的长文《2027 年 AI 将迎来 10 倍加速》以及李飞飞、马斯克的简短回应，把当下拆成「0.0001% 顶尖实验室」「1% 超级行动者」「99% 普通人」三个平行时空，强调 2027 年的分水岭在于把 AI 当聊天工具还是当能干活的虚拟团队。我的判断：这篇属于二次提炼版，情绪节奏和「时间错位」框架抓得挺准，适合快速扫一眼校准认知；但这类解读容易把原文的谨慎假设说成确定结论，具体到「成千上万个 AI 造下一代 AI」的进度，还是以原帖里的保留措辞为准，落到个人行动上就是把日常重复工作逐步改造成可复用的 Agent 工作流。</description>
+</item>
+<item>
+<title>重度使用了几天 GPT 6.3-Astr，有几个暴论。
+1. 单从就业的角度来看，AI 这波冲击下来，国内很大一部分本科教育已经接近失效了。学校还在教学生怎么干活，企业已经在研究怎么把干这些活的人裁掉了。还在读大学的，趁着有大把的时间，多折腾折腾 AI，研究研究怎么搞钱。别等毕业了才发现，自己花了四年时间学习的东西，人家每个月花200美金订阅个模型就能干了。
+
+2. Anthropic 创始人 Dario Amodei 去年预测，AI 可能在未来1—5年内取代一半的初级白领岗位，很多人还觉得他在贩卖焦虑。但是现在呢?
+一个优秀的 Senior Engineer 带着几个 AI Agent，能干掉多少个 Junior Engineer 的工作量？裁员尚且能上新闻，消失的招聘需求连个水花都没有,就业寒冬才刚刚开始。
+
+3. 李彦宏上个月在百度世界大会上说，未来的岗位会逐渐收敛成两类，Builder 和 Seller，一个负责创造，一个负责与人建立连接和信任。百度的观点一定要听的，李总虽然干事不行，但是眼光是真的毒辣。
+对于普通人而言，成为一个优秀的 Seller 比成为一个优秀的 Builder 更有前途。模型厂商每年砸几百亿美元搞研发，随便一次版本更新就可能干掉一批技术创业公司，但它很难顺手把你积累了十年的客户关系也干掉。
+
+4. 国内的 AI 信息差大得离谱。每天泡在 Twitter、GitHub 和各种技术社区里，很容易产生一种全世界都在用 AI Agent 的错觉。实际上很多人对 AI 的认知还停留在用豆包问几个问题。国内大量县城、传统制造业、中小企业，拿现有的技术过去就有一堆生意可以做。等技术普及了，再想低成本获取这些客户就难了。
+
+5. 经常有人问怎么靠 AI 赚钱,
+可以先想想，没有 AI 的时候你靠什么赚钱？手上有没有客户，有没有渠道，有没有一门赚钱的生意？一个年利润100万的生意，靠 AI 把利润做到150万，可能比一个毫无商业经验的人靠 AI 赚到第一个10万容易得多。
+
+6. OpenAI 联合创始人 Sam Altman 早在2021年就写过一篇文章《Moore’s Law for Everything》，里面有一句话。 “Even more power will shift from labor to capital.”
+也就是更多的权力将从劳动者手中转移到资本手中。
+过去一个资本家想赚一百个人的钱，往往需要雇佣几十个人，给他们发工资、交社保，客观上也完成了一部分财富分配。以后一个人加几十个 AI Agent 就能把这件事做了。
+
+科技发展本是造福普通人的，但这里面有一个很容易被忽略的前提，即普通人依然具有不可或缺的劳动价值。
+
+当资本的增殖逐渐摆脱对人类劳动的依赖，普通人还有什么筹码要求资本让渡一部分技术进步带来的收益？</title>
+<link>https://x.com/hhp121222/status/2134116687926657060</link>
+<guid isPermaLink="true">https://x.com/hhp121222/status/2134116687926657060</guid>
+<pubDate>Sat, 19 Dec 2026 18:11:45 +0800</pubDate>
+<category>行业观察</category>
+<description>这条推文结合重度使用 GPT 6.3-Astr 后的体感，抛出六条关于 AI 冲击就业与赚钱的判断：国内部分本科教育滞后、初级白领招聘静默萎缩、普通人做能建立信任的 Seller 比纯做 Builder 更有护城河、国内传统行业仍存在巨大 AI 信息差、用 AI 给已有生意提效比从零靠 AI 赚钱更现实，以及资本相对劳动的议价权进一步扩大。我的判断：虽然作者自称「暴论」，但第 3、4、5 条非常务实——技术迭代很快，客户关系、分发渠道和传统行业里的具体业务痛点反而是更稳的壁垒；对于想找副业或做产品的人，与其追最新模型功能，不如先盘点自己手里已有的行业认知和触达渠道。</description>
+</item>
+<item>
+<title>不得不承认，这位清华教授她是真懂啊…… https://twitter.com/falali2015/status/2133527856349319484</title>
+<link>https://x.com/DottChen/status/2133810603194188226</link>
+<guid isPermaLink="true">https://x.com/DottChen/status/2133810603194188226</guid>
+<pubDate>Sat, 19 Dec 2026 16:56:31 +0800</pubDate>
+<category>行业观察</category>
+<description>这条推文配图并引用了 @falali2015 分享的一段约 62 分钟视频讲座，主讲人为清华大学社科院副院长靳卫萍教授，推主评价她「真懂」。我的判断：原视频长达一小时且被引用帖称信息密度高、转场快，不适合碎片时间硬啃；如果对宏观经济或社会议题感兴趣，建议先从原帖配图和评论区抓核心论点，确认对胃口再抽整段通勤时间听完，不必盲目刷完。</description>
+</item>
+<item>
+<title>招标文件动辄几百页，技术方案、商务标、查重、废标项，一项项核对下来很耗人。
+
+易标投标工具箱（OpenBidKit）是一个桌面端的 AI 标书工具。它能解析招标文件，生成技术方案和商务标，配图和图表也能一起出；企业资料和历史方案可以沉淀进本地知识库，下次接着用。
+
+后期检查也有：多份标书查重、废标项检查、错别字和逻辑问题分析。
+
+数据存在本机，模型可以接 OpenAI 兼容接口，也能用本地模型。
+
+ https://github.com/FB208/OpenBidKit_Yibiao</title>
+<link>https://x.com/0xGky/status/2133840187880800454</link>
+<guid isPermaLink="true">https://x.com/0xGky/status/2133840187880800454</guid>
+<pubDate>Sat, 19 Dec 2026 16:53:23 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文介绍了开源桌面端 AI 标书工具「易标投标工具箱（OpenBidKit）」（GitHub 约 3.6k 星），支持解析几百页招标文件、生成技术方案与商务标及配图、沉淀企业本地知识库，并提供多份标书查重、废标项检查和逻辑纠错，数据存本机并可接本地模型或 OpenAI 兼容接口。我的判断：招投标是典型的长文档强规则场景，本地存储 + 废标项校验踩中了政企客户最在意的数据保密和合规痛点；但招投标对资质、盖章、响应条款要求零容错，这类工具适合用来搭初稿框架和做交叉查漏，绝不能省掉人工逐条复核废标条款。</description>
+</item>
+<item>
+<title>昨天发了这个教程，还是有人反馈不知道怎么实现科学上网。
+
+其实很简单：只需要把设备和家里的WI-FI用线连接起来就行了。
+
+这样的话，家里人可以继续上内网不受干扰。
+
+而你就可以在不用小火箭的情况下，自由上外网了，设备也不会被检测出在使用VPN。
+
+如果出门的话，就连上充电宝随身携带就行了，非常方便。</title>
+<link>https://x.com/Jamesmv49/status/2133787535306350834</link>
+<guid isPermaLink="true">https://x.com/Jamesmv49/status/2133787535306350834</guid>
+<pubDate>Sat, 19 Dec 2026 16:53:00 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文是作者对前一天「OpenWrt 便携路由器 + Passwall2 全屋科学上网」教程的补充，说明只需用网线把便携路由器连上家里主路由，就能做到家人照常走国内网不受影响、自己设备免装客户端直连外网，出门还能插充电宝随身带。我的判断：用独立旁路/便携 OpenWrt 路由隔离代理流量确实比在每台手机电脑装客户端更省心，也不影响家人日常上网；不过推文里说的「设备不会被检测出使用 VPN」只针对本机客户端层面，并不等于网络出口零特征，真正部署时仍要考虑固件安全更新、节点稳定性以及合规使用边界。</description>
+</item>
+<item>
+<title>🚨🤯 BUGATTI A INVENTÉ LA TÉLÉVISION LA PLUS FOLLE DU MONDE.
+
+Oubliez votre téléviseur accroché au mur. Bugatti vient de repousser les limites du luxe avec un écran qui ressemble davantage à un objet de science-fiction qu'à une télévision. 🤯
+
+🇫🇷 BUGATTI N1, EN COLLABORATION AVEC C SEED :
+
+📺 Écran géant MicroLED 4K jusqu'à 137 pouces.
+
+⚡ Déploiement motorisé spectaculaire en quelques secondes.
+
+🔄 Rotation à 180° pour orienter l'écran.
+
+🔊 Système audio intégré.
+
+💎 Une fois éteint, l'écran disparaît dans une sculpture design qui pourrait trôner dans un palace.
+
+Ce n'est plus du home cinéma. C'est du spectacle technologique !
+
+Et avec Bugatti, évidemment, on ne parle pas d'un équipement destiné à monsieur Tout-le-Monde.
+
+Alors, génie technologique ou délire absolu de milliardaire ?
+
+#Bugatti #Technologie</title>
+<link>https://x.com/brain_stimulus/status/2133809751083385130</link>
+<guid isPermaLink="true">https://x.com/brain_stimulus/status/2133809751083385130</guid>
+<pubDate>Sat, 19 Dec 2026 16:49:57 +0800</pubDate>
+<category>设计创作</category>
+<description>这条法语推文展示了一款布加迪（Bugatti）与 C SEED 联合推出的超豪华折叠电视 Bugatti N1：最高 137 英寸 4K MicroLED 屏幕、电动数秒展开、支持 180 度旋转和内置音响，关机后折叠收进雕塑底座里。我的判断：属于典型的奢侈品工业设计与机械结构秀，面向极少数豪宅买家而非普通消费电子市场，当成工业设计和机械折叠灵感的视觉参考看看就好。</description>
+</item>
+<item>
+<title>家里电视盒子吃灰的，这个能让它重新看上直播。
+
+一个维护了 5 年、11465 星的开源直播源项目，央视卫视几千个频道，免费无广告。
+
+每 6 小时自动扫描更新，失效的源自己换掉
+国内直连，不用折腾网络
+电视盒子、手机、电脑都能用
+带台标和节目单，看着像正经电视
+不想折腾的，仓库里有现成的直播电视 App 直接下载
+
+用法一句话：把仓库里的直播源链接复制到播放器里，打开就能看。源是网上公开收集的，个别频道偶尔失效很正常，等它下一轮自动更新就好。
+
+仓库：http://github.com/vbskycn/iptv
+
+#开源项目</title>
+<link>https://x.com/bitmeowAI/status/2133871967354990937</link>
+<guid isPermaLink="true">https://x.com/bitmeowAI/status/2133871967354990937</guid>
+<pubDate>Sat, 19 Dec 2026 13:44:33 +0800</pubDate>
+<category>日常生活</category>
+<description>这条推文推荐了维护 5 年、约 1.16 万星的开源电视直播源项目 vbskycn/iptv，整合央视和卫视等大量频道，支持 IPv4/IPv6 双栈、每 6 小时自动检测更新失效源并附带台标、节目单和现成电视 App，把直播源链接填进播放器即可在电视盒子、手机或电脑观看。我的判断：仓库长期在更且有自动测活，给家里吃灰的电视盒子救急很实用；但公开抓取的直播源天然不稳定，热门时段卡顿或频道临时失效是常态，安装仓库里打包的第三方 APK 前也最好只用正规播放器加载 m3u 源更稳妥。</description>
+</item>
+<item>
+<title>我开源了一个价值年费 2988 的视频号爆款对标拆解工作台，免部署0元用（附保姆级教程）
+https://x.com/i/article/2132478751254736896</title>
+<link>https://x.com/Tanghulu188/status/2132793421832302981</link>
+<guid isPermaLink="true">https://x.com/Tanghulu188/status/2132793421832302981</guid>
+<pubDate>Sat, 19 Dec 2026 13:42:09 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这篇 X 长文发布并附教程介绍了作者按 MIT 协议开源的 Windows 桌面软件 VideoHot（GitHub 约 298 星），用来替代付费的视频号数据监控会员与语音转写服务：本地盯对标账号、抓刚起量的爆款视频、离线把口播转成文字并标出带货句，再归档进 Obsidian，配合之前的 Story Studio 形成从扒稿到出片的流程。我的判断：直接打中做短视频/带货创作者「每天手工盯号扒口播」的高频痛点，且是免配环境的 MIT 开源安装包，上手成本很低；但视频号数据抓取高度依赖平台接口和页面结构，后续维护频率是关键变量，拿它当日常选题拆解辅助很值，同时注意控制抓取频次以免触发账号风控。</description>
+</item>
+</channel>
+</rss>
