@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文 · GitHub 仓库</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedhub.xml</link>
+<description>@vevenlcf3 转发的 X 推文中出现的 GitHub 仓库</description>
+<item>
+<title>shaxiu/XianyuAutoAgent：闲鱼 AI 自动客服与智能议价机器人</title>
+<link>https://github.com/shaxiu/XianyuAutoAgent</link>
+<guid isPermaLink="true">https://github.com/shaxiu/XianyuAutoAgent</guid>
+<pubDate>Tue, 22 Dec 2026 22:44:45 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这个仓库是闲鱼平台的 AI 值守客服系统：用大模型自动回复买家消息，把完整聊天记录作为上下文，按意图把对话分给议价、技术或默认客服几个「专家」，议价时按阶梯降价策略出价，输入句号可以切换成人工接管。默认使用通义千问，需要自己填模型 API Key 和闲鱼网页端 Cookie。我的判断：目前约 10,122 星，Python，GPL-3.0。最近一次推送是 2026 年 6 月 10 日，已经半年没有更新；README 写明仅供学习交流，并提示项目可能随时停止更新或删除。它通过 Cookie 模拟网页端收发消息，属于非官方自动化，有账号风控风险，只适合拿小号做技术研究。</description>
+</item>
+<item>
+<title>Usagi-org/ai-goofish-monitor：闲鱼多任务监控与 AI 筛选捡漏系统</title>
+<link>https://github.com/Usagi-org/ai-goofish-monitor</link>
+<guid isPermaLink="true">https://github.com/Usagi-org/ai-goofish-monitor</guid>
+<pubDate>Tue, 22 Dec 2026 22:44:45 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这个仓库用 Playwright 加 AI 监控闲鱼商品：可以同时跑多个任务，每个任务单独设置关键词、价格、包邮、发布时间和省市区筛选，再用支持图片输入的多模态模型分析商品是否符合需求，命中后通过 ntfy、企业微信、Bark、Telegram 等渠道推送。带网页管理后台，支持多账号和代理轮换、Cron 定时，可用 Docker 部署，也有 Windows 一键安装包。我的判断：目前约 22,706 星，Python，MIT 协议，12 月 18 日还有推送，是三个闲鱼项目里维护最活跃的。它需要配置 AI 模型 Key 和闲鱼登录态，频繁抓取可能触发平台限制；另外网页后台默认账号密码是 admin/admin123，部署后要马上改掉，也不要暴露到公网。</description>
+</item>
+<item>
+<title>GuDong2003/xianyu-auto-reply-fix：闲鱼多账号智能客服、自动发货与网页管理后台</title>
+<link>https://github.com/GuDong2003/xianyu-auto-reply-fix</link>
+<guid isPermaLink="true">https://github.com/GuDong2003/xianyu-auto-reply-fix</guid>
+<pubDate>Tue, 22 Dec 2026 22:44:45 +0800</pubDate>
+<category>赚钱渠道</category>
+<description>这个仓库是基于 FastAPI、SQLite 和 Playwright 的闲鱼管理系统：支持多用户、多账号管理，关键词回复、默认回复、指定商品回复和 AI 自动回复，还能按文本、批量数据、API、图片等方式自动发货，并带商品管理、订单管理、消息通知、日志监控和 Docker 部署。我的判断：目前约 3,246 星，Python，AGPL-3.0，12 月 21 日仍有推送，更新积极。README 明确写着「仅供学习研究使用」，并提醒默认管理员密码和 JWT 密钥必须修改，VNC 端口不要暴露到公网。它托管的是闲鱼账号 Cookie，还涉及自动发货，一旦后台被入侵或账号被平台判定为违规，损失的是真实店铺，正式使用前要认真评估风险。</description>
+</item>
+<item>
+<title>Graphify-Labs/graphify：把代码库和文档变成可查询知识图谱的编程 Agent 技能</title>
+<link>https://github.com/Graphify-Labs/graphify</link>
+<guid isPermaLink="true">https://github.com/Graphify-Labs/graphify</guid>
+<pubDate>Tue, 22 Dec 2026 22:41:39 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库把代码库以及其中的文档、SQL 结构、配置和 PDF 转成一张可查询的知识图谱，主要以 /graphify 技能的形式在 Claude Code、Cursor、Codex、Gemini CLI 里使用。代码用 tree-sitter 在本地做语法树解析，不调用大模型；每条关系都会标注是直接提取还是推断得出；它不用向量库，而是让 Agent 沿图去查依赖和关联。我的判断：目前约 164,003 星，Python，Apache-2.0，12 月 20 日有推送，项目方是 YC S26 的 Graphify Labs，成熟度和活跃度都很高。README 的隐私说明写得清楚：纯代码可以完全离线处理，也没有遥测；但文档、PDF、图片会发送给所选的大模型服务，对代码保密有要求时可以加 --code-only 或改用本地 Ollama。适合大型代码库上手前先建立整体认识，具体能省多少上下文要自己测。</description>
+</item>
+</channel>
+</rss>
