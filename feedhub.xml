@@ -5,20 +5,20 @@
 <link>https://vevenlcf2.github.io/wechat-articles/feedhub.xml</link>
 <description>@vevenlcf3 转发的 X 推文中出现的 GitHub 仓库</description>
 <item>
-<title>Christ9038/Ydisks-Xianyu-Helper：基于 Go 与 React 的闲鱼多账号自动发货与消息回复系统</title>
-<link>https://github.com/Christ9038/Ydisks-Xianyu-Helper</link>
-<guid isPermaLink="true">https://github.com/Christ9038/Ydisks-Xianyu-Helper</guid>
-<pubDate>Wed, 23 Dec 2026 12:39:56 +0800</pubDate>
-<category>开源代码</category>
-<description>这个仓库是面向闲鱼卖家的自托管后台，基于 Go 1.26、React 19 和 PostgreSQL 17，提供多账号管理、AI 客服、批量上架、自动发货、每日擦亮和卡密库存管理。来源是 12-23 你转发的 @grgerwcwetwet 推文，正文里有仓库直链。当前约 3,028 星，Apache-2.0 协议。我的判断：适合有闲鱼虚拟商品发货需求的人做自动化参考，但仓库声明未获闲鱼或阿里官方授权，存在平台风控与接口失效风险；上生产前建议只用小号验证，并做好卡密与订单备份。</description>
+<title>forguse/ref-to-pptx-skill：Ref-to-PPTX，参考视觉风格生成并质检可编辑 PPTX 的智能体 Skill</title>
+<link>https://github.com/forguse/ref-to-pptx-skill</link>
+<guid isPermaLink="true">https://github.com/forguse/ref-to-pptx-skill</guid>
+<pubDate>Thu, 24 Dec 2026 23:00:34 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是面向 Codex 等 Agent 客户端的演示文稿 Skill：支持上传 PPT 模板、PDF 或截图作为视觉参考，自动拆解配色字体与排版、优先生成高难度页的 HTML 预览做逐页质检，再经由 PPT Master 6.9+ 导出并核验可编辑 PPTX。来源是 12-24 你转发的 @gshota666 推文，正文里有仓库直链。当前约 1,069 星，Python，MIT 协议。我的判断：把「风格拆解—HTML 预览—导出复检」做成标准闭环，能有效减少 AI 做长 PPT 偷懒跑版的问题，MIT 协议也方便团队改造；但运行时依赖 Python 3.12+、Node.js 20+、本机浏览器及 PPT Master 依赖包，建议先用 setup.py --check 确认本地环境齐全后再投入正式汇报。</description>
 </item>
 <item>
-<title>cathrynlavery/diagram-design：面向 AI 编程工具的开源图表设计 Skill，输出单文件 HTML+SVG</title>
-<link>https://github.com/cathrynlavery/diagram-design</link>
-<guid isPermaLink="true">https://github.com/cathrynlavery/diagram-design</guid>
-<pubDate>Wed, 23 Dec 2026 12:38:46 +0800</pubDate>
+<title>CherryLover/webxtract-chrome：基于 webxtract 的本地网页正文一键提取 Chrome 插件与 CLI</title>
+<link>https://github.com/CherryLover/webxtract-chrome</link>
+<guid isPermaLink="true">https://github.com/CherryLover/webxtract-chrome</guid>
+<pubDate>Thu, 24 Dec 2026 22:48:45 +0800</pubDate>
 <category>开发工具</category>
-<description>这个仓库是面向 Claude Code、Codex、Cursor、GitHub Copilot 等工具的开源图表 Skill，支持 54 种图表类型，能匹配网站品牌配色与字体，输出独立的 HTML+SVG 文件，也支持从 Mermaid、draw.io、Excalidraw、PlantUML 导入重排并导出 PNG/SVG。来源是 12-23 你转发的 @wfg8888 推文，正文里有仓库直链。当前约 83,788 星，MIT 协议。我的判断：成熟度和社区认可度都很高，MIT 协议也方便直接用在日常产品方案和文档里；可以通过 npx skills add 快速装到 Cursor 里，先拿一张现有架构图测下中文排版与导出效果。</description>
+<description>这个仓库是一款本地运行的 Chrome 扩展与配套命令行工具：基于轻量机器学习模型 webxtract，一键提取当前网页正文并自动复制为 Markdown 或 JSON，保留图片、表格、代码块和公式，剔除导航分享等杂项，且网页内容不上传任何服务器，还支持用命令行调用本机已登录的 Chrome 抓取页面。来源是 12-24 你转发的 @Ka0322Ka 推文，正文里有仓库直链。当前约 18 星，JavaScript，MIT 协议。我的判断：纯本地运行加上 CLI 控制已登录浏览器，很适合日常资料剪藏和配合本地知识库使用；但仓库 12 月 22 日才建立、尚未上架 Chrome 商店，需要 Node.js 20+ 本地编译后以开发者模式加载，开启命令行控制权限前建议先粗看一遍 cli 目录代码。</description>
 </item>
 </channel>
 </rss>
