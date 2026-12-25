@@ -4,21 +4,5 @@
 <title>X 推文 · GitHub 仓库</title>
 <link>https://vevenlcf2.github.io/wechat-articles/feedhub.xml</link>
 <description>@vevenlcf3 转发的 X 推文中出现的 GitHub 仓库</description>
-<item>
-<title>forguse/ref-to-pptx-skill：Ref-to-PPTX，参考视觉风格生成并质检可编辑 PPTX 的智能体 Skill</title>
-<link>https://github.com/forguse/ref-to-pptx-skill</link>
-<guid isPermaLink="true">https://github.com/forguse/ref-to-pptx-skill</guid>
-<pubDate>Thu, 24 Dec 2026 23:00:34 +0800</pubDate>
-<category>开发工具</category>
-<description>这个仓库是面向 Codex 等 Agent 客户端的演示文稿 Skill：支持上传 PPT 模板、PDF 或截图作为视觉参考，自动拆解配色字体与排版、优先生成高难度页的 HTML 预览做逐页质检，再经由 PPT Master 6.9+ 导出并核验可编辑 PPTX。来源是 12-24 你转发的 @gshota666 推文，正文里有仓库直链。当前约 1,069 星，Python，MIT 协议。我的判断：把「风格拆解—HTML 预览—导出复检」做成标准闭环，能有效减少 AI 做长 PPT 偷懒跑版的问题，MIT 协议也方便团队改造；但运行时依赖 Python 3.12+、Node.js 20+、本机浏览器及 PPT Master 依赖包，建议先用 setup.py --check 确认本地环境齐全后再投入正式汇报。</description>
-</item>
-<item>
-<title>CherryLover/webxtract-chrome：基于 webxtract 的本地网页正文一键提取 Chrome 插件与 CLI</title>
-<link>https://github.com/CherryLover/webxtract-chrome</link>
-<guid isPermaLink="true">https://github.com/CherryLover/webxtract-chrome</guid>
-<pubDate>Thu, 24 Dec 2026 22:48:45 +0800</pubDate>
-<category>开发工具</category>
-<description>这个仓库是一款本地运行的 Chrome 扩展与配套命令行工具：基于轻量机器学习模型 webxtract，一键提取当前网页正文并自动复制为 Markdown 或 JSON，保留图片、表格、代码块和公式，剔除导航分享等杂项，且网页内容不上传任何服务器，还支持用命令行调用本机已登录的 Chrome 抓取页面。来源是 12-24 你转发的 @Ka0322Ka 推文，正文里有仓库直链。当前约 18 星，JavaScript，MIT 协议。我的判断：纯本地运行加上 CLI 控制已登录浏览器，很适合日常资料剪藏和配合本地知识库使用；但仓库 12 月 22 日才建立、尚未上架 Chrome 商店，需要 Node.js 20+ 本地编译后以开发者模式加载，开启命令行控制权限前建议先粗看一遍 cli 目录代码。</description>
-</item>
 </channel>
 </rss>

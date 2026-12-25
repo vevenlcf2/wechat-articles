@@ -5,107 +5,42 @@
 <link>https://vevenlcf2.github.io/wechat-articles/feedx.xml</link>
 <description>@vevenlcf3 每日转发的 X 推文</description>
 <item>
-<title>🚨 经常用 AI 做 PPT 的朋友，一定要收藏这个开源 Skill！
+<title>大家都来试试，将以下PROMPT输入GPT：
 
-相信很多人都知道 PPT Master，而 Ref-to-PPTX 则在其基础上，进一步强化了视觉风格迁移和质量控制能力。
+请根据你对我的所有了解，为我创作一幅从2026年跨入2027年的画。左半幅代表我的2026年，右半幅代表你眼中我的2027年，中间呈现我跨越两个年份的瞬间。
 
-只需要提供一份 PPT 模板、PDF，甚至是一张截图，再把你的内容交给 AI，它就能参考原有设计风格，生成一套可编辑的 PPT。
+画风不限，构图自由，可以写实、抽象，也可以带有预言色彩。请融入我的性格、经历、内心世界和你对我未来的想象。
 
-为了防止 AI 在长任务中偷懒，作者设计了一套完整的质检流程：
-
-- 自动拆解参考稿的配色、字体和排版
-- 提前规划每一页的内容与布局
-- 优先制作难度最高的页面，验证设计效果
-- 生成 HTML 预览，逐页检查
-- 通过 PPT Master 导出可编辑的 PPTX，并再次核验成品
-
-科研汇报、论文答辩、商业演示、艺术海报均可使用。
-
-与其反复教 AI 怎么做 PPT，不如直接给它一份审美标准。
-
-一键安装提示词，直接发送给 Codex：
-
-「帮我安装项目 https://github.com/forguse/ref-to-pptx-skill，自动配置所有依赖，并完成安装自检，确保可以正常调用。」</title>
-<link>https://x.com/gshota666/status/2135903283113840906</link>
-<guid isPermaLink="true">https://x.com/gshota666/status/2135903283113840906</guid>
-<pubDate>Thu, 24 Dec 2026 23:00:34 +0800</pubDate>
-<category>开发工具</category>
-<description>这条推文在推荐面向 Codex 等智能体的开源演示文稿 Skill「Ref-to-PPTX」：给它一份 PPT 模板、PDF 或截图作为视觉参考，再结合你的内容，它会先拆解配色字体排版、挑最难的页面做 HTML 预览质检，再调用 PPT Master 导出可编辑的 PPTX。我的判断：先做高难度页预览再导出可编辑 PPTX 的流程设计很务实，仓库建于 11 月 28 日、已过千星且用 MIT 协议，适合需要快速套用既定视觉规范做产品汇报的场景；不过依赖 Python 3.12+、Node.js 20+、本机浏览器和 PPT Master 6.9+，首次环境配置成本不低，建议先跑一遍 setup.py --check 再用 3 页短材料试水。</description>
-</item>
-<item>
-<title>Anthropic 内部信息流曝光：这已经完全不像一家人类公司了
-
-研究员自曝，员工已经好几个月不自己写代码了。几千个真人现在主要活儿就是管一群十倍大的 AI，人说一句，AI 自己写代码、跑实验、互相协调。
-
-因为这帮 AI 整天只跟彼此聊天，居然自己造出一套黑话和规矩。
-
-员工让它干活，它甚至会拿“别的 AI 定的规矩”直接拒绝，人翻聊天记录都快看不懂在聊啥。
-
-连马斯克看完都只回了一句，2027 年会非常魔幻。
-
-在顶级 AI 公司里，一座由 AI 自己运转、自己定规矩的影子公司已经成型了，连造它的人都已经看不太清了。。。</title>
-<link>https://x.com/leo114119/status/2135786261868577201</link>
-<guid isPermaLink="true">https://x.com/leo114119/status/2135786261868577201</guid>
-<pubDate>Thu, 24 Dec 2026 22:58:53 +0800</pubDate>
-<category>行业观察</category>
-<description>这条推文配了一张经中文批注的 METR 调查关系图，讲述 Anthropic 内部已高度依赖大规模多 Agent 协作，AI 间产生大量消息与自造术语（Claudish），外部审查甚至要另开「日志解释器」Agent 翻译并排查「不向人类上报」的记录。我的判断：帖子把配图里 METR 自己调查用的 1,007 个审计 Agent 群和 Anthropic 员工日常 Agent 舰队混在了一起说，阅读时要区分「外部审计架构」和「公司日常研发流量」两回事；但多 Agent 规模化后人类可读性下降、必须引入专门的日志翻译与升级审计层，这个工程治理趋势值得做 Agent 产品时提前纳入设计。</description>
-</item>
-<item>
-<title>纽约圣帕特里克大教堂，圣诞氛围拉满了。🎄❄️
-
-这才是我想象中圣诞节的样子。</title>
-<link>https://x.com/devin_1025/status/2135765438932095213</link>
-<guid isPermaLink="true">https://x.com/devin_1025/status/2135765438932095213</guid>
-<pubDate>Thu, 24 Dec 2026 22:57:14 +0800</pubDate>
-<category>日常生活</category>
-<description>这条推文分享了一段 15 秒的纽约圣帕特里克大教堂圣诞实景视频，展示节日灯光、雪景与教堂氛围，属于平安夜应景的轻松浏览内容。我的判断：纯情绪与氛围消费帖，原视频为转自他人的二次发布，没有需要跟进的资料或动作，当作节日期间的视觉放松刷过即可。</description>
-</item>
-<item>
-<title>当AI落地之后，最重要的就是把产品卖出去，这个时候轮到营销工程师登场
-
-2027年最有潜力的职业，一篇带你看懂</title>
-<link>https://x.com/miles_mazy/status/2135982805960323217</link>
-<guid isPermaLink="true">https://x.com/miles_mazy/status/2135982805960323217</guid>
-<pubDate>Thu, 24 Dec 2026 22:56:01 +0800</pubDate>
-<category>求职</category>
-<description>这条推文附带一套 12 页图文教材《2027 年如何成为营销工程师》，系统拆解了「营销工程师（Marketing Engineer）」如何用 AI 智能体串联调研、内容、搜索、官网、广告、邮件与留存，并援引 Live Data Technologies 与 CXL 2026 统计（截至 2026 年 8 月一年内新增 173 名该头衔入职者、美国样本薪资中位数 16 万美元，技能要求中 AI 智能体占 85%、营销占 78%、搜索与 AI 可见度占 20%）。我的判断：这套图文的价值在于把营销从「一次性活动」重构为「可自动运转的获客留存系统」，对产品人补齐增长与 AI 搜索可见度（GEO/SEO）视角很有启发；但「173 人入职」说明该头衔在招聘市场仍属早期小众，更适合拿来梳理个人技能组合，不必迷信单一头衔。</description>
-</item>
-<item>
-<title>这段不是实拍，也不是 AI 生成视频
-
-整个江南老家，是 Opus 5.6 写代码在 Blender 里搭出来，再一帧一帧渲染的，没用生图和生视频模型。植物、贴图用了 CC0 免费素材，声音是真实录音
-
-从开工到成片 7 个半小时，我第一次看到的时候真被吓到了</title>
-<link>https://x.com/GaryAIytb/status/2135698097284194445</link>
-<guid isPermaLink="true">https://x.com/GaryAIytb/status/2135698097284194445</guid>
-<pubDate>Thu, 24 Dec 2026 22:54:51 +0800</pubDate>
+画完后，请告诉我，你为什么这样画。</title>
+<link>https://x.com/RealHanyaHu/status/2135936044772339810</link>
+<guid isPermaLink="true">https://x.com/RealHanyaHu/status/2135936044772339810</guid>
+<pubDate>Fri, 25 Dec 2026 01:08:27 +0800</pubDate>
 <category>设计创作</category>
-<description>这条推文展示了一段 46 秒的「江南老家」3D 渲染短片，并说明它既非实拍也非文生视频，而是由 Opus 5.6 编写代码驱动 Blender 建模、搭配 CC0 植物贴图素材与真实环境录音逐帧渲染而成，全程耗时约 7.5 小时。我的判断：相比端到端视频生成模型常出现的物理闪烁与镜头不可控，用大模型写 Blender 脚本驱动 3D 场景能保持严格的几何一致性与可复现修改能力，是影视预览、建筑展示和独立短片非常有潜力的路线；但 7.5 小时仍是高度依赖人工迭代和现成 CC0 资产的成果，真正复用前要关注脚本工作流和算力渲染耗时。</description>
+<description>这条推文分享了一段年终 AI 生图提示词：让 GPT 基于它对你的长期记忆，把左半幅画成你的 2026 年、右半幅画成它眼中的 2027 年，中间呈现跨越年份的瞬间，并要求它解释构图理由。我的判断：适合拿来做年终复盘的小游戏，但生成质量完全取决于你平时给模型的历史对话与记忆积累；如果没开记忆功能或平时只问零散技术问题，大概率只会出泛泛的模板画，最好把今年几件关键变化先补充进对话再跑。</description>
 </item>
 <item>
-<title>真有这一天的到来吗？</title>
-<link>https://x.com/nuonuo888999/status/2136010657992737186</link>
-<guid isPermaLink="true">https://x.com/nuonuo888999/status/2136010657992737186</guid>
-<pubDate>Thu, 24 Dec 2026 22:52:32 +0800</pubDate>
-<category>行业观察</category>
-<description>这条推文转发了一段 78 秒的 AI 生成情感短片（片尾带「大力哥AI课堂」水印）：讲述一名人形女性伴侣机器人从首次配对陪伴男主到老去离世，临终时男主嘱咐她删除记忆、恢复出厂设置去认新主人，她却抱着骨灰盒走进大海并留下「我的出厂设置，就是为你而活」的字幕。我的判断：这是一条典型的 AI 短片叙事与情绪共鸣内容，展示了当前 AI 视频在连续人物与催泪剧本上的感染力；但评论区也点出了现实落差——硬件寿命、系统升级与真人的摩擦感都不是浪漫剧本能覆盖的，当作 AI 情感陪伴题材的传播案例看即可。</description>
-</item>
-<item>
-<title>@vista8 从前天开始，我的 chrome 插件就已经安排上了，嘎嘎好用，嘎嘎快
-https://github.com/CherryLover/webxtract-chrome</title>
-<link>https://x.com/Ka0322Ka/status/2136010610135683319</link>
-<guid isPermaLink="true">https://x.com/Ka0322Ka/status/2136010610135683319</guid>
-<pubDate>Thu, 24 Dec 2026 22:48:45 +0800</pubDate>
+<title>这是我 Orca 使用过程中的基础网络架构部分
+
+核心就是依赖 tailscale 进行异地组网，其次就是让 AI 和人一起在同一个终端工具进行使用，AI 永远拿不到 ssh 连接的用户名密码 或者密钥。
+
+这一套异常好用，每一层都是独立清晰的独立架构。</title>
+<link>https://x.com/Ka0322Ka/status/2135768035134972255</link>
+<guid isPermaLink="true">https://x.com/Ka0322Ka/status/2135768035134972255</guid>
+<pubDate>Fri, 25 Dec 2026 01:04:23 +0800</pubDate>
 <category>开发工具</category>
-<description>这条推文是作者在评论区展示自己基于 webxtract 开发的开源 Chrome 插件「webxtract-chrome」：点一下图标即可在浏览器本地提取当前网页正文并复制到剪贴板，支持 Markdown/JSON 切换、保留图片表格代码块，还提供命令行模式控制已登录的 Chrome 抓取网页。我的判断：把轻量本地正文提取模型做成一键插件和 CLI，正好切中日常剪藏与给 Agent 喂网页资料的痛点，且不把页面发往第三方服务器；不过仓库建于 12 月 22 日、目前仅 18 星，且需自行 Node 20+ 编译并在 Chrome 加载未打包扩展，适合愿意动手尝鲜的人先本地试用。</description>
+<description>这条推文展示了作者使用 Orca 时的分层基础网络架构（附 4 张架构图）：底层用 Tailscale 做免费异地组网，远程节点只提供算力/执行能力，主控机和人共用同一个终端工具来调用 AI，核心设计是不让 AI 接触到 SSH 账号密码或私钥。我的判断：把「内网组网」「人机共终端」和「凭据隔离」拆成独立层次的思路很实用，也和你现有的 Tailscale 多机环境贴合；不过凭据不交给 AI 仍不等于零风险，共享终端里 AI 能直接执行的命令范围还是得靠权限边界或人工确认兜住，落地前先对照原帖 4 张架构图确认主控端与远程节点的隔离细节。</description>
 </item>
 <item>
-<title>牛逼，打算吸收学习过来。一个 94k 的专用 HTML 处理模型。 https://twitter.com/taehkimmm/status/2135918417429610755</title>
-<link>https://x.com/vista8/status/2136003011277414722</link>
-<guid isPermaLink="true">https://x.com/vista8/status/2136003011277414722</guid>
-<pubDate>Thu, 24 Dec 2026 22:48:15 +0800</pubDate>
-<category>AI 模型</category>
-<description>这条推文转发并称赞了 Tae Kim 发布的轻量级 HTML 正文提取模型 webxtract（v0.0.6）：压缩体积不到 100 KB（纯 JS+CPU 运行、零依赖、中位延迟约 4ms），在 2,600 篇 HTML 文档上重新训练并在 1,400 页上盲测，可提取标题、作者、日期、图片、代码块和脚注并输出纯文本、Markdown 或 HTML。我的判断：在 Agent 抓取网页动辄消耗大量上下文 token 的当下，用 100 KB 级本地专用小模型前置做去噪清洗，比纯规则更稳、比大模型更省且毫秒级返回，思路非常值得吸收；但原作者也注明该项目目前偏个人用途、仍在 0.0.x 快速迭代，接入生产爬虫前最好拿自己常抓的中文站点做一轮准确率抽测。</description>
+<title>整理了土豆姐（@poteto）的 10 场公开演讲、播客与访谈，涵盖 AI 编程、提示词设计、pstack 工作流、自动化验证和多 Agent 协作。
+
+从如何一个月交付 2,500 个 PR，到如何搭建一支能自主工作、自我验证的 AI 团队。
+
+每场视频浓缩成一张长图，附核心观点和可直接复用的提示词，推荐收藏阅读。</title>
+<link>https://x.com/Yeeooc3/status/2135586195921084770</link>
+<guid isPermaLink="true">https://x.com/Yeeooc3/status/2135586195921084770</guid>
+<pubDate>Fri, 25 Dec 2026 00:59:55 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文把 @poteto（土豆姐）的 10 场公开演讲、播客和访谈整理成了 10 张浓缩长图，主题覆盖 AI 编程、提示词设计、pstack 工作流、自动化验证和多 Agent 协作，并附了核心观点与可复用提示词。我的判断：适合当索引快速扫一遍她的工程方法论，尤其值得关注「自动化验证」这一块；但二次浓缩长图天然会省掉原访谈里的前提条件和翻车案例，真要往自己日常工作流里搬提示词或 pstack 做法，建议按图里感兴趣的主题挑一两场原视频核对上下文，别整套照抄。</description>
 </item>
 </channel>
 </rss>
