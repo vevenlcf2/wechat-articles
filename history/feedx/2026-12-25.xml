@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedx.xml</link>
+<description>@vevenlcf3 每日转发的 X 推文</description>
+<item>
+<title>大家都来试试，将以下PROMPT输入GPT：
+
+请根据你对我的所有了解，为我创作一幅从2026年跨入2027年的画。左半幅代表我的2026年，右半幅代表你眼中我的2027年，中间呈现我跨越两个年份的瞬间。
+
+画风不限，构图自由，可以写实、抽象，也可以带有预言色彩。请融入我的性格、经历、内心世界和你对我未来的想象。
+
+画完后，请告诉我，你为什么这样画。</title>
+<link>https://x.com/RealHanyaHu/status/2135936044772339810</link>
+<guid isPermaLink="true">https://x.com/RealHanyaHu/status/2135936044772339810</guid>
+<pubDate>Fri, 25 Dec 2026 01:08:27 +0800</pubDate>
+<category>设计创作</category>
+<description>这条推文分享了一段年终 AI 生图提示词：让 GPT 基于它对你的长期记忆，把左半幅画成你的 2026 年、右半幅画成它眼中的 2027 年，中间呈现跨越年份的瞬间，并要求它解释构图理由。我的判断：适合拿来做年终复盘的小游戏，但生成质量完全取决于你平时给模型的历史对话与记忆积累；如果没开记忆功能或平时只问零散技术问题，大概率只会出泛泛的模板画，最好把今年几件关键变化先补充进对话再跑。</description>
+</item>
+<item>
+<title>这是我 Orca 使用过程中的基础网络架构部分
+
+核心就是依赖 tailscale 进行异地组网，其次就是让 AI 和人一起在同一个终端工具进行使用，AI 永远拿不到 ssh 连接的用户名密码 或者密钥。
+
+这一套异常好用，每一层都是独立清晰的独立架构。</title>
+<link>https://x.com/Ka0322Ka/status/2135768035134972255</link>
+<guid isPermaLink="true">https://x.com/Ka0322Ka/status/2135768035134972255</guid>
+<pubDate>Fri, 25 Dec 2026 01:04:23 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文展示了作者使用 Orca 时的分层基础网络架构（附 4 张架构图）：底层用 Tailscale 做免费异地组网，远程节点只提供算力/执行能力，主控机和人共用同一个终端工具来调用 AI，核心设计是不让 AI 接触到 SSH 账号密码或私钥。我的判断：把「内网组网」「人机共终端」和「凭据隔离」拆成独立层次的思路很实用，也和你现有的 Tailscale 多机环境贴合；不过凭据不交给 AI 仍不等于零风险，共享终端里 AI 能直接执行的命令范围还是得靠权限边界或人工确认兜住，落地前先对照原帖 4 张架构图确认主控端与远程节点的隔离细节。</description>
+</item>
+<item>
+<title>整理了土豆姐（@poteto）的 10 场公开演讲、播客与访谈，涵盖 AI 编程、提示词设计、pstack 工作流、自动化验证和多 Agent 协作。
+
+从如何一个月交付 2,500 个 PR，到如何搭建一支能自主工作、自我验证的 AI 团队。
+
+每场视频浓缩成一张长图，附核心观点和可直接复用的提示词，推荐收藏阅读。</title>
+<link>https://x.com/Yeeooc3/status/2135586195921084770</link>
+<guid isPermaLink="true">https://x.com/Yeeooc3/status/2135586195921084770</guid>
+<pubDate>Fri, 25 Dec 2026 00:59:55 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文把 @poteto（土豆姐）的 10 场公开演讲、播客和访谈整理成了 10 张浓缩长图，主题覆盖 AI 编程、提示词设计、pstack 工作流、自动化验证和多 Agent 协作，并附了核心观点与可复用提示词。我的判断：适合当索引快速扫一遍她的工程方法论，尤其值得关注「自动化验证」这一块；但二次浓缩长图天然会省掉原访谈里的前提条件和翻车案例，真要往自己日常工作流里搬提示词或 pstack 做法，建议按图里感兴趣的主题挑一两场原视频核对上下文，别整套照抄。</description>
+</item>
+</channel>
+</rss>
