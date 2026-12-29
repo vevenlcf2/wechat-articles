@@ -5,52 +5,20 @@
 <link>https://vevenlcf2.github.io/wechat-articles/feedhub.xml</link>
 <description>@vevenlcf3 转发的 X 推文中出现的 GitHub 仓库</description>
 <item>
-<title>THU-MAIC/OpenMAIC：OpenMAIC，清华大学开源的多智能体互动教学平台</title>
-<link>https://github.com/THU-MAIC/OpenMAIC</link>
-<guid isPermaLink="true">https://github.com/THU-MAIC/OpenMAIC</guid>
-<pubDate>Mon, 28 Dec 2026 20:53:25 +0800</pubDate>
-<category>学习教育</category>
-<description>这个仓库是清华大学团队开源的多智能体互动课堂平台，输入知识点或上传教材即可生成带语音讲解、3D 可视化、模拟实验、互动测验和多角色课堂讨论的完整课程。TypeScript 编写，MIT 许可，约 49,582 星，2026 年 12 月 28 日仍有代码提交。我的判断：在开源 AI 教育项目里工程化和社区活跃度都处于第一梯队，MIT 许可对商用友好，但多智能体实时互动与语音合成会带来较高的模型调用成本，落地前需要按单节课 Token 消耗算账。</description>
+<title>kevinzhow/mili-tts：超轻量端侧中文语音合成系统（单音色 5.1 MB，浏览器可离线运行）</title>
+<link>https://github.com/kevinzhow/mili-tts</link>
+<guid isPermaLink="true">https://github.com/kevinzhow/mili-tts</guid>
+<pubDate>Tue, 29 Dec 2026 23:34:17 +0800</pubDate>
+<category>AI 模型</category>
+<description>这个仓库是轻量级中文神经语音合成项目 mili-tts，由纯 Rust 中文前端 zh_frontend、可选的 2.0 MB 多音字与停顿模型 mili-yomi-zh 和 5.1 MB（Q8_0）GGUF 音色模型组成，支持在端侧和浏览器里输出 24 kHz 中文语音，并提供训练与导出代码。来源是 12-29 你转发的 @kevinzhow 推文（作者在原帖首条回复中给出仓库直链）。当时约 217 星，Python/Rust，Apache-2.0 可商用。我的判断：5.1 MB 单音色加浏览器直跑是少见的端侧中文方案，Apache-2.0 许可对商用也友好；但当前版本仅支持纯中文、尚未做中英混读，且刚开源不久，若要集成到生产项目建议先拿真实长句和多音字语料压测。</description>
 </item>
 <item>
-<title>HKUDS/DeepTutor：DeepTutor，香港大学开源的个性化 AI 学习辅导系统</title>
-<link>https://github.com/HKUDS/DeepTutor</link>
-<guid isPermaLink="true">https://github.com/HKUDS/DeepTutor</guid>
-<pubDate>Mon, 28 Dec 2026 20:53:25 +0800</pubDate>
-<category>学习教育</category>
-<description>这个仓库是香港大学团队开源的个性化 AI 辅导系统，可以把教材、课件和题库整理为专属知识库，提供智能答疑、学习路径规划、习题练习和错题管理，支持按年级与学科二次开发。Python 编写，Apache-2.0 许可，约 69,686 星，2026 年 12 月 28 日仍在更新。我的判断：近 7 万星且持续高频维护，知识库加错题本的架构贴近日常刷题与复习刚需，但如果面向国内小学阶段使用，仍需自行补齐对应教材版本的题库与内容审核。</description>
-</item>
-<item>
-<title>andrewalumkal/VisualLearning.Skill：VisualLearning Skill，把抽象知识点生成交互式动画网页的 AI Agent 技能</title>
-<link>https://github.com/andrewalumkal/VisualLearning.Skill</link>
-<guid isPermaLink="true">https://github.com/andrewalumkal/VisualLearning.Skill</guid>
-<pubDate>Mon, 28 Dec 2026 20:53:25 +0800</pubDate>
-<category>学习教育</category>
-<description>这个仓库是一个可装入 AI Agent 的可视化教学 Skill，通过生成 HTML 动画、交互网页和可操作模型来演示人体血液循环、太阳系运行、机械齿轮等抽象概念。HTML 为主，MIT 许可，约 337 星，创建于 2026 年 10 月 16 日，最近一次提交在 2026 年 10 月 23 日。我的判断：形态轻量，直接拿来给 Agent 当技能做单点科普演示门槛极低，但仓库已两个月未更新且体量较小，更适合当作提示词与模板灵感，不适合作为独立产品底座。</description>
-</item>
-<item>
-<title>HarleyCoops/Math-To-Manim：Math-To-Manim，用文字和图片生成数理 Manim 动态教学动画的工具</title>
-<link>https://github.com/HarleyCoops/Math-To-Manim</link>
-<guid isPermaLink="true">https://github.com/HarleyCoops/Math-To-Manim</guid>
-<pubDate>Mon, 28 Dec 2026 20:53:25 +0800</pubDate>
-<category>学习教育</category>
-<description>这个仓库借助大模型搭配 Manim（及 Blender 工作流），从文本或图片自动生成数学、物理概念的动态教学动画与学习笔记。Python 编写，MIT 许可，约 3,488 星，自 2025 年 1 月起维护至今，2026 年 12 月 27 日仍有更新。我的判断：持续维护近两年且热度稳步上升，用来做科普短视频或几何函数演示比手工写 Manim 脚本省事很多，但本地需要配齐 Manim 渲染环境，复杂公式动画通常还要人工微调排错。</description>
-</item>
-<item>
-<title>cn-vhql/StoryCraft：StoryCraft，面向 3 至 5 岁儿童的 AI 双语绘本生成工具</title>
-<link>https://github.com/cn-vhql/StoryCraft</link>
-<guid isPermaLink="true">https://github.com/cn-vhql/StoryCraft</guid>
-<pubDate>Mon, 28 Dec 2026 20:53:25 +0800</pubDate>
-<category>学习教育</category>
-<description>这个仓库是面向 3–5 岁低龄儿童的 AI 绘本生成项目，输入主题后可生成故事文本与配套插画，支持中英双语、多种画风并导出 PDF。Python 编写，MIT 许可，约 424 星，创建于 2026 年 1 月，最近一次提交停留在 2026 年 3 月 7 日。我的判断：功能切口清晰，适合快速体验儿童绘本生成流程，但已停更超过 9 个月，底层图像模型接口大概率已滞后，若要长期使用需要自己接新模型并解决角色画风一致性问题。</description>
-</item>
-<item>
-<title>pretzelai/openlingo：OpenLingo，支持 15 种以上语言的开源 AI 语言学习平台</title>
-<link>https://github.com/pretzelai/openlingo</link>
-<guid isPermaLink="true">https://github.com/pretzelai/openlingo</guid>
-<pubDate>Mon, 28 Dec 2026 20:53:25 +0800</pubDate>
-<category>学习教育</category>
-<description>这个仓库是一个支持 15 种以上语言的开源学习平台，内置 AI 对话陪练、听说训练、单词卡片、间隔重复复习和个性化课程生成。TypeScript 编写，MIT 许可，约 413 星，创建于 2026 年 2 月，最近一次提交在 2026 年 5 月 27 日。我的判断：语言学习的常见功能模块比较齐全，适合作为个人或小团队的参考原型，但已有约 7 个月没有更新，且原生界面面向通用学习者，改成儿童英语启蒙产品还需要自行投入前端与交互重构。</description>
+<title>cursor/plugins：Cursor 官方插件规范与插件集（含 pstack 工程化 Agent 技能包）</title>
+<link>https://github.com/cursor/plugins</link>
+<guid isPermaLink="true">https://github.com/cursor/plugins</guid>
+<pubDate>Tue, 29 Dec 2026 22:24:57 +0800</pubDate>
+<category>开发工具</category>
+<description>这个仓库是 Cursor 官方维护的插件规范和官方插件集合，每个插件以独立目录提供配置与技能；本次推文具体指向其中的 pstack 目录，它由 Cursor 工程师 poteto 维护，提供一套强调少写垃圾代码、先深思再并行验证的工程化 Agent 技能工作流，支持在 Cursor 和 Claude Code 中安装。来源是 12-29 你转发的 @xxuln1 推文，正文直链到该仓库的 pstack 子目录。当时约 30,255 星，TypeScript。我的判断：官方仓质量有保障，pstack 的方法论很适合用来约束 AI 写代码的工程纪律，但技能数量多且部分工作流偏重、涉及多模型调用，建议只挑切中自己痛点的单个技能试用，不必整套照搬。</description>
 </item>
 </channel>
 </rss>

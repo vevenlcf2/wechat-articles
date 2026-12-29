@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文 · GitHub 仓库</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedhub.xml</link>
+<description>@vevenlcf3 转发的 X 推文中出现的 GitHub 仓库</description>
+<item>
+<title>THU-MAIC/OpenMAIC：OpenMAIC，清华大学开源的多智能体互动教学平台</title>
+<link>https://github.com/THU-MAIC/OpenMAIC</link>
+<guid isPermaLink="true">https://github.com/THU-MAIC/OpenMAIC</guid>
+<pubDate>Mon, 28 Dec 2026 20:53:25 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库是清华大学团队开源的多智能体互动课堂平台，输入知识点或上传教材即可生成带语音讲解、3D 可视化、模拟实验、互动测验和多角色课堂讨论的完整课程。TypeScript 编写，MIT 许可，约 49,582 星，2026 年 12 月 28 日仍有代码提交。我的判断：在开源 AI 教育项目里工程化和社区活跃度都处于第一梯队，MIT 许可对商用友好，但多智能体实时互动与语音合成会带来较高的模型调用成本，落地前需要按单节课 Token 消耗算账。</description>
+</item>
+<item>
+<title>HKUDS/DeepTutor：DeepTutor，香港大学开源的个性化 AI 学习辅导系统</title>
+<link>https://github.com/HKUDS/DeepTutor</link>
+<guid isPermaLink="true">https://github.com/HKUDS/DeepTutor</guid>
+<pubDate>Mon, 28 Dec 2026 20:53:25 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库是香港大学团队开源的个性化 AI 辅导系统，可以把教材、课件和题库整理为专属知识库，提供智能答疑、学习路径规划、习题练习和错题管理，支持按年级与学科二次开发。Python 编写，Apache-2.0 许可，约 69,686 星，2026 年 12 月 28 日仍在更新。我的判断：近 7 万星且持续高频维护，知识库加错题本的架构贴近日常刷题与复习刚需，但如果面向国内小学阶段使用，仍需自行补齐对应教材版本的题库与内容审核。</description>
+</item>
+<item>
+<title>andrewalumkal/VisualLearning.Skill：VisualLearning Skill，把抽象知识点生成交互式动画网页的 AI Agent 技能</title>
+<link>https://github.com/andrewalumkal/VisualLearning.Skill</link>
+<guid isPermaLink="true">https://github.com/andrewalumkal/VisualLearning.Skill</guid>
+<pubDate>Mon, 28 Dec 2026 20:53:25 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库是一个可装入 AI Agent 的可视化教学 Skill，通过生成 HTML 动画、交互网页和可操作模型来演示人体血液循环、太阳系运行、机械齿轮等抽象概念。HTML 为主，MIT 许可，约 337 星，创建于 2026 年 10 月 16 日，最近一次提交在 2026 年 10 月 23 日。我的判断：形态轻量，直接拿来给 Agent 当技能做单点科普演示门槛极低，但仓库已两个月未更新且体量较小，更适合当作提示词与模板灵感，不适合作为独立产品底座。</description>
+</item>
+<item>
+<title>HarleyCoops/Math-To-Manim：Math-To-Manim，用文字和图片生成数理 Manim 动态教学动画的工具</title>
+<link>https://github.com/HarleyCoops/Math-To-Manim</link>
+<guid isPermaLink="true">https://github.com/HarleyCoops/Math-To-Manim</guid>
+<pubDate>Mon, 28 Dec 2026 20:53:25 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库借助大模型搭配 Manim（及 Blender 工作流），从文本或图片自动生成数学、物理概念的动态教学动画与学习笔记。Python 编写，MIT 许可，约 3,488 星，自 2025 年 1 月起维护至今，2026 年 12 月 27 日仍有更新。我的判断：持续维护近两年且热度稳步上升，用来做科普短视频或几何函数演示比手工写 Manim 脚本省事很多，但本地需要配齐 Manim 渲染环境，复杂公式动画通常还要人工微调排错。</description>
+</item>
+<item>
+<title>cn-vhql/StoryCraft：StoryCraft，面向 3 至 5 岁儿童的 AI 双语绘本生成工具</title>
+<link>https://github.com/cn-vhql/StoryCraft</link>
+<guid isPermaLink="true">https://github.com/cn-vhql/StoryCraft</guid>
+<pubDate>Mon, 28 Dec 2026 20:53:25 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库是面向 3–5 岁低龄儿童的 AI 绘本生成项目，输入主题后可生成故事文本与配套插画，支持中英双语、多种画风并导出 PDF。Python 编写，MIT 许可，约 424 星，创建于 2026 年 1 月，最近一次提交停留在 2026 年 3 月 7 日。我的判断：功能切口清晰，适合快速体验儿童绘本生成流程，但已停更超过 9 个月，底层图像模型接口大概率已滞后，若要长期使用需要自己接新模型并解决角色画风一致性问题。</description>
+</item>
+<item>
+<title>pretzelai/openlingo：OpenLingo，支持 15 种以上语言的开源 AI 语言学习平台</title>
+<link>https://github.com/pretzelai/openlingo</link>
+<guid isPermaLink="true">https://github.com/pretzelai/openlingo</guid>
+<pubDate>Mon, 28 Dec 2026 20:53:25 +0800</pubDate>
+<category>学习教育</category>
+<description>这个仓库是一个支持 15 种以上语言的开源学习平台，内置 AI 对话陪练、听说训练、单词卡片、间隔重复复习和个性化课程生成。TypeScript 编写，MIT 许可，约 413 星，创建于 2026 年 2 月，最近一次提交在 2026 年 5 月 27 日。我的判断：语言学习的常见功能模块比较齐全，适合作为个人或小团队的参考原型，但已有约 7 个月没有更新，且原生界面面向通用学习者，改成儿童英语启蒙产品还需要自行投入前端与交互重构。</description>
+</item>
+</channel>
+</rss>

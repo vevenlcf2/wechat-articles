@@ -5,59 +5,32 @@
 <link>https://vevenlcf2.github.io/wechat-articles/feedx.xml</link>
 <description>@vevenlcf3 每日转发的 X 推文</description>
 <item>
-<title>人类，倒计时…</title>
-<link>https://x.com/capn_pirate/status/2137456370219929656</link>
-<guid isPermaLink="true">https://x.com/capn_pirate/status/2137456370219929656</guid>
-<pubDate>Mon, 28 Dec 2026 21:09:52 +0800</pubDate>
-<category>行业观察</category>
-<description>这条推文配了一张标着「人类与 AI 的工作能力对比」的三维曲面示意图（左下角注明「本图为示意图」，署名 Copyright © 2026 Wang Jie），把 100 项具体工作平铺在底面并与「普通从业者水平 = 1」的基准面对比：数学、Coding、网络安全三个领域已高耸超出顶尖水平，训练模型、编写网页、审查合同、判读影像等脑力任务达到或超过普通水平，而焊接钢材、采摘果蔬、照顾幼儿、火场救援、修补龋齿等需要实体操作或面对面互动的工作仍低于普通水平。我的判断：这张图适合用来直观理解当前 AI 能力分布的不均衡——纯数字化、规则清晰的脑力任务推进最快，物理世界和强人际信任场景短板明显；但它本身是作者绘制的概念示意图而非实测基准数据，不能直接当作各岗位替代时间表的定量依据。</description>
+<title>最近端侧 TTS 非常火热，借机发布一个米粒大小的中文 TTS：mili-tts 🌾
+
+一个声音只有 5.1 MB，在浏览器里就能跑的纯端侧模型
+
+视频里的旁白就是它自己念的 👀
+
+代码、模型、声音全部开源，可以商用
+
+模型链接和 Demo 见回复</title>
+<link>https://x.com/kevinzhow/status/2137851191174615051</link>
+<guid isPermaLink="true">https://x.com/kevinzhow/status/2137851191174615051</guid>
+<pubDate>Tue, 29 Dec 2026 23:34:17 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文是作者发布超轻量中文语音合成模型 mili-tts：单个音色仅 5.1 MB（4.5M 参数，Q8_0 量化），带纯 Rust 中文前端和可选的 2.0 MB 多音字停顿模型，能在浏览器里离线跑出 24 kHz 语音，代码、权重和三个音色全部按 Apache-2.0 开源可商用。作者在回复里给了在线 Demo、Hugging Face 权重和 GitHub 仓库。我的判断：适合直接点开网页 Demo 试听自然度和多音字表现，对做端侧或离线中文播报很有实用价值；但目前仅支持纯中文、尚未支持中英混读（作者称下个版本补上），且仓库 12 月 28 日刚建、约 217 星，长文本韵律和浏览器兼容性仍需实测。</description>
 </item>
 <item>
-<title>AI 加上儿童教育这个方向，GitHub 上已经现成摆着开源底座了。原帖一共推了 6 个项目，我查了其中几个的 Star 数，发现都在往上涨。
+<title>GPT，我再也不骂你了，之前是我太菜
 
-一、互动课堂
-OpenMAIC（47,157 星，MIT）：清华大学团队开源的多智能体互动教学平台。只要输入一个知识点或者上传教材，它就能生成一整堂互动课：AI 老师讲课配语音讲解、3D 可视化教学、理化模拟实验、互动小游戏和测验、多智能体课堂讨论。
-孩子学牛顿定律时，可以直接上手操作虚拟实验，不必只盯着课本。http://github.com/THU-MAIC/OpenM…
+用了土豆姐的 skill，像推开了 Vibe Coding 新世界的大门！卧槽，太牛逼了
 
-二、个性化辅导
-DeepTutor（67,236 星，Apache 2.0）：香港大学团队开源的 AI 学习辅导系统。它能把教材、课件、资料变成专属知识库，用来做智能答疑、知识讲解、学习路径规划、习题练习和错题管理。还能按年级、学科进行二次开发。http://github.com/HKUDS/DeepTutor
-
-三、可视化教学
-VisualLearning Skill（MIT）：一个能装进 AI Agent 的可视化教学技能，把抽象知识点做成动画、交互网页和可操作模型。人体血液循环、太阳系运行、机械齿轮、火箭结构这些都能做出来。http://github.com/andrewalumkal/…
-
-四、教学动画
-Math-To-Manim（3,235 星，MIT）：借助 AI 搭配 Manim、Blender，把数学物理概念做成动态动画。几何、函数变化、空间结构、物理运动，过去得请专业动画师来做，如今成本大幅下降。http://github.com/HarleyCoops/Ma…
-
-五、儿童绘本
-StoryCraft（MIT）：面向 3 到 5 岁孩子的 AI 绘本生成项目。输入主题就能生成完整故事和配套插画，支持中英双语、多种画风，还能导出 PDF。http://github.com/cn-vhql/StoryC…
-
-六、语言学习
-OpenLingo（MIT）：一个支持 15 种以上语言的开源学习平台，带 AI 对话陪练、听说训练、单词卡片、间隔重复复习、个性化课程生成和练习反馈。可以改造成卡通界面，做成儿童英语启蒙产品。http://github.com/pretzelai/open…
-
-七、三条变现路径（原帖给的）
-一是做教育自媒体，批量生产儿童科普、英语启蒙、古诗词动画，靠流量和数字产品变现。
-二是做教育产品，把开源项目二开成垂直 App、小程序、互动网站，靠订阅变现。
-三是做服务商，给幼儿园、学校、机构做数字化课件和定制开发。
-
-八、我的提醒
-这些项目的核心代码授权允许商用，这才是它们真正的价值所在。但教育产品的门槛不在技术，而在教研和信任：内容对不对、孩子学没学会、家长敢不敢付费，这三件事开源代码解决不了。</title>
-<link>https://x.com/yuyuchen22/status/2137008817116475884</link>
-<guid isPermaLink="true">https://x.com/yuyuchen22/status/2137008817116475884</guid>
-<pubDate>Mon, 28 Dec 2026 20:53:25 +0800</pubDate>
-<category>学习教育</category>
-<description>这条推文盘点了 6 个「AI + 儿童教育」方向的开源 GitHub 项目（互动课堂 OpenMAIC、个性化辅导 DeepTutor、可视化技能 VisualLearning Skill、数学物理动画 Math-To-Manim、3–5 岁绘本 StoryCraft、多语种学习 OpenLingo），并总结了教育自媒体、垂直产品二开、机构定制服务商三条变现路径，最后提醒商用门槛不在代码而在教研质量与家长信任。我的判断：作者最后「开源只解决底座、不解决教研与信任」的提醒很到位；实查 GitHub 数据也印证了 6 个项目成熟度差距很大——OpenMAIC（4.96 万星）和 DeepTutor（6.97 万星）由高校团队持续高频维护，Math-To-Manim（3,488 星）也刚更新，但其余三个都在 300–430 星左右且 StoryCraft、OpenLingo 已停更 7–9 个月，若考虑二开只建议优先评估前三个。</description>
-</item>
-<item>
-<title>今日灵感+1
-
-随便丢一个场景，然后加入这种小场景，直接起号就好了
-
-拆解一下技术实现思路 @grok</title>
-<link>https://x.com/jev_chat/status/2137017220027015357</link>
-<guid isPermaLink="true">https://x.com/jev_chat/status/2137017220027015357</guid>
-<pubDate>Mon, 28 Dec 2026 20:47:09 +0800</pubDate>
-<category>设计创作</category>
-<description>这条推文附带一段 20 秒的实景合成短片（原视频来自 @AmirMushich，用 iPhone 实拍凌乱木桌并结合 Three.js 与自定义引擎制作）：在一张摆着双屏电脑、鼠标、手电筒、蓝色老虎钳和卷笔刀盒的真实书桌上，蓝灰与橙黄两派微缩士兵借助桌面杂物作掩体展开枪战，配有枪口火光、弹道、爆炸烟雾与手持运镜；推主认为这类「日常实景 + 微缩混战」很适合做短视频起号，并 @grok 拆解技术思路。我的判断：这类反差感强的微缩实景视觉确实容易在短视频平台拿前几秒完播率，但原帖展示的是 3D 引擎叠加实拍追踪而非一键纯文生视频，批量起号时最大的成本在于镜头跟踪与光影遮挡的自然度，如果为了追求日更而牺牲真实感，很容易迅速陷入同质化。</description>
+https://github.com/cursor/plugins/tree/main/pstack</title>
+<link>https://x.com/xxuln1/status/2137794637683409078</link>
+<guid isPermaLink="true">https://x.com/xxuln1/status/2137794637683409078</guid>
+<pubDate>Tue, 29 Dec 2026 22:24:57 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文在力推 Cursor 官方插件仓库里的 pstack 技能包（作者是 Cursor 工程师 poteto，中文圈常称「土豆姐」），称用上之后配合 GPT 做 Vibe Coding 体验大幅提升。pstack 是一套强调代码质量和深度验证的工程化 Agent 技能集，支持在 Cursor 或 Claude Code 中安装。我的判断：推文本身只有情绪安利、没贴具体对比案例，但指向的 pstack 是 Cursor 官方仓库里的真实技能集，主打抑制 AI 写凑数代码和多模型协作，值得挑一两个常用技能（如架构设计或代码审查）试水；不过整套技能偏重，全量加载容易拉高上下文消耗，按需启用更稳妥。</description>
 </item>
 </channel>
 </rss>
