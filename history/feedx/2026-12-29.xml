@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>X 推文</title>
+<link>https://vevenlcf2.github.io/wechat-articles/feedx.xml</link>
+<description>@vevenlcf3 每日转发的 X 推文</description>
+<item>
+<title>最近端侧 TTS 非常火热，借机发布一个米粒大小的中文 TTS：mili-tts 🌾
+
+一个声音只有 5.1 MB，在浏览器里就能跑的纯端侧模型
+
+视频里的旁白就是它自己念的 👀
+
+代码、模型、声音全部开源，可以商用
+
+模型链接和 Demo 见回复</title>
+<link>https://x.com/kevinzhow/status/2137851191174615051</link>
+<guid isPermaLink="true">https://x.com/kevinzhow/status/2137851191174615051</guid>
+<pubDate>Tue, 29 Dec 2026 23:34:17 +0800</pubDate>
+<category>AI 模型</category>
+<description>这条推文是作者发布超轻量中文语音合成模型 mili-tts：单个音色仅 5.1 MB（4.5M 参数，Q8_0 量化），带纯 Rust 中文前端和可选的 2.0 MB 多音字停顿模型，能在浏览器里离线跑出 24 kHz 语音，代码、权重和三个音色全部按 Apache-2.0 开源可商用。作者在回复里给了在线 Demo、Hugging Face 权重和 GitHub 仓库。我的判断：适合直接点开网页 Demo 试听自然度和多音字表现，对做端侧或离线中文播报很有实用价值；但目前仅支持纯中文、尚未支持中英混读（作者称下个版本补上），且仓库 12 月 28 日刚建、约 217 星，长文本韵律和浏览器兼容性仍需实测。</description>
+</item>
+<item>
+<title>GPT，我再也不骂你了，之前是我太菜
+
+用了土豆姐的 skill，像推开了 Vibe Coding 新世界的大门！卧槽，太牛逼了
+
+https://github.com/cursor/plugins/tree/main/pstack</title>
+<link>https://x.com/xxuln1/status/2137794637683409078</link>
+<guid isPermaLink="true">https://x.com/xxuln1/status/2137794637683409078</guid>
+<pubDate>Tue, 29 Dec 2026 22:24:57 +0800</pubDate>
+<category>开发工具</category>
+<description>这条推文在力推 Cursor 官方插件仓库里的 pstack 技能包（作者是 Cursor 工程师 poteto，中文圈常称「土豆姐」），称用上之后配合 GPT 做 Vibe Coding 体验大幅提升。pstack 是一套强调代码质量和深度验证的工程化 Agent 技能集，支持在 Cursor 或 Claude Code 中安装。我的判断：推文本身只有情绪安利、没贴具体对比案例，但指向的 pstack 是 Cursor 官方仓库里的真实技能集，主打抑制 AI 写凑数代码和多模型协作，值得挑一两个常用技能（如架构设计或代码审查）试水；不过整套技能偏重，全量加载容易拉高上下文消耗，按需启用更稳妥。</description>
+</item>
+</channel>
+</rss>

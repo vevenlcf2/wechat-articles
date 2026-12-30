@@ -5,20 +5,20 @@
 <link>https://vevenlcf2.github.io/wechat-articles/feedhub.xml</link>
 <description>@vevenlcf3 转发的 X 推文中出现的 GitHub 仓库</description>
 <item>
-<title>kevinzhow/mili-tts：超轻量端侧中文语音合成系统（单音色 5.1 MB，浏览器可离线运行）</title>
-<link>https://github.com/kevinzhow/mili-tts</link>
-<guid isPermaLink="true">https://github.com/kevinzhow/mili-tts</guid>
-<pubDate>Tue, 29 Dec 2026 23:34:17 +0800</pubDate>
+<title>ant-research/DT-OCR：蚂蚁数科开源的 0.8B 轻量文档 OCR 模型，支持文字、复杂表格与公式识别</title>
+<link>https://github.com/ant-research/DT-OCR</link>
+<guid isPermaLink="true">https://github.com/ant-research/DT-OCR</guid>
+<pubDate>Wed, 30 Dec 2026 07:57:45 +0800</pubDate>
 <category>AI 模型</category>
-<description>这个仓库是轻量级中文神经语音合成项目 mili-tts，由纯 Rust 中文前端 zh_frontend、可选的 2.0 MB 多音字与停顿模型 mili-yomi-zh 和 5.1 MB（Q8_0）GGUF 音色模型组成，支持在端侧和浏览器里输出 24 kHz 中文语音，并提供训练与导出代码。来源是 12-29 你转发的 @kevinzhow 推文（作者在原帖首条回复中给出仓库直链）。当时约 217 星，Python/Rust，Apache-2.0 可商用。我的判断：5.1 MB 单音色加浏览器直跑是少见的端侧中文方案，Apache-2.0 许可对商用也友好；但当前版本仅支持纯中文、尚未做中英混读，且刚开源不久，若要集成到生产项目建议先拿真实长句和多音字语料压测。</description>
+<description>这个仓库是蚂蚁数科开源的 DT-OCR-1.0 模型代码与部署说明，参数量 0.8B，主打本地文档文字、复杂表格和数学公式识别，采用 Apache-2.0 协议，官方部署文档基于 vLLM 0.17.0，社区已有约 710 MB 的 GGUF 量化权重。我的判断：体量小且协议对商用友好，适合作为本地合同、票据、扫描件预处理组件接入自己的文档流；但技术报告尚未发布，部署前建议用自己的中文复杂表格和低清拍照件跑一遍准确率，再决定是否替换现有 OCR 方案。</description>
 </item>
 <item>
-<title>cursor/plugins：Cursor 官方插件规范与插件集（含 pstack 工程化 Agent 技能包）</title>
-<link>https://github.com/cursor/plugins</link>
-<guid isPermaLink="true">https://github.com/cursor/plugins</guid>
-<pubDate>Tue, 29 Dec 2026 22:24:57 +0800</pubDate>
+<title>YeJe-cpu/v-local-chat：面向 macOS 微信的本地聊天记录解密、群聊精华提取与结构化导出面板</title>
+<link>https://github.com/YeJe-cpu/v-local-chat</link>
+<guid isPermaLink="true">https://github.com/YeJe-cpu/v-local-chat</guid>
+<pubDate>Wed, 30 Dec 2026 07:55:57 +0800</pubDate>
 <category>开发工具</category>
-<description>这个仓库是 Cursor 官方维护的插件规范和官方插件集合，每个插件以独立目录提供配置与技能；本次推文具体指向其中的 pstack 目录，它由 Cursor 工程师 poteto 维护，提供一套强调少写垃圾代码、先深思再并行验证的工程化 Agent 技能工作流，支持在 Cursor 和 Claude Code 中安装。来源是 12-29 你转发的 @xxuln1 推文，正文直链到该仓库的 pstack 子目录。当时约 30,255 星，TypeScript。我的判断：官方仓质量有保障，pstack 的方法论很适合用来约束 AI 写代码的工程纪律，但技能数量多且部分工作流偏重、涉及多模型调用，建议只挑切中自己痛点的单个技能试用，不必整套照搬。</description>
+<description>这个仓库是一款全程本地运行、不联网上传的 macOS 微信聊天分析面板，支持适配新版客户端的本地解密、还原群成员真名与引用回复关系锚点，并按群聊精华、图文链接素材和完整时间线导出，方便直接喂给大模型或写入 Obsidian。我的判断：相比只导出纯文本的脚本，它把「谁在回应谁」和未加好友群成员名做结构化处理确实更利于后续 AI 总结；但要注意它只支持 macOS 微信，且采用 Non-Commercial Source-Available 协议仅限个人非商用，Windows 环境和团队商用场景都不适用。</description>
 </item>
 </channel>
 </rss>
