@@ -1,6 +1,111 @@
 {
   "articles": [
     {
+      "account": "数探局",
+      "title": "大模型与AI算力市场每日重点招标项目（2026.12.31）",
+      "digest": "",
+      "published": 1798770670,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkzNTk3NjA2Mw==&mid=2247488317&idx=4&sn=c188b71c8c66f171b34aff397cf7a55a&chksm=c3991e563398e58ee4e1d9cbc03b576981c9fe26735000187e1b7e7179346a2e8d473daa56a1#rd"
+    },
+    {
+      "account": "数探局",
+      "title": "大模型与AI算力市场每日中标项目（2026.12.31）",
+      "digest": "",
+      "published": 1798770670,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkzNTk3NjA2Mw==&mid=2247488317&idx=3&sn=974d3f3f59b63a3d2161657a7049fe1c&chksm=c332271e2cd0297abb8ede22edda94d7d5861178bff2a9d8e508186f06f29c4c499fd2d08b72#rd"
+    },
+    {
+      "account": "数探局",
+      "title": "网安市场每日重点招标项目（2026.12.31）",
+      "digest": "",
+      "published": 1798770670,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkzNTk3NjA2Mw==&mid=2247488317&idx=2&sn=fcbecd5489d34162a1f05ee4c259cb1c&scene=58&subscene=0"
+    },
+    {
+      "account": "数探局",
+      "title": "网安公司每日中标项目（2026.12.31）",
+      "digest": "",
+      "published": 1798770670,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkzNTk3NjA2Mw==&mid=2247488317&idx=1&sn=5589e0ce41281b2e827cba1c28ad4052&chksm=c38915ac5d5d5200d694f9840abccb7fda284920116387660aa408829ea9267fa0824ea15b25#rd"
+    },
+    {
+      "account": "奇安信集团",
+      "title": "2027新年快乐",
+      "digest": "",
+      "published": 1798762749,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU0NDk0NTAwMw==&mid=2247634318&idx=1&sn=cde33bb34d19439ed14ccc41dc0655b5&chksm=fab786c257f6831f62636d3edced77a6bac41b5ebbfa6b753e0c66f8e457673ba4051564f8b5#rd"
+    },
+    {
+      "account": "绿盟科技",
+      "title": "绿盟科技安全运营中心元旦保障通知",
+      "digest": "",
+      "published": 1798762748,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481632&idx=2&sn=18cda04774ef68adc94ecb76387c2a92&scene=58&subscene=0"
+    },
+    {
+      "account": "绿盟科技",
+      "title": "元旦快乐 | AI感知 瞬时响应；乘风驭云 清朗迎新",
+      "digest": "",
+      "published": 1798762748,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481632&idx=1&sn=98593af6a6b714a368cc1e056551285d&chksm=bec87a4b89bff35d023c2400ad08eab191a69fd3730f9f9fa53c23378773ea3539ce1a64752c#rd"
+    },
+    {
+      "account": "亚信集团",
+      "title": "亚信祝大家元旦快乐！",
+      "digest": "",
+      "published": 1798759879,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzY5NzUwMzg5NQ==&mid=2247530447&idx=1&sn=407a7c7dc6acbff84fc64236a0002d1f&chksm=f5cb3b49d1f527228e576369435cfc9c411f7e2f93e345623cd53a9f4e02e9d34c895738897a#rd"
+    },
+    {
+      "account": "六方云",
+      "title": "同心成阵，御风致远丨六方云启程2027",
+      "digest": "",
+      "published": 1798754455,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU3ODUzMTI5OQ==&mid=2247538995&idx=1&sn=a9cf1fe8a57f723a4ea70ab246a9ec0c&scene=58&subscene=0"
+    },
+    {
+      "account": "亚信集团",
+      "title": "亚信2026年度十大记忆",
+      "digest": "",
+      "published": 1798715897,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzY5NzUwMzg5NQ==&mid=2247530446&idx=1&sn=b6744ab197327b9159f2d9cab7d49c1f&chksm=f5808c549efa29ae871b8b5328df8fae440a5eb03f293b056471743079a8b31e9667c39c5fb3#rd"
+    },
+    {
+      "account": "绿盟科技",
+      "title": "四地合力，共筑AI时代网络安全防线",
+      "digest": "",
+      "published": 1798712441,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481648&idx=3&sn=6ea70c7c4211b61c4fd16c9ad4760309&chksm=bf1d297205d2df83983be695d719504aa72c7d2515bb20a916215266382be3b2252d5caaabd6#rd"
+    },
+    {
+      "account": "绿盟科技",
+      "title": "如何构建渗透测试工业化产能，对抗频发的“许愿式”自动化攻击？",
+      "digest": "",
+      "published": 1798712441,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481648&idx=2&sn=7c416837d83856e3cc66d9d23aa9cf38&scene=58&subscene=0"
+    },
+    {
+      "account": "绿盟科技",
+      "title": "冲线2026：绿盟科技年终马拉松今日开赛！",
+      "digest": "",
+      "published": 1798712441,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYyMTM4MA==&mid=2650481648&idx=1&sn=51bac4a46cdc702ba60a8f699ce93320&chksm=bf290b75ce85cb7f394925c19f08fd056582bf6cc3a6e79950c3790870c2f54f46ab88059b3a#rd"
+    },
+    {
+      "account": "众智维安",
+      "title": "五载深耕，智护安全｜众智维科技入选ISC.AI 2026第七届创新百强",
+      "digest": "",
+      "published": 1798700416,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU5Mjg0NzA5Mw==&mid=2247496455&idx=1&sn=200b134fba2251b429a876d66bc039ef&chksm=ff8461aa52c9088387e28b4bb9fd8719b49397c097f6300cde0e6dde9d4cb20ac63bb4ede4ed#rd"
+    },
+    {
+      "account": "六方云",
+      "title": "六方云元旦假期应急保障通知",
+      "digest": "",
+      "published": 1798698375,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU3ODUzMTI5OQ==&mid=2247538994&idx=1&sn=77cde5223550a56585e02a1372862a5d&chksm=fc026ff72f9dfdeb358b7b11e793051870fb0e1c7b1b8b884cb87ad5e2b7e22a0a85208c9fc9#rd"
+    },
+    {
       "account": "诺亚星辰",
       "title": "【喜报】诺亚星辰中标泰州某船厂210K 散货船 E26网络安全项目",
       "digest": "",
@@ -1294,111 +1399,6 @@
       "digest": "",
       "published": 1797810994,
       "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA==&mid=2647689647&idx=1&sn=60cd2887007c9fb912c033864f7fb1b8&chksm=f1ced49dcbc7162b07c236b5ee4ee78fa4df18eb8929d75926d94c3f48198e8214acd9314825#rd"
-    },
-    {
-      "account": "夜组安全",
-      "title": "SRC Studio · 本地优先的 SRC 研究工作台：漏洞版（证据与危害）+ 运维版、AI 助手、AutoSRC 与 DSH 插件",
-      "digest": "",
-      "published": 1797809456,
-      "url": "https://mp.weixin.qq.com/s?__biz=Mzk0ODM0NDIxNQ==&mid=2247498266&idx=1&sn=11ef33e7d29ac27baa48d2fab10ebdc5&chksm=c25277b588ec95d0081c0ffc8df4cd1156b029cbb0a52316d46ccad2f0e8019912366b5a4a42#rd"
-    },
-    {
-      "account": "南京发布",
-      "title": "取这种微信名称，将被封号！",
-      "digest": "",
-      "published": 1797807796,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650002151&idx=1&sn=1fd3c3dc8d9f4425b8833de748d0c22f&chksm=bff89a3fc07c6c4addd7d3d1d9ddf3133f47e35f631d6048c948b0cb243c6ff9671229817e64#rd"
-    },
-    {
-      "account": "南京发布",
-      "title": "南京紫金山变雪山了",
-      "digest": "",
-      "published": 1797776571,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650002142&idx=1&sn=8225eaaff87d96cb55815c7ddb7d9d9f&scene=58&subscene=0"
-    },
-    {
-      "account": "南京发布",
-      "title": "恭喜南京陈筱萌",
-      "digest": "",
-      "published": 1797770565,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650002136&idx=1&sn=a1eab36033cd7a09412aabde1f640a22&chksm=bf131e29ce2d44442c2373eb638795549019c7fb459fcec413b7abb46f2bbd1934ef7168ec46#rd"
-    },
-    {
-      "account": "南京发布",
-      "title": "零跑、奇瑞、吉利、长安等车企，都在用他造的雷达“眼睛”",
-      "digest": "",
-      "published": 1797764915,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650002134&idx=1&sn=87c8bc0f46c5da95b59d27579c6de4b9&chksm=bf557f7e008942307a55d2596f59f9ebb033fc7c0b6f7fa61a5bda78512e702e77d1be285b7c#rd"
-    },
-    {
-      "account": "南京发布",
-      "title": "转给来南京跨年的朋友",
-      "digest": "",
-      "published": 1797757457,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650002117&idx=1&sn=3bae14ec48a124b09328227fa564213a&chksm=bf16bf8c0a041ff1e2947aad3972ec69e81566a34271266ede85bc55d43efc2c068120d8cf06#rd"
-    },
-    {
-      "account": "南京发布",
-      "title": "平均90秒，南京长安汽车冲了",
-      "digest": "",
-      "published": 1797751772,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650002113&idx=1&sn=3960520b7472dd300acf9291253d5bbb&scene=58&subscene=0"
-    },
-    {
-      "account": "南京发布",
-      "title": "定好闹钟！下周开启报名",
-      "digest": "",
-      "published": 1797743869,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650002106&idx=1&sn=ab1fa6928765037909422302d5a727ed&scene=58&subscene=0"
-    },
-    {
-      "account": "南京发布",
-      "title": "这是今晨的紫金山",
-      "digest": "",
-      "published": 1797735419,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650002101&idx=1&sn=9514b6e9b517f374401f20844e0cd675&chksm=bf08bd4e1cb488ea61517cdd3de0216ad8e96626964662b1d2b6a0f34ae57c1cefa2bfafe0e8#rd"
-    },
-    {
-      "account": "南京发布",
-      "title": "南京公积金发布低息贷款申请提示",
-      "digest": "",
-      "published": 1797728881,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650002075&idx=1&sn=fd097f49820757b6c15b77712100bbd4&scene=58&subscene=0"
-    },
-    {
-      "account": "南京发布",
-      "title": "南京又有两家奥乐齐来了",
-      "digest": "",
-      "published": 1797721378,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650002074&idx=1&sn=20fff787ed30b0931e2019efdff6a4a2&chksm=bfc21099e12e3bedf164f91ce6aaeb446f79a2d85bcc8a8e262bd951fee33ebb46ab9eaacbcf#rd"
-    },
-    {
-      "account": "兰花豆说网络安全",
-      "title": "突发！安徽某数据产业有限公司数据被窃取",
-      "digest": "",
-      "published": 1797694778,
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3NzM5NDA0NA==&mid=2247494356&idx=1&sn=8a73d4f832a90a7151bfa25fc3af35aa&scene=58&subscene=0"
-    },
-    {
-      "account": "南京发布",
-      "title": "吴圣安，青年博士，刚到南京，他就把劲儿使在这上面",
-      "digest": "",
-      "published": 1797690170,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650002073&idx=1&sn=ac2e36d746e0042ca9f83b2deaba7501&chksm=bf5fe1af93e87d6799b9636288e03e4a5484f2c932c9ec696cbe8373eef66a8d7eb8d2e10f24#rd"
-    },
-    {
-      "account": "南京发布",
-      "title": "知名演员加盟，定档12月25日",
-      "digest": "",
-      "published": 1797683531,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650002072&idx=1&sn=67cb76b2077c38ca65a13e8ae4108ab9&chksm=bf6be02de62a141a86363beb020717703f286cc77bd44ae4b34f93d35b714376349c32f95000#rd"
-    },
-    {
-      "account": "南京发布",
-      "title": "南京雪停时间有消息了",
-      "digest": "",
-      "published": 1797680097,
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650002071&idx=1&sn=0f1d0d5d798efc1fd3490df69719638f&chksm=bfafd821744b30df7d36fd6635d2de4650c931bcc19e9d7f8337200f99659aebd1ab3e1630c0#rd"
     }
   ]
 }
